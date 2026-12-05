@@ -1,0 +1,80 @@
+[
+  {
+    "annotation_status": "unreviewed_synthetic",
+    "app": "Gmail",
+    "app_type": "email",
+    "body": "We will meet in room 102 at 11.",
+    "day": "explicit-correction-v1",
+    "family": "explicit-correction",
+    "gold_group": "explicit-correction-v1:explicit-correction:meeting",
+    "id": "n-c533b929b6cca5e6d367",
+    "kind": "thread",
+    "label_status": "resolved",
+    "local_timestamp": "2026-11-10T08:00:00-05:00",
+    "needs_action": false,
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "rationale": "Refers to the specific activity: Cedar planning session.",
+    "sender": "Arjun Rao",
+    "source_key": "explicit-correction/m1",
+    "split": "test",
+    "tags": [
+      "correction",
+      "negation",
+      "cross_app"
+    ],
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Cedar planning"
+  },
+  {
+    "annotation_status": "unreviewed_synthetic",
+    "app": "Teams",
+    "app_type": "chat",
+    "body": "Correction: NOT room 102. The session is in room 201 at 11.",
+    "day": "explicit-correction-v1",
+    "family": "explicit-correction",
+    "gold_group": "explicit-correction-v1:explicit-correction:meeting",
+    "id": "n-7060a74de2e6647f324f",
+    "kind": "thread",
+    "label_status": "resolved",
+    "local_timestamp": "2026-11-10T08:10:00-05:00",
+    "needs_action": false,
+    "occurred_at": "2026-11-10T13:10:00+00:00",
+    "rationale": "Refers to the specific activity: Cedar planning session.",
+    "sender": "Arjun Rao",
+    "source_key": "explicit-correction/m2",
+    "split": "test",
+    "tags": [
+      "correction",
+      "negation",
+      "cross_app"
+    ],
+    "timestamp": "2026-11-10T13:10:00+00:00",
+    "title": "Cedar planning"
+  },
+  {
+    "annotation_status": "unreviewed_synthetic",
+    "app": "Calendar",
+    "app_type": "calendar",
+    "body": "11:00 · room 201.",
+    "day": "explicit-correction-v1",
+    "family": "explicit-correction",
+    "gold_group": "explicit-correction-v1:explicit-correction:meeting",
+    "id": "n-9fb1d56092234075c575",
+    "kind": "thread",
+    "label_status": "resolved",
+    "local_timestamp": "2026-11-10T08:30:00-05:00",
+    "needs_action": false,
+    "occurred_at": "2026-11-10T13:30:00+00:00",
+    "rationale": "Refers to the specific activity: Cedar planning session.",
+    "sender": "",
+    "source_key": "explicit-correction/m3",
+    "split": "test",
+    "tags": [
+      "correction",
+      "negation",
+      "cross_app"
+    ],
+    "timestamp": "2026-11-10T13:30:00+00:00",
+    "title": "Cedar planning"
+  }
+]

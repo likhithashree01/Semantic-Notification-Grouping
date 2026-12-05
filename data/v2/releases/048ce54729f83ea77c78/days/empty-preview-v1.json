@@ -1,0 +1,83 @@
+[
+  {
+    "annotation_status": "unreviewed_synthetic",
+    "app": "Calendar",
+    "app_type": "calendar",
+    "body": "",
+    "day": "empty-preview-v1",
+    "family": "empty-preview",
+    "gold_group": "empty-preview-v1:empty-preview:appointment",
+    "id": "n-33c6e0452f46d4394c2f",
+    "kind": "thread",
+    "label_status": "resolved",
+    "local_timestamp": "2026-11-10T08:00:00-05:00",
+    "needs_action": false,
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "rationale": "Refers to the specific activity: Dental appointment 52064.",
+    "sender": "",
+    "source_key": "empty-preview/m1",
+    "split": "validation",
+    "tags": [
+      "empty_body",
+      "empty_title",
+      "missing_sender",
+      "ambiguous"
+    ],
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Dental appointment 52064"
+  },
+  {
+    "annotation_status": "unreviewed_synthetic",
+    "app": "Messages",
+    "app_type": "sms",
+    "body": "Appointment 52064: please arrive ten minutes early.",
+    "day": "empty-preview-v1",
+    "family": "empty-preview",
+    "gold_group": "empty-preview-v1:empty-preview:appointment",
+    "id": "n-e95afa2349f86d4ef297",
+    "kind": "thread",
+    "label_status": "resolved",
+    "local_timestamp": "2026-11-10T08:20:00-05:00",
+    "needs_action": false,
+    "occurred_at": "2026-11-10T13:20:00+00:00",
+    "rationale": "Refers to the specific activity: Dental appointment 52064.",
+    "sender": "Dental Clinic",
+    "source_key": "empty-preview/m2",
+    "split": "validation",
+    "tags": [
+      "empty_body",
+      "empty_title",
+      "missing_sender",
+      "ambiguous"
+    ],
+    "timestamp": "2026-11-10T13:20:00+00:00",
+    "title": ""
+  },
+  {
+    "annotation_status": "unreviewed_synthetic",
+    "app": "PrivateChat",
+    "app_type": "chat",
+    "body": "",
+    "day": "empty-preview-v1",
+    "family": "empty-preview",
+    "gold_group": null,
+    "id": "n-0f7e25f27f852aa822cf",
+    "kind": "ambiguous",
+    "label_status": "ambiguous",
+    "local_timestamp": "2026-11-10T08:40:00-05:00",
+    "needs_action": null,
+    "occurred_at": "2026-11-10T13:40:00+00:00",
+    "rationale": "No explicit activity relationship is observable; excluded from primary grouping scores.",
+    "sender": "",
+    "source_key": "empty-preview/m3",
+    "split": "validation",
+    "tags": [
+      "empty_body",
+      "empty_title",
+      "missing_sender",
+      "ambiguous"
+    ],
+    "timestamp": "2026-11-10T13:40:00+00:00",
+    "title": ""
+  }
+]

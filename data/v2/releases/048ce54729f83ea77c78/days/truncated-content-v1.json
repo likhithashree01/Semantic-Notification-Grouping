@@ -1,0 +1,80 @@
+[
+  {
+    "annotation_status": "unreviewed_synthetic",
+    "app": "Support",
+    "app_type": "work",
+    "body": "Your account export is ready for download.",
+    "day": "truncated-content-v1",
+    "family": "truncated-content",
+    "gold_group": "truncated-content-v1:truncated-content:ticket",
+    "id": "n-5310fcc4d261c7266a09",
+    "kind": "thread",
+    "label_status": "resolved",
+    "local_timestamp": "2026-11-10T08:00:00-05:00",
+    "needs_action": false,
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "rationale": "Refers to the specific activity: Support ticket 36813.",
+    "sender": "",
+    "source_key": "truncated-content/m1",
+    "split": "test",
+    "tags": [
+      "truncation",
+      "ambiguous",
+      "missing_context"
+    ],
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Ticket 36813"
+  },
+  {
+    "annotation_status": "unreviewed_synthetic",
+    "app": "Gmail",
+    "app_type": "email",
+    "body": "Download the account export before the link exp…",
+    "day": "truncated-content-v1",
+    "family": "truncated-content",
+    "gold_group": "truncated-content-v1:truncated-content:ticket",
+    "id": "n-d10fc429e0b6c8b01e7b",
+    "kind": "thread",
+    "label_status": "resolved",
+    "local_timestamp": "2026-11-10T08:25:00-05:00",
+    "needs_action": true,
+    "occurred_at": "2026-11-10T13:25:00+00:00",
+    "rationale": "Refers to the specific activity: Support ticket 36813.",
+    "sender": "Support",
+    "source_key": "truncated-content/m2",
+    "split": "test",
+    "tags": [
+      "truncation",
+      "ambiguous",
+      "missing_context"
+    ],
+    "timestamp": "2026-11-10T13:25:00+00:00",
+    "title": "Ticket 36813: export"
+  },
+  {
+    "annotation_status": "unreviewed_synthetic",
+    "app": "Messages",
+    "app_type": "sms",
+    "body": "About what we discussed yester…",
+    "day": "truncated-content-v1",
+    "family": "truncated-content",
+    "gold_group": null,
+    "id": "n-c69844275b99dc5ec660",
+    "kind": "ambiguous",
+    "label_status": "ambiguous",
+    "local_timestamp": "2026-11-10T08:30:00-05:00",
+    "needs_action": null,
+    "occurred_at": "2026-11-10T13:30:00+00:00",
+    "rationale": "No explicit activity relationship is observable; excluded from primary grouping scores.",
+    "sender": "Arjun Rao",
+    "source_key": "truncated-content/m3",
+    "split": "test",
+    "tags": [
+      "truncation",
+      "ambiguous",
+      "missing_context"
+    ],
+    "timestamp": "2026-11-10T13:30:00+00:00",
+    "title": "Quick update"
+  }
+]

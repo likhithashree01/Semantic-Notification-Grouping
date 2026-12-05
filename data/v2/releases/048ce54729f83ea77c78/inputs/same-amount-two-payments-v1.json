@@ -1,0 +1,42 @@
+[
+  {
+    "app": "Messages",
+    "app_type": "sms",
+    "body": "Your share of our dinner is $42.",
+    "id": "n-51f252d5aed8e1ac7510",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "Noor Ali",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Dinner at Garden Terrace"
+  },
+  {
+    "app": "Messages",
+    "app_type": "sms",
+    "body": "Your electricity share for apartment 83597 is also $42.",
+    "id": "n-67959f106a98521040cb",
+    "occurred_at": "2026-11-10T13:10:00+00:00",
+    "sender": "Noor Ali",
+    "timestamp": "2026-11-10T13:10:00+00:00",
+    "title": "Electric bill"
+  },
+  {
+    "app": "Payments",
+    "app_type": "finance",
+    "body": "$42 payment received for dinner.",
+    "id": "n-ebd59ccd8559ceaed6fa",
+    "occurred_at": "2026-11-10T13:30:00+00:00",
+    "sender": "Noor Ali",
+    "timestamp": "2026-11-10T13:30:00+00:00",
+    "title": "Dinner Garden Terrace"
+  },
+  {
+    "app": "Splitwise",
+    "app_type": "finance",
+    "body": "$42 bill share settled.",
+    "id": "n-d33498e250b940af02d5",
+    "occurred_at": "2026-11-10T13:40:00+00:00",
+    "sender": "Noor Ali",
+    "timestamp": "2026-11-10T13:40:00+00:00",
+    "title": "Apartment 83597 electricity"
+  }
+]

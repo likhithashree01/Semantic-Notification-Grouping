@@ -1,0 +1,492 @@
+[
+  {
+    "app": "Shop",
+    "app_type": "shopping",
+    "body": "Your camera is out for delivery.",
+    "id": "n-d8f10966ba6f21397683",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Camera 71222"
+  },
+  {
+    "app": "Gmail",
+    "app_type": "email",
+    "body": "We will meet in room 102 at 11.",
+    "id": "n-e857ea843c627b129ac7",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "Elena Cruz",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Harbor planning"
+  },
+  {
+    "app": "CourseChat",
+    "app_type": "chat",
+    "body": "The final exam starts Friday at 9.",
+    "id": "n-fb5792624f36e8c96b69",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "CSE 518 final"
+  },
+  {
+    "app": "Bookings",
+    "app_type": "food",
+    "body": "Mesa confirmada para las ocho, dos personas.",
+    "id": "n-d7b985f7072a27f00b29",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Reserva 43815: Garden Terrace"
+  },
+  {
+    "app": "Shop",
+    "app_type": "shopping",
+    "body": "The jacket return label is ready.",
+    "id": "n-ef0474b2bb506b4bb5e3",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Return 87548 accepted"
+  },
+  {
+    "app": "Messages",
+    "app_type": "sms",
+    "body": "Your share of our dinner is $42.",
+    "id": "n-b03f3185690f0f241a20",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "Noor Ali",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Dinner at Riverside"
+  },
+  {
+    "app": "Slack",
+    "app_type": "chat",
+    "body": "The Juniper quarterly report needs a final proofread.",
+    "id": "n-f0d37981bf0e9c612d8e",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "Noor Ali",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Team chat"
+  },
+  {
+    "app": "Support",
+    "app_type": "work",
+    "body": "Your account export is ready for download.",
+    "id": "n-49728f44555088a316e9",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Ticket 16194"
+  },
+  {
+    "app": "Calendar",
+    "app_type": "calendar",
+    "body": "Starts in ten minutes, Building C.",
+    "id": "n-0b0e4072d582f312ca30",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Clinic appointment 19343"
+  },
+  {
+    "app": "Calendar",
+    "app_type": "calendar",
+    "body": "Starts in ten minutes, Building A.",
+    "id": "n-6852fd26e52ff9bc68e4",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Advisor appointment 10457"
+  },
+  {
+    "app": "Messages",
+    "app_type": "sms",
+    "body": "Please bring your insurance card to Building C.",
+    "id": "n-91416aa08732998fe614",
+    "occurred_at": "2026-11-10T13:02:00+00:00",
+    "sender": "Clinic",
+    "timestamp": "2026-11-10T13:02:00+00:00",
+    "title": "Appointment 19343"
+  },
+  {
+    "app": "Gmail",
+    "app_type": "email",
+    "body": "Bring your course selection form to Building A.",
+    "id": "n-b12a39cefa3092f5ac25",
+    "occurred_at": "2026-11-10T13:03:00+00:00",
+    "sender": "Advisor",
+    "timestamp": "2026-11-10T13:03:00+00:00",
+    "title": "Appointment 10457"
+  },
+  {
+    "app": "Wallet",
+    "app_type": "finance",
+    "body": "Was the attempted transfer to an unfamiliar payee yours? Review it now.",
+    "id": "n-2e6678fee7688483d7ce",
+    "occurred_at": "2026-11-10T13:03:37+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:03:37+00:00",
+    "title": "Suspicious transfer"
+  },
+  {
+    "app": "Messages",
+    "app_type": "chat",
+    "body": "The moving van will arrive Saturday at 8.",
+    "id": "n-53a52ee3cc66958545d0",
+    "occurred_at": "2026-11-10T13:04:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:04:00+00:00",
+    "title": "Moving to Riverside"
+  },
+  {
+    "app": "Updates",
+    "app_type": "system",
+    "body": "A restart is required to finish installing security updates.",
+    "id": "n-5f5d4075742f0385d9b8",
+    "occurred_at": "2026-11-10T13:04:24+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:04:24+00:00",
+    "title": "Restart pending"
+  },
+  {
+    "app": "Shop",
+    "app_type": "shopping",
+    "body": "Your router is out for delivery.",
+    "id": "n-2ab7c081f945330b85ab",
+    "occurred_at": "2026-11-10T13:05:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:05:00+00:00",
+    "title": "Router 26043"
+  },
+  {
+    "app": "Cafe",
+    "app_type": "food",
+    "body": "You have earned a complimentary coffee this month.",
+    "id": "n-6f3e4921fa7ce4042c36",
+    "occurred_at": "2026-11-10T13:07:10+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:07:10+00:00",
+    "title": "Coffee reward"
+  },
+  {
+    "app": "Cafe",
+    "app_type": "food",
+    "body": "You have earned a complimentary coffee this month.",
+    "id": "n-50149818b5d2738e9efa",
+    "occurred_at": "2026-11-10T13:07:21+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:07:21+00:00",
+    "title": "Coffee reward"
+  },
+  {
+    "app": "Teams",
+    "app_type": "chat",
+    "body": "Correction: NOT room 102. The session is in room 201 at 11.",
+    "id": "n-6c8a47f282578a0571c4",
+    "occurred_at": "2026-11-10T13:10:00+00:00",
+    "sender": "Elena Cruz",
+    "timestamp": "2026-11-10T13:10:00+00:00",
+    "title": "Harbor planning"
+  },
+  {
+    "app": "Messages",
+    "app_type": "sms",
+    "body": "Your electricity share for apartment 50829 is also $42.",
+    "id": "n-38fed6ef14158a3174bd",
+    "occurred_at": "2026-11-10T13:10:00+00:00",
+    "sender": "Noor Ali",
+    "timestamp": "2026-11-10T13:10:00+00:00",
+    "title": "Electric bill"
+  },
+  {
+    "app": "Secure",
+    "app_type": "system",
+    "body": "Confirm this request with PIN 058336; never disclose it.",
+    "id": "n-912599a03507c2ad3b2f",
+    "occurred_at": "2026-11-10T13:10:48+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:10:48+00:00",
+    "title": "Verification challenge"
+  },
+  {
+    "app": "Courier",
+    "app_type": "delivery",
+    "body": "The jacket is traveling back to the warehouse.",
+    "id": "n-ebe41b2f8f5ce0ee96c8",
+    "occurred_at": "2026-11-10T13:12:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:12:00+00:00",
+    "title": "Return 87548 scanned"
+  },
+  {
+    "app": "Messages",
+    "app_type": "chat",
+    "body": "Bring your notes for the CSE 518 final, and pack the boxes for the move to Riverside.",
+    "id": "n-78a2583ca2b60a1fda14",
+    "occurred_at": "2026-11-10T13:15:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:15:00+00:00",
+    "title": "Two reminders"
+  },
+  {
+    "app": "Gmail",
+    "app_type": "email",
+    "body": "The report draft is attached for approval.",
+    "id": "n-6f6ec2eb1d4e0db77139",
+    "occurred_at": "2026-11-10T13:15:00+00:00",
+    "sender": "Noor Ali",
+    "timestamp": "2026-11-10T13:15:00+00:00",
+    "title": "Juniper quarterly report"
+  },
+  {
+    "app": "Secure",
+    "app_type": "system",
+    "body": "Confirm this request with PIN 239455; never disclose it.",
+    "id": "n-0fac9b6827332ad765ef",
+    "occurred_at": "2026-11-10T13:15:28+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:15:28+00:00",
+    "title": "Verification challenge"
+  },
+  {
+    "app": "Wallet",
+    "app_type": "finance",
+    "body": "Was the attempted transfer to an unfamiliar payee yours? Review it now.",
+    "id": "n-e7d85be8a07c1aabe0df",
+    "occurred_at": "2026-11-10T13:15:42+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:15:42+00:00",
+    "title": "Suspicious transfer"
+  },
+  {
+    "app": "Cafe",
+    "app_type": "food",
+    "body": "You have earned a complimentary coffee this month.",
+    "id": "n-3b266df70f4b273d28ce",
+    "occurred_at": "2026-11-10T13:16:51+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:16:51+00:00",
+    "title": "Coffee reward"
+  },
+  {
+    "app": "Secure",
+    "app_type": "system",
+    "body": "Confirm this request with PIN 426883; never disclose it.",
+    "id": "n-51f3626e135fd0c15ab9",
+    "occurred_at": "2026-11-10T13:17:04+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:17:04+00:00",
+    "title": "Verification challenge"
+  },
+  {
+    "app": "Wallet",
+    "app_type": "finance",
+    "body": "Was the attempted transfer to an unfamiliar payee yours? Review it now.",
+    "id": "n-1ea2c5786e1b390fba7b",
+    "occurred_at": "2026-11-10T13:20:25+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:20:25+00:00",
+    "title": "Suspicious transfer"
+  },
+  {
+    "app": "Updates",
+    "app_type": "system",
+    "body": "A restart is required to finish installing security updates.",
+    "id": "n-bdc6dfee4cc83486e70b",
+    "occurred_at": "2026-11-10T13:22:19+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:22:19+00:00",
+    "title": "Restart pending"
+  },
+  {
+    "app": "Messages",
+    "app_type": "sms",
+    "body": "Our table at Garden Terrace is confirmed for 8 PM, for two.",
+    "id": "n-11082af0d38314a79db1",
+    "occurred_at": "2026-11-10T13:25:00+00:00",
+    "sender": "Sam Rivera",
+    "timestamp": "2026-11-10T13:25:00+00:00",
+    "title": "Garden Terrace / 43815"
+  },
+  {
+    "app": "Shop",
+    "app_type": "shopping",
+    "body": "Your new boots are being packed.",
+    "id": "n-add0773aab7d5775a1d9",
+    "occurred_at": "2026-11-10T13:25:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:25:00+00:00",
+    "title": "Order 66173 processing"
+  },
+  {
+    "app": "Gmail",
+    "app_type": "email",
+    "body": "Download the account export before the link exp…",
+    "id": "n-36b20706916d038afc52",
+    "occurred_at": "2026-11-10T13:25:00+00:00",
+    "sender": "Support",
+    "timestamp": "2026-11-10T13:25:00+00:00",
+    "title": "Ticket 16194: export"
+  },
+  {
+    "app": "Updates",
+    "app_type": "system",
+    "body": "A restart is required to finish installing security updates.",
+    "id": "n-81e65fbdccd7bf729132",
+    "occurred_at": "2026-11-10T13:27:37+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:27:37+00:00",
+    "title": "Restart pending"
+  },
+  {
+    "app": "Calendar",
+    "app_type": "calendar",
+    "body": "11:00 · room 201.",
+    "id": "n-e525541c2e17c023c988",
+    "occurred_at": "2026-11-10T13:30:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:30:00+00:00",
+    "title": "Harbor planning"
+  },
+  {
+    "app": "Payments",
+    "app_type": "finance",
+    "body": "$42 payment received for dinner.",
+    "id": "n-d1ad7a7a1e05ac62c681",
+    "occurred_at": "2026-11-10T13:30:00+00:00",
+    "sender": "Noor Ali",
+    "timestamp": "2026-11-10T13:30:00+00:00",
+    "title": "Dinner Riverside"
+  },
+  {
+    "app": "Slack",
+    "app_type": "chat",
+    "body": "Switching topics: who is coming to the picnic at Elm Corner?",
+    "id": "n-f68b8f87b6cadd634518",
+    "occurred_at": "2026-11-10T13:30:00+00:00",
+    "sender": "Noor Ali",
+    "timestamp": "2026-11-10T13:30:00+00:00",
+    "title": "Team chat"
+  },
+  {
+    "app": "Messages",
+    "app_type": "sms",
+    "body": "About what we discussed yester…",
+    "id": "n-59507df9ce014e8bddc7",
+    "occurred_at": "2026-11-10T13:30:00+00:00",
+    "sender": "Alex Kim",
+    "timestamp": "2026-11-10T13:30:00+00:00",
+    "title": "Quick update"
+  },
+  {
+    "app": "Updates",
+    "app_type": "system",
+    "body": "A restart is required to finish installing security updates.",
+    "id": "n-c622bb8acced799f47e4",
+    "occurred_at": "2026-11-10T13:30:44+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:30:44+00:00",
+    "title": "Restart pending"
+  },
+  {
+    "app": "Courier",
+    "app_type": "delivery",
+    "body": "Your package was left at the front door.",
+    "id": "n-f0ae33db1f1c59aea7db",
+    "occurred_at": "2026-11-10T13:35:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:35:00+00:00",
+    "title": "Delivered"
+  },
+  {
+    "app": "Video",
+    "app_type": "media",
+    "body": "Elena Cruz uploaded a video about restoring an old bicycle.",
+    "id": "n-493b7cbad69853393c2d",
+    "occurred_at": "2026-11-10T13:37:56+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:37:56+00:00",
+    "title": "New upload"
+  },
+  {
+    "app": "Video",
+    "app_type": "media",
+    "body": "Arjun Rao uploaded a video about restoring an old bicycle.",
+    "id": "n-23b445637641593d2e97",
+    "occurred_at": "2026-11-10T13:39:14+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:39:14+00:00",
+    "title": "New upload"
+  },
+  {
+    "app": "Splitwise",
+    "app_type": "finance",
+    "body": "$42 bill share settled.",
+    "id": "n-05b0d9ab7d3112dfccbe",
+    "occurred_at": "2026-11-10T13:40:00+00:00",
+    "sender": "Noor Ali",
+    "timestamp": "2026-11-10T13:40:00+00:00",
+    "title": "Apartment 50829 electricity"
+  },
+  {
+    "app": "Updates",
+    "app_type": "system",
+    "body": "A restart is required to finish installing security updates.",
+    "id": "n-1e20059f6bd25390878e",
+    "occurred_at": "2026-11-10T13:42:09+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:42:09+00:00",
+    "title": "Restart pending"
+  },
+  {
+    "app": "Calendar",
+    "app_type": "calendar",
+    "body": "Cena / dinner · 20:00.",
+    "id": "n-3569aee2e85acc05ccd4",
+    "occurred_at": "2026-11-10T13:45:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:45:00+00:00",
+    "title": "Garden Terrace 43815"
+  },
+  {
+    "app": "Bank",
+    "app_type": "finance",
+    "body": "The jacket refund has reached your account.",
+    "id": "n-167b8d374c9e162ada0e",
+    "occurred_at": "2026-11-10T13:50:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:50:00+00:00",
+    "title": "Refund for 87548"
+  },
+  {
+    "app": "Video",
+    "app_type": "media",
+    "body": "Noor Ali uploaded a video about restoring an old bicycle.",
+    "id": "n-1441055f59607e6c02da",
+    "occurred_at": "2026-11-10T13:56:55+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:56:55+00:00",
+    "title": "New upload"
+  },
+  {
+    "app": "Courier",
+    "app_type": "delivery",
+    "body": "The boots will arrive on Wednesday.",
+    "id": "n-bdbf69fd15bb610881c7",
+    "occurred_at": "2026-11-10T14:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T14:00:00+00:00",
+    "title": "Order 66173 collected"
+  },
+  {
+    "app": "Calendar",
+    "app_type": "calendar",
+    "body": "Team picnic, Saturday at noon.",
+    "id": "n-f0b7fc14f0605dd3a8c9",
+    "occurred_at": "2026-11-10T14:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T14:00:00+00:00",
+    "title": "Picnic at Elm Corner"
+  }
+]

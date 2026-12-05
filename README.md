@@ -2,6 +2,18 @@
 
 **Thread** is a research prototype that groups related notifications across applications while preserving each original message. It includes a reproducible fictional dataset, a Python grouping engine, an offline evaluation, and a browser demo with app-based and topic-based views.
 
+## Version 2 data pipeline
+
+The new generator uses explicit scenario contracts, split-specific template families, variable workloads, ambiguity annotations, and immutable releases. It covers temporal edge cases, competing activities, missing content, duplicate arrivals, Unicode, and malformed input. See [data documentation](data/README.md), [coverage and limits](data/README.md#coverage-and-limits), and [annotation rules](data/README.md#annotation-guide).
+
+```bash
+python -m data.generate
+python -m data.generate --check
+python -m engine.benchmark_v2 --method tfidf
+```
+
+Version 2 is a synthetic development challenge dataset that still requires independent human review. The browser and original results below remain on the published version 1 baseline. New data does not imply improved model performance.
+
 ## Run the demo
 
 Python 3 is enough to view the checked-in demo; no model downloads or JavaScript build tools are needed.
@@ -18,9 +30,10 @@ The browser replays Python-exported decisions. It does not run an embedding mode
 
 | Path | Purpose |
 | --- | --- |
-| `data/source/` | Authored training and held-out scenarios; the source of the fictional records |
-| `data/generate.py` | Deterministic dataset generation, noise insertion, validation, and statistics |
-| `data/notifications.jsonl`, `data/days/` | Labeled records for evaluation |
+| `data/v1/source/` | Authored training and held-out scenarios; the source of the fictional records |
+| `data/generate.py`, `data/pipeline/`, `data/catalog/` | Version 2 generation, validation, overlap audits, release integrity, and review tooling |
+| `data/legacy.py` | Reproduce the frozen version 1 dataset |
+| `data/v1/notifications.jsonl`, `data/v1/days/` | Labeled records for evaluation |
 | `engine/features.py` | Text preprocessing, train-fitted TF-IDF / pretrained sentence embeddings, keyword and sender cues |
 | `engine/grouping.py` | Incremental grouping and flat/app/whole-day baselines |
 | `engine/metrics.py` | Pairwise precision/recall/F1, ARI, card reduction, cross-app rate, noise isolation |
@@ -31,10 +44,10 @@ The browser replays Python-exported decisions. It does not run an embedding mode
 | `results/verified.json` | Recomputed metrics, pair counts, dataset/config hashes, environment, and per-day results |
 | `results/per_day.csv` | Per-day metrics for inspecting variation |
 | `results/report.md`, `results/sweep.*`, `results/errors.md` | Original full evaluation, threshold trade-off, and error cases |
-| `tests/test_engine.py` | Engine behavior, metrics, dataset reproducibility, and export-contract checks |
-| `tests/browser_smoke.py` | Real-browser interaction, recovery, loading, and responsive-layout checks |
+| `engine/tests/` | Engine behavior, metrics, data pipeline, dataset reproducibility, and export-contract checks |
+| `prototype/tests/browser_smoke.py` | Real-browser interaction, recovery, loading, and responsive-layout checks |
 
-The original proposal, project plan, sample papers, presentation, and early standalone HTML demos may remain locally at the root as reference material; they are excluded from the source repository. `prototype/` is the maintained application.
+Submission materials are organized in [`submission/`](submission/README.md), with earlier standalone demos in `submission/archive/`. Example papers from other projects are in [`sample_projects/`](sample_projects/README.md). These existing drafts and reference files remain local and Git-ignored; the folder guides are tracked. `prototype/` is the maintained application.
 
 ## Reproduce the computation
 
@@ -46,7 +59,7 @@ source .venv/bin/activate
 pip install -r requirements.txt
 
 # Rebuild the same dataset from its source scenarios.
-python data/generate.py
+python -m data.legacy
 
 # Regenerate browser data using the checked-in operating point.
 python -m engine.export
@@ -61,9 +74,9 @@ python -m engine.export
 python -m engine.verify
 ```
 
-`requirements.txt` records the existing evaluation environment. Verification records the actual installed versions and input hashes. TF-IDF vocabulary and keyword rarity are fitted only on training records. Held-out days are used for reporting, not parameter selection. The existing configuration is retained; this correctness pass does not optimize against the held-out results.
+`requirements.txt` is the single dependency file for model computation, evaluation, browser tests, and linting. Viewing the static demo and generating data require only Python; installing these packages is unnecessary for those two tasks. Verification records the actual installed versions and input hashes. TF-IDF vocabulary and keyword rarity are fitted only on training records. Held-out days are used for reporting, not parameter selection. The existing configuration is retained; this correctness pass does not optimize against the held-out results.
 
-## Verified results
+## Verified version 1 results
 
 The dataset has **1,400 notifications across 40 fictional days**: 1,198 notifications in 34 training days and 202 in six held-out days. It includes 238 labeled topics and 420 standalone notifications.
 
@@ -87,15 +100,17 @@ The app baseline places every same-app notification together for a day. It is a 
 
 ```bash
 source .venv/bin/activate
-python -m unittest discover -s tests -v
+python -m unittest discover -s engine/tests -v
 
 # Optional browser integration checks:
-pip install -r requirements-dev.txt
 python -m playwright install chromium  # omit if using installed Chrome on macOS
-python tests/browser_smoke.py
+python prototype/tests/browser_smoke.py
+
+# Lint the version 2 pipeline and its tests:
+ruff check --select E4,E7,E9,F,I data/pipeline data/generate.py engine/benchmark_v2.py engine/tests/test_data_pipeline.py
 ```
 
-The browser runner starts and stops its own temporary local server and isolated browser profile. On macOS it uses installed Google Chrome; otherwise it uses Playwright Chromium. Set `BROWSER_EXECUTABLE` to choose another Chromium executable. Screenshots and test-only logs are written to `tests/artifacts/`.
+The browser runner starts and stops its own temporary local server and isolated browser profile. On macOS it uses installed Google Chrome; otherwise it uses Playwright Chromium. Set `BROWSER_EXECUTABLE` to choose another Chromium executable. Screenshots and test-only logs are written to `prototype/tests/artifacts/`.
 
 ## Study interface
 

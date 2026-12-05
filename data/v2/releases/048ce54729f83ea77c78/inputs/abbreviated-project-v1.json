@@ -1,0 +1,32 @@
+[
+  {
+    "app": "Teams",
+    "app_type": "chat",
+    "body": "I named the calendar event PR—short for Juniper review.",
+    "id": "n-ec61e613852cf763a40d",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "Elena Cruz",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Juniper review"
+  },
+  {
+    "app": "Calendar",
+    "app_type": "calendar",
+    "body": "Starts at 14:00 in Studio C.",
+    "id": "n-6d038b422569b1e8e1fc",
+    "occurred_at": "2026-11-10T13:12:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:12:00+00:00",
+    "title": "PR"
+  },
+  {
+    "app": "Gmail",
+    "app_type": "email",
+    "body": "The Studio C review agenda is ready.",
+    "id": "n-adcff704b1a54a4f52e6",
+    "occurred_at": "2026-11-10T14:30:00+00:00",
+    "sender": "Elena Cruz",
+    "timestamp": "2026-11-10T14:30:00+00:00",
+    "title": "Juniper review"
+  }
+]

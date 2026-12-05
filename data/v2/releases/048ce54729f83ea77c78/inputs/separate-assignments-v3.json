@@ -1,0 +1,112 @@
+[
+  {
+    "app": "Canvas",
+    "app_type": "school",
+    "body": "Homework 2 grades are available.",
+    "id": "n-7fbbb5ce37dfd6aa5ec9",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "CSE 214: HW2"
+  },
+  {
+    "app": "Identity",
+    "app_type": "system",
+    "body": "Your one-time access code: 123939.",
+    "id": "n-e23eefb232c4eaf02d5f",
+    "occurred_at": "2026-11-10T13:03:39+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:03:39+00:00",
+    "title": "Access token"
+  },
+  {
+    "app": "Gmail",
+    "app_type": "email",
+    "body": "Please check question 4 on my homework 2 submission.",
+    "id": "n-d1f439ea5b1e6e476f03",
+    "occurred_at": "2026-11-10T13:08:00+00:00",
+    "sender": "Alex Kim",
+    "timestamp": "2026-11-10T13:08:00+00:00",
+    "title": "HW2 regrade, CSE 214"
+  },
+  {
+    "app": "Canvas",
+    "app_type": "school",
+    "body": "Homework 3 closes Friday at midnight.",
+    "id": "n-5265ee87e0c29fda5f55",
+    "occurred_at": "2026-11-10T13:10:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:10:00+00:00",
+    "title": "CSE 214: HW3"
+  },
+  {
+    "app": "Social",
+    "app_type": "social",
+    "body": "Alex Kim reacted to your landscape photo.",
+    "id": "n-161f9c780d81c7792ae0",
+    "occurred_at": "2026-11-10T13:14:46+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:14:46+00:00",
+    "title": "Photo reaction"
+  },
+  {
+    "app": "Storage",
+    "app_type": "system",
+    "body": "Connect to Wi-Fi to resume your device backup.",
+    "id": "n-c1f6907fa04f00bfec5f",
+    "occurred_at": "2026-11-10T13:17:34+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:17:34+00:00",
+    "title": "Backup paused"
+  },
+  {
+    "app": "Account",
+    "app_type": "system",
+    "body": "A sign-in from a new browser needs your approval.",
+    "id": "n-c885e344ba61409dfef6",
+    "occurred_at": "2026-11-10T13:30:07+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:30:07+00:00",
+    "title": "Login attempt"
+  },
+  {
+    "app": "News",
+    "app_type": "news",
+    "body": "The city council approved a new tram route.",
+    "id": "n-bab52574e054c6226f62",
+    "occurred_at": "2026-11-10T13:32:48+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:32:48+00:00",
+    "title": "City transport"
+  },
+  {
+    "app": "Todoist",
+    "app_type": "task",
+    "body": "Finish homework 3, questions 1–5.",
+    "id": "n-de6276957f41c7dd05e6",
+    "occurred_at": "2026-11-10T13:40:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:40:00+00:00",
+    "title": "CSE 214 HW3"
+  },
+  {
+    "app": "Store",
+    "app_type": "shopping",
+    "body": "Members get free shipping on stationery today.",
+    "id": "n-165c9d3e9575e2d2787c",
+    "occurred_at": "2026-11-10T13:50:08+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:50:08+00:00",
+    "title": "Member offer"
+  },
+  {
+    "app": "Storage",
+    "app_type": "system",
+    "body": "Connect to Wi-Fi to resume your device backup.",
+    "id": "n-73353b7d271ecd0c5f71",
+    "occurred_at": "2026-11-10T13:56:25+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:56:25+00:00",
+    "title": "Backup paused"
+  }
+]

@@ -3,13 +3,15 @@ __pycache__/
 *.py[cod]
 .DS_Store
 engine/.cache/
-tests/artifacts/
-study/logs/
+prototype/tests/artifacts/
+data/reviews/
+.ruff_cache/
 .env
 .env.*
 
-# Local course references and superseded presentation/demo drafts.
-/*.pdf
-/*.pptx
-/*.tex
-/Semantic Notification Grouping Demo*.html
+# Existing local submission drafts and course references.
+/submission/*.pdf
+/submission/*.pptx
+/submission/*.tex
+/submission/archive/*.html
+/sample_projects/*.pdf

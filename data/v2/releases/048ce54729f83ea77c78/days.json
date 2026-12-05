@@ -1,0 +1,2893 @@
+[
+  {
+    "date": "2026-11-10",
+    "day": "abbreviated-project-v1",
+    "description": "A meeting alias is explicitly introduced before abbreviation-only reminders.",
+    "family": "abbreviated-project",
+    "n": 3,
+    "persona": "Fictional scenario participant",
+    "profile": "clean",
+    "scenario_families": [
+      "abbreviated-project"
+    ],
+    "split": "train",
+    "suite": "isolated",
+    "tags": [
+      "abbreviation",
+      "explicit_alias",
+      "terse_calendar"
+    ],
+    "threads": {
+      "abbreviated-project-v1:abbreviated-project:review": "Juniper review abbreviated PR"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "abbreviated-project-v2",
+    "description": "A meeting alias is explicitly introduced before abbreviation-only reminders.",
+    "family": "abbreviated-project",
+    "n": 5,
+    "persona": "Fictional scenario participant",
+    "profile": "balanced",
+    "scenario_families": [
+      "abbreviated-project"
+    ],
+    "split": "train",
+    "suite": "isolated",
+    "tags": [
+      "abbreviation",
+      "explicit_alias",
+      "terse_calendar"
+    ],
+    "threads": {
+      "abbreviated-project-v2:abbreviated-project:review": "Sequoia review abbreviated PR"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "abbreviated-project-v3",
+    "description": "A meeting alias is explicitly introduced before abbreviation-only reminders.",
+    "family": "abbreviated-project",
+    "n": 9,
+    "persona": "Fictional scenario participant",
+    "profile": "noisy",
+    "scenario_families": [
+      "abbreviated-project"
+    ],
+    "split": "train",
+    "suite": "isolated",
+    "tags": [
+      "abbreviation",
+      "explicit_alias",
+      "terse_calendar"
+    ],
+    "threads": {
+      "abbreviated-project-v3:abbreviated-project:review": "Willow review abbreviated PR"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "ambiguous-multiple-candidates-v1",
+    "description": "Two shipments make an unidentified delivery impossible to assign reliably.",
+    "family": "ambiguous-multiple-candidates",
+    "n": 3,
+    "persona": "Fictional scenario participant",
+    "profile": "clean",
+    "scenario_families": [
+      "ambiguous-multiple-candidates"
+    ],
+    "split": "test",
+    "suite": "isolated",
+    "tags": [
+      "ambiguous",
+      "concurrent_orders",
+      "multiple_candidates"
+    ],
+    "threads": {
+      "ambiguous-multiple-candidates-v1:ambiguous-multiple-candidates:a": "Camera order 21468",
+      "ambiguous-multiple-candidates-v1:ambiguous-multiple-candidates:b": "Router order 21058"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "ambiguous-multiple-candidates-v2",
+    "description": "Two shipments make an unidentified delivery impossible to assign reliably.",
+    "family": "ambiguous-multiple-candidates",
+    "n": 5,
+    "persona": "Fictional scenario participant",
+    "profile": "balanced",
+    "scenario_families": [
+      "ambiguous-multiple-candidates"
+    ],
+    "split": "test",
+    "suite": "isolated",
+    "tags": [
+      "ambiguous",
+      "concurrent_orders",
+      "multiple_candidates"
+    ],
+    "threads": {
+      "ambiguous-multiple-candidates-v2:ambiguous-multiple-candidates:a": "Camera order 50855",
+      "ambiguous-multiple-candidates-v2:ambiguous-multiple-candidates:b": "Router order 28243"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "ambiguous-multiple-candidates-v3",
+    "description": "Two shipments make an unidentified delivery impossible to assign reliably.",
+    "family": "ambiguous-multiple-candidates",
+    "n": 9,
+    "persona": "Fictional scenario participant",
+    "profile": "noisy",
+    "scenario_families": [
+      "ambiguous-multiple-candidates"
+    ],
+    "split": "test",
+    "suite": "isolated",
+    "tags": [
+      "ambiguous",
+      "concurrent_orders",
+      "multiple_candidates"
+    ],
+    "threads": {
+      "ambiguous-multiple-candidates-v3:ambiguous-multiple-candidates:a": "Camera order 77058",
+      "ambiguous-multiple-candidates-v3:ambiguous-multiple-candidates:b": "Router order 95200"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "burst-messages-v1",
+    "description": "Several arrivals share a timestamp; source keys determine stable tie order.",
+    "family": "burst-messages",
+    "n": 4,
+    "persona": "Fictional scenario participant",
+    "profile": "clean",
+    "scenario_families": [
+      "burst-messages"
+    ],
+    "split": "train",
+    "suite": "isolated",
+    "tags": [
+      "bursty",
+      "emoji",
+      "simultaneous_arrivals"
+    ],
+    "threads": {
+      "burst-messages-v1:burst-messages:launch": "Orchid launch"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "burst-messages-v2",
+    "description": "Several arrivals share a timestamp; source keys determine stable tie order.",
+    "family": "burst-messages",
+    "n": 6,
+    "persona": "Fictional scenario participant",
+    "profile": "balanced",
+    "scenario_families": [
+      "burst-messages"
+    ],
+    "split": "train",
+    "suite": "isolated",
+    "tags": [
+      "bursty",
+      "emoji",
+      "simultaneous_arrivals"
+    ],
+    "threads": {
+      "burst-messages-v2:burst-messages:launch": "Juniper launch"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "burst-messages-v3",
+    "description": "Several arrivals share a timestamp; source keys determine stable tie order.",
+    "family": "burst-messages",
+    "n": 11,
+    "persona": "Fictional scenario participant",
+    "profile": "noisy",
+    "scenario_families": [
+      "burst-messages"
+    ],
+    "split": "train",
+    "suite": "isolated",
+    "tags": [
+      "bursty",
+      "emoji",
+      "simultaneous_arrivals"
+    ],
+    "threads": {
+      "burst-messages-v3:background-redelivery:5b03ee297e0e5562": "Repeated delivery: Member offer",
+      "burst-messages-v3:background-redelivery:b5549e98f85f7d77": "Repeated delivery: City transport",
+      "burst-messages-v3:burst-messages:launch": "Juniper launch"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "cross-midnight-v1",
+    "description": "An incident continues through midnight without a new topic.",
+    "family": "cross-midnight",
+    "n": 3,
+    "persona": "Fictional scenario participant",
+    "profile": "clean",
+    "scenario_families": [
+      "cross-midnight"
+    ],
+    "split": "train",
+    "suite": "isolated",
+    "tags": [
+      "cross_app",
+      "midnight",
+      "multi_day"
+    ],
+    "threads": {
+      "cross-midnight-v1:cross-midnight:incident": "Harbor database incident"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "cross-midnight-v2",
+    "description": "An incident continues through midnight without a new topic.",
+    "family": "cross-midnight",
+    "n": 5,
+    "persona": "Fictional scenario participant",
+    "profile": "balanced",
+    "scenario_families": [
+      "cross-midnight"
+    ],
+    "split": "train",
+    "suite": "isolated",
+    "tags": [
+      "cross_app",
+      "midnight",
+      "multi_day"
+    ],
+    "threads": {
+      "cross-midnight-v2:cross-midnight:incident": "Harbor database incident"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "cross-midnight-v3",
+    "description": "An incident continues through midnight without a new topic.",
+    "family": "cross-midnight",
+    "n": 9,
+    "persona": "Fictional scenario participant",
+    "profile": "noisy",
+    "scenario_families": [
+      "cross-midnight"
+    ],
+    "split": "train",
+    "suite": "isolated",
+    "tags": [
+      "cross_app",
+      "midnight",
+      "multi_day"
+    ],
+    "threads": {
+      "cross-midnight-v3:background-redelivery:3db02c76b7ff754f": "Repeated delivery: Backup paused",
+      "cross-midnight-v3:background-redelivery:cb2eccb29fc1e40d": "Repeated delivery: Photo reaction",
+      "cross-midnight-v3:cross-midnight:incident": "Orchid database incident"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "delayed-arrival-v1",
+    "description": "Grouping order follows receipt, not the time written into an earlier event.",
+    "family": "delayed-arrival",
+    "n": 3,
+    "persona": "Fictional scenario participant",
+    "profile": "clean",
+    "scenario_families": [
+      "delayed-arrival"
+    ],
+    "split": "validation",
+    "suite": "isolated",
+    "tags": [
+      "cross_app",
+      "delayed_delivery",
+      "out_of_order_occurrence"
+    ],
+    "threads": {
+      "delayed-arrival-v1:delayed-arrival:trip": "Flight booking 93494"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "delayed-arrival-v2",
+    "description": "Grouping order follows receipt, not the time written into an earlier event.",
+    "family": "delayed-arrival",
+    "n": 5,
+    "persona": "Fictional scenario participant",
+    "profile": "balanced",
+    "scenario_families": [
+      "delayed-arrival"
+    ],
+    "split": "validation",
+    "suite": "isolated",
+    "tags": [
+      "cross_app",
+      "delayed_delivery",
+      "out_of_order_occurrence"
+    ],
+    "threads": {
+      "delayed-arrival-v2:delayed-arrival:trip": "Flight booking 65625"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "delayed-arrival-v3",
+    "description": "Grouping order follows receipt, not the time written into an earlier event.",
+    "family": "delayed-arrival",
+    "n": 9,
+    "persona": "Fictional scenario participant",
+    "profile": "noisy",
+    "scenario_families": [
+      "delayed-arrival"
+    ],
+    "split": "validation",
+    "suite": "isolated",
+    "tags": [
+      "cross_app",
+      "delayed_delivery",
+      "out_of_order_occurrence"
+    ],
+    "threads": {
+      "delayed-arrival-v3:background-redelivery:a1d75d90371215ff": "Repeated delivery: Weekend savings",
+      "delayed-arrival-v3:background-redelivery:b2ce17b22e9811d9": "Repeated delivery: Card control",
+      "delayed-arrival-v3:delayed-arrival:trip": "Flight booking 44182"
+    }
+  },
+  {
+    "date": "2026-11-01",
+    "day": "dst-fall-back-v1",
+    "description": "Explicit offsets disambiguate repeated local wall-clock times.",
+    "family": "dst-fall-back",
+    "n": 3,
+    "persona": "Fictional scenario participant",
+    "profile": "clean",
+    "scenario_families": [
+      "dst-fall-back"
+    ],
+    "split": "test",
+    "suite": "isolated",
+    "tags": [
+      "ambiguous_wall_time",
+      "cross_app",
+      "dst",
+      "timezone"
+    ],
+    "threads": {
+      "dst-fall-back-v1:dst-fall-back:incident": "Juniper overnight deployment"
+    }
+  },
+  {
+    "date": "2026-11-01",
+    "day": "dst-fall-back-v2",
+    "description": "Explicit offsets disambiguate repeated local wall-clock times.",
+    "family": "dst-fall-back",
+    "n": 5,
+    "persona": "Fictional scenario participant",
+    "profile": "balanced",
+    "scenario_families": [
+      "dst-fall-back"
+    ],
+    "split": "test",
+    "suite": "isolated",
+    "tags": [
+      "ambiguous_wall_time",
+      "cross_app",
+      "dst",
+      "timezone"
+    ],
+    "threads": {
+      "dst-fall-back-v2:dst-fall-back:incident": "Willow overnight deployment"
+    }
+  },
+  {
+    "date": "2026-11-01",
+    "day": "dst-fall-back-v3",
+    "description": "Explicit offsets disambiguate repeated local wall-clock times.",
+    "family": "dst-fall-back",
+    "n": 9,
+    "persona": "Fictional scenario participant",
+    "profile": "noisy",
+    "scenario_families": [
+      "dst-fall-back"
+    ],
+    "split": "test",
+    "suite": "isolated",
+    "tags": [
+      "ambiguous_wall_time",
+      "cross_app",
+      "dst",
+      "timezone"
+    ],
+    "threads": {
+      "dst-fall-back-v3:background-redelivery:e31b032415cdbb03": "Repeated delivery: Coffee reward",
+      "dst-fall-back-v3:dst-fall-back:incident": "Juniper overnight deployment"
+    }
+  },
+  {
+    "date": "2026-03-08",
+    "day": "dst-spring-forward-v1",
+    "description": "Elapsed time follows UTC through a skipped local hour.",
+    "family": "dst-spring-forward",
+    "n": 2,
+    "persona": "Fictional scenario participant",
+    "profile": "clean",
+    "scenario_families": [
+      "dst-spring-forward"
+    ],
+    "split": "test",
+    "suite": "isolated",
+    "tags": [
+      "cross_app",
+      "dst",
+      "nonexistent_wall_time",
+      "timezone"
+    ],
+    "threads": {
+      "dst-spring-forward-v1:dst-spring-forward:maintenance": "Cedar scheduled maintenance"
+    }
+  },
+  {
+    "date": "2026-03-08",
+    "day": "dst-spring-forward-v2",
+    "description": "Elapsed time follows UTC through a skipped local hour.",
+    "family": "dst-spring-forward",
+    "n": 3,
+    "persona": "Fictional scenario participant",
+    "profile": "balanced",
+    "scenario_families": [
+      "dst-spring-forward"
+    ],
+    "split": "test",
+    "suite": "isolated",
+    "tags": [
+      "cross_app",
+      "dst",
+      "nonexistent_wall_time",
+      "timezone"
+    ],
+    "threads": {
+      "dst-spring-forward-v2:dst-spring-forward:maintenance": "Sequoia scheduled maintenance"
+    }
+  },
+  {
+    "date": "2026-03-08",
+    "day": "dst-spring-forward-v3",
+    "description": "Elapsed time follows UTC through a skipped local hour.",
+    "family": "dst-spring-forward",
+    "n": 6,
+    "persona": "Fictional scenario participant",
+    "profile": "noisy",
+    "scenario_families": [
+      "dst-spring-forward"
+    ],
+    "split": "test",
+    "suite": "isolated",
+    "tags": [
+      "cross_app",
+      "dst",
+      "nonexistent_wall_time",
+      "timezone"
+    ],
+    "threads": {
+      "dst-spring-forward-v3:background-redelivery:e31b032415cdbb03": "Repeated delivery: Coffee reward",
+      "dst-spring-forward-v3:dst-spring-forward:maintenance": "Juniper scheduled maintenance"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "emoji-only-reply-v1",
+    "description": "An emoji with no thread context must not receive an invented activity label.",
+    "family": "emoji-only-reply",
+    "n": 1,
+    "persona": "Fictional scenario participant",
+    "profile": "clean",
+    "scenario_families": [
+      "emoji-only-reply"
+    ],
+    "split": "validation",
+    "suite": "isolated",
+    "tags": [
+      "ambiguous",
+      "emoji_only",
+      "missing_context"
+    ],
+    "threads": {}
+  },
+  {
+    "date": "2026-11-10",
+    "day": "emoji-only-reply-v2",
+    "description": "An emoji with no thread context must not receive an invented activity label.",
+    "family": "emoji-only-reply",
+    "n": 2,
+    "persona": "Fictional scenario participant",
+    "profile": "balanced",
+    "scenario_families": [
+      "emoji-only-reply"
+    ],
+    "split": "validation",
+    "suite": "isolated",
+    "tags": [
+      "ambiguous",
+      "emoji_only",
+      "missing_context"
+    ],
+    "threads": {}
+  },
+  {
+    "date": "2026-11-10",
+    "day": "emoji-only-reply-v3",
+    "description": "An emoji with no thread context must not receive an invented activity label.",
+    "family": "emoji-only-reply",
+    "n": 3,
+    "persona": "Fictional scenario participant",
+    "profile": "noisy",
+    "scenario_families": [
+      "emoji-only-reply"
+    ],
+    "split": "validation",
+    "suite": "isolated",
+    "tags": [
+      "ambiguous",
+      "emoji_only",
+      "missing_context"
+    ],
+    "threads": {}
+  },
+  {
+    "date": "2026-11-10",
+    "day": "empty-preview-v1",
+    "description": "Missing previews are represented without invented content.",
+    "family": "empty-preview",
+    "n": 3,
+    "persona": "Fictional scenario participant",
+    "profile": "clean",
+    "scenario_families": [
+      "empty-preview"
+    ],
+    "split": "validation",
+    "suite": "isolated",
+    "tags": [
+      "ambiguous",
+      "empty_body",
+      "empty_title",
+      "missing_sender"
+    ],
+    "threads": {
+      "empty-preview-v1:empty-preview:appointment": "Dental appointment 52064"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "empty-preview-v2",
+    "description": "Missing previews are represented without invented content.",
+    "family": "empty-preview",
+    "n": 5,
+    "persona": "Fictional scenario participant",
+    "profile": "balanced",
+    "scenario_families": [
+      "empty-preview"
+    ],
+    "split": "validation",
+    "suite": "isolated",
+    "tags": [
+      "ambiguous",
+      "empty_body",
+      "empty_title",
+      "missing_sender"
+    ],
+    "threads": {
+      "empty-preview-v2:empty-preview:appointment": "Dental appointment 57319"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "empty-preview-v3",
+    "description": "Missing previews are represented without invented content.",
+    "family": "empty-preview",
+    "n": 9,
+    "persona": "Fictional scenario participant",
+    "profile": "noisy",
+    "scenario_families": [
+      "empty-preview"
+    ],
+    "split": "validation",
+    "suite": "isolated",
+    "tags": [
+      "ambiguous",
+      "empty_body",
+      "empty_title",
+      "missing_sender"
+    ],
+    "threads": {
+      "empty-preview-v3:background-redelivery:a1d75d90371215ff": "Repeated delivery: Weekend savings",
+      "empty-preview-v3:empty-preview:appointment": "Dental appointment 46772"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "empty-session-v1",
+    "description": "A session can legitimately contain no notifications.",
+    "family": "empty-session",
+    "n": 0,
+    "persona": "Fictional scenario participant",
+    "profile": "clean",
+    "scenario_families": [
+      "empty-session"
+    ],
+    "split": "test",
+    "suite": "isolated",
+    "tags": [
+      "empty_stream"
+    ],
+    "threads": {}
+  },
+  {
+    "date": "2026-11-10",
+    "day": "empty-session-v2",
+    "description": "A session can legitimately contain no notifications.",
+    "family": "empty-session",
+    "n": 0,
+    "persona": "Fictional scenario participant",
+    "profile": "balanced",
+    "scenario_families": [
+      "empty-session"
+    ],
+    "split": "test",
+    "suite": "isolated",
+    "tags": [
+      "empty_stream"
+    ],
+    "threads": {}
+  },
+  {
+    "date": "2026-11-10",
+    "day": "empty-session-v3",
+    "description": "A session can legitimately contain no notifications.",
+    "family": "empty-session",
+    "n": 0,
+    "persona": "Fictional scenario participant",
+    "profile": "noisy",
+    "scenario_families": [
+      "empty-session"
+    ],
+    "split": "test",
+    "suite": "isolated",
+    "tags": [
+      "empty_stream"
+    ],
+    "threads": {}
+  },
+  {
+    "date": "2026-11-10",
+    "day": "exact-redelivery-v1",
+    "description": "A transport redelivery is retained as a separate observed notification.",
+    "family": "exact-redelivery",
+    "n": 3,
+    "persona": "Fictional scenario participant",
+    "profile": "clean",
+    "scenario_families": [
+      "exact-redelivery"
+    ],
+    "split": "train",
+    "suite": "isolated",
+    "tags": [
+      "duplicate_delivery",
+      "exact_duplicate"
+    ],
+    "threads": {
+      "exact-redelivery-v1:exact-redelivery:booking": "Rail booking 80356"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "exact-redelivery-v2",
+    "description": "A transport redelivery is retained as a separate observed notification.",
+    "family": "exact-redelivery",
+    "n": 5,
+    "persona": "Fictional scenario participant",
+    "profile": "balanced",
+    "scenario_families": [
+      "exact-redelivery"
+    ],
+    "split": "train",
+    "suite": "isolated",
+    "tags": [
+      "duplicate_delivery",
+      "exact_duplicate"
+    ],
+    "threads": {
+      "exact-redelivery-v2:exact-redelivery:booking": "Rail booking 32027"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "exact-redelivery-v3",
+    "description": "A transport redelivery is retained as a separate observed notification.",
+    "family": "exact-redelivery",
+    "n": 9,
+    "persona": "Fictional scenario participant",
+    "profile": "noisy",
+    "scenario_families": [
+      "exact-redelivery"
+    ],
+    "split": "train",
+    "suite": "isolated",
+    "tags": [
+      "duplicate_delivery",
+      "exact_duplicate"
+    ],
+    "threads": {
+      "exact-redelivery-v3:background-redelivery:2bd0e92c69859789": "Repeated delivery: Login attempt",
+      "exact-redelivery-v3:exact-redelivery:booking": "Rail booking 95640"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "explicit-correction-v1",
+    "description": "Contradictory facts can be updates within one activity.",
+    "family": "explicit-correction",
+    "n": 3,
+    "persona": "Fictional scenario participant",
+    "profile": "clean",
+    "scenario_families": [
+      "explicit-correction"
+    ],
+    "split": "test",
+    "suite": "isolated",
+    "tags": [
+      "correction",
+      "cross_app",
+      "negation"
+    ],
+    "threads": {
+      "explicit-correction-v1:explicit-correction:meeting": "Cedar planning session"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "explicit-correction-v2",
+    "description": "Contradictory facts can be updates within one activity.",
+    "family": "explicit-correction",
+    "n": 5,
+    "persona": "Fictional scenario participant",
+    "profile": "balanced",
+    "scenario_families": [
+      "explicit-correction"
+    ],
+    "split": "test",
+    "suite": "isolated",
+    "tags": [
+      "correction",
+      "cross_app",
+      "negation"
+    ],
+    "threads": {
+      "explicit-correction-v2:background-redelivery:d27fd02fed5fecd8": "Repeated delivery: Restart pending",
+      "explicit-correction-v2:explicit-correction:meeting": "Harbor planning session"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "explicit-correction-v3",
+    "description": "Contradictory facts can be updates within one activity.",
+    "family": "explicit-correction",
+    "n": 9,
+    "persona": "Fictional scenario participant",
+    "profile": "noisy",
+    "scenario_families": [
+      "explicit-correction"
+    ],
+    "split": "test",
+    "suite": "isolated",
+    "tags": [
+      "correction",
+      "cross_app",
+      "negation"
+    ],
+    "threads": {
+      "explicit-correction-v3:background-redelivery:3fc50e860d25afcb": "Repeated delivery: Coastal forecast",
+      "explicit-correction-v3:background-redelivery:7f589f3fe688f9a5": "Repeated delivery: Suspicious transfer",
+      "explicit-correction-v3:explicit-correction:meeting": "Harbor planning session"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "interview-cancellation-v1",
+    "description": "Cancellation and follow-up belong to the same interview.",
+    "family": "interview-cancellation",
+    "n": 3,
+    "persona": "Fictional scenario participant",
+    "profile": "clean",
+    "scenario_families": [
+      "interview-cancellation"
+    ],
+    "split": "validation",
+    "suite": "isolated",
+    "tags": [
+      "cancellation",
+      "cross_app",
+      "negation"
+    ],
+    "threads": {
+      "interview-cancellation-v1:interview-cancellation:interview": "Juniper interview"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "interview-cancellation-v2",
+    "description": "Cancellation and follow-up belong to the same interview.",
+    "family": "interview-cancellation",
+    "n": 5,
+    "persona": "Fictional scenario participant",
+    "profile": "balanced",
+    "scenario_families": [
+      "interview-cancellation"
+    ],
+    "split": "validation",
+    "suite": "isolated",
+    "tags": [
+      "cancellation",
+      "cross_app",
+      "negation"
+    ],
+    "threads": {
+      "interview-cancellation-v2:background-redelivery:d0a690b4306792dd": "Repeated delivery: Storage almost full",
+      "interview-cancellation-v2:interview-cancellation:interview": "Willow interview"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "interview-cancellation-v3",
+    "description": "Cancellation and follow-up belong to the same interview.",
+    "family": "interview-cancellation",
+    "n": 9,
+    "persona": "Fictional scenario participant",
+    "profile": "noisy",
+    "scenario_families": [
+      "interview-cancellation"
+    ],
+    "split": "validation",
+    "suite": "isolated",
+    "tags": [
+      "cancellation",
+      "cross_app",
+      "negation"
+    ],
+    "threads": {
+      "interview-cancellation-v3:background-redelivery:d0a690b4306792dd": "Repeated delivery: Storage almost full",
+      "interview-cancellation-v3:interview-cancellation:interview": "Juniper interview"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "long-delay-v1",
+    "description": "Related activity recurs after more than a day.",
+    "family": "long-delay",
+    "n": 2,
+    "persona": "Fictional scenario participant",
+    "profile": "clean",
+    "scenario_families": [
+      "long-delay"
+    ],
+    "split": "train",
+    "suite": "isolated",
+    "tags": [
+      "cross_app",
+      "long_gap",
+      "multi_day"
+    ],
+    "threads": {
+      "long-delay-v1:long-delay:repair": "Bike repair ticket 85470"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "long-delay-v2",
+    "description": "Related activity recurs after more than a day.",
+    "family": "long-delay",
+    "n": 3,
+    "persona": "Fictional scenario participant",
+    "profile": "balanced",
+    "scenario_families": [
+      "long-delay"
+    ],
+    "split": "train",
+    "suite": "isolated",
+    "tags": [
+      "cross_app",
+      "long_gap",
+      "multi_day"
+    ],
+    "threads": {
+      "long-delay-v2:long-delay:repair": "Bike repair ticket 46269"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "long-delay-v3",
+    "description": "Related activity recurs after more than a day.",
+    "family": "long-delay",
+    "n": 6,
+    "persona": "Fictional scenario participant",
+    "profile": "noisy",
+    "scenario_families": [
+      "long-delay"
+    ],
+    "split": "train",
+    "suite": "isolated",
+    "tags": [
+      "cross_app",
+      "long_gap",
+      "multi_day"
+    ],
+    "threads": {
+      "long-delay-v3:background-redelivery:2bd0e92c69859789": "Repeated delivery: Login attempt",
+      "long-delay-v3:long-delay:repair": "Bike repair ticket 98172"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "long-preview-v1",
+    "description": "A long literal changelog is preserved, even though encoders may truncate it.",
+    "family": "long-preview",
+    "n": 2,
+    "persona": "Fictional scenario participant",
+    "profile": "clean",
+    "scenario_families": [
+      "long-preview"
+    ],
+    "split": "validation",
+    "suite": "isolated",
+    "tags": [
+      "cross_app",
+      "long_text",
+      "multiline"
+    ],
+    "threads": {
+      "long-preview-v1:long-preview:release": "Willow release checklist"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "long-preview-v2",
+    "description": "A long literal changelog is preserved, even though encoders may truncate it.",
+    "family": "long-preview",
+    "n": 3,
+    "persona": "Fictional scenario participant",
+    "profile": "balanced",
+    "scenario_families": [
+      "long-preview"
+    ],
+    "split": "validation",
+    "suite": "isolated",
+    "tags": [
+      "cross_app",
+      "long_text",
+      "multiline"
+    ],
+    "threads": {
+      "long-preview-v2:long-preview:release": "Sequoia release checklist"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "long-preview-v3",
+    "description": "A long literal changelog is preserved, even though encoders may truncate it.",
+    "family": "long-preview",
+    "n": 6,
+    "persona": "Fictional scenario participant",
+    "profile": "noisy",
+    "scenario_families": [
+      "long-preview"
+    ],
+    "split": "validation",
+    "suite": "isolated",
+    "tags": [
+      "cross_app",
+      "long_text",
+      "multiline"
+    ],
+    "threads": {
+      "long-preview-v3:background-redelivery:b2ce17b22e9811d9": "Repeated delivery: Card control",
+      "long-preview-v3:long-preview:release": "Cedar release checklist"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "mixed-test-balanced",
+    "description": "Concurrent synthetic activities with varied background load.",
+    "family": "mixed-test",
+    "n": 49,
+    "persona": "Fictional scenario participant",
+    "profile": "balanced",
+    "scenario_families": [
+      "ambiguous-multiple-candidates",
+      "explicit-correction",
+      "multi-activity-message",
+      "multilingual-activity",
+      "return-and-purchase",
+      "same-amount-two-payments",
+      "topic-drift",
+      "truncated-content",
+      "unrelated-nearby-events"
+    ],
+    "split": "test",
+    "suite": "mixed",
+    "tags": [
+      "ambiguous",
+      "concurrent_orders",
+      "correction",
+      "cross_app",
+      "missing_context",
+      "mixed_workload",
+      "multi_topic_message",
+      "multilingual",
+      "multiple_candidates",
+      "negation",
+      "numbers_not_identity",
+      "same_app_different_topic",
+      "same_sender_different_topic",
+      "shared_keyword",
+      "temporal_coincidence",
+      "topic_drift",
+      "tracking_identifiers",
+      "truncation",
+      "unicode"
+    ],
+    "threads": {
+      "mixed-test-balanced:ambiguous-multiple-candidates:a": "Camera order 71222",
+      "mixed-test-balanced:ambiguous-multiple-candidates:b": "Router order 26043",
+      "mixed-test-balanced:background-redelivery:7f589f3fe688f9a5": "Repeated delivery: Suspicious transfer",
+      "mixed-test-balanced:background-redelivery:d27fd02fed5fecd8": "Repeated delivery: Restart pending",
+      "mixed-test-balanced:background-redelivery:e31b032415cdbb03": "Repeated delivery: Coffee reward",
+      "mixed-test-balanced:explicit-correction:meeting": "Harbor planning session",
+      "mixed-test-balanced:multi-activity-message:exam": "CSE 518 final exam",
+      "mixed-test-balanced:multi-activity-message:move": "Move to Riverside",
+      "mixed-test-balanced:multilingual-activity:reservation": "Restaurant Garden Terrace reservation 43815",
+      "mixed-test-balanced:return-and-purchase:purchase": "Purchase 66173",
+      "mixed-test-balanced:return-and-purchase:return": "Return 87548",
+      "mixed-test-balanced:same-amount-two-payments:meal": "Dinner at Riverside",
+      "mixed-test-balanced:same-amount-two-payments:utility": "Electric bill for apartment 50829",
+      "mixed-test-balanced:topic-drift:picnic": "Team picnic at Elm Corner",
+      "mixed-test-balanced:topic-drift:report": "Juniper quarterly report",
+      "mixed-test-balanced:truncated-content:ticket": "Support ticket 16194",
+      "mixed-test-balanced:unrelated-nearby-events:advisor": "Advisor appointment 10457",
+      "mixed-test-balanced:unrelated-nearby-events:doctor": "Clinic appointment 19343"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "mixed-test-noisy",
+    "description": "Concurrent synthetic activities with varied background load.",
+    "family": "mixed-test",
+    "n": 91,
+    "persona": "Fictional scenario participant",
+    "profile": "noisy",
+    "scenario_families": [
+      "ambiguous-multiple-candidates",
+      "explicit-correction",
+      "multi-activity-message",
+      "multilingual-activity",
+      "return-and-purchase",
+      "same-amount-two-payments",
+      "topic-drift",
+      "truncated-content",
+      "unrelated-nearby-events"
+    ],
+    "split": "test",
+    "suite": "mixed",
+    "tags": [
+      "ambiguous",
+      "concurrent_orders",
+      "correction",
+      "cross_app",
+      "missing_context",
+      "mixed_workload",
+      "multi_topic_message",
+      "multilingual",
+      "multiple_candidates",
+      "negation",
+      "numbers_not_identity",
+      "same_app_different_topic",
+      "same_sender_different_topic",
+      "shared_keyword",
+      "temporal_coincidence",
+      "topic_drift",
+      "tracking_identifiers",
+      "truncation",
+      "unicode"
+    ],
+    "threads": {
+      "mixed-test-noisy:ambiguous-multiple-candidates:a": "Camera order 55228",
+      "mixed-test-noisy:ambiguous-multiple-candidates:b": "Router order 14698",
+      "mixed-test-noisy:background-redelivery:3fc50e860d25afcb": "Repeated delivery: Coastal forecast",
+      "mixed-test-noisy:background-redelivery:65477684e0396294": "Repeated delivery: New upload",
+      "mixed-test-noisy:background-redelivery:7f589f3fe688f9a5": "Repeated delivery: Suspicious transfer",
+      "mixed-test-noisy:background-redelivery:d27fd02fed5fecd8": "Repeated delivery: Restart pending",
+      "mixed-test-noisy:background-redelivery:dbdd798c936df9fb": "Repeated delivery: New upload",
+      "mixed-test-noisy:background-redelivery:dfd45f843a21d9cd": "Repeated delivery: New upload",
+      "mixed-test-noisy:background-redelivery:e31b032415cdbb03": "Repeated delivery: Coffee reward",
+      "mixed-test-noisy:explicit-correction:meeting": "Cedar planning session",
+      "mixed-test-noisy:multi-activity-message:exam": "CSE 518 final exam",
+      "mixed-test-noisy:multi-activity-message:move": "Move to Riverside",
+      "mixed-test-noisy:multilingual-activity:reservation": "Restaurant Elm Corner reservation 50644",
+      "mixed-test-noisy:return-and-purchase:purchase": "Purchase 33543",
+      "mixed-test-noisy:return-and-purchase:return": "Return 27251",
+      "mixed-test-noisy:same-amount-two-payments:meal": "Dinner at Riverside",
+      "mixed-test-noisy:same-amount-two-payments:utility": "Electric bill for apartment 50653",
+      "mixed-test-noisy:topic-drift:picnic": "Team picnic at Garden Terrace",
+      "mixed-test-noisy:topic-drift:report": "Juniper quarterly report",
+      "mixed-test-noisy:truncated-content:ticket": "Support ticket 88475",
+      "mixed-test-noisy:unrelated-nearby-events:advisor": "Advisor appointment 33151",
+      "mixed-test-noisy:unrelated-nearby-events:doctor": "Clinic appointment 97623"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "mixed-test-quiet",
+    "description": "Concurrent synthetic activities with varied background load.",
+    "family": "mixed-test",
+    "n": 36,
+    "persona": "Fictional scenario participant",
+    "profile": "quiet",
+    "scenario_families": [
+      "ambiguous-multiple-candidates",
+      "explicit-correction",
+      "multi-activity-message",
+      "multilingual-activity",
+      "return-and-purchase",
+      "same-amount-two-payments",
+      "topic-drift",
+      "truncated-content",
+      "unrelated-nearby-events"
+    ],
+    "split": "test",
+    "suite": "mixed",
+    "tags": [
+      "ambiguous",
+      "concurrent_orders",
+      "correction",
+      "cross_app",
+      "missing_context",
+      "mixed_workload",
+      "multi_topic_message",
+      "multilingual",
+      "multiple_candidates",
+      "negation",
+      "numbers_not_identity",
+      "same_app_different_topic",
+      "same_sender_different_topic",
+      "shared_keyword",
+      "temporal_coincidence",
+      "topic_drift",
+      "tracking_identifiers",
+      "truncation",
+      "unicode"
+    ],
+    "threads": {
+      "mixed-test-quiet:ambiguous-multiple-candidates:a": "Camera order 27740",
+      "mixed-test-quiet:ambiguous-multiple-candidates:b": "Router order 70496",
+      "mixed-test-quiet:explicit-correction:meeting": "Sequoia planning session",
+      "mixed-test-quiet:multi-activity-message:exam": "CSE 601 final exam",
+      "mixed-test-quiet:multi-activity-message:move": "Move to Elm Corner",
+      "mixed-test-quiet:multilingual-activity:reservation": "Restaurant Park Lane reservation 64510",
+      "mixed-test-quiet:return-and-purchase:purchase": "Purchase 29775",
+      "mixed-test-quiet:return-and-purchase:return": "Return 42742",
+      "mixed-test-quiet:same-amount-two-payments:meal": "Dinner at Park Lane",
+      "mixed-test-quiet:same-amount-two-payments:utility": "Electric bill for apartment 48569",
+      "mixed-test-quiet:topic-drift:picnic": "Team picnic at Garden Terrace",
+      "mixed-test-quiet:topic-drift:report": "Willow quarterly report",
+      "mixed-test-quiet:truncated-content:ticket": "Support ticket 34168",
+      "mixed-test-quiet:unrelated-nearby-events:advisor": "Advisor appointment 50729",
+      "mixed-test-quiet:unrelated-nearby-events:doctor": "Clinic appointment 60321"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "mixed-train-balanced",
+    "description": "Concurrent synthetic activities with varied background load.",
+    "family": "mixed-train",
+    "n": 68,
+    "persona": "Fictional scenario participant",
+    "profile": "balanced",
+    "scenario_families": [
+      "abbreviated-project",
+      "burst-messages",
+      "cross-midnight",
+      "exact-redelivery",
+      "long-delay",
+      "one-person-two-activities",
+      "otp-and-fraud",
+      "review-rescheduled",
+      "separate-assignments",
+      "standalone-only",
+      "two-deliveries",
+      "unicode-and-markup",
+      "unknown-short-message"
+    ],
+    "split": "train",
+    "suite": "mixed",
+    "tags": [
+      "abbreviation",
+      "ambiguous",
+      "bursty",
+      "concurrent_orders",
+      "cross_app",
+      "duplicate_delivery",
+      "emoji",
+      "exact_duplicate",
+      "explicit_alias",
+      "generic_reply",
+      "interleaving",
+      "literal_html",
+      "long_gap",
+      "midnight",
+      "missing_context",
+      "mixed_workload",
+      "multi_day",
+      "multiline",
+      "numbers_not_identity",
+      "otp",
+      "reschedule",
+      "same_app_different_topic",
+      "same_course_different_assignment",
+      "same_sender_different_topic",
+      "shared_keyword",
+      "simultaneous_arrivals",
+      "standalone_action",
+      "standalone_only",
+      "terse_calendar",
+      "tracking_identifiers",
+      "unicode",
+      "url"
+    ],
+    "threads": {
+      "mixed-train-balanced:abbreviated-project:review": "Cedar review abbreviated PR",
+      "mixed-train-balanced:background-redelivery:2bd0e92c69859789": "Repeated delivery: Login attempt",
+      "mixed-train-balanced:background-redelivery:3db02c76b7ff754f": "Repeated delivery: Backup paused",
+      "mixed-train-balanced:background-redelivery:4122f70bce5a6a39": "Repeated delivery: Photo reaction",
+      "mixed-train-balanced:background-redelivery:4a8631ec2a99f553": "Repeated delivery: Photo reaction",
+      "mixed-train-balanced:background-redelivery:5b03ee297e0e5562": "Repeated delivery: Member offer",
+      "mixed-train-balanced:background-redelivery:b5549e98f85f7d77": "Repeated delivery: City transport",
+      "mixed-train-balanced:background-redelivery:e848573408c9bb58": "Repeated delivery: Photo reaction",
+      "mixed-train-balanced:burst-messages:launch": "Orchid launch",
+      "mixed-train-balanced:cross-midnight:incident": "Harbor database incident",
+      "mixed-train-balanced:exact-redelivery:booking": "Rail booking 27246",
+      "mixed-train-balanced:long-delay:repair": "Bike repair ticket 52564",
+      "mixed-train-balanced:one-person-two-activities:dinner": "Dinner reservation at Maple House",
+      "mixed-train-balanced:one-person-two-activities:paper": "Harbor manuscript",
+      "mixed-train-balanced:otp-and-fraud:fraud": "Disputed card purchase at Park Lane",
+      "mixed-train-balanced:review-rescheduled:review": "Harbor design review",
+      "mixed-train-balanced:separate-assignments:hw2": "CSE 518 homework 2",
+      "mixed-train-balanced:separate-assignments:hw3": "CSE 518 homework 3",
+      "mixed-train-balanced:two-deliveries:chair": "Desk chair order 75229",
+      "mixed-train-balanced:two-deliveries:lamp": "Reading lamp order 88190",
+      "mixed-train-balanced:unicode-and-markup:doc": "Cedar document review",
+      "mixed-train-balanced:unknown-short-message:lease": "Apartment 30717 lease"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "mixed-train-noisy",
+    "description": "Concurrent synthetic activities with varied background load.",
+    "family": "mixed-train",
+    "n": 126,
+    "persona": "Fictional scenario participant",
+    "profile": "noisy",
+    "scenario_families": [
+      "abbreviated-project",
+      "burst-messages",
+      "cross-midnight",
+      "exact-redelivery",
+      "long-delay",
+      "one-person-two-activities",
+      "otp-and-fraud",
+      "review-rescheduled",
+      "separate-assignments",
+      "standalone-only",
+      "two-deliveries",
+      "unicode-and-markup",
+      "unknown-short-message"
+    ],
+    "split": "train",
+    "suite": "mixed",
+    "tags": [
+      "abbreviation",
+      "ambiguous",
+      "bursty",
+      "concurrent_orders",
+      "cross_app",
+      "duplicate_delivery",
+      "emoji",
+      "exact_duplicate",
+      "explicit_alias",
+      "generic_reply",
+      "interleaving",
+      "literal_html",
+      "long_gap",
+      "midnight",
+      "missing_context",
+      "mixed_workload",
+      "multi_day",
+      "multiline",
+      "numbers_not_identity",
+      "otp",
+      "reschedule",
+      "same_app_different_topic",
+      "same_course_different_assignment",
+      "same_sender_different_topic",
+      "shared_keyword",
+      "simultaneous_arrivals",
+      "standalone_action",
+      "standalone_only",
+      "terse_calendar",
+      "tracking_identifiers",
+      "unicode",
+      "url"
+    ],
+    "threads": {
+      "mixed-train-noisy:abbreviated-project:review": "Willow review abbreviated PR",
+      "mixed-train-noisy:background-redelivery:2bd0e92c69859789": "Repeated delivery: Login attempt",
+      "mixed-train-noisy:background-redelivery:3db02c76b7ff754f": "Repeated delivery: Backup paused",
+      "mixed-train-noisy:background-redelivery:4122f70bce5a6a39": "Repeated delivery: Photo reaction",
+      "mixed-train-noisy:background-redelivery:4a8631ec2a99f553": "Repeated delivery: Photo reaction",
+      "mixed-train-noisy:background-redelivery:5b03ee297e0e5562": "Repeated delivery: Member offer",
+      "mixed-train-noisy:background-redelivery:b5549e98f85f7d77": "Repeated delivery: City transport",
+      "mixed-train-noisy:background-redelivery:cb2eccb29fc1e40d": "Repeated delivery: Photo reaction",
+      "mixed-train-noisy:background-redelivery:d2d41732f05c815d": "Repeated delivery: Photo reaction",
+      "mixed-train-noisy:background-redelivery:e848573408c9bb58": "Repeated delivery: Photo reaction",
+      "mixed-train-noisy:burst-messages:launch": "Cedar launch",
+      "mixed-train-noisy:cross-midnight:incident": "Juniper database incident",
+      "mixed-train-noisy:exact-redelivery:booking": "Rail booking 22925",
+      "mixed-train-noisy:long-delay:repair": "Bike repair ticket 81594",
+      "mixed-train-noisy:one-person-two-activities:dinner": "Dinner reservation at Elm Corner",
+      "mixed-train-noisy:one-person-two-activities:paper": "Sequoia manuscript",
+      "mixed-train-noisy:otp-and-fraud:fraud": "Disputed card purchase at Park Lane",
+      "mixed-train-noisy:review-rescheduled:review": "Sequoia design review",
+      "mixed-train-noisy:separate-assignments:hw2": "CSE 214 homework 2",
+      "mixed-train-noisy:separate-assignments:hw3": "CSE 214 homework 3",
+      "mixed-train-noisy:two-deliveries:chair": "Desk chair order 96080",
+      "mixed-train-noisy:two-deliveries:lamp": "Reading lamp order 41751",
+      "mixed-train-noisy:unicode-and-markup:doc": "Willow document review",
+      "mixed-train-noisy:unknown-short-message:lease": "Apartment 63905 lease"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "mixed-train-quiet",
+    "description": "Concurrent synthetic activities with varied background load.",
+    "family": "mixed-train",
+    "n": 49,
+    "persona": "Fictional scenario participant",
+    "profile": "quiet",
+    "scenario_families": [
+      "abbreviated-project",
+      "burst-messages",
+      "cross-midnight",
+      "exact-redelivery",
+      "long-delay",
+      "one-person-two-activities",
+      "otp-and-fraud",
+      "review-rescheduled",
+      "separate-assignments",
+      "standalone-only",
+      "two-deliveries",
+      "unicode-and-markup",
+      "unknown-short-message"
+    ],
+    "split": "train",
+    "suite": "mixed",
+    "tags": [
+      "abbreviation",
+      "ambiguous",
+      "bursty",
+      "concurrent_orders",
+      "cross_app",
+      "duplicate_delivery",
+      "emoji",
+      "exact_duplicate",
+      "explicit_alias",
+      "generic_reply",
+      "interleaving",
+      "literal_html",
+      "long_gap",
+      "midnight",
+      "missing_context",
+      "mixed_workload",
+      "multi_day",
+      "multiline",
+      "numbers_not_identity",
+      "otp",
+      "reschedule",
+      "same_app_different_topic",
+      "same_course_different_assignment",
+      "same_sender_different_topic",
+      "shared_keyword",
+      "simultaneous_arrivals",
+      "standalone_action",
+      "standalone_only",
+      "terse_calendar",
+      "tracking_identifiers",
+      "unicode",
+      "url"
+    ],
+    "threads": {
+      "mixed-train-quiet:abbreviated-project:review": "Juniper review abbreviated PR",
+      "mixed-train-quiet:background-redelivery:2bd0e92c69859789": "Repeated delivery: Login attempt",
+      "mixed-train-quiet:burst-messages:launch": "Orchid launch",
+      "mixed-train-quiet:cross-midnight:incident": "Juniper database incident",
+      "mixed-train-quiet:exact-redelivery:booking": "Rail booking 36152",
+      "mixed-train-quiet:long-delay:repair": "Bike repair ticket 39253",
+      "mixed-train-quiet:one-person-two-activities:dinner": "Dinner reservation at Garden Terrace",
+      "mixed-train-quiet:one-person-two-activities:paper": "Willow manuscript",
+      "mixed-train-quiet:otp-and-fraud:fraud": "Disputed card purchase at Riverside",
+      "mixed-train-quiet:review-rescheduled:review": "Juniper design review",
+      "mixed-train-quiet:separate-assignments:hw2": "CSE 601 homework 2",
+      "mixed-train-quiet:separate-assignments:hw3": "CSE 601 homework 3",
+      "mixed-train-quiet:two-deliveries:chair": "Desk chair order 82165",
+      "mixed-train-quiet:two-deliveries:lamp": "Reading lamp order 72326",
+      "mixed-train-quiet:unicode-and-markup:doc": "Sequoia document review",
+      "mixed-train-quiet:unknown-short-message:lease": "Apartment 60998 lease"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "mixed-validation-balanced",
+    "description": "Concurrent synthetic activities with varied background load.",
+    "family": "mixed-validation",
+    "n": 35,
+    "persona": "Fictional scenario participant",
+    "profile": "balanced",
+    "scenario_families": [
+      "delayed-arrival",
+      "emoji-only-reply",
+      "empty-preview",
+      "interview-cancellation",
+      "long-preview",
+      "promotional-name-collision",
+      "recurring-meetings",
+      "similar-company-names"
+    ],
+    "split": "validation",
+    "suite": "mixed",
+    "tags": [
+      "ambiguous",
+      "cancellation",
+      "cross_app",
+      "delayed_delivery",
+      "emoji_only",
+      "empty_body",
+      "empty_title",
+      "entity_lookalike",
+      "long_text",
+      "missing_context",
+      "missing_sender",
+      "mixed_workload",
+      "multiline",
+      "negation",
+      "out_of_order_occurrence",
+      "promotion",
+      "recurring_event",
+      "same_app_different_topic",
+      "same_sender_different_topic",
+      "shared_keyword"
+    ],
+    "threads": {
+      "mixed-validation-balanced:background-redelivery:9e4efa648ee39c71": "Repeated delivery: Museum opening",
+      "mixed-validation-balanced:background-redelivery:a1d75d90371215ff": "Repeated delivery: Weekend savings",
+      "mixed-validation-balanced:background-redelivery:d0a690b4306792dd": "Repeated delivery: Storage almost full",
+      "mixed-validation-balanced:delayed-arrival:trip": "Flight booking 67297",
+      "mixed-validation-balanced:empty-preview:appointment": "Dental appointment 92555",
+      "mixed-validation-balanced:interview-cancellation:interview": "Sequoia interview",
+      "mixed-validation-balanced:long-preview:release": "Sequoia release checklist",
+      "mixed-validation-balanced:promotional-name-collision:purchase": "Headphones purchase 75770",
+      "mixed-validation-balanced:recurring-meetings:mon": "Sequoia standup Monday",
+      "mixed-validation-balanced:recurring-meetings:tue": "Sequoia standup Tuesday",
+      "mixed-validation-balanced:similar-company-names:job": "Lumen Labs application",
+      "mixed-validation-balanced:similar-company-names:store": "Lumenly skincare order 95553"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "mixed-validation-noisy",
+    "description": "Concurrent synthetic activities with varied background load.",
+    "family": "mixed-validation",
+    "n": 66,
+    "persona": "Fictional scenario participant",
+    "profile": "noisy",
+    "scenario_families": [
+      "delayed-arrival",
+      "emoji-only-reply",
+      "empty-preview",
+      "interview-cancellation",
+      "long-preview",
+      "promotional-name-collision",
+      "recurring-meetings",
+      "similar-company-names"
+    ],
+    "split": "validation",
+    "suite": "mixed",
+    "tags": [
+      "ambiguous",
+      "cancellation",
+      "cross_app",
+      "delayed_delivery",
+      "emoji_only",
+      "empty_body",
+      "empty_title",
+      "entity_lookalike",
+      "long_text",
+      "missing_context",
+      "missing_sender",
+      "mixed_workload",
+      "multiline",
+      "negation",
+      "out_of_order_occurrence",
+      "promotion",
+      "recurring_event",
+      "same_app_different_topic",
+      "same_sender_different_topic",
+      "shared_keyword"
+    ],
+    "threads": {
+      "mixed-validation-noisy:background-redelivery:03c858a5bc93ef2f": "Repeated delivery: New follower",
+      "mixed-validation-noisy:background-redelivery:23834e9fcc07701a": "Repeated delivery: New follower",
+      "mixed-validation-noisy:background-redelivery:62a76a359d827ab7": "Repeated delivery: New follower",
+      "mixed-validation-noisy:background-redelivery:9e4efa648ee39c71": "Repeated delivery: Museum opening",
+      "mixed-validation-noisy:background-redelivery:a1d75d90371215ff": "Repeated delivery: Weekend savings",
+      "mixed-validation-noisy:background-redelivery:b2ce17b22e9811d9": "Repeated delivery: Card control",
+      "mixed-validation-noisy:background-redelivery:d0a690b4306792dd": "Repeated delivery: Storage almost full",
+      "mixed-validation-noisy:delayed-arrival:trip": "Flight booking 66192",
+      "mixed-validation-noisy:empty-preview:appointment": "Dental appointment 54400",
+      "mixed-validation-noisy:interview-cancellation:interview": "Juniper interview",
+      "mixed-validation-noisy:long-preview:release": "Juniper release checklist",
+      "mixed-validation-noisy:promotional-name-collision:purchase": "Headphones purchase 21370",
+      "mixed-validation-noisy:recurring-meetings:mon": "Harbor standup Monday",
+      "mixed-validation-noisy:recurring-meetings:tue": "Harbor standup Tuesday",
+      "mixed-validation-noisy:similar-company-names:job": "Lumen Labs application",
+      "mixed-validation-noisy:similar-company-names:store": "Lumenly skincare order 99665"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "mixed-validation-quiet",
+    "description": "Concurrent synthetic activities with varied background load.",
+    "family": "mixed-validation",
+    "n": 26,
+    "persona": "Fictional scenario participant",
+    "profile": "quiet",
+    "scenario_families": [
+      "delayed-arrival",
+      "emoji-only-reply",
+      "empty-preview",
+      "interview-cancellation",
+      "long-preview",
+      "promotional-name-collision",
+      "recurring-meetings",
+      "similar-company-names"
+    ],
+    "split": "validation",
+    "suite": "mixed",
+    "tags": [
+      "ambiguous",
+      "cancellation",
+      "cross_app",
+      "delayed_delivery",
+      "emoji_only",
+      "empty_body",
+      "empty_title",
+      "entity_lookalike",
+      "long_text",
+      "missing_context",
+      "missing_sender",
+      "mixed_workload",
+      "multiline",
+      "negation",
+      "out_of_order_occurrence",
+      "promotion",
+      "recurring_event",
+      "same_app_different_topic",
+      "same_sender_different_topic",
+      "shared_keyword"
+    ],
+    "threads": {
+      "mixed-validation-quiet:delayed-arrival:trip": "Flight booking 82390",
+      "mixed-validation-quiet:empty-preview:appointment": "Dental appointment 75249",
+      "mixed-validation-quiet:interview-cancellation:interview": "Cedar interview",
+      "mixed-validation-quiet:long-preview:release": "Sequoia release checklist",
+      "mixed-validation-quiet:promotional-name-collision:purchase": "Headphones purchase 45443",
+      "mixed-validation-quiet:recurring-meetings:mon": "Harbor standup Monday",
+      "mixed-validation-quiet:recurring-meetings:tue": "Harbor standup Tuesday",
+      "mixed-validation-quiet:similar-company-names:job": "Lumen Labs application",
+      "mixed-validation-quiet:similar-company-names:store": "Lumenly skincare order 76092"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "multi-activity-message-v1",
+    "description": "One message explicitly refers to two separate activities; a single gold partition cannot represent it.",
+    "family": "multi-activity-message",
+    "n": 3,
+    "persona": "Fictional scenario participant",
+    "profile": "clean",
+    "scenario_families": [
+      "multi-activity-message"
+    ],
+    "split": "test",
+    "suite": "isolated",
+    "tags": [
+      "ambiguous",
+      "multi_topic_message"
+    ],
+    "threads": {
+      "multi-activity-message-v1:multi-activity-message:exam": "CSE 601 final exam",
+      "multi-activity-message-v1:multi-activity-message:move": "Move to Maple House"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "multi-activity-message-v2",
+    "description": "One message explicitly refers to two separate activities; a single gold partition cannot represent it.",
+    "family": "multi-activity-message",
+    "n": 5,
+    "persona": "Fictional scenario participant",
+    "profile": "balanced",
+    "scenario_families": [
+      "multi-activity-message"
+    ],
+    "split": "test",
+    "suite": "isolated",
+    "tags": [
+      "ambiguous",
+      "multi_topic_message"
+    ],
+    "threads": {
+      "multi-activity-message-v2:multi-activity-message:exam": "CSE 214 final exam",
+      "multi-activity-message-v2:multi-activity-message:move": "Move to Garden Terrace"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "multi-activity-message-v3",
+    "description": "One message explicitly refers to two separate activities; a single gold partition cannot represent it.",
+    "family": "multi-activity-message",
+    "n": 9,
+    "persona": "Fictional scenario participant",
+    "profile": "noisy",
+    "scenario_families": [
+      "multi-activity-message"
+    ],
+    "split": "test",
+    "suite": "isolated",
+    "tags": [
+      "ambiguous",
+      "multi_topic_message"
+    ],
+    "threads": {
+      "multi-activity-message-v3:background-redelivery:d27fd02fed5fecd8": "Repeated delivery: Restart pending",
+      "multi-activity-message-v3:multi-activity-message:exam": "CSE 601 final exam",
+      "multi-activity-message-v3:multi-activity-message:move": "Move to Park Lane"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "multilingual-activity-v1",
+    "description": "Language variation is a challenge slice, not evidence of broad multilingual validity.",
+    "family": "multilingual-activity",
+    "n": 3,
+    "persona": "Fictional scenario participant",
+    "profile": "clean",
+    "scenario_families": [
+      "multilingual-activity"
+    ],
+    "split": "test",
+    "suite": "isolated",
+    "tags": [
+      "cross_app",
+      "multilingual",
+      "unicode"
+    ],
+    "threads": {
+      "multilingual-activity-v1:multilingual-activity:reservation": "Restaurant Garden Terrace reservation 30469"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "multilingual-activity-v2",
+    "description": "Language variation is a challenge slice, not evidence of broad multilingual validity.",
+    "family": "multilingual-activity",
+    "n": 5,
+    "persona": "Fictional scenario participant",
+    "profile": "balanced",
+    "scenario_families": [
+      "multilingual-activity"
+    ],
+    "split": "test",
+    "suite": "isolated",
+    "tags": [
+      "cross_app",
+      "multilingual",
+      "unicode"
+    ],
+    "threads": {
+      "multilingual-activity-v2:multilingual-activity:reservation": "Restaurant Maple House reservation 82872"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "multilingual-activity-v3",
+    "description": "Language variation is a challenge slice, not evidence of broad multilingual validity.",
+    "family": "multilingual-activity",
+    "n": 9,
+    "persona": "Fictional scenario participant",
+    "profile": "noisy",
+    "scenario_families": [
+      "multilingual-activity"
+    ],
+    "split": "test",
+    "suite": "isolated",
+    "tags": [
+      "cross_app",
+      "multilingual",
+      "unicode"
+    ],
+    "threads": {
+      "multilingual-activity-v3:background-redelivery:3fc50e860d25afcb": "Repeated delivery: Coastal forecast",
+      "multilingual-activity-v3:multilingual-activity:reservation": "Restaurant Maple House reservation 54092"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "one-person-two-activities-v1",
+    "description": "A single contact discusses two independent activities.",
+    "family": "one-person-two-activities",
+    "n": 4,
+    "persona": "Fictional scenario participant",
+    "profile": "clean",
+    "scenario_families": [
+      "one-person-two-activities"
+    ],
+    "split": "train",
+    "suite": "isolated",
+    "tags": [
+      "cross_app",
+      "interleaving",
+      "same_sender_different_topic"
+    ],
+    "threads": {
+      "one-person-two-activities-v1:one-person-two-activities:dinner": "Dinner reservation at Garden Terrace",
+      "one-person-two-activities-v1:one-person-two-activities:paper": "Willow manuscript"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "one-person-two-activities-v2",
+    "description": "A single contact discusses two independent activities.",
+    "family": "one-person-two-activities",
+    "n": 6,
+    "persona": "Fictional scenario participant",
+    "profile": "balanced",
+    "scenario_families": [
+      "one-person-two-activities"
+    ],
+    "split": "train",
+    "suite": "isolated",
+    "tags": [
+      "cross_app",
+      "interleaving",
+      "same_sender_different_topic"
+    ],
+    "threads": {
+      "one-person-two-activities-v2:one-person-two-activities:dinner": "Dinner reservation at Maple House",
+      "one-person-two-activities-v2:one-person-two-activities:paper": "Juniper manuscript"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "one-person-two-activities-v3",
+    "description": "A single contact discusses two independent activities.",
+    "family": "one-person-two-activities",
+    "n": 11,
+    "persona": "Fictional scenario participant",
+    "profile": "noisy",
+    "scenario_families": [
+      "one-person-two-activities"
+    ],
+    "split": "train",
+    "suite": "isolated",
+    "tags": [
+      "cross_app",
+      "interleaving",
+      "same_sender_different_topic"
+    ],
+    "threads": {
+      "one-person-two-activities-v3:background-redelivery:5b03ee297e0e5562": "Repeated delivery: Member offer",
+      "one-person-two-activities-v3:one-person-two-activities:dinner": "Dinner reservation at Riverside",
+      "one-person-two-activities-v3:one-person-two-activities:paper": "Willow manuscript"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "otp-and-fraud-v1",
+    "description": "Authentication codes are separate from an actionable fraud incident.",
+    "family": "otp-and-fraud",
+    "n": 4,
+    "persona": "Fictional scenario participant",
+    "profile": "clean",
+    "scenario_families": [
+      "otp-and-fraud"
+    ],
+    "split": "train",
+    "suite": "isolated",
+    "tags": [
+      "numbers_not_identity",
+      "otp",
+      "standalone_action"
+    ],
+    "threads": {
+      "otp-and-fraud-v1:otp-and-fraud:fraud": "Disputed card purchase at Maple House"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "otp-and-fraud-v2",
+    "description": "Authentication codes are separate from an actionable fraud incident.",
+    "family": "otp-and-fraud",
+    "n": 6,
+    "persona": "Fictional scenario participant",
+    "profile": "balanced",
+    "scenario_families": [
+      "otp-and-fraud"
+    ],
+    "split": "train",
+    "suite": "isolated",
+    "tags": [
+      "numbers_not_identity",
+      "otp",
+      "standalone_action"
+    ],
+    "threads": {
+      "otp-and-fraud-v2:otp-and-fraud:fraud": "Disputed card purchase at Elm Corner"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "otp-and-fraud-v3",
+    "description": "Authentication codes are separate from an actionable fraud incident.",
+    "family": "otp-and-fraud",
+    "n": 11,
+    "persona": "Fictional scenario participant",
+    "profile": "noisy",
+    "scenario_families": [
+      "otp-and-fraud"
+    ],
+    "split": "train",
+    "suite": "isolated",
+    "tags": [
+      "numbers_not_identity",
+      "otp",
+      "standalone_action"
+    ],
+    "threads": {
+      "otp-and-fraud-v3:background-redelivery:2bd0e92c69859789": "Repeated delivery: Login attempt",
+      "otp-and-fraud-v3:background-redelivery:3df4b33324f6f5f3": "Repeated delivery: Photo reaction",
+      "otp-and-fraud-v3:otp-and-fraud:fraud": "Disputed card purchase at Park Lane"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "promotional-name-collision-v1",
+    "description": "A general promotion is not a particular purchase.",
+    "family": "promotional-name-collision",
+    "n": 3,
+    "persona": "Fictional scenario participant",
+    "profile": "clean",
+    "scenario_families": [
+      "promotional-name-collision"
+    ],
+    "split": "validation",
+    "suite": "isolated",
+    "tags": [
+      "promotion",
+      "same_app_different_topic",
+      "shared_keyword"
+    ],
+    "threads": {
+      "promotional-name-collision-v1:promotional-name-collision:purchase": "Headphones purchase 52583"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "promotional-name-collision-v2",
+    "description": "A general promotion is not a particular purchase.",
+    "family": "promotional-name-collision",
+    "n": 5,
+    "persona": "Fictional scenario participant",
+    "profile": "balanced",
+    "scenario_families": [
+      "promotional-name-collision"
+    ],
+    "split": "validation",
+    "suite": "isolated",
+    "tags": [
+      "promotion",
+      "same_app_different_topic",
+      "shared_keyword"
+    ],
+    "threads": {
+      "promotional-name-collision-v2:promotional-name-collision:purchase": "Headphones purchase 31994"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "promotional-name-collision-v3",
+    "description": "A general promotion is not a particular purchase.",
+    "family": "promotional-name-collision",
+    "n": 9,
+    "persona": "Fictional scenario participant",
+    "profile": "noisy",
+    "scenario_families": [
+      "promotional-name-collision"
+    ],
+    "split": "validation",
+    "suite": "isolated",
+    "tags": [
+      "promotion",
+      "same_app_different_topic",
+      "shared_keyword"
+    ],
+    "threads": {
+      "promotional-name-collision-v3:background-redelivery:b2ce17b22e9811d9": "Repeated delivery: Card control",
+      "promotional-name-collision-v3:promotional-name-collision:purchase": "Headphones purchase 93414"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "recurring-meetings-v1",
+    "description": "Separate dated occurrences of a recurring meeting are distinct events.",
+    "family": "recurring-meetings",
+    "n": 4,
+    "persona": "Fictional scenario participant",
+    "profile": "clean",
+    "scenario_families": [
+      "recurring-meetings"
+    ],
+    "split": "validation",
+    "suite": "isolated",
+    "tags": [
+      "recurring_event",
+      "same_sender_different_topic"
+    ],
+    "threads": {
+      "recurring-meetings-v1:recurring-meetings:mon": "Sequoia standup Monday",
+      "recurring-meetings-v1:recurring-meetings:tue": "Sequoia standup Tuesday"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "recurring-meetings-v2",
+    "description": "Separate dated occurrences of a recurring meeting are distinct events.",
+    "family": "recurring-meetings",
+    "n": 6,
+    "persona": "Fictional scenario participant",
+    "profile": "balanced",
+    "scenario_families": [
+      "recurring-meetings"
+    ],
+    "split": "validation",
+    "suite": "isolated",
+    "tags": [
+      "recurring_event",
+      "same_sender_different_topic"
+    ],
+    "threads": {
+      "recurring-meetings-v2:recurring-meetings:mon": "Orchid standup Monday",
+      "recurring-meetings-v2:recurring-meetings:tue": "Orchid standup Tuesday"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "recurring-meetings-v3",
+    "description": "Separate dated occurrences of a recurring meeting are distinct events.",
+    "family": "recurring-meetings",
+    "n": 11,
+    "persona": "Fictional scenario participant",
+    "profile": "noisy",
+    "scenario_families": [
+      "recurring-meetings"
+    ],
+    "split": "validation",
+    "suite": "isolated",
+    "tags": [
+      "recurring_event",
+      "same_sender_different_topic"
+    ],
+    "threads": {
+      "recurring-meetings-v3:recurring-meetings:mon": "Juniper standup Monday",
+      "recurring-meetings-v3:recurring-meetings:tue": "Juniper standup Tuesday"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "return-and-purchase-v1",
+    "description": "A return and a different active order must not be conflated.",
+    "family": "return-and-purchase",
+    "n": 5,
+    "persona": "Fictional scenario participant",
+    "profile": "clean",
+    "scenario_families": [
+      "return-and-purchase"
+    ],
+    "split": "test",
+    "suite": "isolated",
+    "tags": [
+      "concurrent_orders",
+      "same_app_different_topic",
+      "tracking_identifiers"
+    ],
+    "threads": {
+      "return-and-purchase-v1:return-and-purchase:purchase": "Purchase 84922",
+      "return-and-purchase-v1:return-and-purchase:return": "Return 82987"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "return-and-purchase-v2",
+    "description": "A return and a different active order must not be conflated.",
+    "family": "return-and-purchase",
+    "n": 8,
+    "persona": "Fictional scenario participant",
+    "profile": "balanced",
+    "scenario_families": [
+      "return-and-purchase"
+    ],
+    "split": "test",
+    "suite": "isolated",
+    "tags": [
+      "concurrent_orders",
+      "same_app_different_topic",
+      "tracking_identifiers"
+    ],
+    "threads": {
+      "return-and-purchase-v2:return-and-purchase:purchase": "Purchase 13260",
+      "return-and-purchase-v2:return-and-purchase:return": "Return 81871"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "return-and-purchase-v3",
+    "description": "A return and a different active order must not be conflated.",
+    "family": "return-and-purchase",
+    "n": 14,
+    "persona": "Fictional scenario participant",
+    "profile": "noisy",
+    "scenario_families": [
+      "return-and-purchase"
+    ],
+    "split": "test",
+    "suite": "isolated",
+    "tags": [
+      "concurrent_orders",
+      "same_app_different_topic",
+      "tracking_identifiers"
+    ],
+    "threads": {
+      "return-and-purchase-v3:background-redelivery:3fc50e860d25afcb": "Repeated delivery: Coastal forecast",
+      "return-and-purchase-v3:background-redelivery:e31b032415cdbb03": "Repeated delivery: Coffee reward",
+      "return-and-purchase-v3:return-and-purchase:purchase": "Purchase 72115",
+      "return-and-purchase-v3:return-and-purchase:return": "Return 85920"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "review-rescheduled-v1",
+    "description": "A specific project review changes time; a generic workshop is unrelated.",
+    "family": "review-rescheduled",
+    "n": 4,
+    "persona": "Fictional scenario participant",
+    "profile": "clean",
+    "scenario_families": [
+      "review-rescheduled"
+    ],
+    "split": "train",
+    "suite": "isolated",
+    "tags": [
+      "cross_app",
+      "reschedule",
+      "shared_keyword",
+      "terse_calendar"
+    ],
+    "threads": {
+      "review-rescheduled-v1:review-rescheduled:review": "Harbor design review"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "review-rescheduled-v2",
+    "description": "A specific project review changes time; a generic workshop is unrelated.",
+    "family": "review-rescheduled",
+    "n": 6,
+    "persona": "Fictional scenario participant",
+    "profile": "balanced",
+    "scenario_families": [
+      "review-rescheduled"
+    ],
+    "split": "train",
+    "suite": "isolated",
+    "tags": [
+      "cross_app",
+      "reschedule",
+      "shared_keyword",
+      "terse_calendar"
+    ],
+    "threads": {
+      "review-rescheduled-v2:review-rescheduled:review": "Harbor design review"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "review-rescheduled-v3",
+    "description": "A specific project review changes time; a generic workshop is unrelated.",
+    "family": "review-rescheduled",
+    "n": 11,
+    "persona": "Fictional scenario participant",
+    "profile": "noisy",
+    "scenario_families": [
+      "review-rescheduled"
+    ],
+    "split": "train",
+    "suite": "isolated",
+    "tags": [
+      "cross_app",
+      "reschedule",
+      "shared_keyword",
+      "terse_calendar"
+    ],
+    "threads": {
+      "review-rescheduled-v3:background-redelivery:b5549e98f85f7d77": "Repeated delivery: City transport",
+      "review-rescheduled-v3:review-rescheduled:review": "Orchid design review"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "same-amount-two-payments-v1",
+    "description": "An equal payment amount is insufficient to identify an activity.",
+    "family": "same-amount-two-payments",
+    "n": 4,
+    "persona": "Fictional scenario participant",
+    "profile": "clean",
+    "scenario_families": [
+      "same-amount-two-payments"
+    ],
+    "split": "test",
+    "suite": "isolated",
+    "tags": [
+      "cross_app",
+      "numbers_not_identity",
+      "same_sender_different_topic"
+    ],
+    "threads": {
+      "same-amount-two-payments-v1:same-amount-two-payments:meal": "Dinner at Garden Terrace",
+      "same-amount-two-payments-v1:same-amount-two-payments:utility": "Electric bill for apartment 83597"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "same-amount-two-payments-v2",
+    "description": "An equal payment amount is insufficient to identify an activity.",
+    "family": "same-amount-two-payments",
+    "n": 6,
+    "persona": "Fictional scenario participant",
+    "profile": "balanced",
+    "scenario_families": [
+      "same-amount-two-payments"
+    ],
+    "split": "test",
+    "suite": "isolated",
+    "tags": [
+      "cross_app",
+      "numbers_not_identity",
+      "same_sender_different_topic"
+    ],
+    "threads": {
+      "same-amount-two-payments-v2:same-amount-two-payments:meal": "Dinner at Riverside",
+      "same-amount-two-payments-v2:same-amount-two-payments:utility": "Electric bill for apartment 11849"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "same-amount-two-payments-v3",
+    "description": "An equal payment amount is insufficient to identify an activity.",
+    "family": "same-amount-two-payments",
+    "n": 11,
+    "persona": "Fictional scenario participant",
+    "profile": "noisy",
+    "scenario_families": [
+      "same-amount-two-payments"
+    ],
+    "split": "test",
+    "suite": "isolated",
+    "tags": [
+      "cross_app",
+      "numbers_not_identity",
+      "same_sender_different_topic"
+    ],
+    "threads": {
+      "same-amount-two-payments-v3:background-redelivery:3fc50e860d25afcb": "Repeated delivery: Coastal forecast",
+      "same-amount-two-payments-v3:same-amount-two-payments:meal": "Dinner at Riverside",
+      "same-amount-two-payments-v3:same-amount-two-payments:utility": "Electric bill for apartment 20456"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "separate-assignments-v1",
+    "description": "Assignments in the same course have distinct activity identities.",
+    "family": "separate-assignments",
+    "n": 4,
+    "persona": "Fictional scenario participant",
+    "profile": "clean",
+    "scenario_families": [
+      "separate-assignments"
+    ],
+    "split": "train",
+    "suite": "isolated",
+    "tags": [
+      "same_course_different_assignment",
+      "shared_keyword"
+    ],
+    "threads": {
+      "separate-assignments-v1:separate-assignments:hw2": "CSE 518 homework 2",
+      "separate-assignments-v1:separate-assignments:hw3": "CSE 518 homework 3"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "separate-assignments-v2",
+    "description": "Assignments in the same course have distinct activity identities.",
+    "family": "separate-assignments",
+    "n": 6,
+    "persona": "Fictional scenario participant",
+    "profile": "balanced",
+    "scenario_families": [
+      "separate-assignments"
+    ],
+    "split": "train",
+    "suite": "isolated",
+    "tags": [
+      "same_course_different_assignment",
+      "shared_keyword"
+    ],
+    "threads": {
+      "separate-assignments-v2:separate-assignments:hw2": "CSE 214 homework 2",
+      "separate-assignments-v2:separate-assignments:hw3": "CSE 214 homework 3"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "separate-assignments-v3",
+    "description": "Assignments in the same course have distinct activity identities.",
+    "family": "separate-assignments",
+    "n": 11,
+    "persona": "Fictional scenario participant",
+    "profile": "noisy",
+    "scenario_families": [
+      "separate-assignments"
+    ],
+    "split": "train",
+    "suite": "isolated",
+    "tags": [
+      "same_course_different_assignment",
+      "shared_keyword"
+    ],
+    "threads": {
+      "separate-assignments-v3:background-redelivery:3db02c76b7ff754f": "Repeated delivery: Backup paused",
+      "separate-assignments-v3:separate-assignments:hw2": "CSE 214 homework 2",
+      "separate-assignments-v3:separate-assignments:hw3": "CSE 214 homework 3"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "similar-company-names-v1",
+    "description": "Look-alike organization names do not establish one activity.",
+    "family": "similar-company-names",
+    "n": 4,
+    "persona": "Fictional scenario participant",
+    "profile": "clean",
+    "scenario_families": [
+      "similar-company-names"
+    ],
+    "split": "validation",
+    "suite": "isolated",
+    "tags": [
+      "entity_lookalike",
+      "shared_keyword"
+    ],
+    "threads": {
+      "similar-company-names-v1:similar-company-names:job": "Lumen Labs application",
+      "similar-company-names-v1:similar-company-names:store": "Lumenly skincare order 65392"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "similar-company-names-v2",
+    "description": "Look-alike organization names do not establish one activity.",
+    "family": "similar-company-names",
+    "n": 6,
+    "persona": "Fictional scenario participant",
+    "profile": "balanced",
+    "scenario_families": [
+      "similar-company-names"
+    ],
+    "split": "validation",
+    "suite": "isolated",
+    "tags": [
+      "entity_lookalike",
+      "shared_keyword"
+    ],
+    "threads": {
+      "similar-company-names-v2:similar-company-names:job": "Lumen Labs application",
+      "similar-company-names-v2:similar-company-names:store": "Lumenly skincare order 74792"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "similar-company-names-v3",
+    "description": "Look-alike organization names do not establish one activity.",
+    "family": "similar-company-names",
+    "n": 11,
+    "persona": "Fictional scenario participant",
+    "profile": "noisy",
+    "scenario_families": [
+      "similar-company-names"
+    ],
+    "split": "validation",
+    "suite": "isolated",
+    "tags": [
+      "entity_lookalike",
+      "shared_keyword"
+    ],
+    "threads": {
+      "similar-company-names-v3:background-redelivery:9e4efa648ee39c71": "Repeated delivery: Museum opening",
+      "similar-company-names-v3:background-redelivery:b2ce17b22e9811d9": "Repeated delivery: Card control",
+      "similar-company-names-v3:similar-company-names:job": "Lumen Labs application",
+      "similar-company-names-v3:similar-company-names:store": "Lumenly skincare order 16433"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "singleton-session-v1",
+    "description": "A single standalone item requires no grouping.",
+    "family": "singleton-session",
+    "n": 1,
+    "persona": "Fictional scenario participant",
+    "profile": "clean",
+    "scenario_families": [
+      "singleton-session"
+    ],
+    "split": "validation",
+    "suite": "isolated",
+    "tags": [
+      "singleton_stream"
+    ],
+    "threads": {}
+  },
+  {
+    "date": "2026-11-10",
+    "day": "singleton-session-v2",
+    "description": "A single standalone item requires no grouping.",
+    "family": "singleton-session",
+    "n": 1,
+    "persona": "Fictional scenario participant",
+    "profile": "balanced",
+    "scenario_families": [
+      "singleton-session"
+    ],
+    "split": "validation",
+    "suite": "isolated",
+    "tags": [
+      "singleton_stream"
+    ],
+    "threads": {}
+  },
+  {
+    "date": "2026-11-10",
+    "day": "singleton-session-v3",
+    "description": "A single standalone item requires no grouping.",
+    "family": "singleton-session",
+    "n": 1,
+    "persona": "Fictional scenario participant",
+    "profile": "noisy",
+    "scenario_families": [
+      "singleton-session"
+    ],
+    "split": "validation",
+    "suite": "isolated",
+    "tags": [
+      "singleton_stream"
+    ],
+    "threads": {}
+  },
+  {
+    "date": "2026-11-10",
+    "day": "standalone-only-v1",
+    "description": "A stream containing only unrelated actionable and informational system alerts.",
+    "family": "standalone-only",
+    "n": 3,
+    "persona": "Fictional scenario participant",
+    "profile": "clean",
+    "scenario_families": [
+      "standalone-only"
+    ],
+    "split": "train",
+    "suite": "isolated",
+    "tags": [
+      "standalone_action",
+      "standalone_only"
+    ],
+    "threads": {}
+  },
+  {
+    "date": "2026-11-10",
+    "day": "standalone-only-v2",
+    "description": "A stream containing only unrelated actionable and informational system alerts.",
+    "family": "standalone-only",
+    "n": 5,
+    "persona": "Fictional scenario participant",
+    "profile": "balanced",
+    "scenario_families": [
+      "standalone-only"
+    ],
+    "split": "train",
+    "suite": "isolated",
+    "tags": [
+      "standalone_action",
+      "standalone_only"
+    ],
+    "threads": {}
+  },
+  {
+    "date": "2026-11-10",
+    "day": "standalone-only-v3",
+    "description": "A stream containing only unrelated actionable and informational system alerts.",
+    "family": "standalone-only",
+    "n": 9,
+    "persona": "Fictional scenario participant",
+    "profile": "noisy",
+    "scenario_families": [
+      "standalone-only"
+    ],
+    "split": "train",
+    "suite": "isolated",
+    "tags": [
+      "standalone_action",
+      "standalone_only"
+    ],
+    "threads": {
+      "standalone-only-v3:background-redelivery:2bd0e92c69859789": "Repeated delivery: Login attempt"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "topic-drift-v1",
+    "description": "The same chat transitions to a different named activity.",
+    "family": "topic-drift",
+    "n": 4,
+    "persona": "Fictional scenario participant",
+    "profile": "clean",
+    "scenario_families": [
+      "topic-drift"
+    ],
+    "split": "test",
+    "suite": "isolated",
+    "tags": [
+      "same_app_different_topic",
+      "same_sender_different_topic",
+      "topic_drift"
+    ],
+    "threads": {
+      "topic-drift-v1:topic-drift:picnic": "Team picnic at Riverside",
+      "topic-drift-v1:topic-drift:report": "Harbor quarterly report"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "topic-drift-v2",
+    "description": "The same chat transitions to a different named activity.",
+    "family": "topic-drift",
+    "n": 6,
+    "persona": "Fictional scenario participant",
+    "profile": "balanced",
+    "scenario_families": [
+      "topic-drift"
+    ],
+    "split": "test",
+    "suite": "isolated",
+    "tags": [
+      "same_app_different_topic",
+      "same_sender_different_topic",
+      "topic_drift"
+    ],
+    "threads": {
+      "topic-drift-v2:topic-drift:picnic": "Team picnic at Riverside",
+      "topic-drift-v2:topic-drift:report": "Cedar quarterly report"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "topic-drift-v3",
+    "description": "The same chat transitions to a different named activity.",
+    "family": "topic-drift",
+    "n": 11,
+    "persona": "Fictional scenario participant",
+    "profile": "noisy",
+    "scenario_families": [
+      "topic-drift"
+    ],
+    "split": "test",
+    "suite": "isolated",
+    "tags": [
+      "same_app_different_topic",
+      "same_sender_different_topic",
+      "topic_drift"
+    ],
+    "threads": {
+      "topic-drift-v3:background-redelivery:3fc50e860d25afcb": "Repeated delivery: Coastal forecast",
+      "topic-drift-v3:topic-drift:picnic": "Team picnic at Elm Corner",
+      "topic-drift-v3:topic-drift:report": "Juniper quarterly report"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "truncated-content-v1",
+    "description": "Truncated notification preserves visible evidence and missing context.",
+    "family": "truncated-content",
+    "n": 3,
+    "persona": "Fictional scenario participant",
+    "profile": "clean",
+    "scenario_families": [
+      "truncated-content"
+    ],
+    "split": "test",
+    "suite": "isolated",
+    "tags": [
+      "ambiguous",
+      "missing_context",
+      "truncation"
+    ],
+    "threads": {
+      "truncated-content-v1:truncated-content:ticket": "Support ticket 36813"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "truncated-content-v2",
+    "description": "Truncated notification preserves visible evidence and missing context.",
+    "family": "truncated-content",
+    "n": 5,
+    "persona": "Fictional scenario participant",
+    "profile": "balanced",
+    "scenario_families": [
+      "truncated-content"
+    ],
+    "split": "test",
+    "suite": "isolated",
+    "tags": [
+      "ambiguous",
+      "missing_context",
+      "truncation"
+    ],
+    "threads": {
+      "truncated-content-v2:truncated-content:ticket": "Support ticket 86482"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "truncated-content-v3",
+    "description": "Truncated notification preserves visible evidence and missing context.",
+    "family": "truncated-content",
+    "n": 9,
+    "persona": "Fictional scenario participant",
+    "profile": "noisy",
+    "scenario_families": [
+      "truncated-content"
+    ],
+    "split": "test",
+    "suite": "isolated",
+    "tags": [
+      "ambiguous",
+      "missing_context",
+      "truncation"
+    ],
+    "threads": {
+      "truncated-content-v3:background-redelivery:7f589f3fe688f9a5": "Repeated delivery: Suspicious transfer",
+      "truncated-content-v3:truncated-content:ticket": "Support ticket 89722"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "two-deliveries-v1",
+    "description": "Concurrent orders from one retailer must remain separate.",
+    "family": "two-deliveries",
+    "n": 4,
+    "persona": "Fictional scenario participant",
+    "profile": "clean",
+    "scenario_families": [
+      "two-deliveries"
+    ],
+    "split": "train",
+    "suite": "isolated",
+    "tags": [
+      "concurrent_orders",
+      "same_app_different_topic",
+      "tracking_identifiers"
+    ],
+    "threads": {
+      "two-deliveries-v1:two-deliveries:chair": "Desk chair order 21913",
+      "two-deliveries-v1:two-deliveries:lamp": "Reading lamp order 21437"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "two-deliveries-v2",
+    "description": "Concurrent orders from one retailer must remain separate.",
+    "family": "two-deliveries",
+    "n": 6,
+    "persona": "Fictional scenario participant",
+    "profile": "balanced",
+    "scenario_families": [
+      "two-deliveries"
+    ],
+    "split": "train",
+    "suite": "isolated",
+    "tags": [
+      "concurrent_orders",
+      "same_app_different_topic",
+      "tracking_identifiers"
+    ],
+    "threads": {
+      "two-deliveries-v2:two-deliveries:chair": "Desk chair order 56178",
+      "two-deliveries-v2:two-deliveries:lamp": "Reading lamp order 29191"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "two-deliveries-v3",
+    "description": "Concurrent orders from one retailer must remain separate.",
+    "family": "two-deliveries",
+    "n": 11,
+    "persona": "Fictional scenario participant",
+    "profile": "noisy",
+    "scenario_families": [
+      "two-deliveries"
+    ],
+    "split": "train",
+    "suite": "isolated",
+    "tags": [
+      "concurrent_orders",
+      "same_app_different_topic",
+      "tracking_identifiers"
+    ],
+    "threads": {
+      "two-deliveries-v3:background-redelivery:5b03ee297e0e5562": "Repeated delivery: Member offer",
+      "two-deliveries-v3:two-deliveries:chair": "Desk chair order 64491",
+      "two-deliveries-v3:two-deliveries:lamp": "Reading lamp order 46907"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "unicode-and-markup-v1",
+    "description": "Original Unicode and literal markup survive serialization unchanged.",
+    "family": "unicode-and-markup",
+    "n": 3,
+    "persona": "Fictional scenario participant",
+    "profile": "clean",
+    "scenario_families": [
+      "unicode-and-markup"
+    ],
+    "split": "train",
+    "suite": "isolated",
+    "tags": [
+      "emoji",
+      "literal_html",
+      "multiline",
+      "unicode",
+      "url"
+    ],
+    "threads": {
+      "unicode-and-markup-v1:unicode-and-markup:doc": "Juniper document review"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "unicode-and-markup-v2",
+    "description": "Original Unicode and literal markup survive serialization unchanged.",
+    "family": "unicode-and-markup",
+    "n": 5,
+    "persona": "Fictional scenario participant",
+    "profile": "balanced",
+    "scenario_families": [
+      "unicode-and-markup"
+    ],
+    "split": "train",
+    "suite": "isolated",
+    "tags": [
+      "emoji",
+      "literal_html",
+      "multiline",
+      "unicode",
+      "url"
+    ],
+    "threads": {
+      "unicode-and-markup-v2:unicode-and-markup:doc": "Cedar document review"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "unicode-and-markup-v3",
+    "description": "Original Unicode and literal markup survive serialization unchanged.",
+    "family": "unicode-and-markup",
+    "n": 9,
+    "persona": "Fictional scenario participant",
+    "profile": "noisy",
+    "scenario_families": [
+      "unicode-and-markup"
+    ],
+    "split": "train",
+    "suite": "isolated",
+    "tags": [
+      "emoji",
+      "literal_html",
+      "multiline",
+      "unicode",
+      "url"
+    ],
+    "threads": {
+      "unicode-and-markup-v3:background-redelivery:3db02c76b7ff754f": "Repeated delivery: Backup paused",
+      "unicode-and-markup-v3:unicode-and-markup:doc": "Harbor document review"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "unknown-short-message-v1",
+    "description": "A vague reply cannot be assigned with confidence.",
+    "family": "unknown-short-message",
+    "n": 3,
+    "persona": "Fictional scenario participant",
+    "profile": "clean",
+    "scenario_families": [
+      "unknown-short-message"
+    ],
+    "split": "train",
+    "suite": "isolated",
+    "tags": [
+      "ambiguous",
+      "generic_reply",
+      "missing_context"
+    ],
+    "threads": {
+      "unknown-short-message-v1:unknown-short-message:lease": "Apartment 43104 lease"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "unknown-short-message-v2",
+    "description": "A vague reply cannot be assigned with confidence.",
+    "family": "unknown-short-message",
+    "n": 5,
+    "persona": "Fictional scenario participant",
+    "profile": "balanced",
+    "scenario_families": [
+      "unknown-short-message"
+    ],
+    "split": "train",
+    "suite": "isolated",
+    "tags": [
+      "ambiguous",
+      "generic_reply",
+      "missing_context"
+    ],
+    "threads": {
+      "unknown-short-message-v2:unknown-short-message:lease": "Apartment 46467 lease"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "unknown-short-message-v3",
+    "description": "A vague reply cannot be assigned with confidence.",
+    "family": "unknown-short-message",
+    "n": 9,
+    "persona": "Fictional scenario participant",
+    "profile": "noisy",
+    "scenario_families": [
+      "unknown-short-message"
+    ],
+    "split": "train",
+    "suite": "isolated",
+    "tags": [
+      "ambiguous",
+      "generic_reply",
+      "missing_context"
+    ],
+    "threads": {
+      "unknown-short-message-v3:background-redelivery:2bd0e92c69859789": "Repeated delivery: Login attempt",
+      "unknown-short-message-v3:unknown-short-message:lease": "Apartment 32262 lease"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "unrelated-nearby-events-v1",
+    "description": "Co-occurrence and generic wording must not override event identities.",
+    "family": "unrelated-nearby-events",
+    "n": 4,
+    "persona": "Fictional scenario participant",
+    "profile": "clean",
+    "scenario_families": [
+      "unrelated-nearby-events"
+    ],
+    "split": "test",
+    "suite": "isolated",
+    "tags": [
+      "same_app_different_topic",
+      "shared_keyword",
+      "temporal_coincidence"
+    ],
+    "threads": {
+      "unrelated-nearby-events-v1:unrelated-nearby-events:advisor": "Advisor appointment 68722",
+      "unrelated-nearby-events-v1:unrelated-nearby-events:doctor": "Clinic appointment 62299"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "unrelated-nearby-events-v2",
+    "description": "Co-occurrence and generic wording must not override event identities.",
+    "family": "unrelated-nearby-events",
+    "n": 6,
+    "persona": "Fictional scenario participant",
+    "profile": "balanced",
+    "scenario_families": [
+      "unrelated-nearby-events"
+    ],
+    "split": "test",
+    "suite": "isolated",
+    "tags": [
+      "same_app_different_topic",
+      "shared_keyword",
+      "temporal_coincidence"
+    ],
+    "threads": {
+      "unrelated-nearby-events-v2:background-redelivery:7f589f3fe688f9a5": "Repeated delivery: Suspicious transfer",
+      "unrelated-nearby-events-v2:unrelated-nearby-events:advisor": "Advisor appointment 94853",
+      "unrelated-nearby-events-v2:unrelated-nearby-events:doctor": "Clinic appointment 95352"
+    }
+  },
+  {
+    "date": "2026-11-10",
+    "day": "unrelated-nearby-events-v3",
+    "description": "Co-occurrence and generic wording must not override event identities.",
+    "family": "unrelated-nearby-events",
+    "n": 11,
+    "persona": "Fictional scenario participant",
+    "profile": "noisy",
+    "scenario_families": [
+      "unrelated-nearby-events"
+    ],
+    "split": "test",
+    "suite": "isolated",
+    "tags": [
+      "same_app_different_topic",
+      "shared_keyword",
+      "temporal_coincidence"
+    ],
+    "threads": {
+      "unrelated-nearby-events-v3:background-redelivery:7f589f3fe688f9a5": "Repeated delivery: Suspicious transfer",
+      "unrelated-nearby-events-v3:background-redelivery:e31b032415cdbb03": "Repeated delivery: Coffee reward",
+      "unrelated-nearby-events-v3:unrelated-nearby-events:advisor": "Advisor appointment 73967",
+      "unrelated-nearby-events-v3:unrelated-nearby-events:doctor": "Clinic appointment 53000"
+    }
+  }
+]

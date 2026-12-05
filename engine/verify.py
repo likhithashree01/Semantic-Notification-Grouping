@@ -57,7 +57,7 @@ def main():
         'dataset': {'total': sum(d.n for d in days), 'train_days': len(train),
                     'heldout_days': len(held), 'train_n': sum(d.n for d in train),
                     'heldout_n': sum(d.n for d in held),
-                    'sha256': digest(F.DATA / 'notifications.jsonl')},
+                    'sha256': digest(F.DATA / 'v1' / 'notifications.jsonl')},
         'config_sha256': digest(cfg_path),
         'configuration': cfg,
         'runtime': {'python': platform.python_version(), 'platform': platform.platform(),

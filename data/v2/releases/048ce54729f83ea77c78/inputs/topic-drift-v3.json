@@ -1,0 +1,112 @@
+[
+  {
+    "app": "Slack",
+    "app_type": "chat",
+    "body": "The Juniper quarterly report needs a final proofread.",
+    "id": "n-1e28865cfc34599970bd",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "Maya Chen",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Team chat"
+  },
+  {
+    "app": "Wallet",
+    "app_type": "finance",
+    "body": "Was the attempted transfer to an unfamiliar payee yours? Review it now.",
+    "id": "n-5fb444a9db413cfaf824",
+    "occurred_at": "2026-11-10T13:11:46+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:11:46+00:00",
+    "title": "Suspicious transfer"
+  },
+  {
+    "app": "Gmail",
+    "app_type": "email",
+    "body": "The report draft is attached for approval.",
+    "id": "n-d51e90c938442e3e7f3f",
+    "occurred_at": "2026-11-10T13:15:00+00:00",
+    "sender": "Maya Chen",
+    "timestamp": "2026-11-10T13:15:00+00:00",
+    "title": "Juniper quarterly report"
+  },
+  {
+    "app": "Video",
+    "app_type": "media",
+    "body": "Sam Rivera uploaded a video about restoring an old bicycle.",
+    "id": "n-e0698ed262a737755f83",
+    "occurred_at": "2026-11-10T13:21:21+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:21:21+00:00",
+    "title": "New upload"
+  },
+  {
+    "app": "Slack",
+    "app_type": "chat",
+    "body": "Switching topics: who is coming to the picnic at Elm Corner?",
+    "id": "n-18285c3e5ac33f5f4dac",
+    "occurred_at": "2026-11-10T13:30:00+00:00",
+    "sender": "Maya Chen",
+    "timestamp": "2026-11-10T13:30:00+00:00",
+    "title": "Team chat"
+  },
+  {
+    "app": "News",
+    "app_type": "news",
+    "body": "Strong coastal winds are expected through the afternoon.",
+    "id": "n-c0ba8e0cfcd80cc74b13",
+    "occurred_at": "2026-11-10T13:35:54+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:35:54+00:00",
+    "title": "Coastal forecast"
+  },
+  {
+    "app": "Secure",
+    "app_type": "system",
+    "body": "Confirm this request with PIN 295112; never disclose it.",
+    "id": "n-5eb32c1b12c9ec616450",
+    "occurred_at": "2026-11-10T13:40:17+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:40:17+00:00",
+    "title": "Verification challenge"
+  },
+  {
+    "app": "Video",
+    "app_type": "media",
+    "body": "Arjun Rao uploaded a video about restoring an old bicycle.",
+    "id": "n-f99cbec82d77bd0c3883",
+    "occurred_at": "2026-11-10T13:48:58+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:48:58+00:00",
+    "title": "New upload"
+  },
+  {
+    "app": "Secure",
+    "app_type": "system",
+    "body": "Confirm this request with PIN 614516; never disclose it.",
+    "id": "n-3896d39e1155ab369f59",
+    "occurred_at": "2026-11-10T13:52:17+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:52:17+00:00",
+    "title": "Verification challenge"
+  },
+  {
+    "app": "News",
+    "app_type": "news",
+    "body": "Strong coastal winds are expected through the afternoon.",
+    "id": "n-8280f7e913af9bb447f4",
+    "occurred_at": "2026-11-10T13:57:03+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:57:03+00:00",
+    "title": "Coastal forecast"
+  },
+  {
+    "app": "Calendar",
+    "app_type": "calendar",
+    "body": "Team picnic, Saturday at noon.",
+    "id": "n-d349d9beca03bef49b81",
+    "occurred_at": "2026-11-10T14:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T14:00:00+00:00",
+    "title": "Picnic at Elm Corner"
+  }
+]

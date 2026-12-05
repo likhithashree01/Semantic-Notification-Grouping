@@ -1,0 +1,32 @@
+[
+  {
+    "app": "Gmail",
+    "app_type": "email",
+    "body": "Review the café notes: https://example.invalid/review/19771\nKeep “naïve” and résumé accents.",
+    "id": "n-8697327dea2cd804fc5a",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "Zoë García",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Juniper: café notes"
+  },
+  {
+    "app": "Slack",
+    "app_type": "chat",
+    "body": "Literal sample: <script>alert(\"review\")</script> & tea ☕. This belongs in our café document.",
+    "id": "n-365457ef63b8d71f37ee",
+    "occurred_at": "2026-11-10T13:10:00+00:00",
+    "sender": "Zoë García",
+    "timestamp": "2026-11-10T13:10:00+00:00",
+    "title": "Juniper: café notes"
+  },
+  {
+    "app": "Todoist",
+    "app_type": "task",
+    "body": "Approve Zoë’s café notes.",
+    "id": "n-fb3f6fdaa90571afe1d7",
+    "occurred_at": "2026-11-10T13:15:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:15:00+00:00",
+    "title": "Juniper document"
+  }
+]

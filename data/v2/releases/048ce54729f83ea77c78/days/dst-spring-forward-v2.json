@@ -1,0 +1,81 @@
+[
+  {
+    "annotation_status": "unreviewed_synthetic",
+    "app": "Status",
+    "app_type": "system",
+    "body": "Maintenance starts before the daylight-saving transition.",
+    "day": "dst-spring-forward-v2",
+    "family": "dst-spring-forward",
+    "gold_group": "dst-spring-forward-v2:dst-spring-forward:maintenance",
+    "id": "n-111875e6367eece066cc",
+    "kind": "thread",
+    "label_status": "resolved",
+    "local_timestamp": "2026-03-08T01:45:00-05:00",
+    "needs_action": false,
+    "occurred_at": "2026-03-08T06:45:00+00:00",
+    "rationale": "Refers to the specific activity: Sequoia scheduled maintenance.",
+    "sender": "",
+    "source_key": "dst-spring-forward/m1",
+    "split": "test",
+    "tags": [
+      "dst",
+      "timezone",
+      "nonexistent_wall_time",
+      "cross_app"
+    ],
+    "timestamp": "2026-03-08T06:45:00+00:00",
+    "title": "Sequoia maintenance"
+  },
+  {
+    "annotation_status": "unreviewed_synthetic",
+    "app": "Updates",
+    "app_type": "system",
+    "body": "A restart is required to finish installing security updates.",
+    "day": "dst-spring-forward-v2",
+    "family": "noise-test-system",
+    "gold_group": "none",
+    "id": "n-ea6f8346f20f79f6a8f4",
+    "kind": "noise",
+    "label_status": "standalone",
+    "local_timestamp": "2026-03-08T01:53:02-05:00",
+    "needs_action": true,
+    "occurred_at": "2026-03-08T06:53:02+00:00",
+    "rationale": "Generated standalone alert; no scenario activity is assigned.",
+    "sender": "",
+    "source_key": "noise/test/system",
+    "split": "test",
+    "tags": [
+      "background",
+      "system"
+    ],
+    "timestamp": "2026-03-08T06:53:02+00:00",
+    "title": "Restart pending"
+  },
+  {
+    "annotation_status": "unreviewed_synthetic",
+    "app": "Gmail",
+    "app_type": "email",
+    "body": "Maintenance finished after thirty elapsed minutes.",
+    "day": "dst-spring-forward-v2",
+    "family": "dst-spring-forward",
+    "gold_group": "dst-spring-forward-v2:dst-spring-forward:maintenance",
+    "id": "n-7586b2a08ef2d0ae374e",
+    "kind": "thread",
+    "label_status": "resolved",
+    "local_timestamp": "2026-03-08T03:15:00-04:00",
+    "needs_action": false,
+    "occurred_at": "2026-03-08T07:15:00+00:00",
+    "rationale": "Refers to the specific activity: Sequoia scheduled maintenance.",
+    "sender": "Operations",
+    "source_key": "dst-spring-forward/m2",
+    "split": "test",
+    "tags": [
+      "dst",
+      "timezone",
+      "nonexistent_wall_time",
+      "cross_app"
+    ],
+    "timestamp": "2026-03-08T07:15:00+00:00",
+    "title": "Sequoia maintenance complete"
+  }
+]

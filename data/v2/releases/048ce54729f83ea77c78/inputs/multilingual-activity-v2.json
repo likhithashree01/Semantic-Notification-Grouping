@@ -1,0 +1,52 @@
+[
+  {
+    "app": "Bookings",
+    "app_type": "food",
+    "body": "Mesa confirmada para las ocho, dos personas.",
+    "id": "n-38c7781d82ab433f3e57",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Reserva 82872: Maple House"
+  },
+  {
+    "app": "Messages",
+    "app_type": "sms",
+    "body": "Our table at Maple House is confirmed for 8 PM, for two.",
+    "id": "n-c00443c48dcfff4371f2",
+    "occurred_at": "2026-11-10T13:25:00+00:00",
+    "sender": "Arjun Rao",
+    "timestamp": "2026-11-10T13:25:00+00:00",
+    "title": "Maple House / 82872"
+  },
+  {
+    "app": "Calendar",
+    "app_type": "calendar",
+    "body": "Cena / dinner · 20:00.",
+    "id": "n-a52e9238c2808eb20243",
+    "occurred_at": "2026-11-10T13:45:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:45:00+00:00",
+    "title": "Maple House 82872"
+  },
+  {
+    "app": "News",
+    "app_type": "news",
+    "body": "Strong coastal winds are expected through the afternoon.",
+    "id": "n-f2b2016aae23caa53284",
+    "occurred_at": "2026-11-10T13:49:04+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:49:04+00:00",
+    "title": "Coastal forecast"
+  },
+  {
+    "app": "Cafe",
+    "app_type": "food",
+    "body": "You have earned a complimentary coffee this month.",
+    "id": "n-3cc75c1de110d9e4f800",
+    "occurred_at": "2026-11-10T13:55:18+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:55:18+00:00",
+    "title": "Coffee reward"
+  }
+]

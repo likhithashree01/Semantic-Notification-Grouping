@@ -1,0 +1,102 @@
+[
+  {
+    "annotation_status": "unreviewed_synthetic",
+    "app": "Calendar",
+    "app_type": "calendar",
+    "body": "Monday at 09:00 in Room A.",
+    "day": "recurring-meetings-v1",
+    "family": "recurring-meetings",
+    "gold_group": "recurring-meetings-v1:recurring-meetings:mon",
+    "id": "n-648226214998cf7b5471",
+    "kind": "thread",
+    "label_status": "resolved",
+    "local_timestamp": "2026-11-10T08:00:00-05:00",
+    "needs_action": false,
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "rationale": "Refers to the specific activity: Sequoia standup Monday.",
+    "sender": "",
+    "source_key": "recurring-meetings/m1",
+    "split": "validation",
+    "tags": [
+      "recurring_event",
+      "same_sender_different_topic"
+    ],
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Sequoia Monday standup"
+  },
+  {
+    "annotation_status": "unreviewed_synthetic",
+    "app": "Slack",
+    "app_type": "chat",
+    "body": "For Monday’s standup, bring the migration checklist.",
+    "day": "recurring-meetings-v1",
+    "family": "recurring-meetings",
+    "gold_group": "recurring-meetings-v1:recurring-meetings:mon",
+    "id": "n-d9b13933a21a5a1623c4",
+    "kind": "thread",
+    "label_status": "resolved",
+    "local_timestamp": "2026-11-10T08:15:00-05:00",
+    "needs_action": false,
+    "occurred_at": "2026-11-10T13:15:00+00:00",
+    "rationale": "Refers to the specific activity: Sequoia standup Monday.",
+    "sender": "Arjun Rao",
+    "source_key": "recurring-meetings/m2",
+    "split": "validation",
+    "tags": [
+      "recurring_event",
+      "same_sender_different_topic"
+    ],
+    "timestamp": "2026-11-10T13:15:00+00:00",
+    "title": "Sequoia Monday standup"
+  },
+  {
+    "annotation_status": "unreviewed_synthetic",
+    "app": "Calendar",
+    "app_type": "calendar",
+    "body": "Tuesday at 09:00 in Room B.",
+    "day": "recurring-meetings-v1",
+    "family": "recurring-meetings",
+    "gold_group": "recurring-meetings-v1:recurring-meetings:tue",
+    "id": "n-5cf771b1075ea3b22638",
+    "kind": "thread",
+    "label_status": "resolved",
+    "local_timestamp": "2026-11-11T08:00:00-05:00",
+    "needs_action": false,
+    "occurred_at": "2026-11-11T13:00:00+00:00",
+    "rationale": "Refers to the specific activity: Sequoia standup Tuesday.",
+    "sender": "",
+    "source_key": "recurring-meetings/m3",
+    "split": "validation",
+    "tags": [
+      "recurring_event",
+      "same_sender_different_topic"
+    ],
+    "timestamp": "2026-11-11T13:00:00+00:00",
+    "title": "Sequoia Tuesday standup"
+  },
+  {
+    "annotation_status": "unreviewed_synthetic",
+    "app": "Slack",
+    "app_type": "chat",
+    "body": "Tuesday’s standup will cover the release plan.",
+    "day": "recurring-meetings-v1",
+    "family": "recurring-meetings",
+    "gold_group": "recurring-meetings-v1:recurring-meetings:tue",
+    "id": "n-5e6b07710104b67c821c",
+    "kind": "thread",
+    "label_status": "resolved",
+    "local_timestamp": "2026-11-11T08:20:00-05:00",
+    "needs_action": false,
+    "occurred_at": "2026-11-11T13:20:00+00:00",
+    "rationale": "Refers to the specific activity: Sequoia standup Tuesday.",
+    "sender": "Arjun Rao",
+    "source_key": "recurring-meetings/m4",
+    "split": "validation",
+    "tags": [
+      "recurring_event",
+      "same_sender_different_topic"
+    ],
+    "timestamp": "2026-11-11T13:20:00+00:00",
+    "title": "Sequoia Tuesday standup"
+  }
+]

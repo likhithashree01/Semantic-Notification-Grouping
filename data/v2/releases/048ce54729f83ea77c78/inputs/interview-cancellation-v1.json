@@ -1,0 +1,32 @@
+[
+  {
+    "app": "Gmail",
+    "app_type": "email",
+    "body": "Your interview is booked for Friday at 10.",
+    "id": "n-5eb51dbb1c4c45cd92b9",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "Recruiting",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Juniper interview"
+  },
+  {
+    "app": "Calendar",
+    "app_type": "calendar",
+    "body": "Friday’s interview will not take place.",
+    "id": "n-bdae376e1bb524fd4fab",
+    "occurred_at": "2026-11-10T13:40:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:40:00+00:00",
+    "title": "Cancelled: Juniper interview"
+  },
+  {
+    "app": "Messages",
+    "app_type": "sms",
+    "body": "Please choose another slot for next week.",
+    "id": "n-4f7610a09b5c260f60f5",
+    "occurred_at": "2026-11-10T14:20:00+00:00",
+    "sender": "Recruiting",
+    "timestamp": "2026-11-10T14:20:00+00:00",
+    "title": "Juniper interview"
+  }
+]

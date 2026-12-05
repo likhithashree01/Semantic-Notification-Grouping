@@ -1,0 +1,32 @@
+[
+  {
+    "app": "Shop",
+    "app_type": "shopping",
+    "body": "Your wireless headphones are packed.",
+    "id": "n-cfda47a1428faeb8f559",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Headphones order 52583"
+  },
+  {
+    "app": "Gmail",
+    "app_type": "email",
+    "body": "Invoice for your wireless headphones is attached.",
+    "id": "n-b566a97801cd16936235",
+    "occurred_at": "2026-11-10T13:30:00+00:00",
+    "sender": "Shop",
+    "timestamp": "2026-11-10T13:30:00+00:00",
+    "title": "Order 52583 invoice"
+  },
+  {
+    "app": "Shop",
+    "app_type": "shopping",
+    "body": "All headphones are 20% off this weekend.",
+    "id": "n-0ef3d28bdb90cfb1c903",
+    "occurred_at": "2026-11-10T13:45:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:45:00+00:00",
+    "title": "Headphones sale"
+  }
+]

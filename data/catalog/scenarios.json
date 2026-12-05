@@ -1,0 +1,1949 @@
+{
+  "schema_version": 2,
+  "authorship": "AI-authored synthetic challenge scenarios; not independently human validated",
+  "scenarios": [
+    {
+      "key": "review-rescheduled",
+      "split": "train",
+      "family": "review-rescheduled",
+      "description": "A specific project review changes time; a generic workshop is unrelated.",
+      "tags": [
+        "cross_app",
+        "reschedule",
+        "shared_keyword",
+        "terse_calendar"
+      ],
+      "topics": {
+        "review": "{project} design review"
+      },
+      "messages": [
+        {
+          "key": "m1",
+          "minute": 0,
+          "app": "Gmail",
+          "app_type": "email",
+          "sender": "{person}",
+          "title": "{project} review",
+          "body": "Can you review the prototype at 2 in room 204?",
+          "topic": "review",
+          "status": "resolved",
+          "action": true,
+          "reason": "Refers to the specific activity: {project} design review."
+        },
+        {
+          "key": "m2",
+          "minute": 12,
+          "app": "Slack",
+          "app_type": "chat",
+          "sender": "{person}",
+          "title": "#{project}",
+          "body": "Moving our design review to 3:30. Room 204 is unchanged.",
+          "topic": "review",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: {project} design review."
+        },
+        {
+          "key": "m3",
+          "minute": 30,
+          "app": "Calendar",
+          "app_type": "calendar",
+          "sender": "",
+          "title": "{project} review",
+          "body": "Updated: 15:30–16:00, room 204.",
+          "topic": "review",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: {project} design review."
+        },
+        {
+          "key": "m4",
+          "minute": 50,
+          "app": "Gmail",
+          "app_type": "email",
+          "sender": "Learning Center",
+          "title": "Design review workshop",
+          "body": "Learn to run a design review. Registration opens next month.",
+          "topic": null,
+          "status": "standalone",
+          "action": false,
+          "reason": "Self-contained alert; no matching activity in this session."
+        }
+      ],
+      "start": "2026-11-10T08:00:00-05:00"
+    },
+    {
+      "key": "two-deliveries",
+      "split": "train",
+      "family": "two-deliveries",
+      "description": "Concurrent orders from one retailer must remain separate.",
+      "tags": [
+        "same_app_different_topic",
+        "tracking_identifiers",
+        "concurrent_orders"
+      ],
+      "topics": {
+        "chair": "Desk chair order {order}",
+        "lamp": "Reading lamp order {other_order}"
+      },
+      "messages": [
+        {
+          "key": "m1",
+          "minute": 0,
+          "app": "Shop",
+          "app_type": "shopping",
+          "sender": "",
+          "title": "Chair dispatched",
+          "body": "Order {order}, ergonomic desk chair, is on the way.",
+          "topic": "chair",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: Desk chair order {order}."
+        },
+        {
+          "key": "m2",
+          "minute": 4,
+          "app": "Shop",
+          "app_type": "shopping",
+          "sender": "",
+          "title": "Lamp dispatched",
+          "body": "Order {other_order}, reading lamp, leaves our warehouse today.",
+          "topic": "lamp",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: Reading lamp order {other_order}."
+        },
+        {
+          "key": "m3",
+          "minute": 15,
+          "app": "Courier",
+          "app_type": "delivery",
+          "sender": "",
+          "title": "Parcel {order}",
+          "body": "Your chair will arrive by 6 PM.",
+          "topic": "chair",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: Desk chair order {order}."
+        },
+        {
+          "key": "m4",
+          "minute": 20,
+          "app": "Courier",
+          "app_type": "delivery",
+          "sender": "",
+          "title": "Parcel {other_order}",
+          "body": "The reading lamp is delayed until Monday.",
+          "topic": "lamp",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: Reading lamp order {other_order}."
+        }
+      ],
+      "start": "2026-11-10T08:00:00-05:00"
+    },
+    {
+      "key": "one-person-two-activities",
+      "split": "train",
+      "family": "one-person-two-activities",
+      "description": "A single contact discusses two independent activities.",
+      "tags": [
+        "same_sender_different_topic",
+        "interleaving",
+        "cross_app"
+      ],
+      "topics": {
+        "dinner": "Dinner reservation at {place}",
+        "paper": "{project} manuscript"
+      },
+      "messages": [
+        {
+          "key": "m1",
+          "minute": 0,
+          "app": "Messages",
+          "app_type": "sms",
+          "sender": "{person}",
+          "title": "Dinner",
+          "body": "Booked {place} for 7 tonight.",
+          "topic": "dinner",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: Dinner reservation at {place}."
+        },
+        {
+          "key": "m2",
+          "minute": 3,
+          "app": "Messages",
+          "app_type": "sms",
+          "sender": "{person}",
+          "title": "{project} manuscript",
+          "body": "Please check the results section before submission.",
+          "topic": "paper",
+          "status": "resolved",
+          "action": true,
+          "reason": "Refers to the specific activity: {project} manuscript."
+        },
+        {
+          "key": "m3",
+          "minute": 20,
+          "app": "Bookings",
+          "app_type": "food",
+          "sender": "",
+          "title": "{place}",
+          "body": "Your dinner table for two is confirmed for 19:00.",
+          "topic": "dinner",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: Dinner reservation at {place}."
+        },
+        {
+          "key": "m4",
+          "minute": 25,
+          "app": "Gmail",
+          "app_type": "email",
+          "sender": "{person}",
+          "title": "{project} manuscript proofs",
+          "body": "The corrected results section is attached.",
+          "topic": "paper",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: {project} manuscript."
+        }
+      ],
+      "start": "2026-11-10T08:00:00-05:00"
+    },
+    {
+      "key": "separate-assignments",
+      "split": "train",
+      "family": "separate-assignments",
+      "description": "Assignments in the same course have distinct activity identities.",
+      "tags": [
+        "same_course_different_assignment",
+        "shared_keyword"
+      ],
+      "topics": {
+        "hw2": "CSE {course} homework 2",
+        "hw3": "CSE {course} homework 3"
+      },
+      "messages": [
+        {
+          "key": "m1",
+          "minute": 0,
+          "app": "Canvas",
+          "app_type": "school",
+          "sender": "",
+          "title": "CSE {course}: HW2",
+          "body": "Homework 2 grades are available.",
+          "topic": "hw2",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: CSE {course} homework 2."
+        },
+        {
+          "key": "m2",
+          "minute": 8,
+          "app": "Gmail",
+          "app_type": "email",
+          "sender": "{person}",
+          "title": "HW2 regrade, CSE {course}",
+          "body": "Please check question 4 on my homework 2 submission.",
+          "topic": "hw2",
+          "status": "resolved",
+          "action": true,
+          "reason": "Refers to the specific activity: CSE {course} homework 2."
+        },
+        {
+          "key": "m3",
+          "minute": 10,
+          "app": "Canvas",
+          "app_type": "school",
+          "sender": "",
+          "title": "CSE {course}: HW3",
+          "body": "Homework 3 closes Friday at midnight.",
+          "topic": "hw3",
+          "status": "resolved",
+          "action": true,
+          "reason": "Refers to the specific activity: CSE {course} homework 3."
+        },
+        {
+          "key": "m4",
+          "minute": 40,
+          "app": "Todoist",
+          "app_type": "task",
+          "sender": "",
+          "title": "CSE {course} HW3",
+          "body": "Finish homework 3, questions 1–5.",
+          "topic": "hw3",
+          "status": "resolved",
+          "action": true,
+          "reason": "Refers to the specific activity: CSE {course} homework 3."
+        }
+      ],
+      "start": "2026-11-10T08:00:00-05:00"
+    },
+    {
+      "key": "otp-and-fraud",
+      "split": "train",
+      "family": "otp-and-fraud",
+      "description": "Authentication codes are separate from an actionable fraud incident.",
+      "tags": [
+        "otp",
+        "standalone_action",
+        "numbers_not_identity"
+      ],
+      "topics": {
+        "fraud": "Disputed card purchase at {place}"
+      },
+      "messages": [
+        {
+          "key": "m1",
+          "minute": 0,
+          "app": "Bank",
+          "app_type": "finance",
+          "sender": "",
+          "title": "Verification code",
+          "body": "Your login code is {otp}. It expires in five minutes.",
+          "topic": null,
+          "status": "standalone",
+          "action": false,
+          "reason": "Self-contained alert; no matching activity in this session."
+        },
+        {
+          "key": "m2",
+          "minute": 1,
+          "app": "Messages",
+          "app_type": "sms",
+          "sender": "Bank",
+          "title": "Purchase verification",
+          "body": "Did you spend $84.50 at {place}? Reply YES or NO.",
+          "topic": "fraud",
+          "status": "resolved",
+          "action": true,
+          "reason": "Refers to the specific activity: Disputed card purchase at {place}."
+        },
+        {
+          "key": "m3",
+          "minute": 20,
+          "app": "Gmail",
+          "app_type": "email",
+          "sender": "Bank",
+          "title": "Card dispute: {place}",
+          "body": "Your report about the $84.50 transaction has been received.",
+          "topic": "fraud",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: Disputed card purchase at {place}."
+        },
+        {
+          "key": "m4",
+          "minute": 30,
+          "app": "Account",
+          "app_type": "system",
+          "sender": "",
+          "title": "Sign-in request",
+          "body": "Use {other_otp} to sign in to your learning account.",
+          "topic": null,
+          "status": "standalone",
+          "action": false,
+          "reason": "Self-contained alert; no matching activity in this session."
+        }
+      ],
+      "start": "2026-11-10T08:00:00-05:00"
+    },
+    {
+      "key": "abbreviated-project",
+      "split": "train",
+      "family": "abbreviated-project",
+      "description": "A meeting alias is explicitly introduced before abbreviation-only reminders.",
+      "tags": [
+        "abbreviation",
+        "explicit_alias",
+        "terse_calendar"
+      ],
+      "topics": {
+        "review": "{project} review abbreviated PR"
+      },
+      "messages": [
+        {
+          "key": "m1",
+          "minute": 0,
+          "app": "Teams",
+          "app_type": "chat",
+          "sender": "{person}",
+          "title": "{project} review",
+          "body": "I named the calendar event PR—short for {project} review.",
+          "topic": "review",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: {project} review abbreviated PR."
+        },
+        {
+          "key": "m2",
+          "minute": 12,
+          "app": "Calendar",
+          "app_type": "calendar",
+          "sender": "",
+          "title": "PR",
+          "body": "Starts at 14:00 in Studio C.",
+          "topic": "review",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: {project} review abbreviated PR."
+        },
+        {
+          "key": "m3",
+          "minute": 90,
+          "app": "Gmail",
+          "app_type": "email",
+          "sender": "{person}",
+          "title": "{project} review",
+          "body": "The Studio C review agenda is ready.",
+          "topic": "review",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: {project} review abbreviated PR."
+        }
+      ],
+      "start": "2026-11-10T08:00:00-05:00"
+    },
+    {
+      "key": "burst-messages",
+      "split": "train",
+      "family": "burst-messages",
+      "description": "Several arrivals share a timestamp; source keys determine stable tie order.",
+      "tags": [
+        "simultaneous_arrivals",
+        "bursty",
+        "emoji"
+      ],
+      "topics": {
+        "launch": "{project} launch"
+      },
+      "messages": [
+        {
+          "key": "m1",
+          "minute": 0,
+          "app": "Slack",
+          "app_type": "chat",
+          "sender": "{person}",
+          "title": "#{project}",
+          "body": "Deployment is starting 🚀",
+          "topic": "launch",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: {project} launch."
+        },
+        {
+          "key": "m2",
+          "minute": 0,
+          "app": "GitHub",
+          "app_type": "work",
+          "sender": "",
+          "title": "{project} deployment",
+          "body": "Build passed; release is queued.",
+          "topic": "launch",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: {project} launch."
+        },
+        {
+          "key": "m3",
+          "minute": 0,
+          "app": "Slack",
+          "app_type": "chat",
+          "sender": "{person}",
+          "title": "#{project}",
+          "body": "Live! 🎉",
+          "topic": "launch",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: {project} launch."
+        },
+        {
+          "key": "m4",
+          "minute": 1,
+          "app": "Monitor",
+          "app_type": "system",
+          "sender": "",
+          "title": "{project} health",
+          "body": "All production checks are green.",
+          "topic": "launch",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: {project} launch."
+        }
+      ],
+      "start": "2026-11-10T08:00:00-05:00"
+    },
+    {
+      "key": "exact-redelivery",
+      "split": "train",
+      "family": "exact-redelivery",
+      "description": "A transport redelivery is retained as a separate observed notification.",
+      "tags": [
+        "exact_duplicate",
+        "duplicate_delivery"
+      ],
+      "topics": {
+        "booking": "Rail booking {order}"
+      },
+      "messages": [
+        {
+          "key": "m1",
+          "minute": 0,
+          "app": "Rail",
+          "app_type": "travel",
+          "sender": "",
+          "title": "Ticket ready",
+          "body": "Booking {order}: your ticket to {place} is ready.",
+          "topic": "booking",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: Rail booking {order}."
+        },
+        {
+          "key": "m2",
+          "minute": 1,
+          "app": "Rail",
+          "app_type": "travel",
+          "sender": "",
+          "title": "Ticket ready",
+          "body": "Booking {order}: your ticket to {place} is ready.",
+          "topic": "booking",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: Rail booking {order}."
+        },
+        {
+          "key": "m3",
+          "minute": 12,
+          "app": "Gmail",
+          "app_type": "email",
+          "sender": "Rail",
+          "title": "Booking {order}",
+          "body": "Your rail ticket to {place} is attached.",
+          "topic": "booking",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: Rail booking {order}."
+        }
+      ],
+      "start": "2026-11-10T08:00:00-05:00"
+    },
+    {
+      "key": "unicode-and-markup",
+      "split": "train",
+      "family": "unicode-and-markup",
+      "description": "Original Unicode and literal markup survive serialization unchanged.",
+      "tags": [
+        "unicode",
+        "emoji",
+        "literal_html",
+        "multiline",
+        "url"
+      ],
+      "topics": {
+        "doc": "{project} document review"
+      },
+      "messages": [
+        {
+          "key": "m1",
+          "minute": 0,
+          "app": "Gmail",
+          "app_type": "email",
+          "sender": "Zoë García",
+          "title": "{project}: café notes",
+          "body": "Review the café notes: https://example.invalid/review/{order}\nKeep “naïve” and résumé accents.",
+          "topic": "doc",
+          "status": "resolved",
+          "action": true,
+          "reason": "Refers to the specific activity: {project} document review."
+        },
+        {
+          "key": "m2",
+          "minute": 10,
+          "app": "Slack",
+          "app_type": "chat",
+          "sender": "Zoë García",
+          "title": "{project}: café notes",
+          "body": "Literal sample: <script>alert(\"review\")</script> & tea ☕. This belongs in our café document.",
+          "topic": "doc",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: {project} document review."
+        },
+        {
+          "key": "m3",
+          "minute": 15,
+          "app": "Todoist",
+          "app_type": "task",
+          "sender": "",
+          "title": "{project} document",
+          "body": "Approve Zoë’s café notes.",
+          "topic": "doc",
+          "status": "resolved",
+          "action": true,
+          "reason": "Refers to the specific activity: {project} document review."
+        }
+      ],
+      "start": "2026-11-10T08:00:00-05:00"
+    },
+    {
+      "key": "unknown-short-message",
+      "split": "train",
+      "family": "unknown-short-message",
+      "description": "A vague reply cannot be assigned with confidence.",
+      "tags": [
+        "ambiguous",
+        "generic_reply",
+        "missing_context"
+      ],
+      "topics": {
+        "lease": "Apartment {order} lease"
+      },
+      "messages": [
+        {
+          "key": "m1",
+          "minute": 0,
+          "app": "Gmail",
+          "app_type": "email",
+          "sender": "Landlord",
+          "title": "Lease for apartment {order}",
+          "body": "Please sign the lease by Thursday.",
+          "topic": "lease",
+          "status": "resolved",
+          "action": true,
+          "reason": "Refers to the specific activity: Apartment {order} lease."
+        },
+        {
+          "key": "m2",
+          "minute": 10,
+          "app": "Sign",
+          "app_type": "work",
+          "sender": "",
+          "title": "Apartment {order}",
+          "body": "The lease signature was recorded.",
+          "topic": "lease",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: Apartment {order} lease."
+        },
+        {
+          "key": "m3",
+          "minute": 20,
+          "app": "Messages",
+          "app_type": "sms",
+          "sender": "{person}",
+          "title": "",
+          "body": "okay 👍",
+          "topic": null,
+          "status": "ambiguous",
+          "action": null,
+          "reason": "No explicit activity relationship is observable; excluded from primary grouping scores."
+        }
+      ],
+      "start": "2026-11-10T08:00:00-05:00"
+    },
+    {
+      "key": "cross-midnight",
+      "split": "train",
+      "family": "cross-midnight",
+      "description": "An incident continues through midnight without a new topic.",
+      "tags": [
+        "midnight",
+        "multi_day",
+        "cross_app"
+      ],
+      "topics": {
+        "incident": "{project} database incident"
+      },
+      "messages": [
+        {
+          "key": "m1",
+          "minute": 0,
+          "app": "Pager",
+          "app_type": "work",
+          "sender": "",
+          "title": "{project} database unavailable",
+          "body": "Incident {order}: connection failures.",
+          "topic": "incident",
+          "status": "resolved",
+          "action": true,
+          "reason": "Refers to the specific activity: {project} database incident."
+        },
+        {
+          "key": "m2",
+          "minute": 25,
+          "app": "Slack",
+          "app_type": "chat",
+          "sender": "{person}",
+          "title": "{project} incident {order}",
+          "body": "Restarting the connection pool.",
+          "topic": "incident",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: {project} database incident."
+        },
+        {
+          "key": "m3",
+          "minute": 80,
+          "app": "Pager",
+          "app_type": "work",
+          "sender": "",
+          "title": "{project} restored",
+          "body": "Incident {order} resolved.",
+          "topic": "incident",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: {project} database incident."
+        }
+      ],
+      "start": "2026-11-10T23:40:00-05:00"
+    },
+    {
+      "key": "long-delay",
+      "split": "train",
+      "family": "long-delay",
+      "description": "Related activity recurs after more than a day.",
+      "tags": [
+        "long_gap",
+        "multi_day",
+        "cross_app"
+      ],
+      "topics": {
+        "repair": "Bike repair ticket {order}"
+      },
+      "messages": [
+        {
+          "key": "m1",
+          "minute": 0,
+          "app": "Messages",
+          "app_type": "sms",
+          "sender": "Workshop",
+          "title": "Bike repair {order}",
+          "body": "Your bike is queued for a brake replacement.",
+          "topic": "repair",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: Bike repair ticket {order}."
+        },
+        {
+          "key": "m2",
+          "minute": 1800,
+          "app": "Gmail",
+          "app_type": "email",
+          "sender": "Workshop",
+          "title": "Repair {order} complete",
+          "body": "Brake replacement finished; your bike is ready.",
+          "topic": "repair",
+          "status": "resolved",
+          "action": true,
+          "reason": "Refers to the specific activity: Bike repair ticket {order}."
+        }
+      ],
+      "start": "2026-11-10T08:00:00-05:00"
+    },
+    {
+      "key": "interview-cancellation",
+      "split": "validation",
+      "family": "interview-cancellation",
+      "description": "Cancellation and follow-up belong to the same interview.",
+      "tags": [
+        "cancellation",
+        "negation",
+        "cross_app"
+      ],
+      "topics": {
+        "interview": "{project} interview"
+      },
+      "messages": [
+        {
+          "key": "m1",
+          "minute": 0,
+          "app": "Gmail",
+          "app_type": "email",
+          "sender": "Recruiting",
+          "title": "{project} interview",
+          "body": "Your interview is booked for Friday at 10.",
+          "topic": "interview",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: {project} interview."
+        },
+        {
+          "key": "m2",
+          "minute": 40,
+          "app": "Calendar",
+          "app_type": "calendar",
+          "sender": "",
+          "title": "Cancelled: {project} interview",
+          "body": "Friday’s interview will not take place.",
+          "topic": "interview",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: {project} interview."
+        },
+        {
+          "key": "m3",
+          "minute": 80,
+          "app": "Messages",
+          "app_type": "sms",
+          "sender": "Recruiting",
+          "title": "{project} interview",
+          "body": "Please choose another slot for next week.",
+          "topic": "interview",
+          "status": "resolved",
+          "action": true,
+          "reason": "Refers to the specific activity: {project} interview."
+        }
+      ],
+      "start": "2026-11-10T08:00:00-05:00"
+    },
+    {
+      "key": "similar-company-names",
+      "split": "validation",
+      "family": "similar-company-names",
+      "description": "Look-alike organization names do not establish one activity.",
+      "tags": [
+        "entity_lookalike",
+        "shared_keyword"
+      ],
+      "topics": {
+        "job": "Lumen Labs application",
+        "store": "Lumenly skincare order {order}"
+      },
+      "messages": [
+        {
+          "key": "m1",
+          "minute": 0,
+          "app": "Gmail",
+          "app_type": "email",
+          "sender": "Lumen Labs",
+          "title": "Application received",
+          "body": "We received your research engineer application.",
+          "topic": "job",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: Lumen Labs application."
+        },
+        {
+          "key": "m2",
+          "minute": 20,
+          "app": "Calendar",
+          "app_type": "calendar",
+          "sender": "",
+          "title": "Lumen Labs interview",
+          "body": "Research engineer interview at 11:00.",
+          "topic": "job",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: Lumen Labs application."
+        },
+        {
+          "key": "m3",
+          "minute": 25,
+          "app": "Shop",
+          "app_type": "shopping",
+          "sender": "Lumenly",
+          "title": "Order {order}",
+          "body": "Your skincare package has shipped.",
+          "topic": "store",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: Lumenly skincare order {order}."
+        },
+        {
+          "key": "m4",
+          "minute": 45,
+          "app": "Courier",
+          "app_type": "delivery",
+          "sender": "",
+          "title": "Lumenly {order}",
+          "body": "Skincare package arriving tomorrow.",
+          "topic": "store",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: Lumenly skincare order {order}."
+        }
+      ],
+      "start": "2026-11-10T08:00:00-05:00"
+    },
+    {
+      "key": "delayed-arrival",
+      "split": "validation",
+      "family": "delayed-arrival",
+      "description": "Grouping order follows receipt, not the time written into an earlier event.",
+      "tags": [
+        "out_of_order_occurrence",
+        "delayed_delivery",
+        "cross_app"
+      ],
+      "topics": {
+        "trip": "Flight booking {order}"
+      },
+      "messages": [
+        {
+          "key": "m1",
+          "minute": 0,
+          "app": "Airline",
+          "app_type": "travel",
+          "sender": "",
+          "title": "Flight {order}",
+          "body": "Gate changed to C12.",
+          "topic": "trip",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: Flight booking {order}.",
+          "occurred_minute": 0
+        },
+        {
+          "key": "m2",
+          "minute": 20,
+          "app": "Gmail",
+          "app_type": "email",
+          "sender": "Airline",
+          "title": "Flight {order}: old gate",
+          "body": "Original departure gate C4; this email was delayed.",
+          "topic": "trip",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: Flight booking {order}.",
+          "occurred_minute": -30
+        },
+        {
+          "key": "m3",
+          "minute": 35,
+          "app": "Calendar",
+          "app_type": "calendar",
+          "sender": "",
+          "title": "Flight {order}",
+          "body": "Check the latest gate announcement before boarding.",
+          "topic": "trip",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: Flight booking {order}."
+        }
+      ],
+      "start": "2026-11-10T08:00:00-05:00"
+    },
+    {
+      "key": "empty-preview",
+      "split": "validation",
+      "family": "empty-preview",
+      "description": "Missing previews are represented without invented content.",
+      "tags": [
+        "empty_body",
+        "empty_title",
+        "missing_sender",
+        "ambiguous"
+      ],
+      "topics": {
+        "appointment": "Dental appointment {order}"
+      },
+      "messages": [
+        {
+          "key": "m1",
+          "minute": 0,
+          "app": "Calendar",
+          "app_type": "calendar",
+          "sender": "",
+          "title": "Dental appointment {order}",
+          "body": "",
+          "topic": "appointment",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: Dental appointment {order}."
+        },
+        {
+          "key": "m2",
+          "minute": 20,
+          "app": "Messages",
+          "app_type": "sms",
+          "sender": "Dental Clinic",
+          "title": "",
+          "body": "Appointment {order}: please arrive ten minutes early.",
+          "topic": "appointment",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: Dental appointment {order}."
+        },
+        {
+          "key": "m3",
+          "minute": 40,
+          "app": "PrivateChat",
+          "app_type": "chat",
+          "sender": "",
+          "title": "",
+          "body": "",
+          "topic": null,
+          "status": "ambiguous",
+          "action": null,
+          "reason": "No explicit activity relationship is observable; excluded from primary grouping scores."
+        }
+      ],
+      "start": "2026-11-10T08:00:00-05:00"
+    },
+    {
+      "key": "recurring-meetings",
+      "split": "validation",
+      "family": "recurring-meetings",
+      "description": "Separate dated occurrences of a recurring meeting are distinct events.",
+      "tags": [
+        "recurring_event",
+        "same_sender_different_topic"
+      ],
+      "topics": {
+        "mon": "{project} standup Monday",
+        "tue": "{project} standup Tuesday"
+      },
+      "messages": [
+        {
+          "key": "m1",
+          "minute": 0,
+          "app": "Calendar",
+          "app_type": "calendar",
+          "sender": "",
+          "title": "{project} Monday standup",
+          "body": "Monday at 09:00 in Room A.",
+          "topic": "mon",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: {project} standup Monday."
+        },
+        {
+          "key": "m2",
+          "minute": 15,
+          "app": "Slack",
+          "app_type": "chat",
+          "sender": "{person}",
+          "title": "{project} Monday standup",
+          "body": "For Monday’s standup, bring the migration checklist.",
+          "topic": "mon",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: {project} standup Monday."
+        },
+        {
+          "key": "m3",
+          "minute": 1440,
+          "app": "Calendar",
+          "app_type": "calendar",
+          "sender": "",
+          "title": "{project} Tuesday standup",
+          "body": "Tuesday at 09:00 in Room B.",
+          "topic": "tue",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: {project} standup Tuesday."
+        },
+        {
+          "key": "m4",
+          "minute": 1460,
+          "app": "Slack",
+          "app_type": "chat",
+          "sender": "{person}",
+          "title": "{project} Tuesday standup",
+          "body": "Tuesday’s standup will cover the release plan.",
+          "topic": "tue",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: {project} standup Tuesday."
+        }
+      ],
+      "start": "2026-11-10T08:00:00-05:00"
+    },
+    {
+      "key": "promotional-name-collision",
+      "split": "validation",
+      "family": "promotional-name-collision",
+      "description": "A general promotion is not a particular purchase.",
+      "tags": [
+        "promotion",
+        "same_app_different_topic",
+        "shared_keyword"
+      ],
+      "topics": {
+        "purchase": "Headphones purchase {order}"
+      },
+      "messages": [
+        {
+          "key": "m1",
+          "minute": 0,
+          "app": "Shop",
+          "app_type": "shopping",
+          "sender": "",
+          "title": "Headphones order {order}",
+          "body": "Your wireless headphones are packed.",
+          "topic": "purchase",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: Headphones purchase {order}."
+        },
+        {
+          "key": "m2",
+          "minute": 30,
+          "app": "Gmail",
+          "app_type": "email",
+          "sender": "Shop",
+          "title": "Order {order} invoice",
+          "body": "Invoice for your wireless headphones is attached.",
+          "topic": "purchase",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: Headphones purchase {order}."
+        },
+        {
+          "key": "m3",
+          "minute": 45,
+          "app": "Shop",
+          "app_type": "shopping",
+          "sender": "",
+          "title": "Headphones sale",
+          "body": "All headphones are 20% off this weekend.",
+          "topic": null,
+          "status": "standalone",
+          "action": false,
+          "reason": "Self-contained alert; no matching activity in this session."
+        }
+      ],
+      "start": "2026-11-10T08:00:00-05:00"
+    },
+    {
+      "key": "return-and-purchase",
+      "split": "test",
+      "family": "return-and-purchase",
+      "description": "A return and a different active order must not be conflated.",
+      "tags": [
+        "concurrent_orders",
+        "same_app_different_topic",
+        "tracking_identifiers"
+      ],
+      "topics": {
+        "return": "Return {order}",
+        "purchase": "Purchase {other_order}"
+      },
+      "messages": [
+        {
+          "key": "m1",
+          "minute": 0,
+          "app": "Shop",
+          "app_type": "shopping",
+          "sender": "",
+          "title": "Return {order} accepted",
+          "body": "The jacket return label is ready.",
+          "topic": "return",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: Return {order}."
+        },
+        {
+          "key": "m2",
+          "minute": 12,
+          "app": "Courier",
+          "app_type": "delivery",
+          "sender": "",
+          "title": "Return {order} scanned",
+          "body": "The jacket is traveling back to the warehouse.",
+          "topic": "return",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: Return {order}."
+        },
+        {
+          "key": "m3",
+          "minute": 25,
+          "app": "Shop",
+          "app_type": "shopping",
+          "sender": "",
+          "title": "Order {other_order} processing",
+          "body": "Your new boots are being packed.",
+          "topic": "purchase",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: Purchase {other_order}."
+        },
+        {
+          "key": "m4",
+          "minute": 50,
+          "app": "Bank",
+          "app_type": "finance",
+          "sender": "",
+          "title": "Refund for {order}",
+          "body": "The jacket refund has reached your account.",
+          "topic": "return",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: Return {order}."
+        },
+        {
+          "key": "m5",
+          "minute": 60,
+          "app": "Courier",
+          "app_type": "delivery",
+          "sender": "",
+          "title": "Order {other_order} collected",
+          "body": "The boots will arrive on Wednesday.",
+          "topic": "purchase",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: Purchase {other_order}."
+        }
+      ],
+      "start": "2026-11-10T08:00:00-05:00"
+    },
+    {
+      "key": "same-amount-two-payments",
+      "split": "test",
+      "family": "same-amount-two-payments",
+      "description": "An equal payment amount is insufficient to identify an activity.",
+      "tags": [
+        "numbers_not_identity",
+        "same_sender_different_topic",
+        "cross_app"
+      ],
+      "topics": {
+        "meal": "Dinner at {place}",
+        "utility": "Electric bill for apartment {order}"
+      },
+      "messages": [
+        {
+          "key": "m1",
+          "minute": 0,
+          "app": "Messages",
+          "app_type": "sms",
+          "sender": "{person}",
+          "title": "Dinner at {place}",
+          "body": "Your share of our dinner is $42.",
+          "topic": "meal",
+          "status": "resolved",
+          "action": true,
+          "reason": "Refers to the specific activity: Dinner at {place}."
+        },
+        {
+          "key": "m2",
+          "minute": 10,
+          "app": "Messages",
+          "app_type": "sms",
+          "sender": "{person}",
+          "title": "Electric bill",
+          "body": "Your electricity share for apartment {order} is also $42.",
+          "topic": "utility",
+          "status": "resolved",
+          "action": true,
+          "reason": "Refers to the specific activity: Electric bill for apartment {order}."
+        },
+        {
+          "key": "m3",
+          "minute": 30,
+          "app": "Payments",
+          "app_type": "finance",
+          "sender": "{person}",
+          "title": "Dinner {place}",
+          "body": "$42 payment received for dinner.",
+          "topic": "meal",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: Dinner at {place}."
+        },
+        {
+          "key": "m4",
+          "minute": 40,
+          "app": "Splitwise",
+          "app_type": "finance",
+          "sender": "{person}",
+          "title": "Apartment {order} electricity",
+          "body": "$42 bill share settled.",
+          "topic": "utility",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: Electric bill for apartment {order}."
+        }
+      ],
+      "start": "2026-11-10T08:00:00-05:00"
+    },
+    {
+      "key": "dst-fall-back",
+      "split": "test",
+      "family": "dst-fall-back",
+      "description": "Explicit offsets disambiguate repeated local wall-clock times.",
+      "tags": [
+        "dst",
+        "timezone",
+        "ambiguous_wall_time",
+        "cross_app"
+      ],
+      "topics": {
+        "incident": "{project} overnight deployment"
+      },
+      "messages": [
+        {
+          "key": "m1",
+          "minute": 0,
+          "app": "Deploy",
+          "app_type": "work",
+          "sender": "",
+          "title": "{project} deployment",
+          "body": "Starting the overnight database migration.",
+          "topic": "incident",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: {project} overnight deployment."
+        },
+        {
+          "key": "m2",
+          "minute": 60,
+          "app": "Slack",
+          "app_type": "chat",
+          "sender": "{person}",
+          "title": "{project} deployment",
+          "body": "The migration is still running after the clock change.",
+          "topic": "incident",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: {project} overnight deployment."
+        },
+        {
+          "key": "m3",
+          "minute": 90,
+          "app": "Deploy",
+          "app_type": "work",
+          "sender": "",
+          "title": "{project} deployment finished",
+          "body": "Migration completed successfully.",
+          "topic": "incident",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: {project} overnight deployment."
+        }
+      ],
+      "start": "2026-11-01T01:15:00-04:00"
+    },
+    {
+      "key": "dst-spring-forward",
+      "split": "test",
+      "family": "dst-spring-forward",
+      "description": "Elapsed time follows UTC through a skipped local hour.",
+      "tags": [
+        "dst",
+        "timezone",
+        "nonexistent_wall_time",
+        "cross_app"
+      ],
+      "topics": {
+        "maintenance": "{project} scheduled maintenance"
+      },
+      "messages": [
+        {
+          "key": "m1",
+          "minute": 0,
+          "app": "Status",
+          "app_type": "system",
+          "sender": "",
+          "title": "{project} maintenance",
+          "body": "Maintenance starts before the daylight-saving transition.",
+          "topic": "maintenance",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: {project} scheduled maintenance."
+        },
+        {
+          "key": "m2",
+          "minute": 30,
+          "app": "Gmail",
+          "app_type": "email",
+          "sender": "Operations",
+          "title": "{project} maintenance complete",
+          "body": "Maintenance finished after thirty elapsed minutes.",
+          "topic": "maintenance",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: {project} scheduled maintenance."
+        }
+      ],
+      "start": "2026-03-08T01:45:00-05:00"
+    },
+    {
+      "key": "multilingual-activity",
+      "split": "test",
+      "family": "multilingual-activity",
+      "description": "Language variation is a challenge slice, not evidence of broad multilingual validity.",
+      "tags": [
+        "multilingual",
+        "unicode",
+        "cross_app"
+      ],
+      "topics": {
+        "reservation": "Restaurant {place} reservation {order}"
+      },
+      "messages": [
+        {
+          "key": "m1",
+          "minute": 0,
+          "app": "Bookings",
+          "app_type": "food",
+          "sender": "",
+          "title": "Reserva {order}: {place}",
+          "body": "Mesa confirmada para las ocho, dos personas.",
+          "topic": "reservation",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: Restaurant {place} reservation {order}."
+        },
+        {
+          "key": "m2",
+          "minute": 25,
+          "app": "Messages",
+          "app_type": "sms",
+          "sender": "{person}",
+          "title": "{place} / {order}",
+          "body": "Our table at {place} is confirmed for 8 PM, for two.",
+          "topic": "reservation",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: Restaurant {place} reservation {order}."
+        },
+        {
+          "key": "m3",
+          "minute": 45,
+          "app": "Calendar",
+          "app_type": "calendar",
+          "sender": "",
+          "title": "{place} {order}",
+          "body": "Cena / dinner · 20:00.",
+          "topic": "reservation",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: Restaurant {place} reservation {order}."
+        }
+      ],
+      "start": "2026-11-10T08:00:00-05:00"
+    },
+    {
+      "key": "truncated-content",
+      "split": "test",
+      "family": "truncated-content",
+      "description": "Truncated notification preserves visible evidence and missing context.",
+      "tags": [
+        "truncation",
+        "ambiguous",
+        "missing_context"
+      ],
+      "topics": {
+        "ticket": "Support ticket {order}"
+      },
+      "messages": [
+        {
+          "key": "m1",
+          "minute": 0,
+          "app": "Support",
+          "app_type": "work",
+          "sender": "",
+          "title": "Ticket {order}",
+          "body": "Your account export is ready for download.",
+          "topic": "ticket",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: Support ticket {order}."
+        },
+        {
+          "key": "m2",
+          "minute": 25,
+          "app": "Gmail",
+          "app_type": "email",
+          "sender": "Support",
+          "title": "Ticket {order}: export",
+          "body": "Download the account export before the link exp…",
+          "topic": "ticket",
+          "status": "resolved",
+          "action": true,
+          "reason": "Refers to the specific activity: Support ticket {order}."
+        },
+        {
+          "key": "m3",
+          "minute": 30,
+          "app": "Messages",
+          "app_type": "sms",
+          "sender": "{person}",
+          "title": "Quick update",
+          "body": "About what we discussed yester…",
+          "topic": null,
+          "status": "ambiguous",
+          "action": null,
+          "reason": "No explicit activity relationship is observable; excluded from primary grouping scores."
+        }
+      ],
+      "start": "2026-11-10T08:00:00-05:00"
+    },
+    {
+      "key": "unrelated-nearby-events",
+      "split": "test",
+      "family": "unrelated-nearby-events",
+      "description": "Co-occurrence and generic wording must not override event identities.",
+      "tags": [
+        "temporal_coincidence",
+        "shared_keyword",
+        "same_app_different_topic"
+      ],
+      "topics": {
+        "doctor": "Clinic appointment {order}",
+        "advisor": "Advisor appointment {other_order}"
+      },
+      "messages": [
+        {
+          "key": "m1",
+          "minute": 0,
+          "app": "Calendar",
+          "app_type": "calendar",
+          "sender": "",
+          "title": "Clinic appointment {order}",
+          "body": "Starts in ten minutes, Building C.",
+          "topic": "doctor",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: Clinic appointment {order}."
+        },
+        {
+          "key": "m2",
+          "minute": 0,
+          "app": "Calendar",
+          "app_type": "calendar",
+          "sender": "",
+          "title": "Advisor appointment {other_order}",
+          "body": "Starts in ten minutes, Building A.",
+          "topic": "advisor",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: Advisor appointment {other_order}."
+        },
+        {
+          "key": "m3",
+          "minute": 2,
+          "app": "Messages",
+          "app_type": "sms",
+          "sender": "Clinic",
+          "title": "Appointment {order}",
+          "body": "Please bring your insurance card to Building C.",
+          "topic": "doctor",
+          "status": "resolved",
+          "action": true,
+          "reason": "Refers to the specific activity: Clinic appointment {order}."
+        },
+        {
+          "key": "m4",
+          "minute": 3,
+          "app": "Gmail",
+          "app_type": "email",
+          "sender": "Advisor",
+          "title": "Appointment {other_order}",
+          "body": "Bring your course selection form to Building A.",
+          "topic": "advisor",
+          "status": "resolved",
+          "action": true,
+          "reason": "Refers to the specific activity: Advisor appointment {other_order}."
+        }
+      ],
+      "start": "2026-11-10T08:00:00-05:00"
+    },
+    {
+      "key": "explicit-correction",
+      "split": "test",
+      "family": "explicit-correction",
+      "description": "Contradictory facts can be updates within one activity.",
+      "tags": [
+        "correction",
+        "negation",
+        "cross_app"
+      ],
+      "topics": {
+        "meeting": "{project} planning session"
+      },
+      "messages": [
+        {
+          "key": "m1",
+          "minute": 0,
+          "app": "Gmail",
+          "app_type": "email",
+          "sender": "{person}",
+          "title": "{project} planning",
+          "body": "We will meet in room 102 at 11.",
+          "topic": "meeting",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: {project} planning session."
+        },
+        {
+          "key": "m2",
+          "minute": 10,
+          "app": "Teams",
+          "app_type": "chat",
+          "sender": "{person}",
+          "title": "{project} planning",
+          "body": "Correction: NOT room 102. The session is in room 201 at 11.",
+          "topic": "meeting",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: {project} planning session."
+        },
+        {
+          "key": "m3",
+          "minute": 30,
+          "app": "Calendar",
+          "app_type": "calendar",
+          "sender": "",
+          "title": "{project} planning",
+          "body": "11:00 · room 201.",
+          "topic": "meeting",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: {project} planning session."
+        }
+      ],
+      "start": "2026-11-10T08:00:00-05:00"
+    },
+    {
+      "key": "topic-drift",
+      "split": "test",
+      "family": "topic-drift",
+      "description": "The same chat transitions to a different named activity.",
+      "tags": [
+        "topic_drift",
+        "same_sender_different_topic",
+        "same_app_different_topic"
+      ],
+      "topics": {
+        "report": "{project} quarterly report",
+        "picnic": "Team picnic at {place}"
+      },
+      "messages": [
+        {
+          "key": "m1",
+          "minute": 0,
+          "app": "Slack",
+          "app_type": "chat",
+          "sender": "{person}",
+          "title": "Team chat",
+          "body": "The {project} quarterly report needs a final proofread.",
+          "topic": "report",
+          "status": "resolved",
+          "action": true,
+          "reason": "Refers to the specific activity: {project} quarterly report."
+        },
+        {
+          "key": "m2",
+          "minute": 15,
+          "app": "Gmail",
+          "app_type": "email",
+          "sender": "{person}",
+          "title": "{project} quarterly report",
+          "body": "The report draft is attached for approval.",
+          "topic": "report",
+          "status": "resolved",
+          "action": true,
+          "reason": "Refers to the specific activity: {project} quarterly report."
+        },
+        {
+          "key": "m3",
+          "minute": 30,
+          "app": "Slack",
+          "app_type": "chat",
+          "sender": "{person}",
+          "title": "Team chat",
+          "body": "Switching topics: who is coming to the picnic at {place}?",
+          "topic": "picnic",
+          "status": "resolved",
+          "action": true,
+          "reason": "Refers to the specific activity: Team picnic at {place}."
+        },
+        {
+          "key": "m4",
+          "minute": 60,
+          "app": "Calendar",
+          "app_type": "calendar",
+          "sender": "",
+          "title": "Picnic at {place}",
+          "body": "Team picnic, Saturday at noon.",
+          "topic": "picnic",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: Team picnic at {place}."
+        }
+      ],
+      "start": "2026-11-10T08:00:00-05:00"
+    },
+    {
+      "key": "ambiguous-multiple-candidates",
+      "split": "test",
+      "family": "ambiguous-multiple-candidates",
+      "description": "Two shipments make an unidentified delivery impossible to assign reliably.",
+      "tags": [
+        "ambiguous",
+        "multiple_candidates",
+        "concurrent_orders"
+      ],
+      "topics": {
+        "a": "Camera order {order}",
+        "b": "Router order {other_order}"
+      },
+      "messages": [
+        {
+          "key": "m1",
+          "minute": 0,
+          "app": "Shop",
+          "app_type": "shopping",
+          "sender": "",
+          "title": "Camera {order}",
+          "body": "Your camera is out for delivery.",
+          "topic": "a",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: Camera order {order}."
+        },
+        {
+          "key": "m2",
+          "minute": 5,
+          "app": "Shop",
+          "app_type": "shopping",
+          "sender": "",
+          "title": "Router {other_order}",
+          "body": "Your router is out for delivery.",
+          "topic": "b",
+          "status": "resolved",
+          "action": false,
+          "reason": "Refers to the specific activity: Router order {other_order}."
+        },
+        {
+          "key": "m3",
+          "minute": 35,
+          "app": "Courier",
+          "app_type": "delivery",
+          "sender": "",
+          "title": "Delivered",
+          "body": "Your package was left at the front door.",
+          "topic": null,
+          "status": "ambiguous",
+          "action": null,
+          "reason": "No explicit activity relationship is observable; excluded from primary grouping scores."
+        }
+      ],
+      "start": "2026-11-10T08:00:00-05:00"
+    },
+    {
+      "key": "empty-session",
+      "split": "test",
+      "family": "empty-session",
+      "description": "A session can legitimately contain no notifications.",
+      "tags": [
+        "empty_stream"
+      ],
+      "topics": {},
+      "messages": [],
+      "start": "2026-11-10T08:00:00-05:00"
+    },
+    {
+      "key": "singleton-session",
+      "split": "validation",
+      "family": "singleton-session",
+      "description": "A single standalone item requires no grouping.",
+      "tags": [
+        "singleton_stream"
+      ],
+      "topics": {},
+      "messages": [
+        {
+          "key": "m1",
+          "minute": 0,
+          "app": "Battery",
+          "app_type": "system",
+          "sender": "",
+          "title": "Power level",
+          "body": "Battery charge has fallen to 8%.",
+          "topic": null,
+          "status": "standalone",
+          "action": true,
+          "reason": "Self-contained alert; no matching activity in this session."
+        }
+      ],
+      "start": "2026-11-10T08:00:00-05:00"
+    },
+    {
+      "key": "standalone-only",
+      "family": "standalone-only",
+      "split": "train",
+      "description": "A stream containing only unrelated actionable and informational system alerts.",
+      "tags": [
+        "standalone_only",
+        "standalone_action"
+      ],
+      "topics": {},
+      "start": "2026-11-10T08:00:00-05:00",
+      "messages": [
+        {
+          "key": "m1",
+          "minute": 0,
+          "app": "Device",
+          "app_type": "system",
+          "sender": "",
+          "title": "Low storage",
+          "body": "Only 120 MB of device storage remains.",
+          "topic": null,
+          "status": "standalone",
+          "action": true,
+          "reason": "Self-contained device storage alert."
+        },
+        {
+          "key": "m2",
+          "minute": 8,
+          "app": "Device",
+          "app_type": "system",
+          "sender": "",
+          "title": "Bluetooth disconnected",
+          "body": "Your keyboard disconnected.",
+          "topic": null,
+          "status": "standalone",
+          "action": false,
+          "reason": "Independent peripheral event."
+        },
+        {
+          "key": "m3",
+          "minute": 10,
+          "app": "Weather",
+          "app_type": "chat",
+          "sender": "",
+          "title": "UV index",
+          "body": "UV exposure is very high at midday.",
+          "topic": null,
+          "status": "standalone",
+          "action": false,
+          "reason": "Independent weather advisory."
+        }
+      ]
+    },
+    {
+      "key": "multi-activity-message",
+      "family": "multi-activity-message",
+      "split": "test",
+      "description": "One message explicitly refers to two separate activities; a single gold partition cannot represent it.",
+      "tags": [
+        "multi_topic_message",
+        "ambiguous"
+      ],
+      "topics": {
+        "exam": "CSE {course} final exam",
+        "move": "Move to {place}"
+      },
+      "start": "2026-11-10T08:00:00-05:00",
+      "messages": [
+        {
+          "key": "m1",
+          "minute": 0,
+          "app": "CourseChat",
+          "app_type": "chat",
+          "sender": "",
+          "title": "CSE {course} final",
+          "body": "The final exam starts Friday at 9.",
+          "topic": "exam",
+          "status": "resolved",
+          "action": false,
+          "reason": "Specific final exam event."
+        },
+        {
+          "key": "m2",
+          "minute": 4,
+          "app": "Messages",
+          "app_type": "chat",
+          "sender": "",
+          "title": "Moving to {place}",
+          "body": "The moving van will arrive Saturday at 8.",
+          "topic": "move",
+          "status": "resolved",
+          "action": false,
+          "reason": "Specific move event."
+        },
+        {
+          "key": "m3",
+          "minute": 15,
+          "app": "Messages",
+          "app_type": "chat",
+          "sender": "",
+          "title": "Two reminders",
+          "body": "Bring your notes for the CSE {course} final, and pack the boxes for the move to {place}.",
+          "topic": null,
+          "status": "ambiguous",
+          "action": true,
+          "reason": "The message belongs to two activities; excluded from single-topic primary scoring."
+        }
+      ]
+    },
+    {
+      "key": "long-preview",
+      "family": "long-preview",
+      "split": "validation",
+      "description": "A long literal changelog is preserved, even though encoders may truncate it.",
+      "tags": [
+        "long_text",
+        "multiline",
+        "cross_app"
+      ],
+      "topics": {
+        "release": "{project} release checklist"
+      },
+      "start": "2026-11-10T08:00:00-05:00",
+      "messages": [
+        {
+          "key": "m1",
+          "minute": 0,
+          "app": "Engineering",
+          "app_type": "chat",
+          "sender": "",
+          "title": "{project} release checklist",
+          "body": "Release checklist:\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\nCheck installation, migration, rollback, accessibility, and alert delivery.\n",
+          "topic": "release",
+          "status": "resolved",
+          "action": true,
+          "reason": "Explicit release identifier and checklist."
+        },
+        {
+          "key": "m2",
+          "minute": 20,
+          "app": "Messages",
+          "app_type": "chat",
+          "sender": "",
+          "title": "{project} checklist",
+          "body": "Please approve the release checklist after checking rollback.",
+          "topic": "release",
+          "status": "resolved",
+          "action": true,
+          "reason": "Same identified release checklist."
+        }
+      ]
+    },
+    {
+      "key": "emoji-only-reply",
+      "family": "emoji-only-reply",
+      "split": "validation",
+      "description": "An emoji with no thread context must not receive an invented activity label.",
+      "tags": [
+        "emoji_only",
+        "ambiguous",
+        "missing_context"
+      ],
+      "topics": {},
+      "start": "2026-11-10T08:00:00-05:00",
+      "messages": [
+        {
+          "key": "m1",
+          "minute": 0,
+          "app": "Messages",
+          "app_type": "chat",
+          "sender": "",
+          "title": "",
+          "body": "🎉🙏",
+          "topic": null,
+          "status": "ambiguous",
+          "action": null,
+          "reason": "No visible conversation or event reference supports a topic assignment."
+        }
+      ]
+    }
+  ]
+}

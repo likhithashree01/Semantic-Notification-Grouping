@@ -7,7 +7,7 @@ The Python engine processes notifications in arrival order and assigns each to a
 From the project root, use a Python 3.11+ virtual environment with `requirements.txt` installed:
 
 ```bash
-python data/generate.py
+python -m data.legacy
 python -m engine.export
 python -m engine.verify
 ```

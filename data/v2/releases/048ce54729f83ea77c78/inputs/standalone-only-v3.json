@@ -1,0 +1,92 @@
+[
+  {
+    "app": "Device",
+    "app_type": "system",
+    "body": "Only 120 MB of device storage remains.",
+    "id": "n-7af1563cc4618449c7f4",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Low storage"
+  },
+  {
+    "app": "Account",
+    "app_type": "system",
+    "body": "A sign-in from a new browser needs your approval.",
+    "id": "n-75a25230c32066c429ce",
+    "occurred_at": "2026-11-10T13:02:25+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:02:25+00:00",
+    "title": "Login attempt"
+  },
+  {
+    "app": "Device",
+    "app_type": "system",
+    "body": "Your keyboard disconnected.",
+    "id": "n-774c84655e94a25c67e5",
+    "occurred_at": "2026-11-10T13:08:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:08:00+00:00",
+    "title": "Bluetooth disconnected"
+  },
+  {
+    "app": "Weather",
+    "app_type": "chat",
+    "body": "UV exposure is very high at midday.",
+    "id": "n-a165953b429455d52dd0",
+    "occurred_at": "2026-11-10T13:10:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:10:00+00:00",
+    "title": "UV index"
+  },
+  {
+    "app": "Account",
+    "app_type": "system",
+    "body": "A sign-in from a new browser needs your approval.",
+    "id": "n-d7a2725ee5be80be2675",
+    "occurred_at": "2026-11-10T13:10:45+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:10:45+00:00",
+    "title": "Login attempt"
+  },
+  {
+    "app": "Identity",
+    "app_type": "system",
+    "body": "Your one-time access code: 731433.",
+    "id": "n-c75569c667f8e59398f9",
+    "occurred_at": "2026-11-10T13:12:05+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:12:05+00:00",
+    "title": "Access token"
+  },
+  {
+    "app": "Store",
+    "app_type": "shopping",
+    "body": "Members get free shipping on stationery today.",
+    "id": "n-e81d0f7f41524b7fe7a2",
+    "occurred_at": "2026-11-10T13:14:44+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:14:44+00:00",
+    "title": "Member offer"
+  },
+  {
+    "app": "Account",
+    "app_type": "system",
+    "body": "A sign-in from a new browser needs your approval.",
+    "id": "n-ee0fbbab7df227a212dc",
+    "occurred_at": "2026-11-10T13:33:46+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:33:46+00:00",
+    "title": "Login attempt"
+  },
+  {
+    "app": "Storage",
+    "app_type": "system",
+    "body": "Connect to Wi-Fi to resume your device backup.",
+    "id": "n-3a666b738ea38f9479fa",
+    "occurred_at": "2026-11-10T13:37:53+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:37:53+00:00",
+    "title": "Backup paused"
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "app": "Slack",
+    "app_type": "chat",
+    "body": "Deployment is starting 🚀",
+    "id": "n-9ac467ab7dfa0ad1e25e",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "Alex Kim",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "#Juniper"
+  },
+  {
+    "app": "GitHub",
+    "app_type": "work",
+    "body": "Build passed; release is queued.",
+    "id": "n-7750bee1454ac6bdbcae",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Juniper deployment"
+  },
+  {
+    "app": "Slack",
+    "app_type": "chat",
+    "body": "Live! 🎉",
+    "id": "n-750ca396e136708fa08c",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "Alex Kim",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "#Juniper"
+  },
+  {
+    "app": "Monitor",
+    "app_type": "system",
+    "body": "All production checks are green.",
+    "id": "n-1e97069ef81d4986104e",
+    "occurred_at": "2026-11-10T13:01:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:01:00+00:00",
+    "title": "Juniper health"
+  },
+  {
+    "app": "Store",
+    "app_type": "shopping",
+    "body": "Members get free shipping on stationery today.",
+    "id": "n-28126588e37d244e18cb",
+    "occurred_at": "2026-11-10T13:01:20+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:01:20+00:00",
+    "title": "Member offer"
+  },
+  {
+    "app": "News",
+    "app_type": "news",
+    "body": "The city council approved a new tram route.",
+    "id": "n-3628956ecbd07da33661",
+    "occurred_at": "2026-11-10T13:06:22+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:06:22+00:00",
+    "title": "City transport"
+  },
+  {
+    "app": "Identity",
+    "app_type": "system",
+    "body": "Your one-time access code: 778861.",
+    "id": "n-88c09dd23d0913a9bde7",
+    "occurred_at": "2026-11-10T13:25:44+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:25:44+00:00",
+    "title": "Access token"
+  },
+  {
+    "app": "Storage",
+    "app_type": "system",
+    "body": "Connect to Wi-Fi to resume your device backup.",
+    "id": "n-9c668ef26d6a04c4a234",
+    "occurred_at": "2026-11-10T13:26:18+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:26:18+00:00",
+    "title": "Backup paused"
+  },
+  {
+    "app": "Account",
+    "app_type": "system",
+    "body": "A sign-in from a new browser needs your approval.",
+    "id": "n-0126a6c398b436ddb5c4",
+    "occurred_at": "2026-11-10T13:30:15+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:30:15+00:00",
+    "title": "Login attempt"
+  },
+  {
+    "app": "News",
+    "app_type": "news",
+    "body": "The city council approved a new tram route.",
+    "id": "n-0e35a2bd5082de1c6c9c",
+    "occurred_at": "2026-11-10T13:45:44+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:45:44+00:00",
+    "title": "City transport"
+  },
+  {
+    "app": "Store",
+    "app_type": "shopping",
+    "body": "Members get free shipping on stationery today.",
+    "id": "n-e369d867f981edefadca",
+    "occurred_at": "2026-11-10T13:48:52+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:48:52+00:00",
+    "title": "Member offer"
+  }
+]

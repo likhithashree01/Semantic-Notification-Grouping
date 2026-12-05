@@ -1,0 +1,22 @@
+[
+  {
+    "app": "Messages",
+    "app_type": "chat",
+    "body": "🎉🙏",
+    "id": "n-5209d28da811e7a58675",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": ""
+  },
+  {
+    "app": "News",
+    "app_type": "news",
+    "body": "The riverside science museum opens a new exhibit.",
+    "id": "n-eb55ab484f1ce0ec515b",
+    "occurred_at": "2026-11-10T13:05:03+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:05:03+00:00",
+    "title": "Museum opening"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "app": "Gmail",
+    "app_type": "email",
+    "body": "Please sign the lease by Thursday.",
+    "id": "n-2252fd665057a3ebc123",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "Landlord",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Lease for apartment 46467"
+  },
+  {
+    "app": "Sign",
+    "app_type": "work",
+    "body": "The lease signature was recorded.",
+    "id": "n-b20a7d4288b4e5948d2c",
+    "occurred_at": "2026-11-10T13:10:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:10:00+00:00",
+    "title": "Apartment 46467"
+  },
+  {
+    "app": "Messages",
+    "app_type": "sms",
+    "body": "okay 👍",
+    "id": "n-35f9fc44d913ac4e007f",
+    "occurred_at": "2026-11-10T13:20:00+00:00",
+    "sender": "Alex Kim",
+    "timestamp": "2026-11-10T13:20:00+00:00",
+    "title": ""
+  },
+  {
+    "app": "Identity",
+    "app_type": "system",
+    "body": "Your one-time access code: 703043.",
+    "id": "n-8370f42fe9bd1a690c9e",
+    "occurred_at": "2026-11-10T13:37:34+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:37:34+00:00",
+    "title": "Access token"
+  },
+  {
+    "app": "Social",
+    "app_type": "social",
+    "body": "Noor Ali reacted to your landscape photo.",
+    "id": "n-e0fb8ea0368ffa226a2d",
+    "occurred_at": "2026-11-10T13:43:37+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:43:37+00:00",
+    "title": "Photo reaction"
+  }
+]

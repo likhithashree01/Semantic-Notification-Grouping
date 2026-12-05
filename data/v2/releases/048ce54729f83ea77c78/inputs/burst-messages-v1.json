@@ -1,0 +1,42 @@
+[
+  {
+    "app": "Slack",
+    "app_type": "chat",
+    "body": "Deployment is starting 🚀",
+    "id": "n-93bf111934fd0355c467",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "Elena Cruz",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "#Orchid"
+  },
+  {
+    "app": "GitHub",
+    "app_type": "work",
+    "body": "Build passed; release is queued.",
+    "id": "n-94076d0ed0d5fae572cd",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Orchid deployment"
+  },
+  {
+    "app": "Slack",
+    "app_type": "chat",
+    "body": "Live! 🎉",
+    "id": "n-5f6ed3f0051c58ddae6a",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "Elena Cruz",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "#Orchid"
+  },
+  {
+    "app": "Monitor",
+    "app_type": "system",
+    "body": "All production checks are green.",
+    "id": "n-51b69dae5ccf76259102",
+    "occurred_at": "2026-11-10T13:01:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:01:00+00:00",
+    "title": "Orchid health"
+  }
+]

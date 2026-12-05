@@ -1,5 +1,10 @@
+# Model computation and evaluation
 numpy==2.4.6
 scikit-learn==1.9.1
 sentence-transformers==6.2.0
 torch==2.15.0
 matplotlib==3.11.2
+
+# Browser integration tests and Python linting
+playwright==1.65.3
+ruff==0.17.6

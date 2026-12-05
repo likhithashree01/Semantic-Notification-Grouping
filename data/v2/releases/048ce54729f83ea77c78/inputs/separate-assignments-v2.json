@@ -1,0 +1,62 @@
+[
+  {
+    "app": "Canvas",
+    "app_type": "school",
+    "body": "Homework 2 grades are available.",
+    "id": "n-8bfdc9e6690f52d7c55f",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "CSE 214: HW2"
+  },
+  {
+    "app": "Gmail",
+    "app_type": "email",
+    "body": "Please check question 4 on my homework 2 submission.",
+    "id": "n-2c4120b08ac742d3b680",
+    "occurred_at": "2026-11-10T13:08:00+00:00",
+    "sender": "Alex Kim",
+    "timestamp": "2026-11-10T13:08:00+00:00",
+    "title": "HW2 regrade, CSE 214"
+  },
+  {
+    "app": "Canvas",
+    "app_type": "school",
+    "body": "Homework 3 closes Friday at midnight.",
+    "id": "n-f596fb065ce959824f05",
+    "occurred_at": "2026-11-10T13:10:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:10:00+00:00",
+    "title": "CSE 214: HW3"
+  },
+  {
+    "app": "Identity",
+    "app_type": "system",
+    "body": "Your one-time access code: 325614.",
+    "id": "n-61a2b5c71dc8e703e8a6",
+    "occurred_at": "2026-11-10T13:25:31+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:25:31+00:00",
+    "title": "Access token"
+  },
+  {
+    "app": "News",
+    "app_type": "news",
+    "body": "The city council approved a new tram route.",
+    "id": "n-48825628e4d93f7c794c",
+    "occurred_at": "2026-11-10T13:36:57+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:36:57+00:00",
+    "title": "City transport"
+  },
+  {
+    "app": "Todoist",
+    "app_type": "task",
+    "body": "Finish homework 3, questions 1–5.",
+    "id": "n-fbd83229b1fe4969dc89",
+    "occurred_at": "2026-11-10T13:40:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:40:00+00:00",
+    "title": "CSE 214 HW3"
+  }
+]

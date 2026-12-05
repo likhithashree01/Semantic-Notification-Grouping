@@ -1,0 +1,52 @@
+[
+  {
+    "app": "Shop",
+    "app_type": "shopping",
+    "body": "Your camera is out for delivery.",
+    "id": "n-9dcf7242ad0ea0b46b4f",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Camera 50855"
+  },
+  {
+    "app": "Shop",
+    "app_type": "shopping",
+    "body": "Your router is out for delivery.",
+    "id": "n-e49e1d53ee8292511455",
+    "occurred_at": "2026-11-10T13:05:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:05:00+00:00",
+    "title": "Router 28243"
+  },
+  {
+    "app": "Wallet",
+    "app_type": "finance",
+    "body": "Was the attempted transfer to an unfamiliar payee yours? Review it now.",
+    "id": "n-47f7e46e3802d831b458",
+    "occurred_at": "2026-11-10T13:18:17+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:18:17+00:00",
+    "title": "Suspicious transfer"
+  },
+  {
+    "app": "Video",
+    "app_type": "media",
+    "body": "Noor Ali uploaded a video about restoring an old bicycle.",
+    "id": "n-708940fc77d10788d1ec",
+    "occurred_at": "2026-11-10T13:32:39+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:32:39+00:00",
+    "title": "New upload"
+  },
+  {
+    "app": "Courier",
+    "app_type": "delivery",
+    "body": "Your package was left at the front door.",
+    "id": "n-96bc1ffd9edfa493fcfc",
+    "occurred_at": "2026-11-10T13:35:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:35:00+00:00",
+    "title": "Delivered"
+  }
+]

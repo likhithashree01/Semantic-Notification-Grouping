@@ -53,4 +53,4 @@ Counterbalance all four sequences, repeating equally:
 | 3 | App / d10 | Topic / d9 |
 | 4 | Topic / d10 | App / d9 |
 
-Keep device, replay speed, instructions, and task wording consistent. The cross-app example shortcut is hidden in study mode. Gold topics and action answers are omitted from the browser payload; scoring uses `data/days/`. No study participants or outcome claims are supplied by the prototype.
+Keep device, replay speed, instructions, and task wording consistent. The cross-app example shortcut is hidden in study mode. Gold topics and action answers are omitted from the browser payload; scoring uses `data/v1/days/`. No study participants or outcome claims are supplied by the prototype.

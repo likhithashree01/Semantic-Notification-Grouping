@@ -1,0 +1,62 @@
+[
+  {
+    "app": "Bank",
+    "app_type": "finance",
+    "body": "Your login code is 715825. It expires in five minutes.",
+    "id": "n-8ced8e18d752d5a32065",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Verification code"
+  },
+  {
+    "app": "Messages",
+    "app_type": "sms",
+    "body": "Did you spend $84.50 at Elm Corner? Reply YES or NO.",
+    "id": "n-ec94c7abba50aeaa9e6e",
+    "occurred_at": "2026-11-10T13:01:00+00:00",
+    "sender": "Bank",
+    "timestamp": "2026-11-10T13:01:00+00:00",
+    "title": "Purchase verification"
+  },
+  {
+    "app": "Social",
+    "app_type": "social",
+    "body": "Noor Ali reacted to your landscape photo.",
+    "id": "n-632dd2b3a78e4dc06b42",
+    "occurred_at": "2026-11-10T13:06:34+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:06:34+00:00",
+    "title": "Photo reaction"
+  },
+  {
+    "app": "Store",
+    "app_type": "shopping",
+    "body": "Members get free shipping on stationery today.",
+    "id": "n-62b6ebea3a7273202436",
+    "occurred_at": "2026-11-10T13:17:53+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:17:53+00:00",
+    "title": "Member offer"
+  },
+  {
+    "app": "Gmail",
+    "app_type": "email",
+    "body": "Your report about the $84.50 transaction has been received.",
+    "id": "n-12d898e6bd1210309792",
+    "occurred_at": "2026-11-10T13:20:00+00:00",
+    "sender": "Bank",
+    "timestamp": "2026-11-10T13:20:00+00:00",
+    "title": "Card dispute: Elm Corner"
+  },
+  {
+    "app": "Account",
+    "app_type": "system",
+    "body": "Use 119526 to sign in to your learning account.",
+    "id": "n-d52cce0926b0b294cfae",
+    "occurred_at": "2026-11-10T13:30:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:30:00+00:00",
+    "title": "Sign-in request"
+  }
+]

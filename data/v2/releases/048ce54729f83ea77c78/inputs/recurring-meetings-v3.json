@@ -1,0 +1,112 @@
+[
+  {
+    "app": "Calendar",
+    "app_type": "calendar",
+    "body": "Monday at 09:00 in Room A.",
+    "id": "n-88a120d6c4214fcf7371",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Juniper Monday standup"
+  },
+  {
+    "app": "Slack",
+    "app_type": "chat",
+    "body": "For Monday’s standup, bring the migration checklist.",
+    "id": "n-2b8639deabdba81cbcf7",
+    "occurred_at": "2026-11-10T13:15:00+00:00",
+    "sender": "Noor Ali",
+    "timestamp": "2026-11-10T13:15:00+00:00",
+    "title": "Juniper Monday standup"
+  },
+  {
+    "app": "Portal",
+    "app_type": "system",
+    "body": "Enter 479337 on the portal to complete authentication.",
+    "id": "n-e0c7a8eeadf1e1b5cd13",
+    "occurred_at": "2026-11-10T13:24:40+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:24:40+00:00",
+    "title": "Authentication request"
+  },
+  {
+    "app": "Portal",
+    "app_type": "system",
+    "body": "Enter 688919 on the portal to complete authentication.",
+    "id": "n-c50514b266c49c4e6895",
+    "occurred_at": "2026-11-10T14:05:24+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T14:05:24+00:00",
+    "title": "Authentication request"
+  },
+  {
+    "app": "Portal",
+    "app_type": "system",
+    "body": "Enter 166387 on the portal to complete authentication.",
+    "id": "n-7989722a201e2102302c",
+    "occurred_at": "2026-11-10T23:44:23+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T23:44:23+00:00",
+    "title": "Authentication request"
+  },
+  {
+    "app": "Bank",
+    "app_type": "finance",
+    "body": "Your card has been temporarily locked; review recent transactions.",
+    "id": "n-2663d4cb04baba0701de",
+    "occurred_at": "2026-11-11T03:03:33+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T03:03:33+00:00",
+    "title": "Card control"
+  },
+  {
+    "app": "Market",
+    "app_type": "shopping",
+    "body": "Fresh produce bundles are discounted this weekend.",
+    "id": "n-6ecaca930c8713c56399",
+    "occurred_at": "2026-11-11T04:00:37+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T04:00:37+00:00",
+    "title": "Weekend savings"
+  },
+  {
+    "app": "Community",
+    "app_type": "social",
+    "body": "Sam Rivera started following your public page.",
+    "id": "n-8ed2ab7c53832feefc88",
+    "occurred_at": "2026-11-11T06:14:57+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T06:14:57+00:00",
+    "title": "New follower"
+  },
+  {
+    "app": "Portal",
+    "app_type": "system",
+    "body": "Enter 150917 on the portal to complete authentication.",
+    "id": "n-74c0788e533d4f312f07",
+    "occurred_at": "2026-11-11T12:14:29+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T12:14:29+00:00",
+    "title": "Authentication request"
+  },
+  {
+    "app": "Calendar",
+    "app_type": "calendar",
+    "body": "Tuesday at 09:00 in Room B.",
+    "id": "n-c9ed7e068a7426130454",
+    "occurred_at": "2026-11-11T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T13:00:00+00:00",
+    "title": "Juniper Tuesday standup"
+  },
+  {
+    "app": "Slack",
+    "app_type": "chat",
+    "body": "Tuesday’s standup will cover the release plan.",
+    "id": "n-68f4356952bf367dc1a7",
+    "occurred_at": "2026-11-11T13:20:00+00:00",
+    "sender": "Noor Ali",
+    "timestamp": "2026-11-11T13:20:00+00:00",
+    "title": "Juniper Tuesday standup"
+  }
+]

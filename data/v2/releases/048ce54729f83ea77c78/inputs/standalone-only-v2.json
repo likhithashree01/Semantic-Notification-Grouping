@@ -1,0 +1,52 @@
+[
+  {
+    "app": "Device",
+    "app_type": "system",
+    "body": "Only 120 MB of device storage remains.",
+    "id": "n-51a59d7145f601dc8c8c",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Low storage"
+  },
+  {
+    "app": "Device",
+    "app_type": "system",
+    "body": "Your keyboard disconnected.",
+    "id": "n-41e965138d8116048f7e",
+    "occurred_at": "2026-11-10T13:08:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:08:00+00:00",
+    "title": "Bluetooth disconnected"
+  },
+  {
+    "app": "Weather",
+    "app_type": "chat",
+    "body": "UV exposure is very high at midday.",
+    "id": "n-ad6ff95ee743be707030",
+    "occurred_at": "2026-11-10T13:10:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:10:00+00:00",
+    "title": "UV index"
+  },
+  {
+    "app": "Storage",
+    "app_type": "system",
+    "body": "Connect to Wi-Fi to resume your device backup.",
+    "id": "n-8dc16a23ffea39d79625",
+    "occurred_at": "2026-11-10T13:10:59+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:10:59+00:00",
+    "title": "Backup paused"
+  },
+  {
+    "app": "Identity",
+    "app_type": "system",
+    "body": "Your one-time access code: 178910.",
+    "id": "n-69ccc6e153ee0b578c9f",
+    "occurred_at": "2026-11-10T13:38:03+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:38:03+00:00",
+    "title": "Access token"
+  }
+]

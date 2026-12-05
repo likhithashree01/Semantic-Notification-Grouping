@@ -1,0 +1,112 @@
+[
+  {
+    "app": "Calendar",
+    "app_type": "calendar",
+    "body": "Starts in ten minutes, Building C.",
+    "id": "n-52712233b741de322783",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Clinic appointment 53000"
+  },
+  {
+    "app": "Calendar",
+    "app_type": "calendar",
+    "body": "Starts in ten minutes, Building A.",
+    "id": "n-4d98c01e0d6787cb6f6b",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Advisor appointment 73967"
+  },
+  {
+    "app": "Messages",
+    "app_type": "sms",
+    "body": "Please bring your insurance card to Building C.",
+    "id": "n-d84d5aa9ccd059c73751",
+    "occurred_at": "2026-11-10T13:02:00+00:00",
+    "sender": "Clinic",
+    "timestamp": "2026-11-10T13:02:00+00:00",
+    "title": "Appointment 53000"
+  },
+  {
+    "app": "Gmail",
+    "app_type": "email",
+    "body": "Bring your course selection form to Building A.",
+    "id": "n-91f0638892470586d320",
+    "occurred_at": "2026-11-10T13:03:00+00:00",
+    "sender": "Advisor",
+    "timestamp": "2026-11-10T13:03:00+00:00",
+    "title": "Appointment 73967"
+  },
+  {
+    "app": "Video",
+    "app_type": "media",
+    "body": "Sam Rivera uploaded a video about restoring an old bicycle.",
+    "id": "n-f9e0f0b58e7c63f9e5a2",
+    "occurred_at": "2026-11-10T13:07:19+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:07:19+00:00",
+    "title": "New upload"
+  },
+  {
+    "app": "Video",
+    "app_type": "media",
+    "body": "Arjun Rao uploaded a video about restoring an old bicycle.",
+    "id": "n-550aaa6917e9d80910aa",
+    "occurred_at": "2026-11-10T13:14:09+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:14:09+00:00",
+    "title": "New upload"
+  },
+  {
+    "app": "Wallet",
+    "app_type": "finance",
+    "body": "Was the attempted transfer to an unfamiliar payee yours? Review it now.",
+    "id": "n-851091ab9fbbe9c934ae",
+    "occurred_at": "2026-11-10T13:30:22+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:30:22+00:00",
+    "title": "Suspicious transfer"
+  },
+  {
+    "app": "Cafe",
+    "app_type": "food",
+    "body": "You have earned a complimentary coffee this month.",
+    "id": "n-4952807a0719e0e17625",
+    "occurred_at": "2026-11-10T13:45:56+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:45:56+00:00",
+    "title": "Coffee reward"
+  },
+  {
+    "app": "Wallet",
+    "app_type": "finance",
+    "body": "Was the attempted transfer to an unfamiliar payee yours? Review it now.",
+    "id": "n-c9fcb7e7334c8ffe6ee2",
+    "occurred_at": "2026-11-10T13:47:41+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:47:41+00:00",
+    "title": "Suspicious transfer"
+  },
+  {
+    "app": "Cafe",
+    "app_type": "food",
+    "body": "You have earned a complimentary coffee this month.",
+    "id": "n-a062bfa8f35dc6fedba7",
+    "occurred_at": "2026-11-10T13:58:18+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:58:18+00:00",
+    "title": "Coffee reward"
+  },
+  {
+    "app": "Updates",
+    "app_type": "system",
+    "body": "A restart is required to finish installing security updates.",
+    "id": "n-64978881b5ee562fc9ef",
+    "occurred_at": "2026-11-10T13:58:56+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:58:56+00:00",
+    "title": "Restart pending"
+  }
+]

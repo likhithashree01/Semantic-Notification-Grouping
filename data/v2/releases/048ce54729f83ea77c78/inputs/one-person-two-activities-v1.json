@@ -1,0 +1,42 @@
+[
+  {
+    "app": "Messages",
+    "app_type": "sms",
+    "body": "Booked Garden Terrace for 7 tonight.",
+    "id": "n-cb6824669878af4ed5cb",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "Noor Ali",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Dinner"
+  },
+  {
+    "app": "Messages",
+    "app_type": "sms",
+    "body": "Please check the results section before submission.",
+    "id": "n-39b4a82a71bcba28528b",
+    "occurred_at": "2026-11-10T13:03:00+00:00",
+    "sender": "Noor Ali",
+    "timestamp": "2026-11-10T13:03:00+00:00",
+    "title": "Willow manuscript"
+  },
+  {
+    "app": "Bookings",
+    "app_type": "food",
+    "body": "Your dinner table for two is confirmed for 19:00.",
+    "id": "n-6b485029db27daefa773",
+    "occurred_at": "2026-11-10T13:20:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:20:00+00:00",
+    "title": "Garden Terrace"
+  },
+  {
+    "app": "Gmail",
+    "app_type": "email",
+    "body": "The corrected results section is attached.",
+    "id": "n-a8285579f9ed9c71edf6",
+    "occurred_at": "2026-11-10T13:25:00+00:00",
+    "sender": "Noor Ali",
+    "timestamp": "2026-11-10T13:25:00+00:00",
+    "title": "Willow manuscript proofs"
+  }
+]

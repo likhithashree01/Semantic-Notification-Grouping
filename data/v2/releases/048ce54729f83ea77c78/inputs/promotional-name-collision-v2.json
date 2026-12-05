@@ -1,0 +1,52 @@
+[
+  {
+    "app": "Shop",
+    "app_type": "shopping",
+    "body": "Your wireless headphones are packed.",
+    "id": "n-f08099ea3e86f58b1ed6",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Headphones order 31994"
+  },
+  {
+    "app": "Market",
+    "app_type": "shopping",
+    "body": "Fresh produce bundles are discounted this weekend.",
+    "id": "n-39ed60e395a3993e72ce",
+    "occurred_at": "2026-11-10T13:11:34+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:11:34+00:00",
+    "title": "Weekend savings"
+  },
+  {
+    "app": "Gmail",
+    "app_type": "email",
+    "body": "Invoice for your wireless headphones is attached.",
+    "id": "n-0e2bc94741c3c5644706",
+    "occurred_at": "2026-11-10T13:30:00+00:00",
+    "sender": "Shop",
+    "timestamp": "2026-11-10T13:30:00+00:00",
+    "title": "Order 31994 invoice"
+  },
+  {
+    "app": "News",
+    "app_type": "news",
+    "body": "The riverside science museum opens a new exhibit.",
+    "id": "n-7ee0f510b6e04928bdc2",
+    "occurred_at": "2026-11-10T13:44:19+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:44:19+00:00",
+    "title": "Museum opening"
+  },
+  {
+    "app": "Shop",
+    "app_type": "shopping",
+    "body": "All headphones are 20% off this weekend.",
+    "id": "n-8dc8eace83299fad1891",
+    "occurred_at": "2026-11-10T13:45:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:45:00+00:00",
+    "title": "Headphones sale"
+  }
+]

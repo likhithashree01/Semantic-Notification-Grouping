@@ -1,0 +1,32 @@
+[
+  {
+    "app": "Messages",
+    "app_type": "chat",
+    "body": "🎉🙏",
+    "id": "n-b86a1d10691ded4f7c7a",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": ""
+  },
+  {
+    "app": "News",
+    "app_type": "news",
+    "body": "The riverside science museum opens a new exhibit.",
+    "id": "n-d22ee308b6a0cfee04e9",
+    "occurred_at": "2026-11-10T13:08:57+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:08:57+00:00",
+    "title": "Museum opening"
+  },
+  {
+    "app": "Community",
+    "app_type": "social",
+    "body": "Elena Cruz started following your public page.",
+    "id": "n-25397df70cb64cea6cf3",
+    "occurred_at": "2026-11-10T13:29:52+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:29:52+00:00",
+    "title": "New follower"
+  }
+]

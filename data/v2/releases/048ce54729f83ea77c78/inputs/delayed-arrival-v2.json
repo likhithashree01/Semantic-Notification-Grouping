@@ -1,0 +1,52 @@
+[
+  {
+    "app": "Airline",
+    "app_type": "travel",
+    "body": "Gate changed to C12.",
+    "id": "n-aefd2a921e9d115c8cb6",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Flight 65625"
+  },
+  {
+    "app": "Gmail",
+    "app_type": "email",
+    "body": "Original departure gate C4; this email was delayed.",
+    "id": "n-0492856171acb250ab4c",
+    "occurred_at": "2026-11-10T12:30:00+00:00",
+    "sender": "Airline",
+    "timestamp": "2026-11-10T13:20:00+00:00",
+    "title": "Flight 65625: old gate"
+  },
+  {
+    "app": "Calendar",
+    "app_type": "calendar",
+    "body": "Check the latest gate announcement before boarding.",
+    "id": "n-3f345cfd691b601d1da6",
+    "occurred_at": "2026-11-10T13:35:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:35:00+00:00",
+    "title": "Flight 65625"
+  },
+  {
+    "app": "Portal",
+    "app_type": "system",
+    "body": "Enter 123684 on the portal to complete authentication.",
+    "id": "n-9fc5575836e004fd5324",
+    "occurred_at": "2026-11-10T13:42:01+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:42:01+00:00",
+    "title": "Authentication request"
+  },
+  {
+    "app": "Bank",
+    "app_type": "finance",
+    "body": "Your card has been temporarily locked; review recent transactions.",
+    "id": "n-c5b434e76e465a8e8e4d",
+    "occurred_at": "2026-11-10T13:51:37+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:51:37+00:00",
+    "title": "Card control"
+  }
+]

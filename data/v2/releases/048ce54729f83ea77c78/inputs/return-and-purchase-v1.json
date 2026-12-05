@@ -1,0 +1,52 @@
+[
+  {
+    "app": "Shop",
+    "app_type": "shopping",
+    "body": "The jacket return label is ready.",
+    "id": "n-f80a6e35622ac7a02118",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Return 82987 accepted"
+  },
+  {
+    "app": "Courier",
+    "app_type": "delivery",
+    "body": "The jacket is traveling back to the warehouse.",
+    "id": "n-ad103b6f906a0945c74f",
+    "occurred_at": "2026-11-10T13:12:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:12:00+00:00",
+    "title": "Return 82987 scanned"
+  },
+  {
+    "app": "Shop",
+    "app_type": "shopping",
+    "body": "Your new boots are being packed.",
+    "id": "n-3bcf34603138124fb087",
+    "occurred_at": "2026-11-10T13:25:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:25:00+00:00",
+    "title": "Order 84922 processing"
+  },
+  {
+    "app": "Bank",
+    "app_type": "finance",
+    "body": "The jacket refund has reached your account.",
+    "id": "n-16581f865186992d469c",
+    "occurred_at": "2026-11-10T13:50:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:50:00+00:00",
+    "title": "Refund for 82987"
+  },
+  {
+    "app": "Courier",
+    "app_type": "delivery",
+    "body": "The boots will arrive on Wednesday.",
+    "id": "n-fdb6e7167225d1f9f3a9",
+    "occurred_at": "2026-11-10T14:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T14:00:00+00:00",
+    "title": "Order 84922 collected"
+  }
+]

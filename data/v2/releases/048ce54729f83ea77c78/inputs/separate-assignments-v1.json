@@ -1,0 +1,42 @@
+[
+  {
+    "app": "Canvas",
+    "app_type": "school",
+    "body": "Homework 2 grades are available.",
+    "id": "n-9bd56bba9be65c1df3d5",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "CSE 518: HW2"
+  },
+  {
+    "app": "Gmail",
+    "app_type": "email",
+    "body": "Please check question 4 on my homework 2 submission.",
+    "id": "n-2c33e1b897fff4d916b9",
+    "occurred_at": "2026-11-10T13:08:00+00:00",
+    "sender": "Elena Cruz",
+    "timestamp": "2026-11-10T13:08:00+00:00",
+    "title": "HW2 regrade, CSE 518"
+  },
+  {
+    "app": "Canvas",
+    "app_type": "school",
+    "body": "Homework 3 closes Friday at midnight.",
+    "id": "n-8446a563c52933047d49",
+    "occurred_at": "2026-11-10T13:10:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:10:00+00:00",
+    "title": "CSE 518: HW3"
+  },
+  {
+    "app": "Todoist",
+    "app_type": "task",
+    "body": "Finish homework 3, questions 1–5.",
+    "id": "n-34466166340b143ad828",
+    "occurred_at": "2026-11-10T13:40:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:40:00+00:00",
+    "title": "CSE 518 HW3"
+  }
+]

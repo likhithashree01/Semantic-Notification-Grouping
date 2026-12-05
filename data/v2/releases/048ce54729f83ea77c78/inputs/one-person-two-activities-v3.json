@@ -1,0 +1,112 @@
+[
+  {
+    "app": "Messages",
+    "app_type": "sms",
+    "body": "Booked Riverside for 7 tonight.",
+    "id": "n-566e8fc478649e8245a0",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "Elena Cruz",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Dinner"
+  },
+  {
+    "app": "Messages",
+    "app_type": "sms",
+    "body": "Please check the results section before submission.",
+    "id": "n-e1a72fe0bb13329f51a3",
+    "occurred_at": "2026-11-10T13:03:00+00:00",
+    "sender": "Elena Cruz",
+    "timestamp": "2026-11-10T13:03:00+00:00",
+    "title": "Willow manuscript"
+  },
+  {
+    "app": "Storage",
+    "app_type": "system",
+    "body": "Connect to Wi-Fi to resume your device backup.",
+    "id": "n-d43e4bb482b952ef9add",
+    "occurred_at": "2026-11-10T13:16:20+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:16:20+00:00",
+    "title": "Backup paused"
+  },
+  {
+    "app": "Bookings",
+    "app_type": "food",
+    "body": "Your dinner table for two is confirmed for 19:00.",
+    "id": "n-48228fa796bc3069a4fb",
+    "occurred_at": "2026-11-10T13:20:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:20:00+00:00",
+    "title": "Riverside"
+  },
+  {
+    "app": "Gmail",
+    "app_type": "email",
+    "body": "The corrected results section is attached.",
+    "id": "n-be5f7ef6750b34b4a340",
+    "occurred_at": "2026-11-10T13:25:00+00:00",
+    "sender": "Elena Cruz",
+    "timestamp": "2026-11-10T13:25:00+00:00",
+    "title": "Willow manuscript proofs"
+  },
+  {
+    "app": "Social",
+    "app_type": "social",
+    "body": "Sam Rivera reacted to your landscape photo.",
+    "id": "n-92fd541d559bd528e0c1",
+    "occurred_at": "2026-11-10T13:33:20+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:33:20+00:00",
+    "title": "Photo reaction"
+  },
+  {
+    "app": "Store",
+    "app_type": "shopping",
+    "body": "Members get free shipping on stationery today.",
+    "id": "n-3280654fad3d683a1eaa",
+    "occurred_at": "2026-11-10T13:39:42+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:39:42+00:00",
+    "title": "Member offer"
+  },
+  {
+    "app": "Store",
+    "app_type": "shopping",
+    "body": "Members get free shipping on stationery today.",
+    "id": "n-2ad7f074df58abb7a664",
+    "occurred_at": "2026-11-10T13:48:06+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:48:06+00:00",
+    "title": "Member offer"
+  },
+  {
+    "app": "News",
+    "app_type": "news",
+    "body": "The city council approved a new tram route.",
+    "id": "n-1560f0ee297b964443d0",
+    "occurred_at": "2026-11-10T13:49:46+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:49:46+00:00",
+    "title": "City transport"
+  },
+  {
+    "app": "Store",
+    "app_type": "shopping",
+    "body": "Members get free shipping on stationery today.",
+    "id": "n-e71690a0b801bfca5e64",
+    "occurred_at": "2026-11-10T13:52:47+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:52:47+00:00",
+    "title": "Member offer"
+  },
+  {
+    "app": "Store",
+    "app_type": "shopping",
+    "body": "Members get free shipping on stationery today.",
+    "id": "n-fee567d958586fc3c3c8",
+    "occurred_at": "2026-11-10T14:00:54+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T14:00:54+00:00",
+    "title": "Member offer"
+  }
+]

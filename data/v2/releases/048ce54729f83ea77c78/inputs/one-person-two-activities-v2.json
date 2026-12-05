@@ -1,0 +1,62 @@
+[
+  {
+    "app": "Messages",
+    "app_type": "sms",
+    "body": "Booked Maple House for 7 tonight.",
+    "id": "n-71d5c201732de4f8e59f",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "Arjun Rao",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Dinner"
+  },
+  {
+    "app": "Messages",
+    "app_type": "sms",
+    "body": "Please check the results section before submission.",
+    "id": "n-66711a9bae5f6c63d2f5",
+    "occurred_at": "2026-11-10T13:03:00+00:00",
+    "sender": "Arjun Rao",
+    "timestamp": "2026-11-10T13:03:00+00:00",
+    "title": "Juniper manuscript"
+  },
+  {
+    "app": "Bookings",
+    "app_type": "food",
+    "body": "Your dinner table for two is confirmed for 19:00.",
+    "id": "n-ab09f25cb73a86ae462b",
+    "occurred_at": "2026-11-10T13:20:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:20:00+00:00",
+    "title": "Maple House"
+  },
+  {
+    "app": "Gmail",
+    "app_type": "email",
+    "body": "The corrected results section is attached.",
+    "id": "n-a9c3803586e29194c458",
+    "occurred_at": "2026-11-10T13:25:00+00:00",
+    "sender": "Arjun Rao",
+    "timestamp": "2026-11-10T13:25:00+00:00",
+    "title": "Juniper manuscript proofs"
+  },
+  {
+    "app": "Account",
+    "app_type": "system",
+    "body": "A sign-in from a new browser needs your approval.",
+    "id": "n-27306fea41144f37a3a9",
+    "occurred_at": "2026-11-10T13:47:40+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:47:40+00:00",
+    "title": "Login attempt"
+  },
+  {
+    "app": "Store",
+    "app_type": "shopping",
+    "body": "Members get free shipping on stationery today.",
+    "id": "n-0c47a682b227fb747949",
+    "occurred_at": "2026-11-10T13:55:54+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:55:54+00:00",
+    "title": "Member offer"
+  }
+]

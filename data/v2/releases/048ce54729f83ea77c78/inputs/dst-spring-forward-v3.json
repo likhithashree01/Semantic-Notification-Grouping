@@ -1,0 +1,62 @@
+[
+  {
+    "app": "Status",
+    "app_type": "system",
+    "body": "Maintenance starts before the daylight-saving transition.",
+    "id": "n-528192762f548509fae8",
+    "occurred_at": "2026-03-08T06:45:00+00:00",
+    "sender": "",
+    "timestamp": "2026-03-08T06:45:00+00:00",
+    "title": "Juniper maintenance"
+  },
+  {
+    "app": "Cafe",
+    "app_type": "food",
+    "body": "You have earned a complimentary coffee this month.",
+    "id": "n-34a4ba465fe4a2271433",
+    "occurred_at": "2026-03-08T07:08:53+00:00",
+    "sender": "",
+    "timestamp": "2026-03-08T07:08:53+00:00",
+    "title": "Coffee reward"
+  },
+  {
+    "app": "Wallet",
+    "app_type": "finance",
+    "body": "Was the attempted transfer to an unfamiliar payee yours? Review it now.",
+    "id": "n-c97a1ccfe749425f8bf8",
+    "occurred_at": "2026-03-08T07:10:05+00:00",
+    "sender": "",
+    "timestamp": "2026-03-08T07:10:05+00:00",
+    "title": "Suspicious transfer"
+  },
+  {
+    "app": "Gmail",
+    "app_type": "email",
+    "body": "Maintenance finished after thirty elapsed minutes.",
+    "id": "n-e88497dbd7554482340a",
+    "occurred_at": "2026-03-08T07:15:00+00:00",
+    "sender": "Operations",
+    "timestamp": "2026-03-08T07:15:00+00:00",
+    "title": "Juniper maintenance complete"
+  },
+  {
+    "app": "Cafe",
+    "app_type": "food",
+    "body": "You have earned a complimentary coffee this month.",
+    "id": "n-5f3892d60d38940e06ee",
+    "occurred_at": "2026-03-08T07:33:13+00:00",
+    "sender": "",
+    "timestamp": "2026-03-08T07:33:13+00:00",
+    "title": "Coffee reward"
+  },
+  {
+    "app": "Video",
+    "app_type": "media",
+    "body": "Arjun Rao uploaded a video about restoring an old bicycle.",
+    "id": "n-cbf4efb584bb4da773ed",
+    "occurred_at": "2026-03-08T07:40:25+00:00",
+    "sender": "",
+    "timestamp": "2026-03-08T07:40:25+00:00",
+    "title": "New upload"
+  }
+]

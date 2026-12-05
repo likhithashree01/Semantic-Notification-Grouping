@@ -1,0 +1,92 @@
+[
+  {
+    "app": "CourseChat",
+    "app_type": "chat",
+    "body": "The final exam starts Friday at 9.",
+    "id": "n-cdeb52adcefc96f80434",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "CSE 601 final"
+  },
+  {
+    "app": "Messages",
+    "app_type": "chat",
+    "body": "The moving van will arrive Saturday at 8.",
+    "id": "n-9d2eeb9cab7a15609aa7",
+    "occurred_at": "2026-11-10T13:04:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:04:00+00:00",
+    "title": "Moving to Park Lane"
+  },
+  {
+    "app": "Updates",
+    "app_type": "system",
+    "body": "A restart is required to finish installing security updates.",
+    "id": "n-30342038584bb1896379",
+    "occurred_at": "2026-11-10T13:05:34+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:05:34+00:00",
+    "title": "Restart pending"
+  },
+  {
+    "app": "Secure",
+    "app_type": "system",
+    "body": "Confirm this request with PIN 189555; never disclose it.",
+    "id": "n-dd68c6a4894a60822af6",
+    "occurred_at": "2026-11-10T13:09:29+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:09:29+00:00",
+    "title": "Verification challenge"
+  },
+  {
+    "app": "Messages",
+    "app_type": "chat",
+    "body": "Bring your notes for the CSE 601 final, and pack the boxes for the move to Park Lane.",
+    "id": "n-d5cd0a18050fd0ece9ba",
+    "occurred_at": "2026-11-10T13:15:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:15:00+00:00",
+    "title": "Two reminders"
+  },
+  {
+    "app": "Updates",
+    "app_type": "system",
+    "body": "A restart is required to finish installing security updates.",
+    "id": "n-589c73b1597f01b0bb11",
+    "occurred_at": "2026-11-10T13:50:25+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:50:25+00:00",
+    "title": "Restart pending"
+  },
+  {
+    "app": "Wallet",
+    "app_type": "finance",
+    "body": "Was the attempted transfer to an unfamiliar payee yours? Review it now.",
+    "id": "n-b6a7088e157ed9d2460f",
+    "occurred_at": "2026-11-10T13:51:39+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:51:39+00:00",
+    "title": "Suspicious transfer"
+  },
+  {
+    "app": "Secure",
+    "app_type": "system",
+    "body": "Confirm this request with PIN 263493; never disclose it.",
+    "id": "n-b814fb2e922052284d0a",
+    "occurred_at": "2026-11-10T13:52:17+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:52:17+00:00",
+    "title": "Verification challenge"
+  },
+  {
+    "app": "News",
+    "app_type": "news",
+    "body": "Strong coastal winds are expected through the afternoon.",
+    "id": "n-0c49f80255a1f708a006",
+    "occurred_at": "2026-11-10T13:52:55+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:52:55+00:00",
+    "title": "Coastal forecast"
+  }
+]

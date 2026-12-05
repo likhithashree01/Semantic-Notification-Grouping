@@ -1,0 +1,80 @@
+[
+  {
+    "annotation_status": "unreviewed_synthetic",
+    "app": "Airline",
+    "app_type": "travel",
+    "body": "Gate changed to C12.",
+    "day": "delayed-arrival-v1",
+    "family": "delayed-arrival",
+    "gold_group": "delayed-arrival-v1:delayed-arrival:trip",
+    "id": "n-38ec3b300550abb72863",
+    "kind": "thread",
+    "label_status": "resolved",
+    "local_timestamp": "2026-11-10T08:00:00-05:00",
+    "needs_action": false,
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "rationale": "Refers to the specific activity: Flight booking 93494.",
+    "sender": "",
+    "source_key": "delayed-arrival/m1",
+    "split": "validation",
+    "tags": [
+      "out_of_order_occurrence",
+      "delayed_delivery",
+      "cross_app"
+    ],
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Flight 93494"
+  },
+  {
+    "annotation_status": "unreviewed_synthetic",
+    "app": "Gmail",
+    "app_type": "email",
+    "body": "Original departure gate C4; this email was delayed.",
+    "day": "delayed-arrival-v1",
+    "family": "delayed-arrival",
+    "gold_group": "delayed-arrival-v1:delayed-arrival:trip",
+    "id": "n-2d14ffa16b5450c92bcd",
+    "kind": "thread",
+    "label_status": "resolved",
+    "local_timestamp": "2026-11-10T08:20:00-05:00",
+    "needs_action": false,
+    "occurred_at": "2026-11-10T12:30:00+00:00",
+    "rationale": "Refers to the specific activity: Flight booking 93494.",
+    "sender": "Airline",
+    "source_key": "delayed-arrival/m2",
+    "split": "validation",
+    "tags": [
+      "out_of_order_occurrence",
+      "delayed_delivery",
+      "cross_app"
+    ],
+    "timestamp": "2026-11-10T13:20:00+00:00",
+    "title": "Flight 93494: old gate"
+  },
+  {
+    "annotation_status": "unreviewed_synthetic",
+    "app": "Calendar",
+    "app_type": "calendar",
+    "body": "Check the latest gate announcement before boarding.",
+    "day": "delayed-arrival-v1",
+    "family": "delayed-arrival",
+    "gold_group": "delayed-arrival-v1:delayed-arrival:trip",
+    "id": "n-8875d13669396e0e0fac",
+    "kind": "thread",
+    "label_status": "resolved",
+    "local_timestamp": "2026-11-10T08:35:00-05:00",
+    "needs_action": false,
+    "occurred_at": "2026-11-10T13:35:00+00:00",
+    "rationale": "Refers to the specific activity: Flight booking 93494.",
+    "sender": "",
+    "source_key": "delayed-arrival/m3",
+    "split": "validation",
+    "tags": [
+      "out_of_order_occurrence",
+      "delayed_delivery",
+      "cross_app"
+    ],
+    "timestamp": "2026-11-10T13:35:00+00:00",
+    "title": "Flight 93494"
+  }
+]

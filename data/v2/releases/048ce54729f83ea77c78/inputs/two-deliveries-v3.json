@@ -1,0 +1,112 @@
+[
+  {
+    "app": "Shop",
+    "app_type": "shopping",
+    "body": "Order 64491, ergonomic desk chair, is on the way.",
+    "id": "n-64497018c89fb45856b9",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Chair dispatched"
+  },
+  {
+    "app": "Store",
+    "app_type": "shopping",
+    "body": "Members get free shipping on stationery today.",
+    "id": "n-fb205a09aa90ddd8627f",
+    "occurred_at": "2026-11-10T13:00:17+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:17+00:00",
+    "title": "Member offer"
+  },
+  {
+    "app": "Shop",
+    "app_type": "shopping",
+    "body": "Order 46907, reading lamp, leaves our warehouse today.",
+    "id": "n-b35f025895ff295ab96d",
+    "occurred_at": "2026-11-10T13:04:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:04:00+00:00",
+    "title": "Lamp dispatched"
+  },
+  {
+    "app": "Courier",
+    "app_type": "delivery",
+    "body": "Your chair will arrive by 6 PM.",
+    "id": "n-3d47d750ca26a5b3676b",
+    "occurred_at": "2026-11-10T13:15:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:15:00+00:00",
+    "title": "Parcel 64491"
+  },
+  {
+    "app": "Courier",
+    "app_type": "delivery",
+    "body": "The reading lamp is delayed until Monday.",
+    "id": "n-48f271499ade469441ed",
+    "occurred_at": "2026-11-10T13:20:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:20:00+00:00",
+    "title": "Parcel 46907"
+  },
+  {
+    "app": "Store",
+    "app_type": "shopping",
+    "body": "Members get free shipping on stationery today.",
+    "id": "n-c26d9c05212321e6a9be",
+    "occurred_at": "2026-11-10T13:24:30+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:24:30+00:00",
+    "title": "Member offer"
+  },
+  {
+    "app": "Identity",
+    "app_type": "system",
+    "body": "Your one-time access code: 497352.",
+    "id": "n-022ab88a0b31016758c0",
+    "occurred_at": "2026-11-10T13:29:17+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:29:17+00:00",
+    "title": "Access token"
+  },
+  {
+    "app": "News",
+    "app_type": "news",
+    "body": "The city council approved a new tram route.",
+    "id": "n-fb2978b293ce52da70da",
+    "occurred_at": "2026-11-10T13:29:20+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:29:20+00:00",
+    "title": "City transport"
+  },
+  {
+    "app": "Storage",
+    "app_type": "system",
+    "body": "Connect to Wi-Fi to resume your device backup.",
+    "id": "n-b1379d8576ae11894211",
+    "occurred_at": "2026-11-10T13:52:18+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:52:18+00:00",
+    "title": "Backup paused"
+  },
+  {
+    "app": "Social",
+    "app_type": "social",
+    "body": "Alex Kim reacted to your landscape photo.",
+    "id": "n-1c99ae9cfed156c58090",
+    "occurred_at": "2026-11-10T13:58:42+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:58:42+00:00",
+    "title": "Photo reaction"
+  },
+  {
+    "app": "Store",
+    "app_type": "shopping",
+    "body": "Members get free shipping on stationery today.",
+    "id": "n-5e8067a7e32ef942dd42",
+    "occurred_at": "2026-11-10T14:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T14:00:00+00:00",
+    "title": "Member offer"
+  }
+]

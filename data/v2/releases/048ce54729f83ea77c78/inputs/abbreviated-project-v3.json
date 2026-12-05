@@ -1,0 +1,92 @@
+[
+  {
+    "app": "Teams",
+    "app_type": "chat",
+    "body": "I named the calendar event PR—short for Willow review.",
+    "id": "n-822443c107ffa2df5a8d",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "Maya Chen",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Willow review"
+  },
+  {
+    "app": "Identity",
+    "app_type": "system",
+    "body": "Your one-time access code: 280588.",
+    "id": "n-5704b23312322ee98a6a",
+    "occurred_at": "2026-11-10T13:02:06+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:02:06+00:00",
+    "title": "Access token"
+  },
+  {
+    "app": "Calendar",
+    "app_type": "calendar",
+    "body": "Starts at 14:00 in Studio C.",
+    "id": "n-0d9a4294fbefeb15e934",
+    "occurred_at": "2026-11-10T13:12:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:12:00+00:00",
+    "title": "PR"
+  },
+  {
+    "app": "Identity",
+    "app_type": "system",
+    "body": "Your one-time access code: 953319.",
+    "id": "n-af67bbdcbc1d75e6da8c",
+    "occurred_at": "2026-11-10T13:33:28+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:33:28+00:00",
+    "title": "Access token"
+  },
+  {
+    "app": "Store",
+    "app_type": "shopping",
+    "body": "Members get free shipping on stationery today.",
+    "id": "n-43e8f49953514c4e0f15",
+    "occurred_at": "2026-11-10T13:37:01+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:37:01+00:00",
+    "title": "Member offer"
+  },
+  {
+    "app": "Social",
+    "app_type": "social",
+    "body": "Arjun Rao reacted to your landscape photo.",
+    "id": "n-6a26a6445c28d71bc56e",
+    "occurred_at": "2026-11-10T13:56:09+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:56:09+00:00",
+    "title": "Photo reaction"
+  },
+  {
+    "app": "Account",
+    "app_type": "system",
+    "body": "A sign-in from a new browser needs your approval.",
+    "id": "n-43153df3953063436a77",
+    "occurred_at": "2026-11-10T14:07:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T14:07:00+00:00",
+    "title": "Login attempt"
+  },
+  {
+    "app": "Identity",
+    "app_type": "system",
+    "body": "Your one-time access code: 414490.",
+    "id": "n-f0cfb268c84c6062f556",
+    "occurred_at": "2026-11-10T14:23:06+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T14:23:06+00:00",
+    "title": "Access token"
+  },
+  {
+    "app": "Gmail",
+    "app_type": "email",
+    "body": "The Studio C review agenda is ready.",
+    "id": "n-e9ad7ec03424059dd795",
+    "occurred_at": "2026-11-10T14:30:00+00:00",
+    "sender": "Maya Chen",
+    "timestamp": "2026-11-10T14:30:00+00:00",
+    "title": "Willow review"
+  }
+]

@@ -23,6 +23,8 @@ def score(days, preds):
         pred = np.asarray(pred)
         if pred.shape != (day.n,):
             raise ValueError("Prediction count must match the day's notifications")
+        if hasattr(day, "scorable") and not day.scorable.all():
+            raise ValueError("Ambiguous annotations require explicit masking before scoring; use engine.benchmark_v2")
         gold = day.gold
         iu = np.triu_indices(day.n, 1)
         g = (gold[:, None] == gold[None, :])[iu]

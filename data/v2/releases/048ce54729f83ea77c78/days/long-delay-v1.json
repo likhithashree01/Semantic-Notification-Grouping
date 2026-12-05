@@ -1,0 +1,54 @@
+[
+  {
+    "annotation_status": "unreviewed_synthetic",
+    "app": "Messages",
+    "app_type": "sms",
+    "body": "Your bike is queued for a brake replacement.",
+    "day": "long-delay-v1",
+    "family": "long-delay",
+    "gold_group": "long-delay-v1:long-delay:repair",
+    "id": "n-6df2f53dc9c18190f344",
+    "kind": "thread",
+    "label_status": "resolved",
+    "local_timestamp": "2026-11-10T08:00:00-05:00",
+    "needs_action": false,
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "rationale": "Refers to the specific activity: Bike repair ticket 85470.",
+    "sender": "Workshop",
+    "source_key": "long-delay/m1",
+    "split": "train",
+    "tags": [
+      "long_gap",
+      "multi_day",
+      "cross_app"
+    ],
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Bike repair 85470"
+  },
+  {
+    "annotation_status": "unreviewed_synthetic",
+    "app": "Gmail",
+    "app_type": "email",
+    "body": "Brake replacement finished; your bike is ready.",
+    "day": "long-delay-v1",
+    "family": "long-delay",
+    "gold_group": "long-delay-v1:long-delay:repair",
+    "id": "n-ee550eb01bc2c57971e9",
+    "kind": "thread",
+    "label_status": "resolved",
+    "local_timestamp": "2026-11-11T14:00:00-05:00",
+    "needs_action": true,
+    "occurred_at": "2026-11-11T19:00:00+00:00",
+    "rationale": "Refers to the specific activity: Bike repair ticket 85470.",
+    "sender": "Workshop",
+    "source_key": "long-delay/m2",
+    "split": "train",
+    "tags": [
+      "long_gap",
+      "multi_day",
+      "cross_app"
+    ],
+    "timestamp": "2026-11-11T19:00:00+00:00",
+    "title": "Repair 85470 complete"
+  }
+]

@@ -1,0 +1,77 @@
+[
+  {
+    "annotation_status": "unreviewed_synthetic",
+    "app": "Rail",
+    "app_type": "travel",
+    "body": "Booking 80356: your ticket to Garden Terrace is ready.",
+    "day": "exact-redelivery-v1",
+    "family": "exact-redelivery",
+    "gold_group": "exact-redelivery-v1:exact-redelivery:booking",
+    "id": "n-dcba24d0aaf648dd1f9b",
+    "kind": "thread",
+    "label_status": "resolved",
+    "local_timestamp": "2026-11-10T08:00:00-05:00",
+    "needs_action": false,
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "rationale": "Refers to the specific activity: Rail booking 80356.",
+    "sender": "",
+    "source_key": "exact-redelivery/m1",
+    "split": "train",
+    "tags": [
+      "exact_duplicate",
+      "duplicate_delivery"
+    ],
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Ticket ready"
+  },
+  {
+    "annotation_status": "unreviewed_synthetic",
+    "app": "Rail",
+    "app_type": "travel",
+    "body": "Booking 80356: your ticket to Garden Terrace is ready.",
+    "day": "exact-redelivery-v1",
+    "family": "exact-redelivery",
+    "gold_group": "exact-redelivery-v1:exact-redelivery:booking",
+    "id": "n-178fd928467bf084ef08",
+    "kind": "thread",
+    "label_status": "resolved",
+    "local_timestamp": "2026-11-10T08:01:00-05:00",
+    "needs_action": false,
+    "occurred_at": "2026-11-10T13:01:00+00:00",
+    "rationale": "Refers to the specific activity: Rail booking 80356.",
+    "sender": "",
+    "source_key": "exact-redelivery/m2",
+    "split": "train",
+    "tags": [
+      "exact_duplicate",
+      "duplicate_delivery"
+    ],
+    "timestamp": "2026-11-10T13:01:00+00:00",
+    "title": "Ticket ready"
+  },
+  {
+    "annotation_status": "unreviewed_synthetic",
+    "app": "Gmail",
+    "app_type": "email",
+    "body": "Your rail ticket to Garden Terrace is attached.",
+    "day": "exact-redelivery-v1",
+    "family": "exact-redelivery",
+    "gold_group": "exact-redelivery-v1:exact-redelivery:booking",
+    "id": "n-ef6ec7aaeedc84d82915",
+    "kind": "thread",
+    "label_status": "resolved",
+    "local_timestamp": "2026-11-10T08:12:00-05:00",
+    "needs_action": false,
+    "occurred_at": "2026-11-10T13:12:00+00:00",
+    "rationale": "Refers to the specific activity: Rail booking 80356.",
+    "sender": "Rail",
+    "source_key": "exact-redelivery/m3",
+    "split": "train",
+    "tags": [
+      "exact_duplicate",
+      "duplicate_delivery"
+    ],
+    "timestamp": "2026-11-10T13:12:00+00:00",
+    "title": "Booking 80356"
+  }
+]

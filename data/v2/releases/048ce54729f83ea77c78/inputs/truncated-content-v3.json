@@ -1,0 +1,92 @@
+[
+  {
+    "app": "Support",
+    "app_type": "work",
+    "body": "Your account export is ready for download.",
+    "id": "n-65b0181d37b8b5ad02cf",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Ticket 89722"
+  },
+  {
+    "app": "Secure",
+    "app_type": "system",
+    "body": "Confirm this request with PIN 514634; never disclose it.",
+    "id": "n-51be6e42ceef502beb71",
+    "occurred_at": "2026-11-10T13:08:35+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:08:35+00:00",
+    "title": "Verification challenge"
+  },
+  {
+    "app": "Cafe",
+    "app_type": "food",
+    "body": "You have earned a complimentary coffee this month.",
+    "id": "n-3063637f897c10a6b529",
+    "occurred_at": "2026-11-10T13:17:35+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:17:35+00:00",
+    "title": "Coffee reward"
+  },
+  {
+    "app": "Updates",
+    "app_type": "system",
+    "body": "A restart is required to finish installing security updates.",
+    "id": "n-6f044f8560111f225577",
+    "occurred_at": "2026-11-10T13:18:12+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:18:12+00:00",
+    "title": "Restart pending"
+  },
+  {
+    "app": "Gmail",
+    "app_type": "email",
+    "body": "Download the account export before the link exp…",
+    "id": "n-83c47f8991718ee3e8f2",
+    "occurred_at": "2026-11-10T13:25:00+00:00",
+    "sender": "Support",
+    "timestamp": "2026-11-10T13:25:00+00:00",
+    "title": "Ticket 89722: export"
+  },
+  {
+    "app": "Messages",
+    "app_type": "sms",
+    "body": "About what we discussed yester…",
+    "id": "n-1ff486de84371c5f8d28",
+    "occurred_at": "2026-11-10T13:30:00+00:00",
+    "sender": "Arjun Rao",
+    "timestamp": "2026-11-10T13:30:00+00:00",
+    "title": "Quick update"
+  },
+  {
+    "app": "Wallet",
+    "app_type": "finance",
+    "body": "Was the attempted transfer to an unfamiliar payee yours? Review it now.",
+    "id": "n-0e3ba102d3766efce3c4",
+    "occurred_at": "2026-11-10T13:31:50+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:31:50+00:00",
+    "title": "Suspicious transfer"
+  },
+  {
+    "app": "Wallet",
+    "app_type": "finance",
+    "body": "Was the attempted transfer to an unfamiliar payee yours? Review it now.",
+    "id": "n-789149c005a736c54bfa",
+    "occurred_at": "2026-11-10T13:40:58+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:40:58+00:00",
+    "title": "Suspicious transfer"
+  },
+  {
+    "app": "Wallet",
+    "app_type": "finance",
+    "body": "Was the attempted transfer to an unfamiliar payee yours? Review it now.",
+    "id": "n-9dc85c37f516a3379536",
+    "occurred_at": "2026-11-10T13:48:27+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:48:27+00:00",
+    "title": "Suspicious transfer"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "app": "CourseChat",
+    "app_type": "chat",
+    "body": "The final exam starts Friday at 9.",
+    "id": "n-df0f3aa12fa9bb254419",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "CSE 214 final"
+  },
+  {
+    "app": "Messages",
+    "app_type": "chat",
+    "body": "The moving van will arrive Saturday at 8.",
+    "id": "n-1ce9086b9ff61db2c56b",
+    "occurred_at": "2026-11-10T13:04:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:04:00+00:00",
+    "title": "Moving to Garden Terrace"
+  },
+  {
+    "app": "Messages",
+    "app_type": "chat",
+    "body": "Bring your notes for the CSE 214 final, and pack the boxes for the move to Garden Terrace.",
+    "id": "n-a46de6028597d43252eb",
+    "occurred_at": "2026-11-10T13:15:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:15:00+00:00",
+    "title": "Two reminders"
+  },
+  {
+    "app": "News",
+    "app_type": "news",
+    "body": "Strong coastal winds are expected through the afternoon.",
+    "id": "n-76266ca835383647a713",
+    "occurred_at": "2026-11-10T13:43:07+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:43:07+00:00",
+    "title": "Coastal forecast"
+  },
+  {
+    "app": "Updates",
+    "app_type": "system",
+    "body": "A restart is required to finish installing security updates.",
+    "id": "n-a9cffb06e9e51ed2ae9a",
+    "occurred_at": "2026-11-10T13:53:55+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:53:55+00:00",
+    "title": "Restart pending"
+  }
+]

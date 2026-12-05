@@ -1,0 +1,42 @@
+[
+  {
+    "app": "Bank",
+    "app_type": "finance",
+    "body": "Your login code is 030070. It expires in five minutes.",
+    "id": "n-650d39c7b388cda283c3",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Verification code"
+  },
+  {
+    "app": "Messages",
+    "app_type": "sms",
+    "body": "Did you spend $84.50 at Maple House? Reply YES or NO.",
+    "id": "n-7d871b176fbe4a8f736a",
+    "occurred_at": "2026-11-10T13:01:00+00:00",
+    "sender": "Bank",
+    "timestamp": "2026-11-10T13:01:00+00:00",
+    "title": "Purchase verification"
+  },
+  {
+    "app": "Gmail",
+    "app_type": "email",
+    "body": "Your report about the $84.50 transaction has been received.",
+    "id": "n-965cafebe1189c82a0ea",
+    "occurred_at": "2026-11-10T13:20:00+00:00",
+    "sender": "Bank",
+    "timestamp": "2026-11-10T13:20:00+00:00",
+    "title": "Card dispute: Maple House"
+  },
+  {
+    "app": "Account",
+    "app_type": "system",
+    "body": "Use 178988 to sign in to your learning account.",
+    "id": "n-1fcda2e4ef66c3550150",
+    "occurred_at": "2026-11-10T13:30:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:30:00+00:00",
+    "title": "Sign-in request"
+  }
+]

@@ -1,0 +1,53 @@
+[
+  {
+    "annotation_status": "unreviewed_synthetic",
+    "app": "Messages",
+    "app_type": "chat",
+    "body": "🎉🙏",
+    "day": "emoji-only-reply-v2",
+    "family": "emoji-only-reply",
+    "gold_group": null,
+    "id": "n-5209d28da811e7a58675",
+    "kind": "ambiguous",
+    "label_status": "ambiguous",
+    "local_timestamp": "2026-11-10T08:00:00-05:00",
+    "needs_action": null,
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "rationale": "No visible conversation or event reference supports a topic assignment.",
+    "sender": "",
+    "source_key": "emoji-only-reply/m1",
+    "split": "validation",
+    "tags": [
+      "emoji_only",
+      "ambiguous",
+      "missing_context"
+    ],
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": ""
+  },
+  {
+    "annotation_status": "unreviewed_synthetic",
+    "app": "News",
+    "app_type": "news",
+    "body": "The riverside science museum opens a new exhibit.",
+    "day": "emoji-only-reply-v2",
+    "family": "noise-validation-news",
+    "gold_group": "none",
+    "id": "n-eb55ab484f1ce0ec515b",
+    "kind": "noise",
+    "label_status": "standalone",
+    "local_timestamp": "2026-11-10T08:05:03-05:00",
+    "needs_action": false,
+    "occurred_at": "2026-11-10T13:05:03+00:00",
+    "rationale": "Generated standalone alert; no scenario activity is assigned.",
+    "sender": "",
+    "source_key": "noise/validation/news",
+    "split": "validation",
+    "tags": [
+      "background",
+      "news"
+    ],
+    "timestamp": "2026-11-10T13:05:03+00:00",
+    "title": "Museum opening"
+  }
+]

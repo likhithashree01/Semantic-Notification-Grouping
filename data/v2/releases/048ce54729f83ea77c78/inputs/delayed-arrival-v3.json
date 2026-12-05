@@ -1,0 +1,92 @@
+[
+  {
+    "app": "Airline",
+    "app_type": "travel",
+    "body": "Gate changed to C12.",
+    "id": "n-bf16c9d4ebaf1805cb5b",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Flight 44182"
+  },
+  {
+    "app": "Bank",
+    "app_type": "finance",
+    "body": "Your card has been temporarily locked; review recent transactions.",
+    "id": "n-53048ae2b233ceca61f5",
+    "occurred_at": "2026-11-10T13:06:09+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:06:09+00:00",
+    "title": "Card control"
+  },
+  {
+    "app": "Market",
+    "app_type": "shopping",
+    "body": "Fresh produce bundles are discounted this weekend.",
+    "id": "n-9140701d40ab5a3bc056",
+    "occurred_at": "2026-11-10T13:13:08+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:13:08+00:00",
+    "title": "Weekend savings"
+  },
+  {
+    "app": "Bank",
+    "app_type": "finance",
+    "body": "Your card has been temporarily locked; review recent transactions.",
+    "id": "n-e813f7d749089614b834",
+    "occurred_at": "2026-11-10T13:14:57+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:14:57+00:00",
+    "title": "Card control"
+  },
+  {
+    "app": "Gmail",
+    "app_type": "email",
+    "body": "Original departure gate C4; this email was delayed.",
+    "id": "n-12090a250688cdfb9836",
+    "occurred_at": "2026-11-10T12:30:00+00:00",
+    "sender": "Airline",
+    "timestamp": "2026-11-10T13:20:00+00:00",
+    "title": "Flight 44182: old gate"
+  },
+  {
+    "app": "Calendar",
+    "app_type": "calendar",
+    "body": "Check the latest gate announcement before boarding.",
+    "id": "n-f353275a3c725f7252c1",
+    "occurred_at": "2026-11-10T13:35:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:35:00+00:00",
+    "title": "Flight 44182"
+  },
+  {
+    "app": "News",
+    "app_type": "news",
+    "body": "The riverside science museum opens a new exhibit.",
+    "id": "n-84e3730adf288015d28d",
+    "occurred_at": "2026-11-10T13:46:28+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:46:28+00:00",
+    "title": "Museum opening"
+  },
+  {
+    "app": "Market",
+    "app_type": "shopping",
+    "body": "Fresh produce bundles are discounted this weekend.",
+    "id": "n-d6165177728dd67db310",
+    "occurred_at": "2026-11-10T13:48:45+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:48:45+00:00",
+    "title": "Weekend savings"
+  },
+  {
+    "app": "Device",
+    "app_type": "system",
+    "body": "Remove unused downloads to free device space.",
+    "id": "n-22ae6422109b87934f2b",
+    "occurred_at": "2026-11-10T13:50:32+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:50:32+00:00",
+    "title": "Storage almost full"
+  }
+]

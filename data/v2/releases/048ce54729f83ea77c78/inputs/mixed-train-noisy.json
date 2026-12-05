@@ -1,0 +1,1262 @@
+[
+  {
+    "app": "Teams",
+    "app_type": "chat",
+    "body": "I named the calendar event PR—short for Willow review.",
+    "id": "n-24408e85b22442cc931f",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "Noor Ali",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Willow review"
+  },
+  {
+    "app": "Slack",
+    "app_type": "chat",
+    "body": "Deployment is starting 🚀",
+    "id": "n-96544e7195d36300372b",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "Maya Chen",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "#Cedar"
+  },
+  {
+    "app": "GitHub",
+    "app_type": "work",
+    "body": "Build passed; release is queued.",
+    "id": "n-c8d94965e6aaaacfa029",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Cedar deployment"
+  },
+  {
+    "app": "Slack",
+    "app_type": "chat",
+    "body": "Live! 🎉",
+    "id": "n-03a2f31b952c3f1f535b",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "Maya Chen",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "#Cedar"
+  },
+  {
+    "app": "Rail",
+    "app_type": "travel",
+    "body": "Booking 22925: your ticket to Park Lane is ready.",
+    "id": "n-119b147e27b5ae2282ca",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Ticket ready"
+  },
+  {
+    "app": "Messages",
+    "app_type": "sms",
+    "body": "Your bike is queued for a brake replacement.",
+    "id": "n-3c5eeaa69eab1baea152",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "Workshop",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Bike repair 81594"
+  },
+  {
+    "app": "Messages",
+    "app_type": "sms",
+    "body": "Booked Elm Corner for 7 tonight.",
+    "id": "n-4a0e86d951f90a900d57",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "Elena Cruz",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Dinner"
+  },
+  {
+    "app": "Bank",
+    "app_type": "finance",
+    "body": "Your login code is 873975. It expires in five minutes.",
+    "id": "n-e6b461faeba5e1965a80",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Verification code"
+  },
+  {
+    "app": "Gmail",
+    "app_type": "email",
+    "body": "Can you review the prototype at 2 in room 204?",
+    "id": "n-a54d56fcbb99e7e272d5",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "Maya Chen",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Sequoia review"
+  },
+  {
+    "app": "Canvas",
+    "app_type": "school",
+    "body": "Homework 2 grades are available.",
+    "id": "n-ede0339e58eb3c6fd0fa",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "CSE 214: HW2"
+  },
+  {
+    "app": "Device",
+    "app_type": "system",
+    "body": "Only 120 MB of device storage remains.",
+    "id": "n-91c7971c10b53b54835a",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Low storage"
+  },
+  {
+    "app": "Shop",
+    "app_type": "shopping",
+    "body": "Order 96080, ergonomic desk chair, is on the way.",
+    "id": "n-5df97296f6f13d12c744",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Chair dispatched"
+  },
+  {
+    "app": "Gmail",
+    "app_type": "email",
+    "body": "Review the café notes: https://example.invalid/review/90021\nKeep “naïve” and résumé accents.",
+    "id": "n-a1eb74db83e4b90f54df",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "Zoë García",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Willow: café notes"
+  },
+  {
+    "app": "Gmail",
+    "app_type": "email",
+    "body": "Please sign the lease by Thursday.",
+    "id": "n-079f0e6c4d644d10d917",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "Landlord",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Lease for apartment 63905"
+  },
+  {
+    "app": "Monitor",
+    "app_type": "system",
+    "body": "All production checks are green.",
+    "id": "n-49d87dccddb8374a0201",
+    "occurred_at": "2026-11-10T13:01:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:01:00+00:00",
+    "title": "Cedar health"
+  },
+  {
+    "app": "Rail",
+    "app_type": "travel",
+    "body": "Booking 22925: your ticket to Park Lane is ready.",
+    "id": "n-5714c139bcf30417e436",
+    "occurred_at": "2026-11-10T13:01:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:01:00+00:00",
+    "title": "Ticket ready"
+  },
+  {
+    "app": "Messages",
+    "app_type": "sms",
+    "body": "Did you spend $84.50 at Park Lane? Reply YES or NO.",
+    "id": "n-8928e955f5cfafe34210",
+    "occurred_at": "2026-11-10T13:01:00+00:00",
+    "sender": "Bank",
+    "timestamp": "2026-11-10T13:01:00+00:00",
+    "title": "Purchase verification"
+  },
+  {
+    "app": "Messages",
+    "app_type": "sms",
+    "body": "Please check the results section before submission.",
+    "id": "n-7e7ed223bd2d6c86035c",
+    "occurred_at": "2026-11-10T13:03:00+00:00",
+    "sender": "Elena Cruz",
+    "timestamp": "2026-11-10T13:03:00+00:00",
+    "title": "Sequoia manuscript"
+  },
+  {
+    "app": "Shop",
+    "app_type": "shopping",
+    "body": "Order 41751, reading lamp, leaves our warehouse today.",
+    "id": "n-243673d0323a1d481557",
+    "occurred_at": "2026-11-10T13:04:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:04:00+00:00",
+    "title": "Lamp dispatched"
+  },
+  {
+    "app": "Gmail",
+    "app_type": "email",
+    "body": "Please check question 4 on my homework 2 submission.",
+    "id": "n-124e9067a2f1431222b8",
+    "occurred_at": "2026-11-10T13:08:00+00:00",
+    "sender": "Elena Cruz",
+    "timestamp": "2026-11-10T13:08:00+00:00",
+    "title": "HW2 regrade, CSE 214"
+  },
+  {
+    "app": "Device",
+    "app_type": "system",
+    "body": "Your keyboard disconnected.",
+    "id": "n-1ea93934ba2b62bf9e77",
+    "occurred_at": "2026-11-10T13:08:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:08:00+00:00",
+    "title": "Bluetooth disconnected"
+  },
+  {
+    "app": "Canvas",
+    "app_type": "school",
+    "body": "Homework 3 closes Friday at midnight.",
+    "id": "n-51ddd71ead2995b56d2d",
+    "occurred_at": "2026-11-10T13:10:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:10:00+00:00",
+    "title": "CSE 214: HW3"
+  },
+  {
+    "app": "Weather",
+    "app_type": "chat",
+    "body": "UV exposure is very high at midday.",
+    "id": "n-a48cc7df5534c22bbe14",
+    "occurred_at": "2026-11-10T13:10:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:10:00+00:00",
+    "title": "UV index"
+  },
+  {
+    "app": "Slack",
+    "app_type": "chat",
+    "body": "Literal sample: <script>alert(\"review\")</script> & tea ☕. This belongs in our café document.",
+    "id": "n-89e6a00a0896c852a1e5",
+    "occurred_at": "2026-11-10T13:10:00+00:00",
+    "sender": "Zoë García",
+    "timestamp": "2026-11-10T13:10:00+00:00",
+    "title": "Willow: café notes"
+  },
+  {
+    "app": "Sign",
+    "app_type": "work",
+    "body": "The lease signature was recorded.",
+    "id": "n-e9a6c4411e5f02b4ebfd",
+    "occurred_at": "2026-11-10T13:10:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:10:00+00:00",
+    "title": "Apartment 63905"
+  },
+  {
+    "app": "Calendar",
+    "app_type": "calendar",
+    "body": "Starts at 14:00 in Studio C.",
+    "id": "n-2e7c09e39a47d80712bb",
+    "occurred_at": "2026-11-10T13:12:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:12:00+00:00",
+    "title": "PR"
+  },
+  {
+    "app": "Gmail",
+    "app_type": "email",
+    "body": "Your rail ticket to Park Lane is attached.",
+    "id": "n-2a2233a70d540b050f3c",
+    "occurred_at": "2026-11-10T13:12:00+00:00",
+    "sender": "Rail",
+    "timestamp": "2026-11-10T13:12:00+00:00",
+    "title": "Booking 22925"
+  },
+  {
+    "app": "Slack",
+    "app_type": "chat",
+    "body": "Moving our design review to 3:30. Room 204 is unchanged.",
+    "id": "n-19068f3e667a45779412",
+    "occurred_at": "2026-11-10T13:12:00+00:00",
+    "sender": "Maya Chen",
+    "timestamp": "2026-11-10T13:12:00+00:00",
+    "title": "#Sequoia"
+  },
+  {
+    "app": "Courier",
+    "app_type": "delivery",
+    "body": "Your chair will arrive by 6 PM.",
+    "id": "n-61893908ec7225afbb40",
+    "occurred_at": "2026-11-10T13:15:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:15:00+00:00",
+    "title": "Parcel 96080"
+  },
+  {
+    "app": "Todoist",
+    "app_type": "task",
+    "body": "Approve Zoë’s café notes.",
+    "id": "n-1cfb0356dab67c9350fe",
+    "occurred_at": "2026-11-10T13:15:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:15:00+00:00",
+    "title": "Willow document"
+  },
+  {
+    "app": "Bookings",
+    "app_type": "food",
+    "body": "Your dinner table for two is confirmed for 19:00.",
+    "id": "n-23f8cf34313a0d974ab7",
+    "occurred_at": "2026-11-10T13:20:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:20:00+00:00",
+    "title": "Elm Corner"
+  },
+  {
+    "app": "Gmail",
+    "app_type": "email",
+    "body": "Your report about the $84.50 transaction has been received.",
+    "id": "n-27c50ff864149dd8172f",
+    "occurred_at": "2026-11-10T13:20:00+00:00",
+    "sender": "Bank",
+    "timestamp": "2026-11-10T13:20:00+00:00",
+    "title": "Card dispute: Park Lane"
+  },
+  {
+    "app": "Courier",
+    "app_type": "delivery",
+    "body": "The reading lamp is delayed until Monday.",
+    "id": "n-a8948532bdbc4dc47ae4",
+    "occurred_at": "2026-11-10T13:20:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:20:00+00:00",
+    "title": "Parcel 41751"
+  },
+  {
+    "app": "Messages",
+    "app_type": "sms",
+    "body": "okay 👍",
+    "id": "n-d4bae6c1d253d1f77880",
+    "occurred_at": "2026-11-10T13:20:00+00:00",
+    "sender": "Sam Rivera",
+    "timestamp": "2026-11-10T13:20:00+00:00",
+    "title": ""
+  },
+  {
+    "app": "Gmail",
+    "app_type": "email",
+    "body": "The corrected results section is attached.",
+    "id": "n-9becce8b4c4c356f3072",
+    "occurred_at": "2026-11-10T13:25:00+00:00",
+    "sender": "Elena Cruz",
+    "timestamp": "2026-11-10T13:25:00+00:00",
+    "title": "Sequoia manuscript proofs"
+  },
+  {
+    "app": "Account",
+    "app_type": "system",
+    "body": "Use 947594 to sign in to your learning account.",
+    "id": "n-dfed9fed0e8d5338396b",
+    "occurred_at": "2026-11-10T13:30:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:30:00+00:00",
+    "title": "Sign-in request"
+  },
+  {
+    "app": "Calendar",
+    "app_type": "calendar",
+    "body": "Updated: 15:30–16:00, room 204.",
+    "id": "n-1341f39d83865b4c4bf7",
+    "occurred_at": "2026-11-10T13:30:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:30:00+00:00",
+    "title": "Sequoia review"
+  },
+  {
+    "app": "Todoist",
+    "app_type": "task",
+    "body": "Finish homework 3, questions 1–5.",
+    "id": "n-685f81c269bc7dd9f4d9",
+    "occurred_at": "2026-11-10T13:40:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:40:00+00:00",
+    "title": "CSE 214 HW3"
+  },
+  {
+    "app": "Storage",
+    "app_type": "system",
+    "body": "Connect to Wi-Fi to resume your device backup.",
+    "id": "n-8437381e0276572d2c0f",
+    "occurred_at": "2026-11-10T13:48:57+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:48:57+00:00",
+    "title": "Backup paused"
+  },
+  {
+    "app": "Gmail",
+    "app_type": "email",
+    "body": "Learn to run a design review. Registration opens next month.",
+    "id": "n-e99ecc4e67286aaf3ba2",
+    "occurred_at": "2026-11-10T13:50:00+00:00",
+    "sender": "Learning Center",
+    "timestamp": "2026-11-10T13:50:00+00:00",
+    "title": "Design review workshop"
+  },
+  {
+    "app": "Gmail",
+    "app_type": "email",
+    "body": "The Studio C review agenda is ready.",
+    "id": "n-2b71208f3ad754042af2",
+    "occurred_at": "2026-11-10T14:30:00+00:00",
+    "sender": "Noor Ali",
+    "timestamp": "2026-11-10T14:30:00+00:00",
+    "title": "Willow review"
+  },
+  {
+    "app": "News",
+    "app_type": "news",
+    "body": "The city council approved a new tram route.",
+    "id": "n-6ef8545fb4ff97163c59",
+    "occurred_at": "2026-11-10T15:12:49+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T15:12:49+00:00",
+    "title": "City transport"
+  },
+  {
+    "app": "News",
+    "app_type": "news",
+    "body": "The city council approved a new tram route.",
+    "id": "n-f926f48b91f0998cbe12",
+    "occurred_at": "2026-11-10T15:31:47+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T15:31:47+00:00",
+    "title": "City transport"
+  },
+  {
+    "app": "Social",
+    "app_type": "social",
+    "body": "Elena Cruz reacted to your landscape photo.",
+    "id": "n-e63368285446ccfb3c54",
+    "occurred_at": "2026-11-10T15:50:29+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T15:50:29+00:00",
+    "title": "Photo reaction"
+  },
+  {
+    "app": "Account",
+    "app_type": "system",
+    "body": "A sign-in from a new browser needs your approval.",
+    "id": "n-e40faea3841b06aff227",
+    "occurred_at": "2026-11-10T16:03:30+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T16:03:30+00:00",
+    "title": "Login attempt"
+  },
+  {
+    "app": "Store",
+    "app_type": "shopping",
+    "body": "Members get free shipping on stationery today.",
+    "id": "n-57d6e5abc9955aba1a1c",
+    "occurred_at": "2026-11-10T16:17:55+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T16:17:55+00:00",
+    "title": "Member offer"
+  },
+  {
+    "app": "Store",
+    "app_type": "shopping",
+    "body": "Members get free shipping on stationery today.",
+    "id": "n-cac51125cb7a4b4c7120",
+    "occurred_at": "2026-11-10T16:21:32+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T16:21:32+00:00",
+    "title": "Member offer"
+  },
+  {
+    "app": "Social",
+    "app_type": "social",
+    "body": "Alex Kim reacted to your landscape photo.",
+    "id": "n-92941fa2222ec6db012f",
+    "occurred_at": "2026-11-10T16:22:55+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T16:22:55+00:00",
+    "title": "Photo reaction"
+  },
+  {
+    "app": "Identity",
+    "app_type": "system",
+    "body": "Your one-time access code: 432156.",
+    "id": "n-ca5158ed1559d5f7dda5",
+    "occurred_at": "2026-11-10T16:25:30+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T16:25:30+00:00",
+    "title": "Access token"
+  },
+  {
+    "app": "News",
+    "app_type": "news",
+    "body": "The city council approved a new tram route.",
+    "id": "n-614a4eecd176f9aed117",
+    "occurred_at": "2026-11-10T16:57:51+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T16:57:51+00:00",
+    "title": "City transport"
+  },
+  {
+    "app": "Social",
+    "app_type": "social",
+    "body": "Maya Chen reacted to your landscape photo.",
+    "id": "n-a4f4d5f9091e7d1f3967",
+    "occurred_at": "2026-11-10T17:44:05+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T17:44:05+00:00",
+    "title": "Photo reaction"
+  },
+  {
+    "app": "Storage",
+    "app_type": "system",
+    "body": "Connect to Wi-Fi to resume your device backup.",
+    "id": "n-c3a145a452353132d3bf",
+    "occurred_at": "2026-11-10T17:52:10+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T17:52:10+00:00",
+    "title": "Backup paused"
+  },
+  {
+    "app": "Social",
+    "app_type": "social",
+    "body": "Elena Cruz reacted to your landscape photo.",
+    "id": "n-badb4352fd9cf0b6d059",
+    "occurred_at": "2026-11-10T18:16:27+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T18:16:27+00:00",
+    "title": "Photo reaction"
+  },
+  {
+    "app": "Storage",
+    "app_type": "system",
+    "body": "Connect to Wi-Fi to resume your device backup.",
+    "id": "n-ed23a3c5ff8bb2a92de6",
+    "occurred_at": "2026-11-10T18:22:41+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T18:22:41+00:00",
+    "title": "Backup paused"
+  },
+  {
+    "app": "Identity",
+    "app_type": "system",
+    "body": "Your one-time access code: 792208.",
+    "id": "n-7e48c1366f382c62e122",
+    "occurred_at": "2026-11-10T19:34:37+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T19:34:37+00:00",
+    "title": "Access token"
+  },
+  {
+    "app": "Identity",
+    "app_type": "system",
+    "body": "Your one-time access code: 348868.",
+    "id": "n-d9c19b6760f7f80da8e4",
+    "occurred_at": "2026-11-10T19:49:07+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T19:49:07+00:00",
+    "title": "Access token"
+  },
+  {
+    "app": "Identity",
+    "app_type": "system",
+    "body": "Your one-time access code: 147511.",
+    "id": "n-dbc270f6b32c0e8a13ac",
+    "occurred_at": "2026-11-10T19:50:46+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T19:50:46+00:00",
+    "title": "Access token"
+  },
+  {
+    "app": "Social",
+    "app_type": "social",
+    "body": "Alex Kim reacted to your landscape photo.",
+    "id": "n-ab664f3cbfbee0f24e63",
+    "occurred_at": "2026-11-10T20:06:47+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T20:06:47+00:00",
+    "title": "Photo reaction"
+  },
+  {
+    "app": "Social",
+    "app_type": "social",
+    "body": "Sam Rivera reacted to your landscape photo.",
+    "id": "n-b7bcc214905705c878d7",
+    "occurred_at": "2026-11-10T20:50:17+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T20:50:17+00:00",
+    "title": "Photo reaction"
+  },
+  {
+    "app": "Social",
+    "app_type": "social",
+    "body": "Maya Chen reacted to your landscape photo.",
+    "id": "n-0538d680dc6c09359c6c",
+    "occurred_at": "2026-11-10T20:54:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T20:54:00+00:00",
+    "title": "Photo reaction"
+  },
+  {
+    "app": "News",
+    "app_type": "news",
+    "body": "The city council approved a new tram route.",
+    "id": "n-476b8c973430bb26a59e",
+    "occurred_at": "2026-11-10T20:57:50+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T20:57:50+00:00",
+    "title": "City transport"
+  },
+  {
+    "app": "Storage",
+    "app_type": "system",
+    "body": "Connect to Wi-Fi to resume your device backup.",
+    "id": "n-0d499763d6fb8b5b2311",
+    "occurred_at": "2026-11-10T22:41:16+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T22:41:16+00:00",
+    "title": "Backup paused"
+  },
+  {
+    "app": "Identity",
+    "app_type": "system",
+    "body": "Your one-time access code: 044151.",
+    "id": "n-1625b8e2848f43ca32ad",
+    "occurred_at": "2026-11-10T23:30:07+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T23:30:07+00:00",
+    "title": "Access token"
+  },
+  {
+    "app": "Store",
+    "app_type": "shopping",
+    "body": "Members get free shipping on stationery today.",
+    "id": "n-85d171499ce07d54eed6",
+    "occurred_at": "2026-11-10T23:57:26+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T23:57:26+00:00",
+    "title": "Member offer"
+  },
+  {
+    "app": "Store",
+    "app_type": "shopping",
+    "body": "Members get free shipping on stationery today.",
+    "id": "n-22d298a4d2bd175b52ef",
+    "occurred_at": "2026-11-11T00:23:41+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T00:23:41+00:00",
+    "title": "Member offer"
+  },
+  {
+    "app": "Social",
+    "app_type": "social",
+    "body": "Alex Kim reacted to your landscape photo.",
+    "id": "n-46920659eb336213a04e",
+    "occurred_at": "2026-11-11T00:26:42+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T00:26:42+00:00",
+    "title": "Photo reaction"
+  },
+  {
+    "app": "Identity",
+    "app_type": "system",
+    "body": "Your one-time access code: 227052.",
+    "id": "n-2b4e8f4ce99005fa027b",
+    "occurred_at": "2026-11-11T00:28:23+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T00:28:23+00:00",
+    "title": "Access token"
+  },
+  {
+    "app": "Store",
+    "app_type": "shopping",
+    "body": "Members get free shipping on stationery today.",
+    "id": "n-e78103afe0c67cb40302",
+    "occurred_at": "2026-11-11T00:36:28+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T00:36:28+00:00",
+    "title": "Member offer"
+  },
+  {
+    "app": "Identity",
+    "app_type": "system",
+    "body": "Your one-time access code: 322132.",
+    "id": "n-299235cc97cfe5adf776",
+    "occurred_at": "2026-11-11T01:36:29+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T01:36:29+00:00",
+    "title": "Access token"
+  },
+  {
+    "app": "Social",
+    "app_type": "social",
+    "body": "Arjun Rao reacted to your landscape photo.",
+    "id": "n-3c4ac996aafabc3223bd",
+    "occurred_at": "2026-11-11T01:51:13+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T01:51:13+00:00",
+    "title": "Photo reaction"
+  },
+  {
+    "app": "News",
+    "app_type": "news",
+    "body": "The city council approved a new tram route.",
+    "id": "n-6c8fd07f3e5db5b312cc",
+    "occurred_at": "2026-11-11T01:56:21+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T01:56:21+00:00",
+    "title": "City transport"
+  },
+  {
+    "app": "Account",
+    "app_type": "system",
+    "body": "A sign-in from a new browser needs your approval.",
+    "id": "n-42f62ea667c3824bebfc",
+    "occurred_at": "2026-11-11T01:59:24+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T01:59:24+00:00",
+    "title": "Login attempt"
+  },
+  {
+    "app": "News",
+    "app_type": "news",
+    "body": "The city council approved a new tram route.",
+    "id": "n-77b60b1180316ea763d8",
+    "occurred_at": "2026-11-11T02:02:48+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T02:02:48+00:00",
+    "title": "City transport"
+  },
+  {
+    "app": "News",
+    "app_type": "news",
+    "body": "The city council approved a new tram route.",
+    "id": "n-e5721341b692f4e50385",
+    "occurred_at": "2026-11-11T03:11:34+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T03:11:34+00:00",
+    "title": "City transport"
+  },
+  {
+    "app": "Identity",
+    "app_type": "system",
+    "body": "Your one-time access code: 495904.",
+    "id": "n-52fedf8d38312f8ae299",
+    "occurred_at": "2026-11-11T03:20:42+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T03:20:42+00:00",
+    "title": "Access token"
+  },
+  {
+    "app": "Identity",
+    "app_type": "system",
+    "body": "Your one-time access code: 926318.",
+    "id": "n-ba1798392b621ef1cb61",
+    "occurred_at": "2026-11-11T03:28:39+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T03:28:39+00:00",
+    "title": "Access token"
+  },
+  {
+    "app": "Social",
+    "app_type": "social",
+    "body": "Alex Kim reacted to your landscape photo.",
+    "id": "n-6097b47835d0d92592ae",
+    "occurred_at": "2026-11-11T04:01:47+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T04:01:47+00:00",
+    "title": "Photo reaction"
+  },
+  {
+    "app": "Social",
+    "app_type": "social",
+    "body": "Noor Ali reacted to your landscape photo.",
+    "id": "n-1f5e2d0693cfc580bcf4",
+    "occurred_at": "2026-11-11T04:12:37+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T04:12:37+00:00",
+    "title": "Photo reaction"
+  },
+  {
+    "app": "Account",
+    "app_type": "system",
+    "body": "A sign-in from a new browser needs your approval.",
+    "id": "n-2a619627f9efa0c943e0",
+    "occurred_at": "2026-11-11T04:22:54+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T04:22:54+00:00",
+    "title": "Login attempt"
+  },
+  {
+    "app": "Pager",
+    "app_type": "work",
+    "body": "Incident 64542: connection failures.",
+    "id": "n-9e8f440a3707f8d1743f",
+    "occurred_at": "2026-11-11T04:40:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T04:40:00+00:00",
+    "title": "Juniper database unavailable"
+  },
+  {
+    "app": "Account",
+    "app_type": "system",
+    "body": "A sign-in from a new browser needs your approval.",
+    "id": "n-20f9354d830bad984370",
+    "occurred_at": "2026-11-11T04:54:54+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T04:54:54+00:00",
+    "title": "Login attempt"
+  },
+  {
+    "app": "Slack",
+    "app_type": "chat",
+    "body": "Restarting the connection pool.",
+    "id": "n-b58f43b4d7fb6a28ac9b",
+    "occurred_at": "2026-11-11T05:05:00+00:00",
+    "sender": "Elena Cruz",
+    "timestamp": "2026-11-11T05:05:00+00:00",
+    "title": "Juniper incident 64542"
+  },
+  {
+    "app": "Storage",
+    "app_type": "system",
+    "body": "Connect to Wi-Fi to resume your device backup.",
+    "id": "n-d30612945ab349716f6d",
+    "occurred_at": "2026-11-11T05:32:23+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T05:32:23+00:00",
+    "title": "Backup paused"
+  },
+  {
+    "app": "Store",
+    "app_type": "shopping",
+    "body": "Members get free shipping on stationery today.",
+    "id": "n-ac3ddd8fa907d576eebf",
+    "occurred_at": "2026-11-11T05:53:20+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T05:53:20+00:00",
+    "title": "Member offer"
+  },
+  {
+    "app": "Pager",
+    "app_type": "work",
+    "body": "Incident 64542 resolved.",
+    "id": "n-2e7f774ad65e4aef7b48",
+    "occurred_at": "2026-11-11T06:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T06:00:00+00:00",
+    "title": "Juniper restored"
+  },
+  {
+    "app": "News",
+    "app_type": "news",
+    "body": "The city council approved a new tram route.",
+    "id": "n-b2313b278a81117b4d02",
+    "occurred_at": "2026-11-11T06:05:16+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T06:05:16+00:00",
+    "title": "City transport"
+  },
+  {
+    "app": "Account",
+    "app_type": "system",
+    "body": "A sign-in from a new browser needs your approval.",
+    "id": "n-f9e425b7abadb5cd7bb9",
+    "occurred_at": "2026-11-11T06:07:14+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T06:07:14+00:00",
+    "title": "Login attempt"
+  },
+  {
+    "app": "News",
+    "app_type": "news",
+    "body": "The city council approved a new tram route.",
+    "id": "n-2857f683db475e647014",
+    "occurred_at": "2026-11-11T06:14:07+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T06:14:07+00:00",
+    "title": "City transport"
+  },
+  {
+    "app": "Storage",
+    "app_type": "system",
+    "body": "Connect to Wi-Fi to resume your device backup.",
+    "id": "n-e9e2341592970240b3bc",
+    "occurred_at": "2026-11-11T06:20:20+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T06:20:20+00:00",
+    "title": "Backup paused"
+  },
+  {
+    "app": "Social",
+    "app_type": "social",
+    "body": "Elena Cruz reacted to your landscape photo.",
+    "id": "n-91ed21454c8d85bc10c6",
+    "occurred_at": "2026-11-11T06:33:29+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T06:33:29+00:00",
+    "title": "Photo reaction"
+  },
+  {
+    "app": "Social",
+    "app_type": "social",
+    "body": "Alex Kim reacted to your landscape photo.",
+    "id": "n-0ad3bf0badb463c92a3a",
+    "occurred_at": "2026-11-11T06:35:45+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T06:35:45+00:00",
+    "title": "Photo reaction"
+  },
+  {
+    "app": "News",
+    "app_type": "news",
+    "body": "The city council approved a new tram route.",
+    "id": "n-26839a5f1dc1cb316f6e",
+    "occurred_at": "2026-11-11T07:12:19+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T07:12:19+00:00",
+    "title": "City transport"
+  },
+  {
+    "app": "Storage",
+    "app_type": "system",
+    "body": "Connect to Wi-Fi to resume your device backup.",
+    "id": "n-74c4622b6fe7b319d879",
+    "occurred_at": "2026-11-11T07:17:31+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T07:17:31+00:00",
+    "title": "Backup paused"
+  },
+  {
+    "app": "Account",
+    "app_type": "system",
+    "body": "A sign-in from a new browser needs your approval.",
+    "id": "n-e854e574f95dcc452608",
+    "occurred_at": "2026-11-11T07:49:36+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T07:49:36+00:00",
+    "title": "Login attempt"
+  },
+  {
+    "app": "Storage",
+    "app_type": "system",
+    "body": "Connect to Wi-Fi to resume your device backup.",
+    "id": "n-1509854feedb14c6cfe1",
+    "occurred_at": "2026-11-11T08:06:38+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T08:06:38+00:00",
+    "title": "Backup paused"
+  },
+  {
+    "app": "Identity",
+    "app_type": "system",
+    "body": "Your one-time access code: 651774.",
+    "id": "n-8bf8bafb99e704811024",
+    "occurred_at": "2026-11-11T08:36:24+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T08:36:24+00:00",
+    "title": "Access token"
+  },
+  {
+    "app": "Storage",
+    "app_type": "system",
+    "body": "Connect to Wi-Fi to resume your device backup.",
+    "id": "n-48643cab01c304bedd2f",
+    "occurred_at": "2026-11-11T08:47:47+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T08:47:47+00:00",
+    "title": "Backup paused"
+  },
+  {
+    "app": "Store",
+    "app_type": "shopping",
+    "body": "Members get free shipping on stationery today.",
+    "id": "n-e7b245b341e66248bbaa",
+    "occurred_at": "2026-11-11T09:12:39+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T09:12:39+00:00",
+    "title": "Member offer"
+  },
+  {
+    "app": "Identity",
+    "app_type": "system",
+    "body": "Your one-time access code: 286688.",
+    "id": "n-86b59ba83100d4d294a0",
+    "occurred_at": "2026-11-11T09:32:58+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T09:32:58+00:00",
+    "title": "Access token"
+  },
+  {
+    "app": "Social",
+    "app_type": "social",
+    "body": "Sam Rivera reacted to your landscape photo.",
+    "id": "n-5beff5d29ca8392e85f5",
+    "occurred_at": "2026-11-11T09:35:21+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T09:35:21+00:00",
+    "title": "Photo reaction"
+  },
+  {
+    "app": "Social",
+    "app_type": "social",
+    "body": "Elena Cruz reacted to your landscape photo.",
+    "id": "n-7d3da59d1eca7dda3d78",
+    "occurred_at": "2026-11-11T09:38:24+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T09:38:24+00:00",
+    "title": "Photo reaction"
+  },
+  {
+    "app": "Account",
+    "app_type": "system",
+    "body": "A sign-in from a new browser needs your approval.",
+    "id": "n-a4f0b098011b4520c3af",
+    "occurred_at": "2026-11-11T10:44:53+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T10:44:53+00:00",
+    "title": "Login attempt"
+  },
+  {
+    "app": "Storage",
+    "app_type": "system",
+    "body": "Connect to Wi-Fi to resume your device backup.",
+    "id": "n-70c9f1d3a5fd2a634581",
+    "occurred_at": "2026-11-11T10:47:59+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T10:47:59+00:00",
+    "title": "Backup paused"
+  },
+  {
+    "app": "Account",
+    "app_type": "system",
+    "body": "A sign-in from a new browser needs your approval.",
+    "id": "n-28632e2bb17dea10b2ac",
+    "occurred_at": "2026-11-11T11:07:06+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T11:07:06+00:00",
+    "title": "Login attempt"
+  },
+  {
+    "app": "Identity",
+    "app_type": "system",
+    "body": "Your one-time access code: 589579.",
+    "id": "n-e431dd113d6b7811bf96",
+    "occurred_at": "2026-11-11T11:31:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T11:31:00+00:00",
+    "title": "Access token"
+  },
+  {
+    "app": "Identity",
+    "app_type": "system",
+    "body": "Your one-time access code: 040459.",
+    "id": "n-a24790c509a8246d24a7",
+    "occurred_at": "2026-11-11T12:05:08+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T12:05:08+00:00",
+    "title": "Access token"
+  },
+  {
+    "app": "Storage",
+    "app_type": "system",
+    "body": "Connect to Wi-Fi to resume your device backup.",
+    "id": "n-a02c7167eb38588602f4",
+    "occurred_at": "2026-11-11T12:18:42+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T12:18:42+00:00",
+    "title": "Backup paused"
+  },
+  {
+    "app": "Identity",
+    "app_type": "system",
+    "body": "Your one-time access code: 992058.",
+    "id": "n-9c7852c9cf7126c66ada",
+    "occurred_at": "2026-11-11T12:51:46+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T12:51:46+00:00",
+    "title": "Access token"
+  },
+  {
+    "app": "Identity",
+    "app_type": "system",
+    "body": "Your one-time access code: 306622.",
+    "id": "n-a965db19cbfb3a743e82",
+    "occurred_at": "2026-11-11T13:13:39+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T13:13:39+00:00",
+    "title": "Access token"
+  },
+  {
+    "app": "News",
+    "app_type": "news",
+    "body": "The city council approved a new tram route.",
+    "id": "n-4eda5f5587bbde9496b8",
+    "occurred_at": "2026-11-11T13:28:10+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T13:28:10+00:00",
+    "title": "City transport"
+  },
+  {
+    "app": "Identity",
+    "app_type": "system",
+    "body": "Your one-time access code: 280788.",
+    "id": "n-20b818fab38ee683a753",
+    "occurred_at": "2026-11-11T13:40:58+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T13:40:58+00:00",
+    "title": "Access token"
+  },
+  {
+    "app": "Social",
+    "app_type": "social",
+    "body": "Sam Rivera reacted to your landscape photo.",
+    "id": "n-d268d7f5200e411e2398",
+    "occurred_at": "2026-11-11T13:43:25+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T13:43:25+00:00",
+    "title": "Photo reaction"
+  },
+  {
+    "app": "Store",
+    "app_type": "shopping",
+    "body": "Members get free shipping on stationery today.",
+    "id": "n-5729e9efb40f03b58470",
+    "occurred_at": "2026-11-11T13:45:44+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T13:45:44+00:00",
+    "title": "Member offer"
+  },
+  {
+    "app": "Storage",
+    "app_type": "system",
+    "body": "Connect to Wi-Fi to resume your device backup.",
+    "id": "n-71e8990305a7c8c81fc4",
+    "occurred_at": "2026-11-11T14:02:19+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T14:02:19+00:00",
+    "title": "Backup paused"
+  },
+  {
+    "app": "Account",
+    "app_type": "system",
+    "body": "A sign-in from a new browser needs your approval.",
+    "id": "n-26a8f0e5017e460b3f85",
+    "occurred_at": "2026-11-11T14:36:40+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T14:36:40+00:00",
+    "title": "Login attempt"
+  },
+  {
+    "app": "News",
+    "app_type": "news",
+    "body": "The city council approved a new tram route.",
+    "id": "n-1ffa4748a297b901f050",
+    "occurred_at": "2026-11-11T14:38:12+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T14:38:12+00:00",
+    "title": "City transport"
+  },
+  {
+    "app": "Storage",
+    "app_type": "system",
+    "body": "Connect to Wi-Fi to resume your device backup.",
+    "id": "n-b655debd8d71a2cabdc9",
+    "occurred_at": "2026-11-11T14:58:16+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T14:58:16+00:00",
+    "title": "Backup paused"
+  },
+  {
+    "app": "Storage",
+    "app_type": "system",
+    "body": "Connect to Wi-Fi to resume your device backup.",
+    "id": "n-7d3785253354f1fb8c1e",
+    "occurred_at": "2026-11-11T15:26:17+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T15:26:17+00:00",
+    "title": "Backup paused"
+  },
+  {
+    "app": "News",
+    "app_type": "news",
+    "body": "The city council approved a new tram route.",
+    "id": "n-220b329566bc4618ab96",
+    "occurred_at": "2026-11-11T16:38:07+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T16:38:07+00:00",
+    "title": "City transport"
+  },
+  {
+    "app": "Identity",
+    "app_type": "system",
+    "body": "Your one-time access code: 306711.",
+    "id": "n-3ed79c456b997f0f2f56",
+    "occurred_at": "2026-11-11T16:50:19+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T16:50:19+00:00",
+    "title": "Access token"
+  },
+  {
+    "app": "News",
+    "app_type": "news",
+    "body": "The city council approved a new tram route.",
+    "id": "n-34131bb94f7997d620eb",
+    "occurred_at": "2026-11-11T17:08:22+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T17:08:22+00:00",
+    "title": "City transport"
+  },
+  {
+    "app": "Storage",
+    "app_type": "system",
+    "body": "Connect to Wi-Fi to resume your device backup.",
+    "id": "n-7d977096b85d11272b3b",
+    "occurred_at": "2026-11-11T18:09:05+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T18:09:05+00:00",
+    "title": "Backup paused"
+  },
+  {
+    "app": "News",
+    "app_type": "news",
+    "body": "The city council approved a new tram route.",
+    "id": "n-14f5c0ef93eaef644aa8",
+    "occurred_at": "2026-11-11T18:21:31+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T18:21:31+00:00",
+    "title": "City transport"
+  },
+  {
+    "app": "Account",
+    "app_type": "system",
+    "body": "A sign-in from a new browser needs your approval.",
+    "id": "n-4a1d88b4587ebbcf1823",
+    "occurred_at": "2026-11-11T18:24:45+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T18:24:45+00:00",
+    "title": "Login attempt"
+  },
+  {
+    "app": "Social",
+    "app_type": "social",
+    "body": "Arjun Rao reacted to your landscape photo.",
+    "id": "n-aa0dba45df8784956125",
+    "occurred_at": "2026-11-11T18:41:19+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T18:41:19+00:00",
+    "title": "Photo reaction"
+  },
+  {
+    "app": "Gmail",
+    "app_type": "email",
+    "body": "Brake replacement finished; your bike is ready.",
+    "id": "n-8819b2a161b076d63075",
+    "occurred_at": "2026-11-11T19:00:00+00:00",
+    "sender": "Workshop",
+    "timestamp": "2026-11-11T19:00:00+00:00",
+    "title": "Repair 81594 complete"
+  }
+]

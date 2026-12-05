@@ -1,0 +1,912 @@
+[
+  {
+    "app": "Shop",
+    "app_type": "shopping",
+    "body": "Your camera is out for delivery.",
+    "id": "n-37c55cf93e73ee46db73",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Camera 55228"
+  },
+  {
+    "app": "Gmail",
+    "app_type": "email",
+    "body": "We will meet in room 102 at 11.",
+    "id": "n-b20b1af9d574adddf71d",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "Alex Kim",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Cedar planning"
+  },
+  {
+    "app": "CourseChat",
+    "app_type": "chat",
+    "body": "The final exam starts Friday at 9.",
+    "id": "n-0c58beb7b471d06cfcfe",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "CSE 518 final"
+  },
+  {
+    "app": "Bookings",
+    "app_type": "food",
+    "body": "Mesa confirmada para las ocho, dos personas.",
+    "id": "n-f2cb9ef8d296ba61f597",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Reserva 50644: Elm Corner"
+  },
+  {
+    "app": "Shop",
+    "app_type": "shopping",
+    "body": "The jacket return label is ready.",
+    "id": "n-1e1b5ea0ba6135c0176f",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Return 27251 accepted"
+  },
+  {
+    "app": "Messages",
+    "app_type": "sms",
+    "body": "Your share of our dinner is $42.",
+    "id": "n-296b19d57a3fb3e61d8f",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "Elena Cruz",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Dinner at Riverside"
+  },
+  {
+    "app": "Slack",
+    "app_type": "chat",
+    "body": "The Juniper quarterly report needs a final proofread.",
+    "id": "n-8647dc18661fe61d463d",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "Elena Cruz",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Team chat"
+  },
+  {
+    "app": "Support",
+    "app_type": "work",
+    "body": "Your account export is ready for download.",
+    "id": "n-a5f91a317ab19b0e9132",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Ticket 88475"
+  },
+  {
+    "app": "Calendar",
+    "app_type": "calendar",
+    "body": "Starts in ten minutes, Building C.",
+    "id": "n-8da5bde901429b5a63ea",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Clinic appointment 97623"
+  },
+  {
+    "app": "Calendar",
+    "app_type": "calendar",
+    "body": "Starts in ten minutes, Building A.",
+    "id": "n-7a62cdec661326d63b2a",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Advisor appointment 33151"
+  },
+  {
+    "app": "Video",
+    "app_type": "media",
+    "body": "Alex Kim uploaded a video about restoring an old bicycle.",
+    "id": "n-7b563be019a81ec0c167",
+    "occurred_at": "2026-11-10T13:00:44+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:44+00:00",
+    "title": "New upload"
+  },
+  {
+    "app": "Cafe",
+    "app_type": "food",
+    "body": "You have earned a complimentary coffee this month.",
+    "id": "n-2f618614d82288848358",
+    "occurred_at": "2026-11-10T13:01:43+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:01:43+00:00",
+    "title": "Coffee reward"
+  },
+  {
+    "app": "Messages",
+    "app_type": "sms",
+    "body": "Please bring your insurance card to Building C.",
+    "id": "n-7bc4b202dbd99cb7d70b",
+    "occurred_at": "2026-11-10T13:02:00+00:00",
+    "sender": "Clinic",
+    "timestamp": "2026-11-10T13:02:00+00:00",
+    "title": "Appointment 97623"
+  },
+  {
+    "app": "Gmail",
+    "app_type": "email",
+    "body": "Bring your course selection form to Building A.",
+    "id": "n-03b4dd6c2b7c9fd28337",
+    "occurred_at": "2026-11-10T13:03:00+00:00",
+    "sender": "Advisor",
+    "timestamp": "2026-11-10T13:03:00+00:00",
+    "title": "Appointment 33151"
+  },
+  {
+    "app": "Cafe",
+    "app_type": "food",
+    "body": "You have earned a complimentary coffee this month.",
+    "id": "n-2df7bec9396971c688c6",
+    "occurred_at": "2026-11-10T13:03:19+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:03:19+00:00",
+    "title": "Coffee reward"
+  },
+  {
+    "app": "Updates",
+    "app_type": "system",
+    "body": "A restart is required to finish installing security updates.",
+    "id": "n-37d5f4b17de0b93ff2d3",
+    "occurred_at": "2026-11-10T13:03:37+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:03:37+00:00",
+    "title": "Restart pending"
+  },
+  {
+    "app": "Messages",
+    "app_type": "chat",
+    "body": "The moving van will arrive Saturday at 8.",
+    "id": "n-bebf32ded7fb3c0dcb40",
+    "occurred_at": "2026-11-10T13:04:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:04:00+00:00",
+    "title": "Moving to Riverside"
+  },
+  {
+    "app": "Wallet",
+    "app_type": "finance",
+    "body": "Was the attempted transfer to an unfamiliar payee yours? Review it now.",
+    "id": "n-06803c11a98373bfac3f",
+    "occurred_at": "2026-11-10T13:04:01+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:04:01+00:00",
+    "title": "Suspicious transfer"
+  },
+  {
+    "app": "Shop",
+    "app_type": "shopping",
+    "body": "Your router is out for delivery.",
+    "id": "n-aff1eabd82710167ef01",
+    "occurred_at": "2026-11-10T13:05:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:05:00+00:00",
+    "title": "Router 14698"
+  },
+  {
+    "app": "Secure",
+    "app_type": "system",
+    "body": "Confirm this request with PIN 527961; never disclose it.",
+    "id": "n-6207cb843c8d1ac1a0c6",
+    "occurred_at": "2026-11-10T13:06:12+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:06:12+00:00",
+    "title": "Verification challenge"
+  },
+  {
+    "app": "News",
+    "app_type": "news",
+    "body": "Strong coastal winds are expected through the afternoon.",
+    "id": "n-a396fa9fdad4d73775eb",
+    "occurred_at": "2026-11-10T13:06:23+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:06:23+00:00",
+    "title": "Coastal forecast"
+  },
+  {
+    "app": "Cafe",
+    "app_type": "food",
+    "body": "You have earned a complimentary coffee this month.",
+    "id": "n-88a9496d07dd54aaec58",
+    "occurred_at": "2026-11-10T13:08:11+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:08:11+00:00",
+    "title": "Coffee reward"
+  },
+  {
+    "app": "Video",
+    "app_type": "media",
+    "body": "Noor Ali uploaded a video about restoring an old bicycle.",
+    "id": "n-b40673758af663f1f5ab",
+    "occurred_at": "2026-11-10T13:09:34+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:09:34+00:00",
+    "title": "New upload"
+  },
+  {
+    "app": "Teams",
+    "app_type": "chat",
+    "body": "Correction: NOT room 102. The session is in room 201 at 11.",
+    "id": "n-3ddb1fd621c9ce147c77",
+    "occurred_at": "2026-11-10T13:10:00+00:00",
+    "sender": "Alex Kim",
+    "timestamp": "2026-11-10T13:10:00+00:00",
+    "title": "Cedar planning"
+  },
+  {
+    "app": "Messages",
+    "app_type": "sms",
+    "body": "Your electricity share for apartment 50653 is also $42.",
+    "id": "n-0915134f83fe4e784609",
+    "occurred_at": "2026-11-10T13:10:00+00:00",
+    "sender": "Elena Cruz",
+    "timestamp": "2026-11-10T13:10:00+00:00",
+    "title": "Electric bill"
+  },
+  {
+    "app": "News",
+    "app_type": "news",
+    "body": "Strong coastal winds are expected through the afternoon.",
+    "id": "n-62721bb01b0e7134962f",
+    "occurred_at": "2026-11-10T13:10:17+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:10:17+00:00",
+    "title": "Coastal forecast"
+  },
+  {
+    "app": "Wallet",
+    "app_type": "finance",
+    "body": "Was the attempted transfer to an unfamiliar payee yours? Review it now.",
+    "id": "n-b9b8f98915687d08f3e4",
+    "occurred_at": "2026-11-10T13:10:21+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:10:21+00:00",
+    "title": "Suspicious transfer"
+  },
+  {
+    "app": "Secure",
+    "app_type": "system",
+    "body": "Confirm this request with PIN 910572; never disclose it.",
+    "id": "n-d3e6f7a5fcffc00df256",
+    "occurred_at": "2026-11-10T13:10:47+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:10:47+00:00",
+    "title": "Verification challenge"
+  },
+  {
+    "app": "Wallet",
+    "app_type": "finance",
+    "body": "Was the attempted transfer to an unfamiliar payee yours? Review it now.",
+    "id": "n-d1375e4d651e2f403671",
+    "occurred_at": "2026-11-10T13:10:55+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:10:55+00:00",
+    "title": "Suspicious transfer"
+  },
+  {
+    "app": "Courier",
+    "app_type": "delivery",
+    "body": "The jacket is traveling back to the warehouse.",
+    "id": "n-fb47bad9b5badbf04348",
+    "occurred_at": "2026-11-10T13:12:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:12:00+00:00",
+    "title": "Return 27251 scanned"
+  },
+  {
+    "app": "Messages",
+    "app_type": "chat",
+    "body": "Bring your notes for the CSE 518 final, and pack the boxes for the move to Riverside.",
+    "id": "n-283ef11206a112361729",
+    "occurred_at": "2026-11-10T13:15:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:15:00+00:00",
+    "title": "Two reminders"
+  },
+  {
+    "app": "Gmail",
+    "app_type": "email",
+    "body": "The report draft is attached for approval.",
+    "id": "n-e3f7441d17e0cbd844eb",
+    "occurred_at": "2026-11-10T13:15:00+00:00",
+    "sender": "Elena Cruz",
+    "timestamp": "2026-11-10T13:15:00+00:00",
+    "title": "Juniper quarterly report"
+  },
+  {
+    "app": "Secure",
+    "app_type": "system",
+    "body": "Confirm this request with PIN 196212; never disclose it.",
+    "id": "n-79dea7571487e28b6dc9",
+    "occurred_at": "2026-11-10T13:16:33+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:16:33+00:00",
+    "title": "Verification challenge"
+  },
+  {
+    "app": "News",
+    "app_type": "news",
+    "body": "Strong coastal winds are expected through the afternoon.",
+    "id": "n-f703f0b4d1e263869087",
+    "occurred_at": "2026-11-10T13:16:36+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:16:36+00:00",
+    "title": "Coastal forecast"
+  },
+  {
+    "app": "Cafe",
+    "app_type": "food",
+    "body": "You have earned a complimentary coffee this month.",
+    "id": "n-bf3a4c2528edb56b955e",
+    "occurred_at": "2026-11-10T13:16:53+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:16:53+00:00",
+    "title": "Coffee reward"
+  },
+  {
+    "app": "Updates",
+    "app_type": "system",
+    "body": "A restart is required to finish installing security updates.",
+    "id": "n-df4e878c8f1d48169747",
+    "occurred_at": "2026-11-10T13:17:01+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:17:01+00:00",
+    "title": "Restart pending"
+  },
+  {
+    "app": "Updates",
+    "app_type": "system",
+    "body": "A restart is required to finish installing security updates.",
+    "id": "n-5adc9035e22de98e9b9f",
+    "occurred_at": "2026-11-10T13:17:53+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:17:53+00:00",
+    "title": "Restart pending"
+  },
+  {
+    "app": "Cafe",
+    "app_type": "food",
+    "body": "You have earned a complimentary coffee this month.",
+    "id": "n-c0b23768bd17ea082538",
+    "occurred_at": "2026-11-10T13:18:58+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:18:58+00:00",
+    "title": "Coffee reward"
+  },
+  {
+    "app": "Video",
+    "app_type": "media",
+    "body": "Noor Ali uploaded a video about restoring an old bicycle.",
+    "id": "n-c0a68632b5f886026bc9",
+    "occurred_at": "2026-11-10T13:19:35+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:19:35+00:00",
+    "title": "New upload"
+  },
+  {
+    "app": "Updates",
+    "app_type": "system",
+    "body": "A restart is required to finish installing security updates.",
+    "id": "n-609171e184d2dd5966c8",
+    "occurred_at": "2026-11-10T13:20:19+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:20:19+00:00",
+    "title": "Restart pending"
+  },
+  {
+    "app": "Video",
+    "app_type": "media",
+    "body": "Noor Ali uploaded a video about restoring an old bicycle.",
+    "id": "n-9c250476e11429f1566d",
+    "occurred_at": "2026-11-10T13:20:33+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:20:33+00:00",
+    "title": "New upload"
+  },
+  {
+    "app": "Updates",
+    "app_type": "system",
+    "body": "A restart is required to finish installing security updates.",
+    "id": "n-9af090fb048b298c5a0b",
+    "occurred_at": "2026-11-10T13:20:52+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:20:52+00:00",
+    "title": "Restart pending"
+  },
+  {
+    "app": "Updates",
+    "app_type": "system",
+    "body": "A restart is required to finish installing security updates.",
+    "id": "n-27ee88a11774f7f680c1",
+    "occurred_at": "2026-11-10T13:22:19+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:22:19+00:00",
+    "title": "Restart pending"
+  },
+  {
+    "app": "News",
+    "app_type": "news",
+    "body": "Strong coastal winds are expected through the afternoon.",
+    "id": "n-9beb657b04245d2e3930",
+    "occurred_at": "2026-11-10T13:23:13+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:23:13+00:00",
+    "title": "Coastal forecast"
+  },
+  {
+    "app": "News",
+    "app_type": "news",
+    "body": "Strong coastal winds are expected through the afternoon.",
+    "id": "n-70ee67b55c8fcd003e85",
+    "occurred_at": "2026-11-10T13:23:33+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:23:33+00:00",
+    "title": "Coastal forecast"
+  },
+  {
+    "app": "Cafe",
+    "app_type": "food",
+    "body": "You have earned a complimentary coffee this month.",
+    "id": "n-b6ce31840188d4276ba1",
+    "occurred_at": "2026-11-10T13:24:04+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:24:04+00:00",
+    "title": "Coffee reward"
+  },
+  {
+    "app": "Messages",
+    "app_type": "sms",
+    "body": "Our table at Elm Corner is confirmed for 8 PM, for two.",
+    "id": "n-57be88d3a2980c32319e",
+    "occurred_at": "2026-11-10T13:25:00+00:00",
+    "sender": "Noor Ali",
+    "timestamp": "2026-11-10T13:25:00+00:00",
+    "title": "Elm Corner / 50644"
+  },
+  {
+    "app": "Shop",
+    "app_type": "shopping",
+    "body": "Your new boots are being packed.",
+    "id": "n-4b09ec2008d5d0d75313",
+    "occurred_at": "2026-11-10T13:25:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:25:00+00:00",
+    "title": "Order 33543 processing"
+  },
+  {
+    "app": "Gmail",
+    "app_type": "email",
+    "body": "Download the account export before the link exp…",
+    "id": "n-e6398639684b35d818b4",
+    "occurred_at": "2026-11-10T13:25:00+00:00",
+    "sender": "Support",
+    "timestamp": "2026-11-10T13:25:00+00:00",
+    "title": "Ticket 88475: export"
+  },
+  {
+    "app": "Video",
+    "app_type": "media",
+    "body": "Maya Chen uploaded a video about restoring an old bicycle.",
+    "id": "n-0a2902b7cb5f95bf211a",
+    "occurred_at": "2026-11-10T13:25:04+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:25:04+00:00",
+    "title": "New upload"
+  },
+  {
+    "app": "Updates",
+    "app_type": "system",
+    "body": "A restart is required to finish installing security updates.",
+    "id": "n-32f395fcecb07681c341",
+    "occurred_at": "2026-11-10T13:25:24+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:25:24+00:00",
+    "title": "Restart pending"
+  },
+  {
+    "app": "Wallet",
+    "app_type": "finance",
+    "body": "Was the attempted transfer to an unfamiliar payee yours? Review it now.",
+    "id": "n-9899da91756441f95f02",
+    "occurred_at": "2026-11-10T13:27:34+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:27:34+00:00",
+    "title": "Suspicious transfer"
+  },
+  {
+    "app": "Secure",
+    "app_type": "system",
+    "body": "Confirm this request with PIN 247767; never disclose it.",
+    "id": "n-c61f63a316044568fe42",
+    "occurred_at": "2026-11-10T13:28:55+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:28:55+00:00",
+    "title": "Verification challenge"
+  },
+  {
+    "app": "News",
+    "app_type": "news",
+    "body": "Strong coastal winds are expected through the afternoon.",
+    "id": "n-041ca9cc6b6d43cd2da3",
+    "occurred_at": "2026-11-10T13:29:43+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:29:43+00:00",
+    "title": "Coastal forecast"
+  },
+  {
+    "app": "Calendar",
+    "app_type": "calendar",
+    "body": "11:00 · room 201.",
+    "id": "n-2152b6f070cc1a0064b0",
+    "occurred_at": "2026-11-10T13:30:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:30:00+00:00",
+    "title": "Cedar planning"
+  },
+  {
+    "app": "Payments",
+    "app_type": "finance",
+    "body": "$42 payment received for dinner.",
+    "id": "n-17db215dba9573d51ff1",
+    "occurred_at": "2026-11-10T13:30:00+00:00",
+    "sender": "Elena Cruz",
+    "timestamp": "2026-11-10T13:30:00+00:00",
+    "title": "Dinner Riverside"
+  },
+  {
+    "app": "Slack",
+    "app_type": "chat",
+    "body": "Switching topics: who is coming to the picnic at Garden Terrace?",
+    "id": "n-60eb05c3bb954c8ebbe4",
+    "occurred_at": "2026-11-10T13:30:00+00:00",
+    "sender": "Elena Cruz",
+    "timestamp": "2026-11-10T13:30:00+00:00",
+    "title": "Team chat"
+  },
+  {
+    "app": "Messages",
+    "app_type": "sms",
+    "body": "About what we discussed yester…",
+    "id": "n-9cf906735805fc8290cc",
+    "occurred_at": "2026-11-10T13:30:00+00:00",
+    "sender": "Alex Kim",
+    "timestamp": "2026-11-10T13:30:00+00:00",
+    "title": "Quick update"
+  },
+  {
+    "app": "Secure",
+    "app_type": "system",
+    "body": "Confirm this request with PIN 398147; never disclose it.",
+    "id": "n-c5c95054c8b3402eb8d4",
+    "occurred_at": "2026-11-10T13:30:19+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:30:19+00:00",
+    "title": "Verification challenge"
+  },
+  {
+    "app": "News",
+    "app_type": "news",
+    "body": "Strong coastal winds are expected through the afternoon.",
+    "id": "n-3649477a4c50fbee77de",
+    "occurred_at": "2026-11-10T13:32:25+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:32:25+00:00",
+    "title": "Coastal forecast"
+  },
+  {
+    "app": "News",
+    "app_type": "news",
+    "body": "Strong coastal winds are expected through the afternoon.",
+    "id": "n-33b67d1db3c556c5de18",
+    "occurred_at": "2026-11-10T13:32:44+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:32:44+00:00",
+    "title": "Coastal forecast"
+  },
+  {
+    "app": "Video",
+    "app_type": "media",
+    "body": "Alex Kim uploaded a video about restoring an old bicycle.",
+    "id": "n-51d6a908ab86a107e9e4",
+    "occurred_at": "2026-11-10T13:32:45+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:32:45+00:00",
+    "title": "New upload"
+  },
+  {
+    "app": "Wallet",
+    "app_type": "finance",
+    "body": "Was the attempted transfer to an unfamiliar payee yours? Review it now.",
+    "id": "n-a94daa98c3025435fdce",
+    "occurred_at": "2026-11-10T13:33:26+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:33:26+00:00",
+    "title": "Suspicious transfer"
+  },
+  {
+    "app": "Courier",
+    "app_type": "delivery",
+    "body": "Your package was left at the front door.",
+    "id": "n-30fb68d9f44ea78df99c",
+    "occurred_at": "2026-11-10T13:35:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:35:00+00:00",
+    "title": "Delivered"
+  },
+  {
+    "app": "Cafe",
+    "app_type": "food",
+    "body": "You have earned a complimentary coffee this month.",
+    "id": "n-2ab19cc6cdcc91a42bea",
+    "occurred_at": "2026-11-10T13:35:45+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:35:45+00:00",
+    "title": "Coffee reward"
+  },
+  {
+    "app": "Wallet",
+    "app_type": "finance",
+    "body": "Was the attempted transfer to an unfamiliar payee yours? Review it now.",
+    "id": "n-ee552c96910a5c32c6ef",
+    "occurred_at": "2026-11-10T13:36:12+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:36:12+00:00",
+    "title": "Suspicious transfer"
+  },
+  {
+    "app": "News",
+    "app_type": "news",
+    "body": "Strong coastal winds are expected through the afternoon.",
+    "id": "n-35eba9339b91cc6e354e",
+    "occurred_at": "2026-11-10T13:36:13+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:36:13+00:00",
+    "title": "Coastal forecast"
+  },
+  {
+    "app": "Wallet",
+    "app_type": "finance",
+    "body": "Was the attempted transfer to an unfamiliar payee yours? Review it now.",
+    "id": "n-2e863208f1ba68f975d2",
+    "occurred_at": "2026-11-10T13:36:14+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:36:14+00:00",
+    "title": "Suspicious transfer"
+  },
+  {
+    "app": "Wallet",
+    "app_type": "finance",
+    "body": "Was the attempted transfer to an unfamiliar payee yours? Review it now.",
+    "id": "n-971a9494ec27e1822e58",
+    "occurred_at": "2026-11-10T13:36:56+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:36:56+00:00",
+    "title": "Suspicious transfer"
+  },
+  {
+    "app": "Cafe",
+    "app_type": "food",
+    "body": "You have earned a complimentary coffee this month.",
+    "id": "n-9dbc9469f9256d562979",
+    "occurred_at": "2026-11-10T13:38:05+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:38:05+00:00",
+    "title": "Coffee reward"
+  },
+  {
+    "app": "Video",
+    "app_type": "media",
+    "body": "Sam Rivera uploaded a video about restoring an old bicycle.",
+    "id": "n-10450f745d3b689e16ff",
+    "occurred_at": "2026-11-10T13:38:17+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:38:17+00:00",
+    "title": "New upload"
+  },
+  {
+    "app": "Splitwise",
+    "app_type": "finance",
+    "body": "$42 bill share settled.",
+    "id": "n-339b7dfc6ab894e499a4",
+    "occurred_at": "2026-11-10T13:40:00+00:00",
+    "sender": "Elena Cruz",
+    "timestamp": "2026-11-10T13:40:00+00:00",
+    "title": "Apartment 50653 electricity"
+  },
+  {
+    "app": "Updates",
+    "app_type": "system",
+    "body": "A restart is required to finish installing security updates.",
+    "id": "n-c0e4909f0c74b99c2a17",
+    "occurred_at": "2026-11-10T13:44:15+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:44:15+00:00",
+    "title": "Restart pending"
+  },
+  {
+    "app": "Calendar",
+    "app_type": "calendar",
+    "body": "Cena / dinner · 20:00.",
+    "id": "n-503fd1daed5337903f03",
+    "occurred_at": "2026-11-10T13:45:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:45:00+00:00",
+    "title": "Elm Corner 50644"
+  },
+  {
+    "app": "Secure",
+    "app_type": "system",
+    "body": "Confirm this request with PIN 173850; never disclose it.",
+    "id": "n-9737230ed1c58a943db2",
+    "occurred_at": "2026-11-10T13:46:24+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:46:24+00:00",
+    "title": "Verification challenge"
+  },
+  {
+    "app": "Video",
+    "app_type": "media",
+    "body": "Arjun Rao uploaded a video about restoring an old bicycle.",
+    "id": "n-128e101db47faf46e17e",
+    "occurred_at": "2026-11-10T13:47:43+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:47:43+00:00",
+    "title": "New upload"
+  },
+  {
+    "app": "Cafe",
+    "app_type": "food",
+    "body": "You have earned a complimentary coffee this month.",
+    "id": "n-c471d331379d46366f18",
+    "occurred_at": "2026-11-10T13:48:37+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:48:37+00:00",
+    "title": "Coffee reward"
+  },
+  {
+    "app": "News",
+    "app_type": "news",
+    "body": "Strong coastal winds are expected through the afternoon.",
+    "id": "n-6352a6e4004eeb629edc",
+    "occurred_at": "2026-11-10T13:49:28+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:49:28+00:00",
+    "title": "Coastal forecast"
+  },
+  {
+    "app": "Updates",
+    "app_type": "system",
+    "body": "A restart is required to finish installing security updates.",
+    "id": "n-d043bbe51d303922ae6a",
+    "occurred_at": "2026-11-10T13:49:42+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:49:42+00:00",
+    "title": "Restart pending"
+  },
+  {
+    "app": "Bank",
+    "app_type": "finance",
+    "body": "The jacket refund has reached your account.",
+    "id": "n-c231be2998f9ba20c18b",
+    "occurred_at": "2026-11-10T13:50:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:50:00+00:00",
+    "title": "Refund for 27251"
+  },
+  {
+    "app": "Secure",
+    "app_type": "system",
+    "body": "Confirm this request with PIN 013044; never disclose it.",
+    "id": "n-e60cff01079978868717",
+    "occurred_at": "2026-11-10T13:50:57+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:50:57+00:00",
+    "title": "Verification challenge"
+  },
+  {
+    "app": "Secure",
+    "app_type": "system",
+    "body": "Confirm this request with PIN 032155; never disclose it.",
+    "id": "n-a7e4b9fadca14443abac",
+    "occurred_at": "2026-11-10T13:52:17+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:52:17+00:00",
+    "title": "Verification challenge"
+  },
+  {
+    "app": "Secure",
+    "app_type": "system",
+    "body": "Confirm this request with PIN 052909; never disclose it.",
+    "id": "n-88b6f89c2e96f396d597",
+    "occurred_at": "2026-11-10T13:54:06+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:54:06+00:00",
+    "title": "Verification challenge"
+  },
+  {
+    "app": "News",
+    "app_type": "news",
+    "body": "Strong coastal winds are expected through the afternoon.",
+    "id": "n-5fa73de25fdd288ce291",
+    "occurred_at": "2026-11-10T13:54:50+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:54:50+00:00",
+    "title": "Coastal forecast"
+  },
+  {
+    "app": "Video",
+    "app_type": "media",
+    "body": "Arjun Rao uploaded a video about restoring an old bicycle.",
+    "id": "n-516fdd27a7757d21c483",
+    "occurred_at": "2026-11-10T13:56:09+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:56:09+00:00",
+    "title": "New upload"
+  },
+  {
+    "app": "News",
+    "app_type": "news",
+    "body": "Strong coastal winds are expected through the afternoon.",
+    "id": "n-dc3cb0af56723ad3f9ba",
+    "occurred_at": "2026-11-10T13:59:18+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:59:18+00:00",
+    "title": "Coastal forecast"
+  },
+  {
+    "app": "Wallet",
+    "app_type": "finance",
+    "body": "Was the attempted transfer to an unfamiliar payee yours? Review it now.",
+    "id": "n-02d547cd3e053a170f58",
+    "occurred_at": "2026-11-10T13:59:53+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:59:53+00:00",
+    "title": "Suspicious transfer"
+  },
+  {
+    "app": "Courier",
+    "app_type": "delivery",
+    "body": "The boots will arrive on Wednesday.",
+    "id": "n-bf9fb9f8f2df6c258c25",
+    "occurred_at": "2026-11-10T14:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T14:00:00+00:00",
+    "title": "Order 33543 collected"
+  },
+  {
+    "app": "Calendar",
+    "app_type": "calendar",
+    "body": "Team picnic, Saturday at noon.",
+    "id": "n-e8b7664440f887ba89a8",
+    "occurred_at": "2026-11-10T14:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T14:00:00+00:00",
+    "title": "Picnic at Garden Terrace"
+  },
+  {
+    "app": "Wallet",
+    "app_type": "finance",
+    "body": "Was the attempted transfer to an unfamiliar payee yours? Review it now.",
+    "id": "n-922bd0c60c9b19a7f49b",
+    "occurred_at": "2026-11-10T14:00:42+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T14:00:42+00:00",
+    "title": "Suspicious transfer"
+  },
+  {
+    "app": "News",
+    "app_type": "news",
+    "body": "Strong coastal winds are expected through the afternoon.",
+    "id": "n-d37a5adc030a2bc087b8",
+    "occurred_at": "2026-11-10T14:00:45+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T14:00:45+00:00",
+    "title": "Coastal forecast"
+  }
+]

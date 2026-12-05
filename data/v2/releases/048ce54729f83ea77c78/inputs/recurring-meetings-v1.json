@@ -1,0 +1,42 @@
+[
+  {
+    "app": "Calendar",
+    "app_type": "calendar",
+    "body": "Monday at 09:00 in Room A.",
+    "id": "n-648226214998cf7b5471",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Sequoia Monday standup"
+  },
+  {
+    "app": "Slack",
+    "app_type": "chat",
+    "body": "For Monday’s standup, bring the migration checklist.",
+    "id": "n-d9b13933a21a5a1623c4",
+    "occurred_at": "2026-11-10T13:15:00+00:00",
+    "sender": "Arjun Rao",
+    "timestamp": "2026-11-10T13:15:00+00:00",
+    "title": "Sequoia Monday standup"
+  },
+  {
+    "app": "Calendar",
+    "app_type": "calendar",
+    "body": "Tuesday at 09:00 in Room B.",
+    "id": "n-5cf771b1075ea3b22638",
+    "occurred_at": "2026-11-11T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-11T13:00:00+00:00",
+    "title": "Sequoia Tuesday standup"
+  },
+  {
+    "app": "Slack",
+    "app_type": "chat",
+    "body": "Tuesday’s standup will cover the release plan.",
+    "id": "n-5e6b07710104b67c821c",
+    "occurred_at": "2026-11-11T13:20:00+00:00",
+    "sender": "Arjun Rao",
+    "timestamp": "2026-11-11T13:20:00+00:00",
+    "title": "Sequoia Tuesday standup"
+  }
+]

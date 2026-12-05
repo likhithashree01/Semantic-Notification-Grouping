@@ -1,0 +1,80 @@
+[
+  {
+    "annotation_status": "unreviewed_synthetic",
+    "app": "Pager",
+    "app_type": "work",
+    "body": "Incident 87857: connection failures.",
+    "day": "cross-midnight-v1",
+    "family": "cross-midnight",
+    "gold_group": "cross-midnight-v1:cross-midnight:incident",
+    "id": "n-9e92ce87893716c24c29",
+    "kind": "thread",
+    "label_status": "resolved",
+    "local_timestamp": "2026-11-10T23:40:00-05:00",
+    "needs_action": true,
+    "occurred_at": "2026-11-11T04:40:00+00:00",
+    "rationale": "Refers to the specific activity: Harbor database incident.",
+    "sender": "",
+    "source_key": "cross-midnight/m1",
+    "split": "train",
+    "tags": [
+      "midnight",
+      "multi_day",
+      "cross_app"
+    ],
+    "timestamp": "2026-11-11T04:40:00+00:00",
+    "title": "Harbor database unavailable"
+  },
+  {
+    "annotation_status": "unreviewed_synthetic",
+    "app": "Slack",
+    "app_type": "chat",
+    "body": "Restarting the connection pool.",
+    "day": "cross-midnight-v1",
+    "family": "cross-midnight",
+    "gold_group": "cross-midnight-v1:cross-midnight:incident",
+    "id": "n-8289ce140d6d78ea4b55",
+    "kind": "thread",
+    "label_status": "resolved",
+    "local_timestamp": "2026-11-11T00:05:00-05:00",
+    "needs_action": false,
+    "occurred_at": "2026-11-11T05:05:00+00:00",
+    "rationale": "Refers to the specific activity: Harbor database incident.",
+    "sender": "Maya Chen",
+    "source_key": "cross-midnight/m2",
+    "split": "train",
+    "tags": [
+      "midnight",
+      "multi_day",
+      "cross_app"
+    ],
+    "timestamp": "2026-11-11T05:05:00+00:00",
+    "title": "Harbor incident 87857"
+  },
+  {
+    "annotation_status": "unreviewed_synthetic",
+    "app": "Pager",
+    "app_type": "work",
+    "body": "Incident 87857 resolved.",
+    "day": "cross-midnight-v1",
+    "family": "cross-midnight",
+    "gold_group": "cross-midnight-v1:cross-midnight:incident",
+    "id": "n-45a96634312da7598487",
+    "kind": "thread",
+    "label_status": "resolved",
+    "local_timestamp": "2026-11-11T01:00:00-05:00",
+    "needs_action": false,
+    "occurred_at": "2026-11-11T06:00:00+00:00",
+    "rationale": "Refers to the specific activity: Harbor database incident.",
+    "sender": "",
+    "source_key": "cross-midnight/m3",
+    "split": "train",
+    "tags": [
+      "midnight",
+      "multi_day",
+      "cross_app"
+    ],
+    "timestamp": "2026-11-11T06:00:00+00:00",
+    "title": "Harbor restored"
+  }
+]

@@ -1,0 +1,77 @@
+[
+  {
+    "annotation_status": "unreviewed_synthetic",
+    "app": "Device",
+    "app_type": "system",
+    "body": "Only 120 MB of device storage remains.",
+    "day": "standalone-only-v1",
+    "family": "standalone-only",
+    "gold_group": "none",
+    "id": "n-723a5b5c5d9e6a425ab2",
+    "kind": "standalone",
+    "label_status": "standalone",
+    "local_timestamp": "2026-11-10T08:00:00-05:00",
+    "needs_action": true,
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "rationale": "Self-contained device storage alert.",
+    "sender": "",
+    "source_key": "standalone-only/m1",
+    "split": "train",
+    "tags": [
+      "standalone_only",
+      "standalone_action"
+    ],
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Low storage"
+  },
+  {
+    "annotation_status": "unreviewed_synthetic",
+    "app": "Device",
+    "app_type": "system",
+    "body": "Your keyboard disconnected.",
+    "day": "standalone-only-v1",
+    "family": "standalone-only",
+    "gold_group": "none",
+    "id": "n-63035bd437cda75dae16",
+    "kind": "standalone",
+    "label_status": "standalone",
+    "local_timestamp": "2026-11-10T08:08:00-05:00",
+    "needs_action": false,
+    "occurred_at": "2026-11-10T13:08:00+00:00",
+    "rationale": "Independent peripheral event.",
+    "sender": "",
+    "source_key": "standalone-only/m2",
+    "split": "train",
+    "tags": [
+      "standalone_only",
+      "standalone_action"
+    ],
+    "timestamp": "2026-11-10T13:08:00+00:00",
+    "title": "Bluetooth disconnected"
+  },
+  {
+    "annotation_status": "unreviewed_synthetic",
+    "app": "Weather",
+    "app_type": "chat",
+    "body": "UV exposure is very high at midday.",
+    "day": "standalone-only-v1",
+    "family": "standalone-only",
+    "gold_group": "none",
+    "id": "n-b8e81caf1a8d79f6c60b",
+    "kind": "standalone",
+    "label_status": "standalone",
+    "local_timestamp": "2026-11-10T08:10:00-05:00",
+    "needs_action": false,
+    "occurred_at": "2026-11-10T13:10:00+00:00",
+    "rationale": "Independent weather advisory.",
+    "sender": "",
+    "source_key": "standalone-only/m3",
+    "split": "train",
+    "tags": [
+      "standalone_only",
+      "standalone_action"
+    ],
+    "timestamp": "2026-11-10T13:10:00+00:00",
+    "title": "UV index"
+  }
+]

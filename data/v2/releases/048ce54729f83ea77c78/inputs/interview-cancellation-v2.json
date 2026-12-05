@@ -1,0 +1,52 @@
+[
+  {
+    "app": "Gmail",
+    "app_type": "email",
+    "body": "Your interview is booked for Friday at 10.",
+    "id": "n-fd3b5be5f4eaa5dfaf96",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "Recruiting",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Willow interview"
+  },
+  {
+    "app": "Device",
+    "app_type": "system",
+    "body": "Remove unused downloads to free device space.",
+    "id": "n-bba1026060903eb71fe4",
+    "occurred_at": "2026-11-10T13:02:03+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:02:03+00:00",
+    "title": "Storage almost full"
+  },
+  {
+    "app": "Calendar",
+    "app_type": "calendar",
+    "body": "Friday’s interview will not take place.",
+    "id": "n-7bf29eac2a2aa5e2249b",
+    "occurred_at": "2026-11-10T13:40:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:40:00+00:00",
+    "title": "Cancelled: Willow interview"
+  },
+  {
+    "app": "Device",
+    "app_type": "system",
+    "body": "Remove unused downloads to free device space.",
+    "id": "n-cd03b1d47f11c5fa8575",
+    "occurred_at": "2026-11-10T14:00:09+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T14:00:09+00:00",
+    "title": "Storage almost full"
+  },
+  {
+    "app": "Messages",
+    "app_type": "sms",
+    "body": "Please choose another slot for next week.",
+    "id": "n-8767e87220f8f28a5951",
+    "occurred_at": "2026-11-10T14:20:00+00:00",
+    "sender": "Recruiting",
+    "timestamp": "2026-11-10T14:20:00+00:00",
+    "title": "Willow interview"
+  }
+]

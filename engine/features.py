@@ -43,10 +43,14 @@ SENDER_DROP = set("""the of and team staff office recruiting prof dr mr ms mrs s
 center dept department program chairs services service""".split())
 
 
-def load_days():
+def load_days(data_dir=None):
     """Load every day (persona, split, records) from the data folder."""
-    meta = json.loads((DATA / "days.json").read_text())
-    return [{**m, "records": json.loads((DATA / "days" / f"{m['day']}.json").read_text())} for m in meta]
+    directory = Path(data_dir) if data_dir is not None else DATA / "v1"
+    if (directory / "CURRENT").exists():
+        from data.pipeline.build import current_release
+        directory = current_release(directory)
+    meta = json.loads((directory / "days.json").read_text())
+    return [{**m, "records": json.loads((directory / "days" / f"{m['day']}.json").read_text())} for m in meta]
 
 
 # ---- text ----
@@ -158,7 +162,8 @@ class Day:
         self.ppl = [people(r) for r in recs]
         # gold labels: same number = same topic; every "none" item gets its own number
         names = {}
-        self.gold = np.array([names.setdefault(r["gold_group"], len(names)) if r["gold_group"] != "none" else -1 - i
+        self.scorable = np.array([r.get("label_status") != "ambiguous" for r in recs], dtype=bool)
+        self.gold = np.array([names.setdefault(r["gold_group"], len(names)) if r["gold_group"] not in ("none", None) else -1 - i
                               for i, r in enumerate(recs)], dtype=int)
         self.apps = [r["app"] for r in recs]
         # E = keyword overlap (0..1), P = shared person (0/1)

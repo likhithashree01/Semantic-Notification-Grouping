@@ -1,0 +1,32 @@
+[
+  {
+    "app": "Device",
+    "app_type": "system",
+    "body": "Only 120 MB of device storage remains.",
+    "id": "n-723a5b5c5d9e6a425ab2",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Low storage"
+  },
+  {
+    "app": "Device",
+    "app_type": "system",
+    "body": "Your keyboard disconnected.",
+    "id": "n-63035bd437cda75dae16",
+    "occurred_at": "2026-11-10T13:08:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:08:00+00:00",
+    "title": "Bluetooth disconnected"
+  },
+  {
+    "app": "Weather",
+    "app_type": "chat",
+    "body": "UV exposure is very high at midday.",
+    "id": "n-b8e81caf1a8d79f6c60b",
+    "occurred_at": "2026-11-10T13:10:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:10:00+00:00",
+    "title": "UV index"
+  }
+]

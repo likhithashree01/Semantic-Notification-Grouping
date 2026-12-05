@@ -1,0 +1,32 @@
+[
+  {
+    "app": "Support",
+    "app_type": "work",
+    "body": "Your account export is ready for download.",
+    "id": "n-5310fcc4d261c7266a09",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Ticket 36813"
+  },
+  {
+    "app": "Gmail",
+    "app_type": "email",
+    "body": "Download the account export before the link exp…",
+    "id": "n-d10fc429e0b6c8b01e7b",
+    "occurred_at": "2026-11-10T13:25:00+00:00",
+    "sender": "Support",
+    "timestamp": "2026-11-10T13:25:00+00:00",
+    "title": "Ticket 36813: export"
+  },
+  {
+    "app": "Messages",
+    "app_type": "sms",
+    "body": "About what we discussed yester…",
+    "id": "n-c69844275b99dc5ec660",
+    "occurred_at": "2026-11-10T13:30:00+00:00",
+    "sender": "Arjun Rao",
+    "timestamp": "2026-11-10T13:30:00+00:00",
+    "title": "Quick update"
+  }
+]

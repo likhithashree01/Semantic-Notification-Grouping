@@ -1,0 +1,12 @@
+[
+  {
+    "app": "Battery",
+    "app_type": "system",
+    "body": "Battery charge has fallen to 8%.",
+    "id": "n-fa08b4fb054ef7b200cf",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Power level"
+  }
+]

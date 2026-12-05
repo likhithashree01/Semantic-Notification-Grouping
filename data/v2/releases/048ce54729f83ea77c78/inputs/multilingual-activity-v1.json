@@ -1,0 +1,32 @@
+[
+  {
+    "app": "Bookings",
+    "app_type": "food",
+    "body": "Mesa confirmada para las ocho, dos personas.",
+    "id": "n-d017350eaf51ca8c848a",
+    "occurred_at": "2026-11-10T13:00:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:00:00+00:00",
+    "title": "Reserva 30469: Garden Terrace"
+  },
+  {
+    "app": "Messages",
+    "app_type": "sms",
+    "body": "Our table at Garden Terrace is confirmed for 8 PM, for two.",
+    "id": "n-452d807c932615dbf79d",
+    "occurred_at": "2026-11-10T13:25:00+00:00",
+    "sender": "Sam Rivera",
+    "timestamp": "2026-11-10T13:25:00+00:00",
+    "title": "Garden Terrace / 30469"
+  },
+  {
+    "app": "Calendar",
+    "app_type": "calendar",
+    "body": "Cena / dinner · 20:00.",
+    "id": "n-336c795514020608b6f1",
+    "occurred_at": "2026-11-10T13:45:00+00:00",
+    "sender": "",
+    "timestamp": "2026-11-10T13:45:00+00:00",
+    "title": "Garden Terrace 30469"
+  }
+]
