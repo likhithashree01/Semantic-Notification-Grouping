@@ -1,0 +1,467 @@
+{
+ "day": "d38",
+ "date": "2026-12-17",
+ "split": "train",
+ "persona": "Mei Lin: nurse practitioner at a clinic and mom of a teen daughter learning violin",
+ "items": [
+  {
+   "id": "n1098",
+   "timestamp": "2026-12-17T07:30:00",
+   "app": "Outlook",
+   "app_type": "email",
+   "sender": "Clinic Director",
+   "title": "Flu clinic Saturday",
+   "body": "We expect 150 walk-ins. Need 2 NPs 9 AM – 1 PM.",
+   "semantic": {
+    "group": "g0",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1099",
+   "timestamp": "2026-12-17T08:00:00",
+   "app": "athenaOne",
+   "app_type": "work",
+   "sender": "",
+   "title": "athenaOne",
+   "body": "14 new patient messages",
+   "semantic": {
+    "group": "g1",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1100",
+   "timestamp": "2026-12-17T08:30:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "CNN",
+   "body": "Flu cases rising early this season, CDC says",
+   "semantic": {
+    "group": "g2",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1101",
+   "timestamp": "2026-12-17T09:00:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Ms. Novak",
+   "title": "Jenna's audition",
+   "body": "Jenna's youth orchestra audition is Jan 9. She needs 2 scales + 1 piece.",
+   "semantic": {
+    "group": "g3",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1102",
+   "timestamp": "2026-12-17T09:15:00",
+   "app": "Teams",
+   "app_type": "chat",
+   "sender": "Rosa (RN)",
+   "title": "Westside Clinic",
+   "body": "we only have 120 doses, ordered more?",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Clinic",
+    "why": {
+     "terms": [
+      "clinic"
+     ],
+     "people": [
+      "clinic"
+     ],
+     "similarity": 0.441306,
+     "previous_ids": [
+      "n1098"
+     ],
+     "score": 1.035571,
+     "threshold": 0.95,
+     "gap_hours": 1.75
+    }
+   }
+  },
+  {
+   "id": "n1103",
+   "timestamp": "2026-12-17T10:00:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "AANP",
+   "title": "CE credits",
+   "body": "You need 25 more CE hours by June 30.",
+   "semantic": {
+    "group": "g4",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1104",
+   "timestamp": "2026-12-17T10:23:00",
+   "app": "Instagram",
+   "app_type": "social",
+   "sender": "",
+   "title": "Instagram",
+   "body": "mila.paints and 46 others liked your story",
+   "semantic": {
+    "group": "g5",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1105",
+   "timestamp": "2026-12-17T11:00:00",
+   "app": "Outlook",
+   "app_type": "email",
+   "sender": "McKesson",
+   "title": "Order confirmed",
+   "body": "100 doses flu vaccine · delivery Fri.",
+   "semantic": {
+    "group": "g6",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1106",
+   "timestamp": "2026-12-17T11:30:00",
+   "app": "LINE",
+   "app_type": "chat",
+   "sender": "Mom",
+   "title": "媽媽",
+   "body": "你們幾號到台北?",
+   "semantic": {
+    "group": "g7",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1107",
+   "timestamp": "2026-12-17T12:30:00",
+   "app": "athenaOne",
+   "app_type": "work",
+   "sender": "",
+   "title": "athenaOne",
+   "body": "Lab results ready for review: 6 patients",
+   "semantic": {
+    "group": "g8",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1108",
+   "timestamp": "2026-12-17T13:00:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "EVA Air",
+   "title": "Booking confirmed",
+   "body": "Dec 23 · JFK → TPE · 2 passengers",
+   "semantic": {
+    "group": "g9",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1109",
+   "timestamp": "2026-12-17T13:10:00",
+   "app": "LINE",
+   "app_type": "chat",
+   "sender": "Mei",
+   "title": "媽媽",
+   "body": "Dec 25 morning! 😊",
+   "semantic": {
+    "group": "g10",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1110",
+   "timestamp": "2026-12-17T13:30:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Sheet Music Plus",
+   "title": "Holiday violin music",
+   "body": "Shop new arrivals.",
+   "semantic": {
+    "group": "g11",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1111",
+   "timestamp": "2026-12-17T13:51:00",
+   "app": "Weather",
+   "app_type": "system",
+   "sender": "",
+   "title": "Weather",
+   "body": "Rain starting around 4 PM",
+   "semantic": {
+    "group": "g12",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1112",
+   "timestamp": "2026-12-17T14:00:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "AANP",
+   "title": "Webinar registered",
+   "body": "Pediatric asthma update · Dec 22, 7 PM.",
+   "semantic": {
+    "group": "g13",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1113",
+   "timestamp": "2026-12-17T14:05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Asthma CE webinar",
+   "body": "Tue Dec 22 · 7:00 PM",
+   "semantic": {
+    "group": "g13",
+    "group_title": "Webinar asthma",
+    "why": {
+     "terms": [
+      "asthma",
+      "webinar"
+     ],
+     "people": [],
+     "similarity": 0.683382,
+     "previous_ids": [
+      "n1112"
+     ],
+     "score": 1.081993,
+     "threshold": 0.95,
+     "gap_hours": 0.083333
+    }
+   }
+  },
+  {
+   "id": "n1114",
+   "timestamp": "2026-12-17T15:30:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Jenna",
+   "title": "Jenna 🎻",
+   "body": "mom can I take extra lesson sat?? audition stress 😭",
+   "semantic": {
+    "group": "g3",
+    "group_title": "Audition",
+    "why": {
+     "terms": [
+      "audition",
+      "jenna"
+     ],
+     "people": [
+      "jenna"
+     ],
+     "similarity": 0.511669,
+     "previous_ids": [
+      "n1101"
+     ],
+     "score": 1.211669,
+     "threshold": 0.95,
+     "gap_hours": 6.5
+    }
+   }
+  },
+  {
+   "id": "n1115",
+   "timestamp": "2026-12-17T15:45:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Ms. Novak",
+   "title": "Ms. Novak",
+   "body": "I have Saturday 11 AM open for Jenna.",
+   "semantic": {
+    "group": "g3",
+    "group_title": "Audition",
+    "why": {
+     "terms": [
+      "jenna"
+     ],
+     "people": [
+      "jenna",
+      "novak"
+     ],
+     "similarity": 0.559739,
+     "previous_ids": [
+      "n1101",
+      "n1114"
+     ],
+     "score": 1.179004,
+     "threshold": 0.95,
+     "gap_hours": 0.25
+    }
+   }
+  },
+  {
+   "id": "n1116",
+   "timestamp": "2026-12-17T16:30:00",
+   "app": "Teams",
+   "app_type": "chat",
+   "sender": "Rosa (RN)",
+   "title": "Westside Clinic",
+   "body": "doses arrived early 🙌",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Westside doses",
+    "why": {
+     "terms": [
+      "clinic",
+      "dose",
+      "westside"
+     ],
+     "people": [
+      "clinic",
+      "rosa",
+      "westside clinic"
+     ],
+     "similarity": 0.717724,
+     "previous_ids": [
+      "n1098",
+      "n1102"
+     ],
+     "score": 1.417724,
+     "threshold": 0.95,
+     "gap_hours": 7.25
+    }
+   }
+  },
+  {
+   "id": "n1117",
+   "timestamp": "2026-12-17T16:48:00",
+   "app": "Uber",
+   "app_type": "travel",
+   "sender": "",
+   "title": "Uber",
+   "body": "Save 20% on your next 3 rides this weekend",
+   "semantic": {
+    "group": "g14",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1118",
+   "timestamp": "2026-12-17T17:00:00",
+   "app": "athenaOne",
+   "app_type": "work",
+   "sender": "",
+   "title": "athenaOne",
+   "body": "3 refill requests waiting for approval",
+   "semantic": {
+    "group": "g15",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1119",
+   "timestamp": "2026-12-17T19:30:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "EVA Air",
+   "title": "Seat selection open",
+   "body": "Choose your seats for Dec 23.",
+   "semantic": {
+    "group": "g16",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1120",
+   "timestamp": "2026-12-17T20:00:00",
+   "app": "Venmo",
+   "app_type": "finance",
+   "sender": "",
+   "title": "Venmo",
+   "body": "You paid Ms. Novak $60.00 · extra lesson 🎻",
+   "semantic": {
+    "group": "g3",
+    "group_title": "Audition extra",
+    "why": {
+     "terms": [
+      "extra",
+      "lesson",
+      "novak"
+     ],
+     "people": [
+      "novak"
+     ],
+     "similarity": 0.327939,
+     "previous_ids": [
+      "n1101",
+      "n1114",
+      "n1115"
+     ],
+     "score": 1.057106,
+     "threshold": 0.95,
+     "gap_hours": 4.25
+    }
+   }
+  },
+  {
+   "id": "n1121",
+   "timestamp": "2026-12-17T20:56:00",
+   "app": "Reddit",
+   "app_type": "social",
+   "sender": "",
+   "title": "Reddit",
+   "body": "Trending in r/AskNYC: Best bagel in Queens?",
+   "semantic": {
+    "group": "g17",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1122",
+   "timestamp": "2026-12-17T21:00:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Expedia",
+   "title": "Asia trips from $799",
+   "body": "Book now.",
+   "semantic": {
+    "group": "g18",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1123",
+   "timestamp": "2026-12-17T23:54:00",
+   "app": "TikTok",
+   "app_type": "social",
+   "sender": "",
+   "title": "TikTok",
+   "body": "kev_runs posted a new video",
+   "semantic": {
+    "group": "g19",
+    "group_title": null,
+    "why": null
+   }
+  }
+ ]
+}

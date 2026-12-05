@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="description" content="An interactive research prototype that organizes notifications across applications by topic while preserving every original message.">
+<meta name="theme-color" content="#174e43">
+<title>Thread — Semantic Notification Grouping</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#comparison">Skip to notifications</a>
+<div class="wrap" id="wrap">
+  <nav class="topline" aria-label="Project navigation"><a class="brand" href="./"><span class="brandmark" aria-hidden="true">≋</span> thread<span class="brand-note">A notification research prototype</span></a><a href="#about">How it works <span aria-hidden="true">↗</span></a></nav>
+  <header>
+    <p class="eyebrow">ONE DAY. TWO PERSPECTIVES.</p>
+    <h1>Your notifications.<br><span>A little more connected.</span></h1>
+    <p class="intro">An email, a message, a calendar reminder. One activity, scattered across apps. Explore what happens when related updates stay together.</p>
+    <div class="context"><span class="status-dot" aria-hidden="true"></span><span>Fictional dataset · Original messages preserved</span></div>
+    <p class="persona" id="persona"></p>
+  </header>
+
+  <!-- Controls. In study mode on a phone this bar is hidden: tap the clock in the status bar 3 times to show it. -->
+  <div class="bar" role="group" aria-label="Replay controls">
+    <button class="btn primary" id="play" disabled>Replay day</button>
+    <button class="btn" id="showall" disabled>Show all</button>
+    <button class="btn" id="restart" disabled>Reset day</button>
+    <label>Scenario <select id="day" aria-label="Scenario"></select></label>
+    <label>Speed <select id="speed">
+      <option value="10">1 hr = 10 s</option>
+      <option value="3">1 hr = 3 s</option>
+      <option value="30">1 hr = 30 s</option>
+    </select></label>
+    <span class="facil" id="facil" hidden>
+      <label>Task <input id="taskLabel" type="text" maxlength="80" placeholder="e.g. lookup 1"></label>
+      <button class="btn" id="taskStart" disabled>Start task</button>
+      <button class="btn" id="taskEnd" disabled>End task</button>
+      <button class="btn" id="download" disabled>Download log</button>
+      <span class="count" id="logcount"></span>
+    </span>
+    <span class="clock" id="clock"></span>
+  </div>
+  <p id="load-status" class="message" role="status" aria-live="polite">Loading notifications…</p>
+  <p id="storage-status" class="message" role="status" aria-live="polite"></p>
+  <div class="example"><span>New here? Start with one activity across apps.</span><button id="example" type="button" class="text-button" disabled>See a cross-app example <span aria-hidden="true">↘</span></button></div>
+
+  <main class="phones" id="comparison" tabindex="-1">
+    <section class="col" id="col-app" aria-labelledby="h-app">
+      <div class="colhead">
+        <div class="condition"><span class="eyebrow">01 / BASELINE</span><span class="pill">Same application</span></div>
+        <h2 id="h-app">By app</h2>
+        <p class="condition-copy">Updates live with the app that sent them.</p>
+        <div class="stats">
+          <div class="stat"><b id="app-cards">0</b><small>notification cards</small></div>
+          <div class="stat"><b id="app-cross">0</b><small>cross-app groups</small></div>
+        </div>
+      </div>
+      <div class="phone"><div class="screen" id="screen-app"></div></div>
+    </section>
+
+    <section class="col" id="col-topic" aria-labelledby="h-topic">
+      <div class="colhead">
+        <div class="condition"><span class="eyebrow">02 / SEMANTIC GROUPING</span><span class="pill accent">Shared context</span></div>
+        <h2 id="h-topic">By topic</h2>
+        <p class="condition-copy">Related updates meet across applications.</p>
+        <div class="stats">
+          <div class="stat good"><b id="topic-cards">0</b><small>notification cards</small></div>
+          <div class="stat good"><b id="topic-cross">0</b><small>cross-app groups</small></div>
+        </div>
+      </div>
+      <div class="phone"><div class="screen" id="screen-topic"></div></div>
+    </section>
+  </main>
+  <p class="comparison-note">Both views receive the same notifications. Actions stay in the view you use. Fewer cards alone do not mean better grouping.</p>
+  <section class="about" id="about" aria-labelledby="about-title">
+    <div><p class="eyebrow">DESIGNED TO KEEP YOU IN CONTROL</p><h2 id="about-title">Organize the context.<br>Keep the original.</h2><p>Open a card to read every message. Explore its grouping signals, flag an update, or correct a group. Dismissals and corrections can be undone.</p></div>
+    <div class="principles"><article><span>01</span><div><h3>Meaning across apps</h3><p>Sentence embeddings, shared words, sender cues, and time gaps inform each grouping decision.</p></div></article><article><span>02</span><div><h3>No generated summaries</h3><p>Every original title, sender, and message remains accessible. Group labels are extracted from the notifications.</p></div></article><article><span>03</span><div><h3>Inspect and correct</h3><p>“Why grouped?” shows recorded join signals. Move an item out, choose another group, or put it back.</p></div></article></div>
+  </section>
+  <footer><span>Thread · Semantic Notification Grouping</span><span>Research prototype · Python + sentence embeddings</span></footer>
+</div>
+<dialog id="move-dialog" aria-labelledby="move-title"><form id="move-form"><h2 id="move-title">Move notification</h2><p>Choose the group where this update belongs.</p><label for="move-target">Destination group</label><select id="move-target" required></select><div class="dialog-actions"><button class="btn" id="move-cancel" type="button">Cancel</button><button class="btn primary" type="submit">Move here</button></div></form></dialog>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,639 @@
+{
+ "day": "d18",
+ "date": "2026-11-27",
+ "split": "train",
+ "persona": "Tyler Brooks: high school senior, applying to college, on the basketball team, works at a cafe",
+ "items": [
+  {
+   "id": "n0577",
+   "timestamp": "2026-11-27T07:00:00",
+   "app": "TeamSnap",
+   "app_type": "school",
+   "sender": "",
+   "title": "TeamSnap",
+   "body": "Practice today 3:30–5:30 PM. Scrimmage vs. Westfield.",
+   "semantic": {
+    "group": "g0",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0578",
+   "timestamp": "2026-11-27T07:30:00",
+   "app": "Canvas",
+   "app_type": "task",
+   "sender": "AP Chemistry",
+   "title": "AP Chemistry",
+   "body": "Unit 5 test on Thursday: equilibrium",
+   "semantic": {
+    "group": "g1",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0579",
+   "timestamp": "2026-11-27T08:00:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Common App",
+   "title": "Reminder: Regular decision deadlines",
+   "body": "3 of your colleges are due Jan 1.",
+   "semantic": {
+    "group": "g2",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0580",
+   "timestamp": "2026-11-27T08:25:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "Bloomberg",
+   "body": "Chipmaker shares jump on strong earnings forecast",
+   "semantic": {
+    "group": "g3",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0581",
+   "timestamp": "2026-11-27T08:30:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "ESPN",
+   "body": "College basketball rankings: Duke moves to No. 1",
+   "semantic": {
+    "group": "g4",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0582",
+   "timestamp": "2026-11-27T08:36:00",
+   "app": "Venmo",
+   "app_type": "finance",
+   "sender": "",
+   "title": "Venmo",
+   "body": "Venmo code: 348443. Never share this code.",
+   "semantic": {
+    "group": "g5",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0583",
+   "timestamp": "2026-11-27T08:38:00",
+   "app": "Chase",
+   "app_type": "finance",
+   "sender": "",
+   "title": "Chase",
+   "body": "Your one-time code is 253256. Don't share it with anyone.",
+   "semantic": {
+    "group": "g6",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0584",
+   "timestamp": "2026-11-27T09:00:00",
+   "app": "Homebase",
+   "app_type": "work",
+   "sender": "",
+   "title": "Homebase",
+   "body": "Your shifts this week: Sat 7–1, Sun 7–1",
+   "semantic": {
+    "group": "g7",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0585",
+   "timestamp": "2026-11-27T10:00:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Federal Student Aid",
+   "title": "FAFSA is open",
+   "body": "Submit your 2027–28 FAFSA. Some schools have early deadlines.",
+   "semantic": {
+    "group": "g8",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0586",
+   "timestamp": "2026-11-27T10:13:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "AP News",
+   "body": "Storm system brings heavy rain to the Northeast through Friday",
+   "semantic": {
+    "group": "g9",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0587",
+   "timestamp": "2026-11-27T10:30:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Bri (Bean There)",
+   "title": "Bri (Bean There)",
+   "body": "can you work fri 4–8 instead of sat? I'm short",
+   "semantic": {
+    "group": "g10",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0588",
+   "timestamp": "2026-11-27T10:45:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Bri (Bean There)",
+   "title": "Bri (Bean There)",
+   "body": "saturday is the game right? lmk",
+   "semantic": {
+    "group": "g10",
+    "group_title": "Bri Bean",
+    "why": {
+     "terms": [
+      "bean",
+      "bri"
+     ],
+     "people": [
+      "bean",
+      "bri",
+      "bri (bean there)",
+      "there"
+     ],
+     "similarity": 0.637811,
+     "previous_ids": [
+      "n0587"
+     ],
+     "score": 1.433645,
+     "threshold": 0.95,
+     "gap_hours": 0.25
+    }
+   }
+  },
+  {
+   "id": "n0589",
+   "timestamp": "2026-11-27T11:02:00",
+   "app": "Instagram",
+   "app_type": "social",
+   "sender": "",
+   "title": "Instagram",
+   "body": "655604 is your Instagram code.",
+   "semantic": {
+    "group": "g11",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0590",
+   "timestamp": "2026-11-27T11:30:00",
+   "app": "Instagram",
+   "app_type": "social",
+   "sender": "",
+   "title": "Instagram",
+   "body": "lincolnhs.seniors posted \"winter formal theme vote\"",
+   "semantic": {
+    "group": "g12",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0591",
+   "timestamp": "2026-11-27T12:10:00",
+   "app": "GroupMe",
+   "app_type": "chat",
+   "sender": "Coach Davis",
+   "title": "Varsity Hoops 🏀",
+   "body": "bus for saturday leaves 9am sharp, don't be late",
+   "semantic": {
+    "group": "g13",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0592",
+   "timestamp": "2026-11-27T12:45:00",
+   "app": "GroupMe",
+   "app_type": "chat",
+   "sender": "Ava",
+   "title": "Formal Committee",
+   "body": "DJ quote is $600, is that in budget?",
+   "semantic": {
+    "group": "g14",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0593",
+   "timestamp": "2026-11-27T13:15:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Ms. Grant (counselor)",
+   "title": "Rec letter submitted",
+   "body": "I sent my letter to all 6 schools. Good luck!",
+   "semantic": {
+    "group": "g15",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0594",
+   "timestamp": "2026-11-27T14:00:00",
+   "app": "Discord",
+   "app_type": "chat",
+   "sender": "maya.r",
+   "title": "apchem squad",
+   "body": "does anyone understand le chatelier 😭",
+   "semantic": {
+    "group": "g16",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0595",
+   "timestamp": "2026-11-27T14:10:00",
+   "app": "Discord",
+   "app_type": "chat",
+   "sender": "kev",
+   "title": "apchem squad",
+   "body": "watch the crash course vid, it helps",
+   "semantic": {
+    "group": "g16",
+    "group_title": "Apchem squad",
+    "why": {
+     "terms": [
+      "apchem",
+      "squad"
+     ],
+     "people": [
+      "apchem squad"
+     ],
+     "similarity": 0.548937,
+     "previous_ids": [
+      "n0594"
+     ],
+     "score": 1.346159,
+     "threshold": 0.95,
+     "gap_hours": 0.166667
+    }
+   }
+  },
+  {
+   "id": "n0596",
+   "timestamp": "2026-11-27T15:00:00",
+   "app": "GroupMe",
+   "app_type": "chat",
+   "sender": "Ava",
+   "title": "Formal Committee",
+   "body": "vote on the theme by fri!! 🎆",
+   "semantic": {
+    "group": "g14",
+    "group_title": "Formal Committee",
+    "why": {
+     "terms": [
+      "committee",
+      "formal"
+     ],
+     "people": [
+      "ava",
+      "formal committee"
+     ],
+     "similarity": 0.389654,
+     "previous_ids": [
+      "n0592"
+     ],
+     "score": 1.152154,
+     "threshold": 0.95,
+     "gap_hours": 2.25
+    }
+   }
+  },
+  {
+   "id": "n0597",
+   "timestamp": "2026-11-27T15:00:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Chegg",
+   "title": "Ace your chemistry test",
+   "body": "Get step-by-step help.",
+   "semantic": {
+    "group": "g17",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0598",
+   "timestamp": "2026-11-27T15:20:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Practice",
+   "body": "3:30 PM · Gym",
+   "semantic": {
+    "group": "g18",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0599",
+   "timestamp": "2026-11-27T16:40:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Mom",
+   "title": "Mom",
+   "body": "did you finish the UMich essay? dad wants to read it",
+   "semantic": {
+    "group": "g19",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0600",
+   "timestamp": "2026-11-27T16:42:00",
+   "app": "Screen Time",
+   "app_type": "system",
+   "sender": "",
+   "title": "Screen Time",
+   "body": "Your screen time was down 15% last week, averaging 4h 12m a day.",
+   "semantic": {
+    "group": "g20",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0601",
+   "timestamp": "2026-11-27T17:30:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Dad",
+   "title": "Dad",
+   "body": "I'll do the fafsa with you sunday, need my tax stuff",
+   "semantic": {
+    "group": "g21",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0602",
+   "timestamp": "2026-11-27T18:00:00",
+   "app": "GroupMe",
+   "app_type": "chat",
+   "sender": "Jalen",
+   "title": "Varsity Hoops 🏀",
+   "body": "who's got the jersey order form? need it by fri",
+   "semantic": {
+    "group": "g13",
+    "group_title": "Varsity Hoops",
+    "why": {
+     "terms": [
+      "hoop",
+      "varsity"
+     ],
+     "people": [
+      "varsity hoops 🏀"
+     ],
+     "similarity": 0.534899,
+     "previous_ids": [
+      "n0591"
+     ],
+     "score": 1.237677,
+     "threshold": 0.95,
+     "gap_hours": 5.833333
+    }
+   }
+  },
+  {
+   "id": "n0603",
+   "timestamp": "2026-11-27T18:10:00",
+   "app": "GroupMe",
+   "app_type": "chat",
+   "sender": "Coach Davis",
+   "title": "Varsity Hoops 🏀",
+   "body": "good practice. film session tmrw 7am",
+   "semantic": {
+    "group": "g13",
+    "group_title": "Varsity Hoops",
+    "why": {
+     "terms": [
+      "hoop",
+      "varsity"
+     ],
+     "people": [
+      "coach",
+      "davis",
+      "varsity hoops 🏀"
+     ],
+     "similarity": 0.648551,
+     "previous_ids": [
+      "n0591",
+      "n0602"
+     ],
+     "score": 1.445773,
+     "threshold": 0.95,
+     "gap_hours": 0.166667
+    }
+   }
+  },
+  {
+   "id": "n0604",
+   "timestamp": "2026-11-27T19:00:00",
+   "app": "Google Forms",
+   "app_type": "work",
+   "sender": "",
+   "title": "Google Forms",
+   "body": "84 responses to \"Winter Formal Theme\"",
+   "semantic": {
+    "group": "g22",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0605",
+   "timestamp": "2026-11-27T19:30:00",
+   "app": "Google Docs",
+   "app_type": "work",
+   "sender": "",
+   "title": "Google Docs",
+   "body": "Mom commented on \"UMich supplement\": \"love this paragraph!\"",
+   "semantic": {
+    "group": "g19",
+    "group_title": "UMich",
+    "why": {
+     "terms": [
+      "mom",
+      "umich"
+     ],
+     "people": [
+      "mom"
+     ],
+     "similarity": 0.567173,
+     "previous_ids": [
+      "n0599"
+     ],
+     "score": 1.319951,
+     "threshold": 0.95,
+     "gap_hours": 2.833333
+    }
+   }
+  },
+  {
+   "id": "n0606",
+   "timestamp": "2026-11-27T20:05:00",
+   "app": "Homebase",
+   "app_type": "work",
+   "sender": "",
+   "title": "Homebase",
+   "body": "Shift swap approved: Fri 4–8 PM",
+   "semantic": {
+    "group": "g23",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0607",
+   "timestamp": "2026-11-27T20:30:00",
+   "app": "TikTok",
+   "app_type": "social",
+   "sender": "",
+   "title": "TikTok",
+   "body": "collegeadvice posted: \"how to write your essay\"",
+   "semantic": {
+    "group": "g24",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0608",
+   "timestamp": "2026-11-27T21:20:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "UMich Admissions",
+   "title": "Application received",
+   "body": "We received your application for Fall 2027.",
+   "semantic": {
+    "group": "g25",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0609",
+   "timestamp": "2026-11-27T21:29:00",
+   "app": "iCloud",
+   "app_type": "system",
+   "sender": "",
+   "title": "iCloud",
+   "body": "iCloud storage is almost full",
+   "semantic": {
+    "group": "g26",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0610",
+   "timestamp": "2026-11-27T21:37:00",
+   "app": "Starbucks",
+   "app_type": "food",
+   "sender": "",
+   "title": "Starbucks",
+   "body": "Double Star Day! Earn 2x Stars until 2 PM",
+   "semantic": {
+    "group": "g27",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0611",
+   "timestamp": "2026-11-27T21:40:00",
+   "app": "Todoist",
+   "app_type": "task",
+   "sender": "",
+   "title": "College",
+   "body": "FAFSA w/ dad Sunday",
+   "semantic": {
+    "group": "g21",
+    "group_title": "Fafsa",
+    "why": {
+     "terms": [
+      "dad",
+      "fafsa"
+     ],
+     "people": [],
+     "similarity": 0.731017,
+     "previous_ids": [
+      "n0601"
+     ],
+     "score": 1.061572,
+     "threshold": 0.95,
+     "gap_hours": 4.166667
+    }
+   }
+  },
+  {
+   "id": "n0612",
+   "timestamp": "2026-11-27T21:50:00",
+   "app": "Discord",
+   "app_type": "chat",
+   "sender": "maya.r",
+   "title": "apchem squad",
+   "body": "tyler u coming to study at 7 tmrw?",
+   "semantic": {
+    "group": "g16",
+    "group_title": "Apchem squad",
+    "why": {
+     "terms": [
+      "apchem",
+      "squad"
+     ],
+     "people": [
+      "apchem squad",
+      "maya"
+     ],
+     "similarity": 0.617702,
+     "previous_ids": [
+      "n0594",
+      "n0595"
+     ],
+     "score": 1.317701,
+     "threshold": 0.95,
+     "gap_hours": 7.666667
+    }
+   }
+  }
+ ]
+}

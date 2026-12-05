@@ -1,0 +1,43 @@
+{
+ "method": "minilm",
+ "params": {
+  "tau": 0.95,
+  "alpha": 1.0,
+  "beta": 0.4,
+  "gamma": 0.4,
+  "delta": 0.1,
+  "close_h": 24,
+  "link": "avg"
+ },
+ "min_precision": 0.85,
+ "tuned": {
+  "tfidf": {
+   "tau": 0.85,
+   "alpha": 1.0,
+   "beta": 0.6,
+   "gamma": 0.2,
+   "delta": 0,
+   "close_h": 24,
+   "link": "avg"
+  },
+  "minilm": {
+   "tau": 0.95,
+   "alpha": 1.0,
+   "beta": 0.4,
+   "gamma": 0.4,
+   "delta": 0.1,
+   "close_h": 24,
+   "link": "avg"
+  },
+  "mpnet": {
+   "tau": 0.8,
+   "alpha": 1.0,
+   "beta": 0.2,
+   "gamma": 0.2,
+   "delta": 0,
+   "close_h": 24,
+   "link": "avg"
+  }
+ },
+ "oracle_distance": 0.55
+}

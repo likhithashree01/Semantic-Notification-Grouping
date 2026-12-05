@@ -1,0 +1,608 @@
+{
+ "day": "d14",
+ "date": "2026-11-23",
+ "split": "train",
+ "persona": "Ravi Patel: runs his family's corner store and studies accounting at community college in the evenings",
+ "items": [
+  {
+   "id": "n0432",
+   "timestamp": "2026-11-23T06:30:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Metro Wholesale",
+   "title": "Order #W-7781 received",
+   "body": "Delivery Tue 7–9 AM. 42 cases total.",
+   "semantic": {
+    "group": "g0",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0433",
+   "timestamp": "2026-11-23T07:10:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Deepa",
+   "title": "Patel Store Staff",
+   "body": "I'm sick today, can't come at 2 😷",
+   "semantic": {
+    "group": "g1",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0434",
+   "timestamp": "2026-11-23T07:25:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Anil",
+   "title": "Patel Store Staff",
+   "body": "I can cover 2 to 6 but not close",
+   "semantic": {
+    "group": "g1",
+    "group_title": "Store Staff",
+    "why": {
+     "terms": [
+      "patel",
+      "staff",
+      "store"
+     ],
+     "people": [
+      "patel store staff"
+     ],
+     "similarity": 0.690188,
+     "previous_ids": [
+      "n0433"
+     ],
+     "score": 1.486021,
+     "threshold": 0.95,
+     "gap_hours": 0.25
+    }
+   }
+  },
+  {
+   "id": "n0435",
+   "timestamp": "2026-11-23T07:40:00",
+   "app": "Homebase",
+   "app_type": "work",
+   "sender": "",
+   "title": "Homebase",
+   "body": "Shift change: Anil Patel now 2:00–6:00 PM today",
+   "semantic": {
+    "group": "g1",
+    "group_title": "Patel Staff",
+    "why": {
+     "terms": [
+      "patel"
+     ],
+     "people": [
+      "anil"
+     ],
+     "similarity": 0.505882,
+     "previous_ids": [
+      "n0433",
+      "n0434"
+     ],
+     "score": 1.091427,
+     "threshold": 0.95,
+     "gap_hours": 0.25
+    }
+   }
+  },
+  {
+   "id": "n0436",
+   "timestamp": "2026-11-23T08:00:00",
+   "app": "Canvas",
+   "app_type": "task",
+   "sender": "ACC 201",
+   "title": "ACC 201 Intermediate Accounting",
+   "body": "Exam 3 (inventory, FIFO/LIFO) is Thursday 6 PM.",
+   "semantic": {
+    "group": "g2",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0437",
+   "timestamp": "2026-11-23T09:15:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Joe (Metro driver)",
+   "title": "Joe (Metro driver)",
+   "body": "running late, there by 9:30. need someone to sign",
+   "semantic": {
+    "group": "g3",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0438",
+   "timestamp": "2026-11-23T09:25:00",
+   "app": "Screen Time",
+   "app_type": "system",
+   "sender": "",
+   "title": "Screen Time",
+   "body": "Your screen time was down 24% last week, averaging 4h 12m a day.",
+   "semantic": {
+    "group": "g4",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0439",
+   "timestamp": "2026-11-23T09:30:00",
+   "app": "GroupMe",
+   "app_type": "chat",
+   "sender": "Tasha",
+   "title": "BUS 110 Group 2",
+   "body": "can we use ravi's store for the case study?? 👀",
+   "semantic": {
+    "group": "g5",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0440",
+   "timestamp": "2026-11-23T09:50:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Metro Wholesale",
+   "title": "Invoice #W-7781",
+   "body": "Amount due: $3,148.60, net 15.",
+   "semantic": {
+    "group": "g0",
+    "group_title": "W-7781",
+    "why": {
+     "terms": [
+      "w-7781"
+     ],
+     "people": [
+      "metro",
+      "wholesale"
+     ],
+     "similarity": 0.463912,
+     "previous_ids": [
+      "n0432"
+     ],
+     "score": 1.041378,
+     "threshold": 0.95,
+     "gap_hours": 3.333333
+    }
+   }
+  },
+  {
+   "id": "n0441",
+   "timestamp": "2026-11-23T10:00:00",
+   "app": "Square",
+   "app_type": "finance",
+   "sender": "",
+   "title": "Square",
+   "body": "Daily sales summary: $1,842.30",
+   "semantic": {
+    "group": "g6",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0442",
+   "timestamp": "2026-11-23T10:30:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "County Health Dept",
+   "title": "Routine inspection notice",
+   "body": "An inspector will visit between Nov 30 and Dec 4.",
+   "semantic": {
+    "group": "g7",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0443",
+   "timestamp": "2026-11-23T10:59:00",
+   "app": "Battery",
+   "app_type": "system",
+   "sender": "",
+   "title": "Low Battery",
+   "body": "20% battery remaining",
+   "semantic": {
+    "group": "g8",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0444",
+   "timestamp": "2026-11-23T11:00:00",
+   "app": "Todoist",
+   "app_type": "task",
+   "sender": "",
+   "title": "Store",
+   "body": "Clean deli fridge + log temps for inspection",
+   "semantic": {
+    "group": "g9",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0445",
+   "timestamp": "2026-11-23T11:30:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Mom",
+   "title": "Patel Parivar 💛",
+   "body": "Priti's sangeet is Dec 12, everyone practice the dance!!",
+   "semantic": {
+    "group": "g10",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0446",
+   "timestamp": "2026-11-23T12:20:00",
+   "app": "Discord",
+   "app_type": "chat",
+   "sender": "sara_m",
+   "title": "acc201 study",
+   "body": "anyone get #14? my FIFO ending inventory is $8,400",
+   "semantic": {
+    "group": "g11",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0447",
+   "timestamp": "2026-11-23T12:35:00",
+   "app": "Discord",
+   "app_type": "chat",
+   "sender": "jlee",
+   "title": "acc201 study",
+   "body": "I got 8,100, you forgot the returns",
+   "semantic": {
+    "group": "g11",
+    "group_title": "Acc201 study",
+    "why": {
+     "terms": [
+      "acc201",
+      "study"
+     ],
+     "people": [
+      "acc201 study"
+     ],
+     "similarity": 0.698264,
+     "previous_ids": [
+      "n0446"
+     ],
+     "score": 1.494097,
+     "threshold": 0.95,
+     "gap_hours": 0.25
+    }
+   }
+  },
+  {
+   "id": "n0448",
+   "timestamp": "2026-11-23T13:00:00",
+   "app": "Google Docs",
+   "app_type": "work",
+   "sender": "",
+   "title": "Google Docs",
+   "body": "Tasha shared \"BUS110 Business Plan\" with you",
+   "semantic": {
+    "group": "g12",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0449",
+   "timestamp": "2026-11-23T13:30:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Uncle Mahesh",
+   "title": "Uncle Mahesh",
+   "body": "for the inspection keep the temp log near the fridge, they always ask",
+   "semantic": {
+    "group": "g13",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0450",
+   "timestamp": "2026-11-23T14:00:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Joe (Metro driver)",
+   "title": "Joe (Metro driver)",
+   "body": "forgot 2 cases of water, will drop tmrw",
+   "semantic": {
+    "group": "g3",
+    "group_title": "Joe Metro",
+    "why": {
+     "terms": [
+      "driver",
+      "joe",
+      "metro"
+     ],
+     "people": [
+      "driver",
+      "joe",
+      "joe (metro driver)",
+      "metro"
+     ],
+     "similarity": 0.529633,
+     "previous_ids": [
+      "n0437"
+     ],
+     "score": 1.250466,
+     "threshold": 0.95,
+     "gap_hours": 4.75
+    }
+   }
+  },
+  {
+   "id": "n0451",
+   "timestamp": "2026-11-23T14:04:00",
+   "app": "iCloud",
+   "app_type": "system",
+   "sender": "",
+   "title": "iCloud",
+   "body": "iCloud storage is almost full",
+   "semantic": {
+    "group": "g14",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0452",
+   "timestamp": "2026-11-23T14:30:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "QuickBooks",
+   "title": "Inventory tips for small businesses",
+   "body": "Track stock and save time.",
+   "semantic": {
+    "group": "g15",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0453",
+   "timestamp": "2026-11-23T15:20:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Priti",
+   "title": "Patel Parivar 💛",
+   "body": "sending the song list tonight 💃",
+   "semantic": {
+    "group": "g10",
+    "group_title": "Patel Parivar",
+    "why": {
+     "terms": [
+      "parivar",
+      "patel"
+     ],
+     "people": [
+      "patel parivar 💛",
+      "priti"
+     ],
+     "similarity": 0.678494,
+     "previous_ids": [
+      "n0445"
+     ],
+     "score": 1.414605,
+     "threshold": 0.95,
+     "gap_hours": 3.833333
+    }
+   }
+  },
+  {
+   "id": "n0454",
+   "timestamp": "2026-11-23T16:00:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Dad",
+   "title": "Dad",
+   "body": "I'll close tonight, you go to class beta",
+   "semantic": {
+    "group": "g16",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0455",
+   "timestamp": "2026-11-23T17:20:00",
+   "app": "Weather",
+   "app_type": "system",
+   "sender": "",
+   "title": "Weather",
+   "body": "Wind advisory in effect until 8 PM",
+   "semantic": {
+    "group": "g17",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0456",
+   "timestamp": "2026-11-23T18:14:00",
+   "app": "Google",
+   "app_type": "system",
+   "sender": "",
+   "title": "Google",
+   "body": "G-255473 is your Google verification code.",
+   "semantic": {
+    "group": "g18",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0457",
+   "timestamp": "2026-11-23T18:30:00",
+   "app": "GroupMe",
+   "app_type": "chat",
+   "sender": "Marcus",
+   "title": "BUS 110 Group 2",
+   "body": "i'll do the marketing part, someone take financials",
+   "semantic": {
+    "group": "g5",
+    "group_title": "110 Group",
+    "why": {
+     "terms": [
+      "110",
+      "bus",
+      "group"
+     ],
+     "people": [
+      "bus 110 group 2"
+     ],
+     "similarity": 0.530705,
+     "previous_ids": [
+      "n0439"
+     ],
+     "score": 1.230705,
+     "threshold": 0.95,
+     "gap_hours": 9.0
+    }
+   }
+  },
+  {
+   "id": "n0458",
+   "timestamp": "2026-11-23T18:45:00",
+   "app": "GroupMe",
+   "app_type": "chat",
+   "sender": "Tasha",
+   "title": "BUS 110 Group 2",
+   "body": "ravi u should do financials since accounting 😂",
+   "semantic": {
+    "group": "g5",
+    "group_title": "110 Group",
+    "why": {
+     "terms": [
+      "110",
+      "bus",
+      "financial",
+      "group",
+      "ravi"
+     ],
+     "people": [
+      "bus 110 group 2",
+      "tasha"
+     ],
+     "similarity": 0.70617,
+     "previous_ids": [
+      "n0439",
+      "n0457"
+     ],
+     "score": 1.502003,
+     "threshold": 0.95,
+     "gap_hours": 0.25
+    }
+   }
+  },
+  {
+   "id": "n0459",
+   "timestamp": "2026-11-23T19:00:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "NBC News",
+   "body": "Grocery prices rise for third month",
+   "semantic": {
+    "group": "g19",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0460",
+   "timestamp": "2026-11-23T19:45:00",
+   "app": "Spotify",
+   "app_type": "media",
+   "sender": "",
+   "title": "Spotify",
+   "body": "Try Premium Family free for 1 month",
+   "semantic": {
+    "group": "g20",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0461",
+   "timestamp": "2026-11-23T20:10:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Mom",
+   "title": "Patel Parivar 💛",
+   "body": "Ravi, did you book the hotel for the wedding?",
+   "semantic": {
+    "group": "g10",
+    "group_title": "Patel Parivar",
+    "why": {
+     "terms": [
+      "parivar",
+      "patel"
+     ],
+     "people": [
+      "mom",
+      "patel parivar 💛"
+     ],
+     "similarity": 0.589847,
+     "previous_ids": [
+      "n0445",
+      "n0453"
+     ],
+     "score": 1.309291,
+     "threshold": 0.95,
+     "gap_hours": 4.833333
+    }
+   }
+  },
+  {
+   "id": "n0462",
+   "timestamp": "2026-11-23T22:00:00",
+   "app": "Discord",
+   "app_type": "chat",
+   "sender": "sara_m",
+   "title": "acc201 study",
+   "body": "review session wed 7pm library? @ravi",
+   "semantic": {
+    "group": "g11",
+    "group_title": "Acc201 study",
+    "why": {
+     "terms": [
+      "acc201",
+      "study"
+     ],
+     "people": [
+      "acc201 study",
+      "sara"
+     ],
+     "similarity": 0.624378,
+     "previous_ids": [
+      "n0446",
+      "n0447"
+     ],
+     "score": 1.324378,
+     "threshold": 0.95,
+     "gap_hours": 9.416667
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,534 @@
+{
+ "day": "d13",
+ "date": "2026-11-22",
+ "split": "train",
+ "persona": "Dr. Samuel Okafor: civil engineering professor and dad of twins Ada and Tobi (8)",
+ "items": [
+  {
+   "id": "n0401",
+   "timestamp": "2026-11-22T07:40:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Grace",
+   "title": "Grace ❤️",
+   "body": "twins want a science party 🧪 for their bday. Can you book the museum room?",
+   "semantic": {
+    "group": "g0",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0402",
+   "timestamp": "2026-11-22T07:41:00",
+   "app": "Duolingo",
+   "app_type": "media",
+   "sender": "",
+   "title": "Duolingo",
+   "body": "🦉 Time for your Spanish lesson! Keep your 54-day streak",
+   "semantic": {
+    "group": "g1",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0403",
+   "timestamp": "2026-11-22T08:00:00",
+   "app": "Canvas",
+   "app_type": "task",
+   "sender": "CE 301",
+   "title": "CE 301 Structural Analysis",
+   "body": "12 students submitted questions about Midterm 2",
+   "semantic": {
+    "group": "g2",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0404",
+   "timestamp": "2026-11-22T08:15:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Office of Sponsored Programs",
+   "title": "NSF CAREER: internal deadline",
+   "body": "Your budget and justification are due to OSP by Nov 30.",
+   "semantic": {
+    "group": "g3",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0405",
+   "timestamp": "2026-11-22T08:30:00",
+   "app": "Mindbody",
+   "app_type": "health",
+   "sender": "",
+   "title": "YMCA Aquatics",
+   "body": "Swim level 3 for Ada & Tobi tomorrow at 5:00 PM",
+   "semantic": {
+    "group": "g4",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0406",
+   "timestamp": "2026-11-22T09:10:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Ming Zhao",
+   "title": "Defense draft",
+   "body": "Attached is my full dissertation draft. Defense is Dec 10.",
+   "semantic": {
+    "group": "g5",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0407",
+   "timestamp": "2026-11-22T09:30:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Ming",
+   "title": "#okafor-lab",
+   "body": "sent you the draft, prof! 😅 ch.5 still rough",
+   "semantic": {
+    "group": "g5",
+    "group_title": "Draft",
+    "why": {
+     "terms": [
+      "draft"
+     ],
+     "people": [
+      "ming"
+     ],
+     "similarity": 0.49967,
+     "previous_ids": [
+      "n0406"
+     ],
+     "score": 1.073488,
+     "threshold": 0.95,
+     "gap_hours": 0.333333
+    }
+   }
+  },
+  {
+   "id": "n0408",
+   "timestamp": "2026-11-22T10:00:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Dr. Helen Wu",
+   "title": "Re: CAREER project description",
+   "body": "Section 2 reads well. The broader impacts part needs work.",
+   "semantic": {
+    "group": "g6",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0409",
+   "timestamp": "2026-11-22T10:30:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Dept Chair",
+   "title": "Faculty search shortlist",
+   "body": "Please rank the 6 candidates by Wednesday.",
+   "semantic": {
+    "group": "g7",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0410",
+   "timestamp": "2026-11-22T11:00:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "AP News",
+   "body": "Senate debates defense budget ahead of deadline",
+   "semantic": {
+    "group": "g8",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0411",
+   "timestamp": "2026-11-22T11:20:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Priya Nair (TA)",
+   "title": "Midterm 2 draft",
+   "body": "Here is the draft exam. Q3 might be too long for 75 min.",
+   "semantic": {
+    "group": "g9",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0412",
+   "timestamp": "2026-11-22T12:00:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Candidate talk: Dr. Reyes",
+   "body": "Mon 11:00 AM · Eng 101",
+   "semantic": {
+    "group": "g10",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0413",
+   "timestamp": "2026-11-22T12:09:00",
+   "app": "Amazon",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Amazon",
+   "body": "Deal of the day: Echo Dot for $22.99",
+   "semantic": {
+    "group": "g11",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0414",
+   "timestamp": "2026-11-22T12:50:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Discovery Science Center",
+   "title": "Party booking confirmed",
+   "body": "Sat Dec 5, 2–4 PM, Lab Room B, up to 20 kids.",
+   "semantic": {
+    "group": "g12",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0415",
+   "timestamp": "2026-11-22T13:00:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Faculty Club",
+   "title": "Holiday party Dec 11",
+   "body": "RSVP for the faculty holiday party.",
+   "semantic": {
+    "group": "g7",
+    "group_title": "Faculty",
+    "why": {
+     "terms": [
+      "faculty"
+     ],
+     "people": [
+      "faculty"
+     ],
+     "similarity": 0.390624,
+     "previous_ids": [
+      "n0409"
+     ],
+     "score": 0.981979,
+     "threshold": 0.95,
+     "gap_hours": 2.5
+    }
+   }
+  },
+  {
+   "id": "n0416",
+   "timestamp": "2026-11-22T13:12:00",
+   "app": "Screen Time",
+   "app_type": "system",
+   "sender": "",
+   "title": "Screen Time",
+   "body": "Your screen time was down 38% last week, averaging 4h 12m a day.",
+   "semantic": {
+    "group": "g13",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0417",
+   "timestamp": "2026-11-22T13:19:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "NYT",
+   "body": "Opinion: The case for a four-day school week",
+   "semantic": {
+    "group": "g14",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0418",
+   "timestamp": "2026-11-22T13:25:00",
+   "app": "Overleaf",
+   "app_type": "work",
+   "sender": "Helen Wu",
+   "title": "Overleaf",
+   "body": "Helen commented on \"career_proposal.tex\": \"cite the bridge sensor pilot here\"",
+   "semantic": {
+    "group": "g6",
+    "group_title": "CAREER",
+    "why": {
+     "terms": [
+      "career"
+     ],
+     "people": [
+      "helen"
+     ],
+     "similarity": 0.476299,
+     "previous_ids": [
+      "n0408"
+     ],
+     "score": 1.035348,
+     "threshold": 0.95,
+     "gap_hours": 3.416667
+    }
+   }
+  },
+  {
+   "id": "n0419",
+   "timestamp": "2026-11-22T14:30:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Graduate School",
+   "title": "Defense scheduled",
+   "body": "Ming Zhao, Dec 10, 1 PM, Eng 145. Committee forms due Dec 3.",
+   "semantic": {
+    "group": "g5",
+    "group_title": "Defense draft",
+    "why": {
+     "terms": [
+      "defense"
+     ],
+     "people": [
+      "ming",
+      "zhao"
+     ],
+     "similarity": 0.589119,
+     "previous_ids": [
+      "n0406",
+      "n0407"
+     ],
+     "score": 1.121779,
+     "threshold": 0.95,
+     "gap_hours": 5.0
+    }
+   }
+  },
+  {
+   "id": "n0420",
+   "timestamp": "2026-11-22T14:35:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Ming defense",
+   "body": "Thu Dec 10 · 1:00 PM · Eng 145",
+   "semantic": {
+    "group": "g5",
+    "group_title": "Defense 145",
+    "why": {
+     "terms": [
+      "145",
+      "defense",
+      "eng",
+      "ming"
+     ],
+     "people": [
+      "ming"
+     ],
+     "similarity": 0.476797,
+     "previous_ids": [
+      "n0406",
+      "n0407",
+      "n0419"
+     ],
+     "score": 1.275408,
+     "threshold": 0.95,
+     "gap_hours": 0.083333
+    }
+   }
+  },
+  {
+   "id": "n0421",
+   "timestamp": "2026-11-22T15:10:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Jake Morris",
+   "title": "Midterm conflict",
+   "body": "I have a varsity game Thursday, can I take the midterm Friday?",
+   "semantic": {
+    "group": "g15",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0422",
+   "timestamp": "2026-11-22T15:35:00",
+   "app": "LinkedIn",
+   "app_type": "social",
+   "sender": "",
+   "title": "LinkedIn",
+   "body": "lucy_in_bk viewed your profile",
+   "semantic": {
+    "group": "g16",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0423",
+   "timestamp": "2026-11-22T16:20:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Lisa",
+   "title": "#faculty-search",
+   "body": "Reyes asked if she can meet grad students, can someone host lunch?",
+   "semantic": {
+    "group": "g17",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0424",
+   "timestamp": "2026-11-22T16:40:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Coach Dana",
+   "title": "Coach Dana",
+   "body": "Tobi is ready for level 4! Want me to move him up?",
+   "semantic": {
+    "group": "g18",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0425",
+   "timestamp": "2026-11-22T17:10:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Grace",
+   "title": "Grace ❤️",
+   "body": "can you do swim tomorrow? I have a late shift",
+   "semantic": {
+    "group": "g19",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0426",
+   "timestamp": "2026-11-22T17:45:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Priya",
+   "title": "#ce301-staff",
+   "body": "room for the makeup exam is booked, Eng 210 fri 9am",
+   "semantic": {
+    "group": "g20",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0427",
+   "timestamp": "2026-11-22T18:30:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Grace",
+   "title": "Grace ❤️",
+   "body": "sent invites to the class, 14 yes so far",
+   "semantic": {
+    "group": "g19",
+    "group_title": "Grace",
+    "why": {
+     "terms": [
+      "grace"
+     ],
+     "people": [
+      "grace",
+      "grace ❤️"
+     ],
+     "similarity": 0.505891,
+     "previous_ids": [
+      "n0425"
+     ],
+     "score": 1.093585,
+     "threshold": 0.95,
+     "gap_hours": 1.333333
+    }
+   }
+  },
+  {
+   "id": "n0428",
+   "timestamp": "2026-11-22T19:00:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "ASCE",
+   "title": "Bridge engineering webinar",
+   "body": "New research on sensor monitoring.",
+   "semantic": {
+    "group": "g21",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0429",
+   "timestamp": "2026-11-22T19:15:00",
+   "app": "Evite",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Evite",
+   "body": "3 new RSVPs for \"Ada & Tobi turn 8! 🎉\"",
+   "semantic": {
+    "group": "g22",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0430",
+   "timestamp": "2026-11-22T20:19:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "WSJ",
+   "body": "Stocks close mixed as investors weigh jobs data",
+   "semantic": {
+    "group": "g23",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0431",
+   "timestamp": "2026-11-22T21:00:00",
+   "app": "Todoist",
+   "app_type": "task",
+   "sender": "",
+   "title": "Research",
+   "body": "Rewrite broader impacts (CAREER)",
+   "semantic": {
+    "group": "g24",
+    "group_title": null,
+    "why": null
+   }
+  }
+ ]
+}

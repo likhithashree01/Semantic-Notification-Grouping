@@ -1,0 +1,335 @@
+{
+ "schema_version": 2,
+ "method": "minilm",
+ "params": {
+  "tau": 0.95,
+  "alpha": 1.0,
+  "beta": 0.4,
+  "gamma": 0.4,
+  "delta": 0.1,
+  "close_h": 24,
+  "link": "avg"
+ },
+ "days": [
+  {
+   "day": "d1",
+   "date": "2026-11-10",
+   "split": "train",
+   "persona": "Ananya Rao",
+   "n": 64,
+   "groups": 49
+  },
+  {
+   "day": "d2",
+   "date": "2026-11-11",
+   "split": "train",
+   "persona": "Marcus Bell",
+   "n": 47,
+   "groups": 34
+  },
+  {
+   "day": "d3",
+   "date": "2026-11-12",
+   "split": "train",
+   "persona": "Jamie Ortiz",
+   "n": 44,
+   "groups": 30
+  },
+  {
+   "day": "d4",
+   "date": "2026-11-13",
+   "split": "train",
+   "persona": "Rosa Delgado",
+   "n": 39,
+   "groups": 30
+  },
+  {
+   "day": "d5",
+   "date": "2026-11-14",
+   "split": "train",
+   "persona": "Wei Zhang",
+   "n": 34,
+   "groups": 29
+  },
+  {
+   "day": "d6",
+   "date": "2026-11-15",
+   "split": "train",
+   "persona": "Talia Brooks",
+   "n": 34,
+   "groups": 26
+  },
+  {
+   "day": "d7",
+   "date": "2026-11-16",
+   "split": "train",
+   "persona": "Devon Price",
+   "n": 37,
+   "groups": 31
+  },
+  {
+   "day": "d8",
+   "date": "2026-11-17",
+   "split": "train",
+   "persona": "Kai Nakamura",
+   "n": 34,
+   "groups": 23
+  },
+  {
+   "day": "d11",
+   "date": "2026-11-20",
+   "split": "train",
+   "persona": "Laura Bennett",
+   "n": 33,
+   "groups": 25
+  },
+  {
+   "day": "d12",
+   "date": "2026-11-21",
+   "split": "train",
+   "persona": "Michael Grant",
+   "n": 34,
+   "groups": 28
+  },
+  {
+   "day": "d13",
+   "date": "2026-11-22",
+   "split": "train",
+   "persona": "Dr. Samuel Okafor",
+   "n": 31,
+   "groups": 25
+  },
+  {
+   "day": "d14",
+   "date": "2026-11-23",
+   "split": "train",
+   "persona": "Ravi Patel",
+   "n": 31,
+   "groups": 21
+  },
+  {
+   "day": "d15",
+   "date": "2026-11-24",
+   "split": "train",
+   "persona": "Elena Vargas",
+   "n": 31,
+   "groups": 19
+  },
+  {
+   "day": "d16",
+   "date": "2026-11-25",
+   "split": "train",
+   "persona": "Carlos Mendez",
+   "n": 46,
+   "groups": 30
+  },
+  {
+   "day": "d17",
+   "date": "2026-11-26",
+   "split": "train",
+   "persona": "Hannah Lee",
+   "n": 37,
+   "groups": 29
+  },
+  {
+   "day": "d18",
+   "date": "2026-11-27",
+   "split": "train",
+   "persona": "Tyler Brooks",
+   "n": 36,
+   "groups": 28
+  },
+  {
+   "day": "d19",
+   "date": "2026-11-28",
+   "split": "train",
+   "persona": "Grace Kim",
+   "n": 34,
+   "groups": 29
+  },
+  {
+   "day": "d20",
+   "date": "2026-11-29",
+   "split": "train",
+   "persona": "Ibrahim Yusuf",
+   "n": 40,
+   "groups": 31
+  },
+  {
+   "day": "d21",
+   "date": "2026-11-30",
+   "split": "train",
+   "persona": "Megan O'Connor",
+   "n": 40,
+   "groups": 32
+  },
+  {
+   "day": "d22",
+   "date": "2026-12-01",
+   "split": "train",
+   "persona": "Arjun Mehta",
+   "n": 37,
+   "groups": 31
+  },
+  {
+   "day": "d23",
+   "date": "2026-12-02",
+   "split": "train",
+   "persona": "Patricia Wells",
+   "n": 30,
+   "groups": 26
+  },
+  {
+   "day": "d24",
+   "date": "2026-12-03",
+   "split": "train",
+   "persona": "Daniel Cho",
+   "n": 41,
+   "groups": 30
+  },
+  {
+   "day": "d25",
+   "date": "2026-12-04",
+   "split": "train",
+   "persona": "Fatima Noor",
+   "n": 33,
+   "groups": 24
+  },
+  {
+   "day": "d26",
+   "date": "2026-12-05",
+   "split": "train",
+   "persona": "Jake Turner",
+   "n": 33,
+   "groups": 24
+  },
+  {
+   "day": "d27",
+   "date": "2026-12-06",
+   "split": "train",
+   "persona": "Rachel Adams",
+   "n": 33,
+   "groups": 28
+  },
+  {
+   "day": "d28",
+   "date": "2026-12-07",
+   "split": "train",
+   "persona": "Kenji Watanabe",
+   "n": 29,
+   "groups": 19
+  },
+  {
+   "day": "d29",
+   "date": "2026-12-08",
+   "split": "train",
+   "persona": "Sofia Rossi",
+   "n": 27,
+   "groups": 18
+  },
+  {
+   "day": "d34",
+   "date": "2026-12-13",
+   "split": "train",
+   "persona": "Nadia Hassan",
+   "n": 29,
+   "groups": 21
+  },
+  {
+   "day": "d35",
+   "date": "2026-12-14",
+   "split": "train",
+   "persona": "Victor Silva",
+   "n": 23,
+   "groups": 16
+  },
+  {
+   "day": "d36",
+   "date": "2026-12-15",
+   "split": "train",
+   "persona": "Lily Chen",
+   "n": 26,
+   "groups": 21
+  },
+  {
+   "day": "d37",
+   "date": "2026-12-16",
+   "split": "train",
+   "persona": "Owen Gallagher",
+   "n": 30,
+   "groups": 24
+  },
+  {
+   "day": "d38",
+   "date": "2026-12-17",
+   "split": "train",
+   "persona": "Mei Lin",
+   "n": 26,
+   "groups": 20
+  },
+  {
+   "day": "d39",
+   "date": "2026-12-18",
+   "split": "train",
+   "persona": "Ben Torres",
+   "n": 29,
+   "groups": 21
+  },
+  {
+   "day": "d40",
+   "date": "2026-12-19",
+   "split": "train",
+   "persona": "Aisha Bello",
+   "n": 46,
+   "groups": 32
+  },
+  {
+   "day": "d9",
+   "date": "2026-11-18",
+   "split": "heldout",
+   "persona": "Noor Haddad",
+   "n": 40,
+   "groups": 26
+  },
+  {
+   "day": "d10",
+   "date": "2026-11-19",
+   "split": "heldout",
+   "persona": "Omar Siddiqui",
+   "n": 40,
+   "groups": 26
+  },
+  {
+   "day": "d30",
+   "date": "2026-12-09",
+   "split": "heldout",
+   "persona": "Zoe Martin",
+   "n": 34,
+   "groups": 27
+  },
+  {
+   "day": "d31",
+   "date": "2026-12-10",
+   "split": "heldout",
+   "persona": "Leo Rossi",
+   "n": 33,
+   "groups": 27
+  },
+  {
+   "day": "d32",
+   "date": "2026-12-11",
+   "split": "heldout",
+   "persona": "Amara Obi",
+   "n": 29,
+   "groups": 22
+  },
+  {
+   "day": "d33",
+   "date": "2026-12-12",
+   "split": "heldout",
+   "persona": "Sam Rivera",
+   "n": 26,
+   "groups": 22
+  }
+ ]
+}

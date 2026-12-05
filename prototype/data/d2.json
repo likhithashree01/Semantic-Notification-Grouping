@@ -1,0 +1,864 @@
+{
+ "day": "d2",
+ "date": "2026-11-11",
+ "split": "train",
+ "persona": "Marcus Bell: backend engineer at a startup (Fernleaf), on call this week, renewing his lease",
+ "items": [
+  {
+   "id": "n0065",
+   "timestamp": "2026-11-11T02:14:00",
+   "app": "PagerDuty",
+   "app_type": "work",
+   "sender": "",
+   "title": "PagerDuty",
+   "body": "[Triggered] payments-api p99 latency > 2s (SEV2)",
+   "semantic": {
+    "group": "g0",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0066",
+   "timestamp": "2026-11-11T02:16:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Incident Bot",
+   "title": "#incidents",
+   "body": "INC-2291 opened: elevated latency on payments-api",
+   "semantic": {
+    "group": "g1",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0067",
+   "timestamp": "2026-11-11T02:31:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Lena",
+   "title": "#incidents",
+   "body": "db connection pool is exhausted, restarting pods",
+   "semantic": {
+    "group": "g1",
+    "group_title": "Incidents",
+    "why": {
+     "terms": [
+      "incident"
+     ],
+     "people": [
+      "#incidents"
+     ],
+     "similarity": 0.381015,
+     "previous_ids": [
+      "n0066"
+     ],
+     "score": 1.00028,
+     "threshold": 0.95,
+     "gap_hours": 0.25
+    }
+   }
+  },
+  {
+   "id": "n0068",
+   "timestamp": "2026-11-11T02:58:00",
+   "app": "PagerDuty",
+   "app_type": "work",
+   "sender": "",
+   "title": "PagerDuty",
+   "body": "[Resolved] payments-api p99 latency > 2s",
+   "semantic": {
+    "group": "g0",
+    "group_title": "P99 latency",
+    "why": {
+     "terms": [
+      "latency",
+      "p99",
+      "payments-api"
+     ],
+     "people": [],
+     "similarity": 0.890869,
+     "previous_ids": [
+      "n0065"
+     ],
+     "score": 1.278647,
+     "threshold": 0.95,
+     "gap_hours": 0.733333
+    }
+   }
+  },
+  {
+   "id": "n0069",
+   "timestamp": "2026-11-11T06:30:00",
+   "app": "Mindbody",
+   "app_type": "health",
+   "sender": "",
+   "title": "CorePower Cycle",
+   "body": "Reminder: Spin 45 at 6:30 PM today with Alexis",
+   "semantic": {
+    "group": "g2",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0070",
+   "timestamp": "2026-11-11T07:30:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Concur",
+   "title": "Trip approved",
+   "body": "Your trip \"DevCon Denver Dec 3–5\" was approved.",
+   "semantic": {
+    "group": "g3",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0071",
+   "timestamp": "2026-11-11T07:58:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "Newsday",
+   "body": "LIRR delays expected this weekend for track work",
+   "semantic": {
+    "group": "g4",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0072",
+   "timestamp": "2026-11-11T08:10:00",
+   "app": "United",
+   "app_type": "travel",
+   "sender": "",
+   "title": "United",
+   "body": "Upgrade your seat on your Dec 3 flight to Denver",
+   "semantic": {
+    "group": "g5",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0073",
+   "timestamp": "2026-11-11T08:55:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Tom",
+   "title": "#launch-v2",
+   "body": "code freeze moved to 3pm today, not 5",
+   "semantic": {
+    "group": "g6",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0074",
+   "timestamp": "2026-11-11T09:12:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Harbor View Apartments",
+   "title": "Lease renewal offer",
+   "body": "Your lease ends Dec 31. Renewal at $2,340/mo, please sign by Nov 20.",
+   "semantic": {
+    "group": "g7",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0075",
+   "timestamp": "2026-11-11T09:30:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Lena Park",
+   "title": "Postmortem for INC-2291",
+   "body": "Draft is up. Can you fill in the timeline from your pages?",
+   "semantic": {
+    "group": "g8",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0076",
+   "timestamp": "2026-11-11T09:40:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "INC-2291 postmortem",
+   "body": "4:00 – 4:30 PM · Zoom",
+   "semantic": {
+    "group": "g8",
+    "group_title": "Postmortem INC-2291",
+    "why": {
+     "terms": [
+      "inc-2291",
+      "postmortem"
+     ],
+     "people": [],
+     "similarity": 0.611491,
+     "previous_ids": [
+      "n0075"
+     ],
+     "score": 1.008714,
+     "threshold": 0.95,
+     "gap_hours": 0.166667
+    }
+   }
+  },
+  {
+   "id": "n0077",
+   "timestamp": "2026-11-11T10:00:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Focus time",
+   "body": "10:00 AM – 12:00 PM",
+   "semantic": {
+    "group": "g9",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0078",
+   "timestamp": "2026-11-11T10:20:00",
+   "app": "Jira",
+   "app_type": "task",
+   "sender": "",
+   "title": "Jira",
+   "body": "FERN-412 \"CSV export times out\" was assigned to you",
+   "semantic": {
+    "group": "g10",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0079",
+   "timestamp": "2026-11-11T10:22:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "Guardian",
+   "body": "Museum returns looted artifacts after decades-long dispute",
+   "semantic": {
+    "group": "g11",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0080",
+   "timestamp": "2026-11-11T10:50:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Lena Park",
+   "title": "DevCon hotel",
+   "body": "Booked us both at the Hyatt, conf number below",
+   "semantic": {
+    "group": "g12",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0081",
+   "timestamp": "2026-11-11T10:51:00",
+   "app": "Instagram",
+   "app_type": "social",
+   "sender": "",
+   "title": "Instagram",
+   "body": "lucy_in_bk liked your photo",
+   "semantic": {
+    "group": "g13",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0082",
+   "timestamp": "2026-11-11T11:05:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Priyanka",
+   "title": "#launch-v2",
+   "body": "QA hit the CSV export bug again on staging",
+   "semantic": {
+    "group": "g6",
+    "group_title": "Launch-v2",
+    "why": {
+     "terms": [
+      "launch-v2"
+     ],
+     "people": [
+      "#launch-v2"
+     ],
+     "similarity": 0.463321,
+     "previous_ids": [
+      "n0073"
+     ],
+     "score": 1.050641,
+     "threshold": 0.95,
+     "gap_hours": 2.166667
+    }
+   }
+  },
+  {
+   "id": "n0083",
+   "timestamp": "2026-11-11T11:40:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Mom",
+   "title": "Bell Family",
+   "body": "Nina's bday is Saturday!! who's getting the cake",
+   "semantic": {
+    "group": "g14",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0084",
+   "timestamp": "2026-11-11T11:44:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Dad",
+   "title": "Bell Family",
+   "body": "I'll get the cake. Marcus can you do the gift?",
+   "semantic": {
+    "group": "g14",
+    "group_title": "Bell cake",
+    "why": {
+     "terms": [
+      "bell",
+      "cake",
+      "family"
+     ],
+     "people": [
+      "bell family"
+     ],
+     "similarity": 0.574713,
+     "previous_ids": [
+      "n0083"
+     ],
+     "score": 1.373602,
+     "threshold": 0.95,
+     "gap_hours": 0.066667
+    }
+   }
+  },
+  {
+   "id": "n0085",
+   "timestamp": "2026-11-11T12:06:00",
+   "app": "Starbucks",
+   "app_type": "food",
+   "sender": "",
+   "title": "Starbucks",
+   "body": "Double Star Day! Earn 2x Stars until 2 PM",
+   "semantic": {
+    "group": "g15",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0086",
+   "timestamp": "2026-11-11T12:15:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Jess",
+   "title": "Jess",
+   "body": "did the landlord email about renewal? they want +$140??",
+   "semantic": {
+    "group": "g16",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0087",
+   "timestamp": "2026-11-11T12:20:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Jess",
+   "title": "Jess",
+   "body": "we should push back, 3C went for less",
+   "semantic": {
+    "group": "g16",
+    "group_title": "Jess",
+    "why": {
+     "terms": [
+      "jess"
+     ],
+     "people": [
+      "jess",
+      "jess"
+     ],
+     "similarity": 0.352408,
+     "previous_ids": [
+      "n0086"
+     ],
+     "score": 0.974451,
+     "threshold": 0.95,
+     "gap_hours": 0.083333
+    }
+   }
+  },
+  {
+   "id": "n0088",
+   "timestamp": "2026-11-11T12:40:00",
+   "app": "GitHub",
+   "app_type": "work",
+   "sender": "",
+   "title": "GitHub",
+   "body": "CI failed on fix/csv-export-pagination",
+   "semantic": {
+    "group": "g17",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0089",
+   "timestamp": "2026-11-11T13:02:00",
+   "app": "Etsy",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Etsy",
+   "body": "Order confirmed: custom star map print",
+   "semantic": {
+    "group": "g18",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0090",
+   "timestamp": "2026-11-11T13:30:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Fernleaf People Team",
+   "title": "Open enrollment ends Friday",
+   "body": "Choose your 2027 benefits in the portal.",
+   "semantic": {
+    "group": "g19",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0091",
+   "timestamp": "2026-11-11T14:05:00",
+   "app": "GitHub",
+   "app_type": "work",
+   "sender": "",
+   "title": "GitHub",
+   "body": "Lena approved your pull request #1873",
+   "semantic": {
+    "group": "g20",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0092",
+   "timestamp": "2026-11-11T14:58:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Tom",
+   "title": "#launch-v2",
+   "body": "merged?? freeze in 2 min 😬",
+   "semantic": {
+    "group": "g6",
+    "group_title": "Launch-v2 freeze",
+    "why": {
+     "terms": [
+      "freeze",
+      "launch-v2"
+     ],
+     "people": [
+      "#launch-v2",
+      "tom"
+     ],
+     "similarity": 0.728322,
+     "previous_ids": [
+      "n0073",
+      "n0082"
+     ],
+     "score": 1.4636,
+     "threshold": 0.95,
+     "gap_hours": 3.883333
+    }
+   }
+  },
+  {
+   "id": "n0093",
+   "timestamp": "2026-11-11T15:10:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "Bloomberg",
+   "body": "Payments stocks rally after Fed holds rates",
+   "semantic": {
+    "group": "g21",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0094",
+   "timestamp": "2026-11-11T15:50:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Starting in 10 min",
+   "body": "INC-2291 postmortem · Zoom",
+   "semantic": {
+    "group": "g8",
+    "group_title": "Postmortem INC-2291",
+    "why": {
+     "terms": [
+      "inc-2291",
+      "postmortem",
+      "zoom"
+     ],
+     "people": [],
+     "similarity": 0.808583,
+     "previous_ids": [
+      "n0075",
+      "n0076"
+     ],
+     "score": 1.108583,
+     "threshold": 0.95,
+     "gap_hours": 6.166667
+    }
+   }
+  },
+  {
+   "id": "n0095",
+   "timestamp": "2026-11-11T16:00:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Andre",
+   "title": "Andre",
+   "body": "still on for spin at 6:30?",
+   "semantic": {
+    "group": "g22",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0096",
+   "timestamp": "2026-11-11T16:00:00",
+   "app": "Settings",
+   "app_type": "system",
+   "sender": "",
+   "title": "Software Update",
+   "body": "iOS 27.1 is available. Install tonight?",
+   "semantic": {
+    "group": "g23",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0097",
+   "timestamp": "2026-11-11T16:41:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Lena",
+   "title": "#incidents",
+   "body": "action items assigned, you own the pool sizing one",
+   "semantic": {
+    "group": "g1",
+    "group_title": "Pool",
+    "why": {
+     "terms": [
+      "incident",
+      "pool"
+     ],
+     "people": [
+      "#incidents",
+      "lena"
+     ],
+     "similarity": 0.42649,
+     "previous_ids": [
+      "n0066",
+      "n0067"
+     ],
+     "score": 1.12649,
+     "threshold": 0.95,
+     "gap_hours": 14.166667
+    }
+   }
+  },
+  {
+   "id": "n0098",
+   "timestamp": "2026-11-11T17:02:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Fernleaf Product",
+   "title": "Dashboard v2 is live 🎉",
+   "body": "Thanks everyone who shipped this one.",
+   "semantic": {
+    "group": "g24",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0099",
+   "timestamp": "2026-11-11T17:55:00",
+   "app": "Mindbody",
+   "app_type": "health",
+   "sender": "",
+   "title": "CorePower Cycle",
+   "body": "You're checked in. Class starts in 35 min",
+   "semantic": {
+    "group": "g2",
+    "group_title": "CorePower Cycle",
+    "why": {
+     "terms": [
+      "corepower",
+      "cycle"
+     ],
+     "people": [],
+     "similarity": 0.658541,
+     "previous_ids": [
+      "n0069"
+     ],
+     "score": 0.958541,
+     "threshold": 0.95,
+     "gap_hours": 11.416667
+    }
+   }
+  },
+  {
+   "id": "n0100",
+   "timestamp": "2026-11-11T18:02:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Harbor View Apartments",
+   "title": "Re: Lease renewal offer",
+   "body": "We can offer $2,290 for a 13-month term.",
+   "semantic": {
+    "group": "g7",
+    "group_title": "Lease renewal",
+    "why": {
+     "terms": [
+      "lease",
+      "offer",
+      "renewal"
+     ],
+     "people": [
+      "apartments",
+      "harbor",
+      "view"
+     ],
+     "similarity": 0.832777,
+     "previous_ids": [
+      "n0074"
+     ],
+     "score": 1.532776,
+     "threshold": 0.95,
+     "gap_hours": 8.833333
+    }
+   }
+  },
+  {
+   "id": "n0101",
+   "timestamp": "2026-11-11T18:30:00",
+   "app": "Todoist",
+   "app_type": "task",
+   "sender": "",
+   "title": "Inbox",
+   "body": "Reply to Harbor View by Fri",
+   "semantic": {
+    "group": "g25",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0102",
+   "timestamp": "2026-11-11T18:44:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "NPR",
+   "body": "Measles cases rise in three states, health officials say",
+   "semantic": {
+    "group": "g26",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0103",
+   "timestamp": "2026-11-11T19:15:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Mom",
+   "title": "Bell Family",
+   "body": "what did you get her? don't tell Nina lol",
+   "semantic": {
+    "group": "g14",
+    "group_title": "Bell Nina's",
+    "why": {
+     "terms": [
+      "bell",
+      "family",
+      "nina"
+     ],
+     "people": [
+      "bell family",
+      "mom"
+     ],
+     "similarity": 0.714649,
+     "previous_ids": [
+      "n0083",
+      "n0084"
+     ],
+     "score": 1.414649,
+     "threshold": 0.95,
+     "gap_hours": 7.516667
+    }
+   }
+  },
+  {
+   "id": "n0104",
+   "timestamp": "2026-11-11T19:25:00",
+   "app": "Strava",
+   "app_type": "health",
+   "sender": "",
+   "title": "Strava",
+   "body": "Nice work! 45 min indoor ride, 412 cal",
+   "semantic": {
+    "group": "g27",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0105",
+   "timestamp": "2026-11-11T19:35:00",
+   "app": "Chase",
+   "app_type": "finance",
+   "sender": "",
+   "title": "Chase Fraud Alert",
+   "body": "Did you make a $30.15 purchase at SHELL OIL? Reply YES or NO.",
+   "semantic": {
+    "group": "g28",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0106",
+   "timestamp": "2026-11-11T19:59:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "CNN",
+   "body": "Supreme Court agrees to hear major data privacy case",
+   "semantic": {
+    "group": "g29",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0107",
+   "timestamp": "2026-11-11T20:10:00",
+   "app": "Etsy",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Etsy",
+   "body": "Your star map print shipped! Arrives Friday.",
+   "semantic": {
+    "group": "g18",
+    "group_title": "Map print",
+    "why": {
+     "terms": [
+      "map",
+      "print",
+      "star"
+     ],
+     "people": [],
+     "similarity": 0.83324,
+     "previous_ids": [
+      "n0089"
+     ],
+     "score": 1.13324,
+     "threshold": 0.95,
+     "gap_hours": 7.133333
+    }
+   }
+  },
+  {
+   "id": "n0108",
+   "timestamp": "2026-11-11T20:11:00",
+   "app": "Reddit",
+   "app_type": "social",
+   "sender": "",
+   "title": "Reddit",
+   "body": "Trending in r/AskNYC: Best bagel in Queens?",
+   "semantic": {
+    "group": "g30",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0109",
+   "timestamp": "2026-11-11T20:45:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "DriveNow Leasing",
+   "title": "Lease a new EV for $299/mo",
+   "body": "Limited time offer. Test drive this weekend.",
+   "semantic": {
+    "group": "g31",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0110",
+   "timestamp": "2026-11-11T21:00:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Lena",
+   "title": "Lena Park",
+   "body": "did you send your talk slides to devcon yet? due fri",
+   "semantic": {
+    "group": "g32",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0111",
+   "timestamp": "2026-11-11T22:32:00",
+   "app": "iCloud",
+   "app_type": "system",
+   "sender": "",
+   "title": "iCloud",
+   "body": "iCloud storage is almost full",
+   "semantic": {
+    "group": "g33",
+    "group_title": null,
+    "why": null
+   }
+  }
+ ]
+}

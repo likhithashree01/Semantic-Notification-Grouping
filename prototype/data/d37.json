@@ -1,0 +1,522 @@
+{
+ "day": "d37",
+ "date": "2026-12-16",
+ "split": "train",
+ "persona": "Owen Gallagher: construction site manager and dad of three, coaches Little League in spring",
+ "items": [
+  {
+   "id": "n1068",
+   "timestamp": "2026-12-16T06:00:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "NY Post",
+   "body": "Cold snap: freezing temps through Friday",
+   "semantic": {
+    "group": "g0",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1069",
+   "timestamp": "2026-12-16T06:15:00",
+   "app": "Procore",
+   "app_type": "work",
+   "sender": "",
+   "title": "Procore",
+   "body": "Daily log due: 220 Pearl St",
+   "semantic": {
+    "group": "g1",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1070",
+   "timestamp": "2026-12-16T06:40:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Tony (concrete)",
+   "title": "Tony (concrete)",
+   "body": "pour is off today, too cold. below 40 by noon",
+   "semantic": {
+    "group": "g2",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1071",
+   "timestamp": "2026-12-16T07:00:00",
+   "app": "Teams",
+   "app_type": "chat",
+   "sender": "Rachel (PM)",
+   "title": "Pearl St Project",
+   "body": "if concrete slips we lose the crane window thursday",
+   "semantic": {
+    "group": "g3",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1072",
+   "timestamp": "2026-12-16T07:30:00",
+   "app": "ClassDojo",
+   "app_type": "school",
+   "sender": "Ms. Bryant",
+   "title": "Ms. Bryant (2nd grade)",
+   "body": "Holiday show Thursday 1 PM! Nora is a snowflake ❄️",
+   "semantic": {
+    "group": "g4",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1073",
+   "timestamp": "2026-12-16T08:00:00",
+   "app": "Outlook",
+   "app_type": "email",
+   "sender": "Safety Dept",
+   "title": "OSHA visit next week",
+   "body": "An inspector will visit Pearl St on Tue. Update all fall protection logs.",
+   "semantic": {
+    "group": "g5",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1074",
+   "timestamp": "2026-12-16T09:00:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Ford Service",
+   "title": "Ford Service",
+   "body": "Your F-150 is due for an oil change and tire rotation.",
+   "semantic": {
+    "group": "g6",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1075",
+   "timestamp": "2026-12-16T09:30:00",
+   "app": "Outlook",
+   "app_type": "email",
+   "sender": "Rachel Moss",
+   "title": "Pearl St schedule update",
+   "body": "Pour moved to Fri 7 AM. Crane rebooked for Mon.",
+   "semantic": {
+    "group": "g3",
+    "group_title": "Pearl crane",
+    "why": {
+     "terms": [
+      "crane",
+      "pearl"
+     ],
+     "people": [
+      "rachel"
+     ],
+     "similarity": 0.486136,
+     "previous_ids": [
+      "n1071"
+     ],
+     "score": 1.244469,
+     "threshold": 0.95,
+     "gap_hours": 2.5
+    }
+   }
+  },
+  {
+   "id": "n1076",
+   "timestamp": "2026-12-16T09:35:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Pearl St pour",
+   "body": "Fri 7:00 AM",
+   "semantic": {
+    "group": "g7",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1077",
+   "timestamp": "2026-12-16T10:00:00",
+   "app": "ESPN Fantasy",
+   "app_type": "media",
+   "sender": "",
+   "title": "ESPN Fantasy",
+   "body": "Your lineup has 2 players on bye. Fix it before Sunday.",
+   "semantic": {
+    "group": "g8",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1078",
+   "timestamp": "2026-12-16T10:06:00",
+   "app": "Old Navy",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Old Navy",
+   "body": "Cozy season sale: 50% off sweaters",
+   "semantic": {
+    "group": "g9",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1079",
+   "timestamp": "2026-12-16T11:20:00",
+   "app": "Teams",
+   "app_type": "chat",
+   "sender": "Dmitri (safety)",
+   "title": "Pearl St Project",
+   "body": "harness logs for floors 3–5 are missing, can you sign off?",
+   "semantic": {
+    "group": "g3",
+    "group_title": "Pearl crane",
+    "why": {
+     "terms": [
+      "pearl",
+      "project"
+     ],
+     "people": [
+      "pearl st project"
+     ],
+     "similarity": 0.28206,
+     "previous_ids": [
+      "n1071",
+      "n1075"
+     ],
+     "score": 1.051504,
+     "threshold": 0.95,
+     "gap_hours": 1.833333
+    }
+   }
+  },
+  {
+   "id": "n1080",
+   "timestamp": "2026-12-16T12:30:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Kate",
+   "title": "Kate ❤️",
+   "body": "can you leave work for nora's show thurs 1pm?",
+   "semantic": {
+    "group": "g10",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1081",
+   "timestamp": "2026-12-16T12:45:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Kate",
+   "title": "Kate ❤️",
+   "body": "also Liam needs a white shirt for his class one friday",
+   "semantic": {
+    "group": "g10",
+    "group_title": "Kate",
+    "why": {
+     "terms": [
+      "kate"
+     ],
+     "people": [
+      "kate",
+      "kate ❤️"
+     ],
+     "similarity": 0.483187,
+     "previous_ids": [
+      "n1080"
+     ],
+     "score": 1.079347,
+     "threshold": 0.95,
+     "gap_hours": 0.25
+    }
+   }
+  },
+  {
+   "id": "n1082",
+   "timestamp": "2026-12-16T13:00:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Carhartt",
+   "title": "Cold weather workwear sale",
+   "body": "Save 25%.",
+   "semantic": {
+    "group": "g11",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1083",
+   "timestamp": "2026-12-16T13:30:00",
+   "app": "GroupMe",
+   "app_type": "chat",
+   "sender": "Pat",
+   "title": "Gridiron Dads 🏈",
+   "body": "owen your team is cooked lol",
+   "semantic": {
+    "group": "g12",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1084",
+   "timestamp": "2026-12-16T14:20:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Ford Service",
+   "title": "Ford Service",
+   "body": "Booked: Sat 8 AM. Reply C to cancel.",
+   "semantic": {
+    "group": "g6",
+    "group_title": "Service",
+    "why": {
+     "terms": [
+      "ford",
+      "service"
+     ],
+     "people": [
+      "ford",
+      "ford service"
+     ],
+     "similarity": 0.500503,
+     "previous_ids": [
+      "n1074"
+     ],
+     "score": 1.211614,
+     "threshold": 0.95,
+     "gap_hours": 5.333333
+    }
+   }
+  },
+  {
+   "id": "n1085",
+   "timestamp": "2026-12-16T14:25:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Truck service",
+   "body": "Sat 8:00 AM",
+   "semantic": {
+    "group": "g13",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1086",
+   "timestamp": "2026-12-16T15:45:00",
+   "app": "Procore",
+   "app_type": "work",
+   "sender": "",
+   "title": "Procore",
+   "body": "Dmitri uploaded \"Fall protection log Dec\"",
+   "semantic": {
+    "group": "g14",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1087",
+   "timestamp": "2026-12-16T16:00:00",
+   "app": "Procore",
+   "app_type": "work",
+   "sender": "",
+   "title": "Procore",
+   "body": "RFI #48 answered by architect: rebar spacing OK",
+   "semantic": {
+    "group": "g15",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1088",
+   "timestamp": "2026-12-16T17:10:00",
+   "app": "Todoist",
+   "app_type": "task",
+   "sender": "",
+   "title": "Work",
+   "body": "Walk floors 3–5 with Dmitri before OSHA",
+   "semantic": {
+    "group": "g16",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1089",
+   "timestamp": "2026-12-16T17:30:00",
+   "app": "Spotify",
+   "app_type": "media",
+   "sender": "",
+   "title": "Spotify",
+   "body": "Try Premium Family free for 1 month",
+   "semantic": {
+    "group": "g17",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1090",
+   "timestamp": "2026-12-16T18:30:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "NFL Shop",
+   "title": "Playoff gear is here",
+   "body": "Shop your team.",
+   "semantic": {
+    "group": "g18",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1091",
+   "timestamp": "2026-12-16T19:00:00",
+   "app": "Target",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Target",
+   "body": "Your order is ready: boys white dress shirt size 8",
+   "semantic": {
+    "group": "g19",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1092",
+   "timestamp": "2026-12-16T20:04:00",
+   "app": "LinkedIn",
+   "app_type": "social",
+   "sender": "",
+   "title": "LinkedIn",
+   "body": "sana.k viewed your profile",
+   "semantic": {
+    "group": "g20",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1093",
+   "timestamp": "2026-12-16T21:00:00",
+   "app": "GroupMe",
+   "app_type": "chat",
+   "sender": "Sean",
+   "title": "Gridiron Dads 🏈",
+   "body": "playoffs start next week, $50 buy-in to Pat",
+   "semantic": {
+    "group": "g12",
+    "group_title": "Gridiron Dads",
+    "why": {
+     "terms": [
+      "dads",
+      "gridiron"
+     ],
+     "people": [
+      "gridiron dads 🏈",
+      "pat"
+     ],
+     "similarity": 0.524586,
+     "previous_ids": [
+      "n1083"
+     ],
+     "score": 1.224586,
+     "threshold": 0.95,
+     "gap_hours": 7.5
+    }
+   }
+  },
+  {
+   "id": "n1094",
+   "timestamp": "2026-12-16T21:15:00",
+   "app": "Venmo",
+   "app_type": "finance",
+   "sender": "Pat",
+   "title": "Venmo",
+   "body": "Pat requested $50.00 · fantasy playoffs 🏆",
+   "semantic": {
+    "group": "g12",
+    "group_title": "Gridiron Dads",
+    "why": {
+     "terms": [
+      "pat",
+      "playoff"
+     ],
+     "people": [
+      "pat"
+     ],
+     "similarity": 0.5046,
+     "previous_ids": [
+      "n1083",
+      "n1093"
+     ],
+     "score": 1.300433,
+     "threshold": 0.95,
+     "gap_hours": 0.25
+    }
+   }
+  },
+  {
+   "id": "n1095",
+   "timestamp": "2026-12-16T22:17:00",
+   "app": "Sephora",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Sephora",
+   "body": "Your Beauty Insider points expire soon ✨",
+   "semantic": {
+    "group": "g21",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1096",
+   "timestamp": "2026-12-16T22:32:00",
+   "app": "Reddit",
+   "app_type": "social",
+   "sender": "",
+   "title": "Reddit",
+   "body": "Trending in r/AskNYC: Best bagel in Queens?",
+   "semantic": {
+    "group": "g22",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1097",
+   "timestamp": "2026-12-16T23:53:00",
+   "app": "TikTok",
+   "app_type": "social",
+   "sender": "",
+   "title": "TikTok",
+   "body": "the.real.tony posted a new video",
+   "semantic": {
+    "group": "g23",
+    "group_title": null,
+    "why": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+engine/.cache/
+tests/artifacts/
+study/logs/
+.env
+.env.*
+
+# Local course references and superseded presentation/demo drafts.
+/*.pdf
+/*.pptx
+/*.tex
+/Semantic Notification Grouping Demo*.html

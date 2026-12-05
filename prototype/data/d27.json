@@ -1,0 +1,549 @@
+{
+ "day": "d27",
+ "date": "2026-12-06",
+ "split": "train",
+ "persona": "Rachel Adams: high school soccer coach and PE teacher, training for a triathlon",
+ "items": [
+  {
+   "id": "n0901",
+   "timestamp": "2026-12-06T05:30:00",
+   "app": "Garmin",
+   "app_type": "health",
+   "sender": "",
+   "title": "Garmin Connect",
+   "body": "Today: 2,000m swim · Zone 2",
+   "semantic": {
+    "group": "g0",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0902",
+   "timestamp": "2026-12-06T06:40:00",
+   "app": "Garmin",
+   "app_type": "health",
+   "sender": "",
+   "title": "Garmin Connect",
+   "body": "Great swim! 2,050m in 41:12",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Connect swim",
+    "why": {
+     "terms": [
+      "connect",
+      "swim"
+     ],
+     "people": [],
+     "similarity": 0.869879,
+     "previous_ids": [
+      "n0901"
+     ],
+     "score": 1.250434,
+     "threshold": 0.95,
+     "gap_hours": 1.166667
+    }
+   }
+  },
+  {
+   "id": "n0903",
+   "timestamp": "2026-12-06T07:00:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "ESPN",
+   "body": "USWNT roster announced for spring friendlies",
+   "semantic": {
+    "group": "g1",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0904",
+   "timestamp": "2026-12-06T07:30:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Athletic Director",
+   "title": "Playoff game confirmed",
+   "body": "Semifinal vs. Oakwood · Sat 1 PM · Central Stadium. Bus at 10:30.",
+   "semantic": {
+    "group": "g2",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0905",
+   "timestamp": "2026-12-06T08:00:00",
+   "app": "PowerSchool",
+   "app_type": "school",
+   "sender": "",
+   "title": "PowerSchool",
+   "body": "Quarter 2 grades are due Dec 18",
+   "semantic": {
+    "group": "g3",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0906",
+   "timestamp": "2026-12-06T08:20:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Bay Ridge Vet",
+   "title": "Bay Ridge Vet",
+   "body": "Reminder: Mochi's dental cleaning Thu 8 AM. No food after midnight.",
+   "semantic": {
+    "group": "g4",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0907",
+   "timestamp": "2026-12-06T09:10:00",
+   "app": "TeamSnap",
+   "app_type": "school",
+   "sender": "",
+   "title": "TeamSnap",
+   "body": "18 of 22 players confirmed for Saturday",
+   "semantic": {
+    "group": "g5",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0908",
+   "timestamp": "2026-12-06T09:30:00",
+   "app": "StreetEasy",
+   "app_type": "work",
+   "sender": "",
+   "title": "StreetEasy",
+   "body": "3 new 1BR listings under $2,200 in Astoria",
+   "semantic": {
+    "group": "g6",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0909",
+   "timestamp": "2026-12-06T10:45:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Nurse Allen",
+   "title": "Medical excuse",
+   "body": "Jordan R. can't do PE for 2 weeks (sprained wrist).",
+   "semantic": {
+    "group": "g7",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0910",
+   "timestamp": "2026-12-06T11:15:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Kim",
+   "title": "tasha bday 🎂",
+   "body": "dinner fri 8pm at Lilia, I booked for 6",
+   "semantic": {
+    "group": "g8",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0911",
+   "timestamp": "2026-12-06T11:20:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Kim",
+   "title": "tasha bday 🎂",
+   "body": "everyone chip in $30 for her gift?",
+   "semantic": {
+    "group": "g8",
+    "group_title": "Tasha bday",
+    "why": {
+     "terms": [
+      "bday",
+      "tasha"
+     ],
+     "people": [
+      "kim",
+      "tasha bday 🎂"
+     ],
+     "similarity": 0.620712,
+     "previous_ids": [
+      "n0910"
+     ],
+     "score": 1.419323,
+     "threshold": 0.95,
+     "gap_hours": 0.083333
+    }
+   }
+  },
+  {
+   "id": "n0912",
+   "timestamp": "2026-12-06T11:30:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Broker Nick",
+   "title": "Nick (broker)",
+   "body": "can you see the 30th Ave place sunday 11?",
+   "semantic": {
+    "group": "g9",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0913",
+   "timestamp": "2026-12-06T11:33:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "The Verge",
+   "body": "Apple announces new accessibility features",
+   "semantic": {
+    "group": "g10",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0914",
+   "timestamp": "2026-12-06T12:00:00",
+   "app": "GroupMe",
+   "app_type": "chat",
+   "sender": "Maddie (captain)",
+   "title": "Lady Eagles ⚽",
+   "body": "coach can we wear the white kits sat?",
+   "semantic": {
+    "group": "g11",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0915",
+   "timestamp": "2026-12-06T12:30:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "IronStrong Events",
+   "title": "Race registration",
+   "body": "You're registered for the Miami Sprint Tri, Feb 21.",
+   "semantic": {
+    "group": "g12",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0916",
+   "timestamp": "2026-12-06T13:15:00",
+   "app": "Teams",
+   "app_type": "chat",
+   "sender": "Mr. Kim",
+   "title": "PE Dept",
+   "body": "fitness testing next week, I'll bring the stopwatches",
+   "semantic": {
+    "group": "g13",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0917",
+   "timestamp": "2026-12-06T13:27:00",
+   "app": "Instagram",
+   "app_type": "social",
+   "sender": "",
+   "title": "Instagram",
+   "body": "sana.k liked your photo",
+   "semantic": {
+    "group": "g14",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0918",
+   "timestamp": "2026-12-06T13:31:00",
+   "app": "DoorDash",
+   "app_type": "food",
+   "sender": "",
+   "title": "DoorDash",
+   "body": "$0 delivery fee on orders over $15 tonight",
+   "semantic": {
+    "group": "g15",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0919",
+   "timestamp": "2026-12-06T14:00:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Dick's Sporting Goods",
+   "title": "Soccer gear for the playoffs",
+   "body": "20% off cleats.",
+   "semantic": {
+    "group": "g16",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0920",
+   "timestamp": "2026-12-06T14:30:00",
+   "app": "Remind",
+   "app_type": "school",
+   "sender": "",
+   "title": "Remind",
+   "body": "You sent: \"Playoff bus leaves 10:30 sharp. Bring water.\"",
+   "semantic": {
+    "group": "g17",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0921",
+   "timestamp": "2026-12-06T15:45:00",
+   "app": "StreetEasy",
+   "app_type": "work",
+   "sender": "",
+   "title": "StreetEasy",
+   "body": "Price drop: 31-15 30th Ave, now $2,050",
+   "semantic": {
+    "group": "g18",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0922",
+   "timestamp": "2026-12-06T16:00:00",
+   "app": "Chewy",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Chewy",
+   "body": "Mochi's prescription food has shipped",
+   "semantic": {
+    "group": "g19",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0923",
+   "timestamp": "2026-12-06T17:45:00",
+   "app": "Venmo",
+   "app_type": "finance",
+   "sender": "Kim",
+   "title": "Venmo",
+   "body": "Kim requested $30.00 · tasha gift 🎁",
+   "semantic": {
+    "group": "g8",
+    "group_title": "Tasha gift",
+    "why": {
+     "terms": [
+      "gift",
+      "tasha"
+     ],
+     "people": [
+      "kim"
+     ],
+     "similarity": 0.572155,
+     "previous_ids": [
+      "n0910",
+      "n0911"
+     ],
+     "score": 1.272155,
+     "threshold": 0.95,
+     "gap_hours": 6.416667
+    }
+   }
+  },
+  {
+   "id": "n0924",
+   "timestamp": "2026-12-06T18:30:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Coach Lena",
+   "title": "Lena (tri coach)",
+   "body": "send me your swim splits, we'll adjust next week",
+   "semantic": {
+    "group": "g20",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0925",
+   "timestamp": "2026-12-06T18:35:00",
+   "app": "Screen Time",
+   "app_type": "system",
+   "sender": "",
+   "title": "Screen Time",
+   "body": "Your screen time was down 38% last week, averaging 4h 12m a day.",
+   "semantic": {
+    "group": "g21",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0926",
+   "timestamp": "2026-12-06T19:00:00",
+   "app": "GroupMe",
+   "app_type": "chat",
+   "sender": "Maddie (captain)",
+   "title": "Lady Eagles ⚽",
+   "body": "team dinner fri at Sal's? 🍝",
+   "semantic": {
+    "group": "g11",
+    "group_title": "Lady Eagles",
+    "why": {
+     "terms": [
+      "eagle",
+      "lady"
+     ],
+     "people": [
+      "captain",
+      "lady eagles ⚽",
+      "maddie"
+     ],
+     "similarity": 0.573335,
+     "previous_ids": [
+      "n0914"
+     ],
+     "score": 1.273335,
+     "threshold": 0.95,
+     "gap_hours": 7.0
+    }
+   }
+  },
+  {
+   "id": "n0927",
+   "timestamp": "2026-12-06T19:30:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Garmin",
+   "title": "New triathlon watch",
+   "body": "Meet the Forerunner 975.",
+   "semantic": {
+    "group": "g22",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0928",
+   "timestamp": "2026-12-06T20:00:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Broker Nick",
+   "title": "Nick (broker)",
+   "body": "owner wants to rent fast, bring pay stubs sunday",
+   "semantic": {
+    "group": "g9",
+    "group_title": "Nick broker",
+    "why": {
+     "terms": [
+      "broker",
+      "nick"
+     ],
+     "people": [
+      "broker",
+      "nick",
+      "nick (broker)"
+     ],
+     "similarity": 0.610131,
+     "previous_ids": [
+      "n0912"
+     ],
+     "score": 1.310131,
+     "threshold": 0.95,
+     "gap_hours": 8.5
+    }
+   }
+  },
+  {
+   "id": "n0929",
+   "timestamp": "2026-12-06T20:06:00",
+   "app": "Weather",
+   "app_type": "system",
+   "sender": "",
+   "title": "Weather",
+   "body": "Rain starting around 4 PM",
+   "semantic": {
+    "group": "g23",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0930",
+   "timestamp": "2026-12-06T20:15:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Mr. Hill (parent)",
+   "title": "Mr. Hill",
+   "body": "Will Ava be starting Saturday? Her grandparents are driving in.",
+   "semantic": {
+    "group": "g24",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0931",
+   "timestamp": "2026-12-06T21:29:00",
+   "app": "YouTube",
+   "app_type": "social",
+   "sender": "",
+   "title": "YouTube",
+   "body": "New from a channel you follow: \"I tried every pizza in NYC\"",
+   "semantic": {
+    "group": "g25",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0932",
+   "timestamp": "2026-12-06T21:30:00",
+   "app": "Todoist",
+   "app_type": "task",
+   "sender": "",
+   "title": "Home",
+   "body": "No food for Mochi after midnight Wed",
+   "semantic": {
+    "group": "g26",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n0933",
+   "timestamp": "2026-12-06T22:46:00",
+   "app": "Weather",
+   "app_type": "system",
+   "sender": "",
+   "title": "Weather",
+   "body": "Wind advisory in effect until 8 PM",
+   "semantic": {
+    "group": "g27",
+    "group_title": null,
+    "why": null
+   }
+  }
+ ]
+}

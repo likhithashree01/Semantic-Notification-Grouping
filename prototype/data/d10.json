@@ -1,0 +1,803 @@
+{
+ "day": "d10",
+ "date": "2026-11-19",
+ "split": "heldout",
+ "persona": "Omar Siddiqui: MS HCI student, TA for an intro design course, interviewing for a UX internship, planning a friend's surprise party",
+ "items": [
+  {
+   "id": "n1239",
+   "timestamp": "2026-11-19T08:00:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Bilal",
+   "title": "zara bday (no zara!!)",
+   "body": "surprise party sat 8pm at bilal's, DON'T tell her",
+   "semantic": {
+    "group": "g0",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1240",
+   "timestamp": "2026-11-19T08:20:00",
+   "app": "Discord",
+   "app_type": "chat",
+   "sender": "jas",
+   "title": "518 poster team",
+   "body": "yo can we meet at 1 to finalize the poster layout",
+   "semantic": {
+    "group": "g1",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1241",
+   "timestamp": "2026-11-19T08:30:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Aisha",
+   "title": "zara bday (no zara!!)",
+   "body": "omar ur on decorations ok?",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Zara bday",
+    "why": {
+     "terms": [
+      "bday",
+      "zara"
+     ],
+     "people": [
+      "zara bday (no zara!!)"
+     ],
+     "similarity": 0.595569,
+     "previous_ids": [
+      "n1239"
+     ],
+     "score": 1.387236,
+     "threshold": 0.95,
+     "gap_hours": 0.5
+    }
+   }
+  },
+  {
+   "id": "n1242",
+   "timestamp": "2026-11-19T08:43:00",
+   "app": "Instagram",
+   "app_type": "social",
+   "sender": "",
+   "title": "Instagram",
+   "body": "mila.paints and 12 others liked your story",
+   "semantic": {
+    "group": "g2",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1243",
+   "timestamp": "2026-11-19T08:45:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Prof. Ruiz",
+   "title": "#des101-staff",
+   "body": "quiz 6 grades by thursday pls, rubric pinned",
+   "semantic": {
+    "group": "g3",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1244",
+   "timestamp": "2026-11-19T08:50:00",
+   "app": "Best Buy",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Best Buy",
+   "body": "Your Sony WH-1000XM6 order has shipped",
+   "semantic": {
+    "group": "g4",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1245",
+   "timestamp": "2026-11-19T09:00:00",
+   "app": "Outlook",
+   "app_type": "email",
+   "sender": "Jasmine Park",
+   "title": "Poster sync",
+   "body": "Room booked: Javits 101, 1–2 PM. Bring printouts.",
+   "semantic": {
+    "group": "g5",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1246",
+   "timestamp": "2026-11-19T09:02:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Poster sync",
+   "body": "1:00 – 2:00 PM · Javits 101",
+   "semantic": {
+    "group": "g5",
+    "group_title": "Javits 101",
+    "why": {
+     "terms": [
+      "101",
+      "javit",
+      "poster",
+      "sync"
+     ],
+     "people": [],
+     "similarity": 0.704076,
+     "previous_ids": [
+      "n1245"
+     ],
+     "score": 1.103521,
+     "threshold": 0.95,
+     "gap_hours": 0.033333
+    }
+   }
+  },
+  {
+   "id": "n1247",
+   "timestamp": "2026-11-19T09:15:00",
+   "app": "Outlook",
+   "app_type": "email",
+   "sender": "Fintree Recruiting",
+   "title": "Design challenge received",
+   "body": "Thanks! Your portfolio review is scheduled for Fri 10 AM.",
+   "semantic": {
+    "group": "g6",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1248",
+   "timestamp": "2026-11-19T09:40:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Fintree PR",
+   "body": "Fri 10:00 AM · Zoom",
+   "semantic": {
+    "group": "g7",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1249",
+   "timestamp": "2026-11-19T10:00:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Spokes Bike Shop",
+   "title": "Spokes Bike Shop",
+   "body": "Your bike is in the queue. Est. ready Thu.",
+   "semantic": {
+    "group": "g8",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1250",
+   "timestamp": "2026-11-19T10:30:00",
+   "app": "Canvas",
+   "app_type": "task",
+   "sender": "DES 101",
+   "title": "DES 101 Intro to Design",
+   "body": "22 submissions need grading for Quiz 6",
+   "semantic": {
+    "group": "g9",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1251",
+   "timestamp": "2026-11-19T10:45:00",
+   "app": "Outlook",
+   "app_type": "email",
+   "sender": "Graduate School",
+   "title": "Poster printing discounts",
+   "body": "Print your research poster at the library for $15.",
+   "semantic": {
+    "group": "g10",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1252",
+   "timestamp": "2026-11-19T10:54:00",
+   "app": "Instagram",
+   "app_type": "social",
+   "sender": "",
+   "title": "Instagram",
+   "body": "the.real.tony liked your photo",
+   "semantic": {
+    "group": "g11",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1253",
+   "timestamp": "2026-11-19T11:10:00",
+   "app": "FedEx",
+   "app_type": "delivery",
+   "sender": "",
+   "title": "FedEx",
+   "body": "Delivery scheduled today by 8 PM",
+   "semantic": {
+    "group": "g12",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1254",
+   "timestamp": "2026-11-19T11:30:00",
+   "app": "Discord",
+   "app_type": "chat",
+   "sender": "jas",
+   "title": "518 poster team",
+   "body": "prof added a dry run at 1 so pushing ours to 3:30, same room",
+   "semantic": {
+    "group": "g1",
+    "group_title": "518 poster",
+    "why": {
+     "terms": [
+      "518",
+      "poster",
+      "team"
+     ],
+     "people": [
+      "518 poster team",
+      "jas"
+     ],
+     "similarity": 0.643463,
+     "previous_ids": [
+      "n1240"
+     ],
+     "score": 1.390685,
+     "threshold": 0.95,
+     "gap_hours": 3.166667
+    }
+   }
+  },
+  {
+   "id": "n1255",
+   "timestamp": "2026-11-19T11:36:00",
+   "app": "Discord",
+   "app_type": "chat",
+   "sender": "leo.v",
+   "title": "518 poster team",
+   "body": "3:30 ok",
+   "semantic": {
+    "group": "g1",
+    "group_title": "518 poster",
+    "why": {
+     "terms": [
+      "518",
+      "poster",
+      "team"
+     ],
+     "people": [
+      "518 poster team"
+     ],
+     "similarity": 0.826183,
+     "previous_ids": [
+      "n1240",
+      "n1254"
+     ],
+     "score": 1.624516,
+     "threshold": 0.95,
+     "gap_hours": 0.1
+    }
+   }
+  },
+  {
+   "id": "n1256",
+   "timestamp": "2026-11-19T11:58:00",
+   "app": "Outlook",
+   "app_type": "email",
+   "sender": "Jasmine Park",
+   "title": "Updated: Poster sync",
+   "body": "Now 3:30–4:30 PM, Javits 101.",
+   "semantic": {
+    "group": "g5",
+    "group_title": "Javits 101",
+    "why": {
+     "terms": [
+      "101",
+      "javit",
+      "poster",
+      "sync"
+     ],
+     "people": [
+      "jasmine",
+      "park"
+     ],
+     "similarity": 0.826598,
+     "previous_ids": [
+      "n1245",
+      "n1246"
+     ],
+     "score": 1.577709,
+     "threshold": 0.95,
+     "gap_hours": 2.933333
+    }
+   }
+  },
+  {
+   "id": "n1257",
+   "timestamp": "2026-11-19T12:10:00",
+   "app": "Venmo",
+   "app_type": "finance",
+   "sender": "Bilal",
+   "title": "Venmo",
+   "body": "Bilal requested $25.00 · zara cake + balloons 🎈",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Zara bday",
+    "why": {
+     "terms": [
+      "bilal",
+      "zara"
+     ],
+     "people": [
+      "bilal"
+     ],
+     "similarity": 0.45644,
+     "previous_ids": [
+      "n1239",
+      "n1241"
+     ],
+     "score": 1.195329,
+     "threshold": 0.95,
+     "gap_hours": 3.666667
+    }
+   }
+  },
+  {
+   "id": "n1258",
+   "timestamp": "2026-11-19T12:16:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "The Verge",
+   "body": "Apple announces new accessibility features",
+   "semantic": {
+    "group": "g13",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1259",
+   "timestamp": "2026-11-19T13:20:00",
+   "app": "LinkedIn",
+   "app_type": "social",
+   "sender": "Rhea Gomez",
+   "title": "Rhea Gomez",
+   "body": "hi omar! I'll be on your fintree panel fri, excited to see your work",
+   "semantic": {
+    "group": "g14",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1260",
+   "timestamp": "2026-11-19T13:30:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "AP News",
+   "body": "Fed officials push rate decision to December meeting",
+   "semantic": {
+    "group": "g15",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1261",
+   "timestamp": "2026-11-19T14:00:00",
+   "app": "Outlook",
+   "app_type": "email",
+   "sender": "Mateo Silva",
+   "title": "Quiz 6 regrade?",
+   "body": "I think Q3 was marked wrong, could you check my sketch?",
+   "semantic": {
+    "group": "g16",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1262",
+   "timestamp": "2026-11-19T15:00:00",
+   "app": "Instagram",
+   "app_type": "social",
+   "sender": "",
+   "title": "Instagram",
+   "body": "zara.k posted for the first time in a while",
+   "semantic": {
+    "group": "g17",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1263",
+   "timestamp": "2026-11-19T15:20:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Starting in 10 min",
+   "body": "Poster sync · Javits 101",
+   "semantic": {
+    "group": "g5",
+    "group_title": "Javits 101",
+    "why": {
+     "terms": [
+      "101",
+      "javit",
+      "poster",
+      "sync"
+     ],
+     "people": [],
+     "similarity": 0.810261,
+     "previous_ids": [
+      "n1245",
+      "n1246",
+      "n1256"
+     ],
+     "score": 1.15415,
+     "threshold": 0.95,
+     "gap_hours": 3.366667
+    }
+   }
+  },
+  {
+   "id": "n1264",
+   "timestamp": "2026-11-19T15:33:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "NPR",
+   "body": "Measles cases rise in three states, health officials say",
+   "semantic": {
+    "group": "g18",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1265",
+   "timestamp": "2026-11-19T16:30:00",
+   "app": "Outlook",
+   "app_type": "email",
+   "sender": "Fintree Recruiting",
+   "title": "Reminder: confirm your Zoom link",
+   "body": "Please reply to confirm you can join Fri 10 AM.",
+   "semantic": {
+    "group": "g7",
+    "group_title": "Zoom",
+    "why": {
+     "terms": [
+      "zoom"
+     ],
+     "people": [
+      "fintree"
+     ],
+     "similarity": 0.481353,
+     "previous_ids": [
+      "n1248"
+     ],
+     "score": 0.965496,
+     "threshold": 0.95,
+     "gap_hours": 6.833333
+    }
+   }
+  },
+  {
+   "id": "n1266",
+   "timestamp": "2026-11-19T16:35:00",
+   "app": "Reddit",
+   "app_type": "social",
+   "sender": "",
+   "title": "Reddit",
+   "body": "Trending in r/AskNYC: Best bagel in Queens?",
+   "semantic": {
+    "group": "g19",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1267",
+   "timestamp": "2026-11-19T16:40:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Spokes Bike Shop",
+   "title": "Spokes Bike Shop",
+   "body": "Done! New brake cable + tune-up, $72. Pick up by 7.",
+   "semantic": {
+    "group": "g8",
+    "group_title": "Spokes",
+    "why": {
+     "terms": [
+      "bike",
+      "shop",
+      "spoke"
+     ],
+     "people": [
+      "bike",
+      "shop",
+      "spokes",
+      "spokes bike shop"
+     ],
+     "similarity": 0.639855,
+     "previous_ids": [
+      "n1249"
+     ],
+     "score": 1.339855,
+     "threshold": 0.95,
+     "gap_hours": 6.666667
+    }
+   }
+  },
+  {
+   "id": "n1268",
+   "timestamp": "2026-11-19T17:15:00",
+   "app": "Apple Pay",
+   "app_type": "finance",
+   "sender": "",
+   "title": "Wallet",
+   "body": "Spokes Bike Shop: $72.00",
+   "semantic": {
+    "group": "g8",
+    "group_title": "Spokes",
+    "why": {
+     "terms": [
+      "bike",
+      "shop",
+      "spoke"
+     ],
+     "people": [
+      "bike",
+      "shop",
+      "spokes"
+     ],
+     "similarity": 0.714885,
+     "previous_ids": [
+      "n1249",
+      "n1267"
+     ],
+     "score": 1.505163,
+     "threshold": 0.95,
+     "gap_hours": 0.583333
+    }
+   }
+  },
+  {
+   "id": "n1269",
+   "timestamp": "2026-11-19T17:55:00",
+   "app": "FedEx",
+   "app_type": "delivery",
+   "sender": "",
+   "title": "FedEx",
+   "body": "Delivered: front desk, signed by J. ORTIZ",
+   "semantic": {
+    "group": "g20",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1270",
+   "timestamp": "2026-11-19T18:05:00",
+   "app": "Discord",
+   "app_type": "chat",
+   "sender": "leo.v",
+   "title": "518 poster team",
+   "body": "omar can u send the final pdf to the print shop tonight?",
+   "semantic": {
+    "group": "g1",
+    "group_title": "518 poster",
+    "why": {
+     "terms": [
+      "518",
+      "poster",
+      "team"
+     ],
+     "people": [
+      "518 poster team",
+      "leo"
+     ],
+     "similarity": 0.644333,
+     "previous_ids": [
+      "n1240",
+      "n1254",
+      "n1255"
+     ],
+     "score": 1.344333,
+     "threshold": 0.95,
+     "gap_hours": 6.483333
+    }
+   }
+  },
+  {
+   "id": "n1271",
+   "timestamp": "2026-11-19T18:16:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "AP News",
+   "body": "Storm system brings heavy rain to the Northeast through Friday",
+   "semantic": {
+    "group": "g21",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1272",
+   "timestamp": "2026-11-19T18:43:00",
+   "app": "Sephora",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Sephora",
+   "body": "Your Beauty Insider points expire soon ✨",
+   "semantic": {
+    "group": "g22",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1273",
+   "timestamp": "2026-11-19T19:00:00",
+   "app": "Old Navy",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Old Navy",
+   "body": "Cozy season sale: 50% off sweaters",
+   "semantic": {
+    "group": "g23",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1274",
+   "timestamp": "2026-11-19T19:30:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Prof. Ruiz",
+   "title": "#des101-staff",
+   "body": "thx omar, grades look good 👍",
+   "semantic": {
+    "group": "g3",
+    "group_title": "Des101-staff grades",
+    "why": {
+     "terms": [
+      "des101-staff",
+      "grade"
+     ],
+     "people": [
+      "#des101-staff",
+      "ruiz"
+     ],
+     "similarity": 0.576054,
+     "previous_ids": [
+      "n1243"
+     ],
+     "score": 1.276054,
+     "threshold": 0.95,
+     "gap_hours": 10.75
+    }
+   }
+  },
+  {
+   "id": "n1275",
+   "timestamp": "2026-11-19T19:40:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Aisha",
+   "title": "zara bday (no zara!!)",
+   "body": "got streamers + a happy 25 banner 🎉",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Zara bday",
+    "why": {
+     "terms": [
+      "bday",
+      "zara"
+     ],
+     "people": [
+      "aisha",
+      "zara bday (no zara!!)"
+     ],
+     "similarity": 0.67847,
+     "previous_ids": [
+      "n1239",
+      "n1241",
+      "n1257"
+     ],
+     "score": 1.37847,
+     "threshold": 0.95,
+     "gap_hours": 7.5
+    }
+   }
+  },
+  {
+   "id": "n1276",
+   "timestamp": "2026-11-19T20:00:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Laundry",
+   "body": "8:00 PM",
+   "semantic": {
+    "group": "g24",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1277",
+   "timestamp": "2026-11-19T20:10:00",
+   "app": "Todoist",
+   "app_type": "task",
+   "sender": "",
+   "title": "Today",
+   "body": "Fintree: 10-slide portfolio deck",
+   "semantic": {
+    "group": "g6",
+    "group_title": "Portfolio",
+    "why": {
+     "terms": [
+      "portfolio"
+     ],
+     "people": [
+      "fintree"
+     ],
+     "similarity": 0.50521,
+     "previous_ids": [
+      "n1247"
+     ],
+     "score": 1.074852,
+     "threshold": 0.95,
+     "gap_hours": 10.916667
+    }
+   }
+  },
+  {
+   "id": "n1278",
+   "timestamp": "2026-11-19T21:00:00",
+   "app": "Amazon",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Amazon",
+   "body": "Your order \"gold balloon arch kit\" has shipped",
+   "semantic": {
+    "group": "g25",
+    "group_title": null,
+    "why": null
+   }
+  }
+ ]
+}

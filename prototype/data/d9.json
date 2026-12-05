@@ -1,0 +1,797 @@
+{
+ "day": "d9",
+ "date": "2026-11-18",
+ "split": "heldout",
+ "persona": "Noor Haddad: MS data science student, part-time research assistant in a health lab, looking for a summer internship",
+ "items": [
+  {
+   "id": "n1199",
+   "timestamp": "2026-11-18T07:35:00",
+   "app": "Weather",
+   "app_type": "system",
+   "sender": "",
+   "title": "Weather",
+   "body": "Rain starting around 4 PM",
+   "semantic": {
+    "group": "g0",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1200",
+   "timestamp": "2026-11-18T07:46:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "WSJ",
+   "body": "Stocks close mixed as investors weigh jobs data",
+   "semantic": {
+    "group": "g1",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1201",
+   "timestamp": "2026-11-18T08:00:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Lucia",
+   "title": "Lucia",
+   "body": "rent's due fri, also con ed bill came 😩",
+   "semantic": {
+    "group": "g2",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1202",
+   "timestamp": "2026-11-18T08:05:00",
+   "app": "Splitwise",
+   "app_type": "finance",
+   "sender": "Lucia",
+   "title": "Splitwise",
+   "body": "Lucia added \"Con Ed Nov\" · you owe $46.20",
+   "semantic": {
+    "group": "g2",
+    "group_title": "Con",
+    "why": {
+     "terms": [
+      "con",
+      "lucia"
+     ],
+     "people": [
+      "lucia"
+     ],
+     "similarity": 0.535093,
+     "previous_ids": [
+      "n1201"
+     ],
+     "score": 1.333704,
+     "threshold": 0.95,
+     "gap_hours": 0.083333
+    }
+   }
+  },
+  {
+   "id": "n1203",
+   "timestamp": "2026-11-18T08:12:00",
+   "app": "Teams",
+   "app_type": "chat",
+   "sender": "Ezra",
+   "title": "INF 552 Group 4",
+   "body": "morning! can we meet at 2 today to go over the dashboard?",
+   "semantic": {
+    "group": "g3",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1204",
+   "timestamp": "2026-11-18T08:40:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Dr. Mensah",
+   "title": "#sleep-study",
+   "body": "Noor, pls clean the actigraphy export before Friday's presentation",
+   "semantic": {
+    "group": "g4",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1205",
+   "timestamp": "2026-11-18T09:03:00",
+   "app": "Outlook",
+   "app_type": "email",
+   "sender": "Ezra Klein-Moss",
+   "title": "INF 552 project check-in",
+   "body": "Booked Library 3B 2–3 PM. Bring your chart drafts.",
+   "semantic": {
+    "group": "g3",
+    "group_title": "INF 552",
+    "why": {
+     "terms": [
+      "552",
+      "inf"
+     ],
+     "people": [
+      "ezra"
+     ],
+     "similarity": 0.404852,
+     "previous_ids": [
+      "n1203"
+     ],
+     "score": 1.190686,
+     "threshold": 0.95,
+     "gap_hours": 0.85
+    }
+   }
+  },
+  {
+   "id": "n1206",
+   "timestamp": "2026-11-18T09:05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "552 grp",
+   "body": "2:00 – 3:00 PM · Lib 3B",
+   "semantic": {
+    "group": "g5",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1207",
+   "timestamp": "2026-11-18T09:30:00",
+   "app": "Outlook",
+   "app_type": "email",
+   "sender": "Brightwave Talent",
+   "title": "Next steps: phone screen",
+   "body": "Pick a 30-min slot this week via the link.",
+   "semantic": {
+    "group": "g6",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1208",
+   "timestamp": "2026-11-18T09:50:00",
+   "app": "Zappos",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Zappos",
+   "body": "Return label ready for Brooks Ghost 16 (size 8)",
+   "semantic": {
+    "group": "g7",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1209",
+   "timestamp": "2026-11-18T10:02:00",
+   "app": "Calendly",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Calendly",
+   "body": "New event: Brightwave screen · Thu 11:30 AM",
+   "semantic": {
+    "group": "g6",
+    "group_title": "Screen",
+    "why": {
+     "terms": [
+      "screen"
+     ],
+     "people": [
+      "brightwave"
+     ],
+     "similarity": 0.289498,
+     "previous_ids": [
+      "n1207"
+     ],
+     "score": 0.950251,
+     "threshold": 0.95,
+     "gap_hours": 0.533333
+    }
+   }
+  },
+  {
+   "id": "n1210",
+   "timestamp": "2026-11-18T10:03:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "BW screen",
+   "body": "Thu 11:30 AM · phone",
+   "semantic": {
+    "group": "g6",
+    "group_title": "Phone screen",
+    "why": {
+     "terms": [
+      "phone",
+      "screen"
+     ],
+     "people": [],
+     "similarity": 0.719842,
+     "previous_ids": [
+      "n1207",
+      "n1209"
+     ],
+     "score": 1.119565,
+     "threshold": 0.95,
+     "gap_hours": 0.016667
+    }
+   }
+  },
+  {
+   "id": "n1211",
+   "timestamp": "2026-11-18T10:15:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Kofi",
+   "title": "#sleep-study",
+   "body": "raw files are in /data/nov, 41 participants",
+   "semantic": {
+    "group": "g4",
+    "group_title": "Sleep-study",
+    "why": {
+     "terms": [
+      "sleep-study"
+     ],
+     "people": [
+      "#sleep-study"
+     ],
+     "similarity": 0.555359,
+     "previous_ids": [
+      "n1204"
+     ],
+     "score": 1.198611,
+     "threshold": 0.95,
+     "gap_hours": 1.583333
+    }
+   }
+  },
+  {
+   "id": "n1212",
+   "timestamp": "2026-11-18T10:30:00",
+   "app": "Outlook",
+   "app_type": "email",
+   "sender": "Career Center",
+   "title": "Presentation skills workshop",
+   "body": "Nail your next presentation, Thu 5 PM.",
+   "semantic": {
+    "group": "g8",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1213",
+   "timestamp": "2026-11-18T10:37:00",
+   "app": "Screen Time",
+   "app_type": "system",
+   "sender": "",
+   "title": "Screen Time",
+   "body": "Your screen time was down 28% last week, averaging 4h 12m a day.",
+   "semantic": {
+    "group": "g9",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1214",
+   "timestamp": "2026-11-18T11:00:00",
+   "app": "Ticketmaster",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Ticketmaster",
+   "body": "The Lanterns presale starts in 1 hour!",
+   "semantic": {
+    "group": "g10",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1215",
+   "timestamp": "2026-11-18T11:47:00",
+   "app": "Teams",
+   "app_type": "chat",
+   "sender": "Ezra",
+   "title": "INF 552 Group 4",
+   "body": "ugh TA moved our checkpoint, can we push to 4?? same room",
+   "semantic": {
+    "group": "g3",
+    "group_title": "INF 552",
+    "why": {
+     "terms": [
+      "552",
+      "group",
+      "inf"
+     ],
+     "people": [
+      "ezra",
+      "inf 552 group 4"
+     ],
+     "similarity": 0.580128,
+     "previous_ids": [
+      "n1203",
+      "n1205"
+     ],
+     "score": 1.334572,
+     "threshold": 0.95,
+     "gap_hours": 2.733333
+    }
+   }
+  },
+  {
+   "id": "n1216",
+   "timestamp": "2026-11-18T11:52:00",
+   "app": "Teams",
+   "app_type": "chat",
+   "sender": "Fatima",
+   "title": "INF 552 Group 4",
+   "body": "4 works 👍",
+   "semantic": {
+    "group": "g3",
+    "group_title": "INF 552",
+    "why": {
+     "terms": [
+      "552",
+      "group",
+      "inf"
+     ],
+     "people": [
+      "inf 552 group 4"
+     ],
+     "similarity": 0.654582,
+     "previous_ids": [
+      "n1203",
+      "n1205",
+      "n1215"
+     ],
+     "score": 1.453193,
+     "threshold": 0.95,
+     "gap_hours": 0.083333
+    }
+   }
+  },
+  {
+   "id": "n1217",
+   "timestamp": "2026-11-18T12:04:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Hana",
+   "title": "concert gals 🎶",
+   "body": "IM IN THE QUEUE",
+   "semantic": {
+    "group": "g11",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1218",
+   "timestamp": "2026-11-18T12:15:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "The Verge",
+   "body": "Apple announces new accessibility features",
+   "semantic": {
+    "group": "g12",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1219",
+   "timestamp": "2026-11-18T12:16:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Hana",
+   "title": "concert gals 🎶",
+   "body": "got 3 in sec 112!!! $68 each",
+   "semantic": {
+    "group": "g11",
+    "group_title": "Concert gals",
+    "why": {
+     "terms": [
+      "concert",
+      "gals"
+     ],
+     "people": [
+      "concert gals 🎶",
+      "hana"
+     ],
+     "similarity": 0.69551,
+     "previous_ids": [
+      "n1217"
+     ],
+     "score": 1.492176,
+     "threshold": 0.95,
+     "gap_hours": 0.2
+    }
+   }
+  },
+  {
+   "id": "n1220",
+   "timestamp": "2026-11-18T12:30:00",
+   "app": "Outlook",
+   "app_type": "email",
+   "sender": "Ezra Klein-Moss",
+   "title": "Updated: INF 552 project check-in",
+   "body": "Now 4–5 PM, Library 3B.",
+   "semantic": {
+    "group": "g3",
+    "group_title": "INF 552",
+    "why": {
+     "terms": [
+      "552",
+      "check-in",
+      "inf",
+      "library",
+      "project"
+     ],
+     "people": [
+      "ezra",
+      "klein",
+      "moss"
+     ],
+     "similarity": 0.589752,
+     "previous_ids": [
+      "n1203",
+      "n1205",
+      "n1215",
+      "n1216"
+     ],
+     "score": 1.379197,
+     "threshold": 0.95,
+     "gap_hours": 0.633333
+    }
+   }
+  },
+  {
+   "id": "n1221",
+   "timestamp": "2026-11-18T12:30:00",
+   "app": "Venmo",
+   "app_type": "finance",
+   "sender": "Hana",
+   "title": "Venmo",
+   "body": "Hana requested $68.00 · lanterns 🏮",
+   "semantic": {
+    "group": "g13",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1222",
+   "timestamp": "2026-11-18T12:35:00",
+   "app": "Ticketmaster",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Ticketmaster",
+   "body": "Hana transferred 1 ticket to you",
+   "semantic": {
+    "group": "g13",
+    "group_title": "Hana",
+    "why": {
+     "terms": [
+      "hana"
+     ],
+     "people": [
+      "hana"
+     ],
+     "similarity": 0.42949,
+     "previous_ids": [
+      "n1221"
+     ],
+     "score": 1.097742,
+     "threshold": 0.95,
+     "gap_hours": 0.083333
+    }
+   }
+  },
+  {
+   "id": "n1223",
+   "timestamp": "2026-11-18T13:00:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "AP News",
+   "body": "Group of senators push to move vote to Friday",
+   "semantic": {
+    "group": "g14",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1224",
+   "timestamp": "2026-11-18T13:10:00",
+   "app": "Workday",
+   "app_type": "work",
+   "sender": "",
+   "title": "Workday",
+   "body": "Timesheet for Nov 9–15 is due today",
+   "semantic": {
+    "group": "g15",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1225",
+   "timestamp": "2026-11-18T13:27:00",
+   "app": "TikTok",
+   "app_type": "social",
+   "sender": "",
+   "title": "TikTok",
+   "body": "mila.paints posted a new video",
+   "semantic": {
+    "group": "g16",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1226",
+   "timestamp": "2026-11-18T13:30:00",
+   "app": "USPS",
+   "app_type": "delivery",
+   "sender": "",
+   "title": "USPS",
+   "body": "Your return was accepted at Stony Brook PO",
+   "semantic": {
+    "group": "g17",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1227",
+   "timestamp": "2026-11-18T14:30:00",
+   "app": "Venmo",
+   "app_type": "finance",
+   "sender": "",
+   "title": "Venmo",
+   "body": "You paid Lucia $46.20 · con ed ⚡",
+   "semantic": {
+    "group": "g2",
+    "group_title": "Con",
+    "why": {
+     "terms": [
+      "con",
+      "lucia"
+     ],
+     "people": [
+      "lucia"
+     ],
+     "similarity": 0.768633,
+     "previous_ids": [
+      "n1201",
+      "n1202"
+     ],
+     "score": 1.468633,
+     "threshold": 0.95,
+     "gap_hours": 6.416667
+    }
+   }
+  },
+  {
+   "id": "n1228",
+   "timestamp": "2026-11-18T15:50:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "In 10 min",
+   "body": "552 grp · Lib 3B",
+   "semantic": {
+    "group": "g5",
+    "group_title": "552 Lib",
+    "why": {
+     "terms": [
+      "552",
+      "grp",
+      "lib"
+     ],
+     "people": [],
+     "similarity": 0.886412,
+     "previous_ids": [
+      "n1206"
+     ],
+     "score": 1.186412,
+     "threshold": 0.95,
+     "gap_hours": 6.75
+    }
+   }
+  },
+  {
+   "id": "n1229",
+   "timestamp": "2026-11-18T16:00:00",
+   "app": "Instagram",
+   "app_type": "social",
+   "sender": "",
+   "title": "Instagram",
+   "body": "lanternsband posted a new reel",
+   "semantic": {
+    "group": "g18",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1230",
+   "timestamp": "2026-11-18T16:45:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Dr. Mensah",
+   "title": "#sleep-study",
+   "body": "thx for the cleaned file 🙏 slides for fri?",
+   "semantic": {
+    "group": "g4",
+    "group_title": "Sleep-study files",
+    "why": {
+     "terms": [
+      "file",
+      "sleep-study"
+     ],
+     "people": [
+      "#sleep-study",
+      "mensah"
+     ],
+     "similarity": 0.738601,
+     "previous_ids": [
+      "n1204",
+      "n1211"
+     ],
+     "score": 1.438601,
+     "threshold": 0.95,
+     "gap_hours": 6.5
+    }
+   }
+  },
+  {
+   "id": "n1231",
+   "timestamp": "2026-11-18T17:20:00",
+   "app": "Teams",
+   "app_type": "chat",
+   "sender": "Fatima",
+   "title": "INF 552 Group 4",
+   "body": "noor can u upload the final viz to canvas tonight?",
+   "semantic": {
+    "group": "g3",
+    "group_title": "INF 552",
+    "why": {
+     "terms": [
+      "552",
+      "group",
+      "inf"
+     ],
+     "people": [
+      "fatima",
+      "inf 552 group 4"
+     ],
+     "similarity": 0.638488,
+     "previous_ids": [
+      "n1203",
+      "n1205",
+      "n1215",
+      "n1216",
+      "n1220"
+     ],
+     "score": 1.357932,
+     "threshold": 0.95,
+     "gap_hours": 4.833333
+    }
+   }
+  },
+  {
+   "id": "n1232",
+   "timestamp": "2026-11-18T17:22:00",
+   "app": "Old Navy",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Old Navy",
+   "body": "Cozy season sale: 50% off sweaters",
+   "semantic": {
+    "group": "g19",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1233",
+   "timestamp": "2026-11-18T18:00:00",
+   "app": "Zelle",
+   "app_type": "finance",
+   "sender": "",
+   "title": "Zelle",
+   "body": "Payment to Parkside Mgmt for $1,050.00 was sent",
+   "semantic": {
+    "group": "g20",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1234",
+   "timestamp": "2026-11-18T18:23:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "NYT",
+   "body": "Opinion: The case for a four-day school week",
+   "semantic": {
+    "group": "g21",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1235",
+   "timestamp": "2026-11-18T18:35:00",
+   "app": "YouTube",
+   "app_type": "social",
+   "sender": "",
+   "title": "YouTube",
+   "body": "New from a channel you follow: \"I tried every pizza in NYC\"",
+   "semantic": {
+    "group": "g22",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1236",
+   "timestamp": "2026-11-18T19:15:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Sami",
+   "title": "Sami",
+   "body": "omg brightwave?? i interned there, ask abt the analytics team",
+   "semantic": {
+    "group": "g23",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1237",
+   "timestamp": "2026-11-18T20:30:00",
+   "app": "Zappos",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Zappos",
+   "body": "Refund of $139.95 is on its way",
+   "semantic": {
+    "group": "g24",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "n1238",
+   "timestamp": "2026-11-18T21:00:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Gym",
+   "body": "9:00 PM",
+   "semantic": {
+    "group": "g25",
+    "group_title": null,
+    "why": null
+   }
+  }
+ ]
+}
