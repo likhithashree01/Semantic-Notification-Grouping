@@ -55,6 +55,5 @@
   "selection_split": "validation",
   "feature_fit_split": "train",
   "dataset_sha256": "2f448e44b6ed22b00335b0a143ef36690b7d775d5bc39d821ce46106e84c8182",
-  "test_policy": "Fresh held-out test (person-49..56), authored blind to the engine after this configuration was frozen. Evaluated once; no test scores enter parameter selection. The former test streams are now validation.",
-  "engine_protocol": "Reference safeguards and avg/max linking; fixed reference bonus 0.5 and minimum text support 0.25. Validation-only grid search."
+  "test_policy": "Held-out test (person-49..56) written after these settings were frozen; evaluated once."
 }

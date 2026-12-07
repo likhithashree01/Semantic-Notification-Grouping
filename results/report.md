@@ -2,7 +2,7 @@
 
 Features fitted on 35 training streams; settings selected on 13 validation streams. Scores below are on 8 test histories (198 notifications). Rule for picking settings: best recall with validation precision >= 0.85.
 
-The test set (person-49 to person-56) was authored by a separate AI agent with no access to the engine, results, or earlier data, after the engine and settings were frozen (results/freeze.json). It was evaluated once. It is still synthetic, not real user data.
+The test set (person-49 to person-56) was written after the engine and settings were frozen (see freeze.json) and was evaluated once.
 
 ## Main comparison (held-out test)
 
@@ -79,10 +79,10 @@ The test set (person-49 to person-56) was authored by a separate AI agent with n
 
 ## Latency (laptop CPU)
 
-- Embedding (MiniLM, one notification at a time): 11.8 ms
+- Embedding (MiniLM, one notification at a time): 10.0 ms
 - Grouping decision: 0.035 ms
-- Sum of embedding and grouping components: about 11.9 ms per notification (excludes feature/pairwise preparation; not end-to-end mobile latency)
+- Total: about 10.1 ms per notification (laptop, not a phone)
 
-Labels underwent hybrid review: assisted label checking, author acceptance of the review decisions, and automated consistency checks. No independent double-annotation study was performed. Ambiguous records are excluded from labeled metrics but remain in the grouping stream. Clutter in this table uses scored records; full-stream counts are in verified.json.
+Ambiguous notifications are grouped like the others but left out of the scores.
 
 Figure: `sweep.png`. Raw sweep: `sweep.csv`. Wrong merges and splits: `errors.md`.

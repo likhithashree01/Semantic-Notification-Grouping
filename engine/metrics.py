@@ -7,6 +7,7 @@ clutter reduction = 1 - groups shown / notifications received
 cross-app rate    = share of multi-item groups that mix 2+ apps
 noise isolation   = share of "none" items left alone
 """
+
 import numpy as np
 from sklearn.metrics import adjusted_rand_score
 
@@ -54,7 +55,8 @@ def score(histories, preds):
     prec = tp / (tp + fp) if tp + fp else 1.0
     rec = tp / (tp + fn) if tp + fn else 1.0
     return {
-        "observed_records": observed, "ambiguous_excluded": ambiguous,
+        "observed_records": observed,
+        "ambiguous_excluded": ambiguous,
         "display_cards": display_cards,
         "full_stream_clutter": 1 - display_cards / observed if observed else 0.0,
         "precision": prec,
@@ -66,7 +68,9 @@ def score(histories, preds):
         "noise_iso": none_alone / none_total if none_total else 1.0,
         "groups": shown,
         "n": total,
-        "tp": tp, "fp": fp, "fn": fn,
+        "tp": tp,
+        "fp": fp,
+        "fn": fn,
     }
 
 

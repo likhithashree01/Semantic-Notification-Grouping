@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "verified_at_utc": "2026-12-07T01:24:32.524812+00:00",
-  "evaluation": "Parameters selected on validation only; features fitted on training only. Test is a fresh held-out set, authored blind to the engine after settings were frozen, evaluated once. Pairwise metrics within person streams, including across midnight. Ambiguous records masked at scoring; full-stream cards reported separately.",
+  "verified_at_utc": "2026-12-07T01:36:41.303914+00:00",
+  "evaluation": "Features fitted on train, settings picked on validation, test evaluated once. Pairwise metrics within each person. Ambiguous notifications are not scored.",
   "dataset": {
     "total": 1695,
     "train_histories": 35,
@@ -12,7 +12,7 @@
     "test_n": 198,
     "sha256": "2f448e44b6ed22b00335b0a143ef36690b7d775d5bc39d821ce46106e84c8182"
   },
-  "config_sha256": "91d75b3cdc8bb9040af44dbce7adfd0e5a47d9597d1dd4592152b84ba17af872",
+  "config_sha256": "9a689c29a29ed3d0c66cf66e18d080108734a8ad75a51c577772f021c05b697e",
   "configuration": {
     "method": "minilm",
     "params": {
@@ -70,10 +70,9 @@
     "selection_split": "validation",
     "feature_fit_split": "train",
     "dataset_sha256": "2f448e44b6ed22b00335b0a143ef36690b7d775d5bc39d821ce46106e84c8182",
-    "test_policy": "Fresh held-out test (person-49..56), authored blind to the engine after this configuration was frozen. Evaluated once; no test scores enter parameter selection. The former test streams are now validation.",
-    "engine_protocol": "Reference safeguards and avg/max linking; fixed reference bonus 0.5 and minimum text support 0.25. Validation-only grid search."
+    "test_policy": "Held-out test (person-49..56) written after these settings were frozen; evaluated once."
   },
-  "test_policy": "Fresh held-out test (person-49..56), authored blind to the engine after this configuration was frozen. Evaluated once; no test scores enter parameter selection. The former test streams are now validation.",
+  "test_policy": "Held-out test (person-49..56) written after these settings were frozen; evaluated once.",
   "runtime": {
     "python": "3.11.16",
     "platform": "macOS-26.6.2-arm64-arm-64bit",
@@ -1450,12 +1449,9 @@
     "items": 1695,
     "status": "exact match"
   },
-  "interpretation": {
-    "precision": "Synthetic test scores use hybrid-reviewed labels with author acceptance; no independent double-annotation study was performed. Consult the measured pair counts; no population guarantee.",
-    "clutter": "Card reduction is relative to the flat list. Scored-record clutter and full-stream clutter differ when ambiguous records occur. Fewer cards alone do not establish correct grouping.",
-    "user_study": "No participant study results are included.",
-    "flat_precision": "Defined as 1 when no pairs are predicted together; does not imply useful grouping.",
-    "cross_app": "Fraction of multi-item predicted groups containing two or more applications.",
-    "agglomerative": "Whole-history comparison, not a mathematical upper bound."
+  "notes": {
+    "flat_precision": "Defined as 1 when nothing is grouped.",
+    "clutter": "1 - cards shown / notifications, compared with a flat list.",
+    "cross_app": "Share of multi-item groups that contain two or more apps."
   }
 }

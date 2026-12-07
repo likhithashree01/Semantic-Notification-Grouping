@@ -1,6 +1,4 @@
-# Errors on validation streams (MiniLM, chosen settings)
-
-Sort these into types for the report, e.g. shared generic word, terse calendar text, same person but different topic.
+# Errors on the test set (MiniLM, chosen settings)
 
 ## Wrong merges (12 groups)
 

@@ -1,7 +1,7 @@
 {
  "schema_version": 2,
  "dataset_sha256": "2f448e44b6ed22b00335b0a143ef36690b7d775d5bc39d821ce46106e84c8182",
- "configuration_sha256": "91d75b3cdc8bb9040af44dbce7adfd0e5a47d9597d1dd4592152b84ba17af872",
+ "configuration_sha256": "9a689c29a29ed3d0c66cf66e18d080108734a8ad75a51c577772f021c05b697e",
  "method": "minilm",
  "params": {
   "tau": 0.6,

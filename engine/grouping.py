@@ -1,17 +1,22 @@
 """Grouping methods.
 
-online()  = our system. Goes through notifications in time order. For each one:
-            score every open group, join the best one if score >= tau, else start a new group.
+online() is our system. It reads notifications in time order. For each one it scores
+every open group and joins the best one if the score is at least tau; otherwise it
+starts a new group.
 
-  score = alpha * text similarity to the group's average
+  score = alpha * text similarity (group average, or best member if link="max")
         + beta  * keyword overlap with a group member
         + gamma * shared person with a group member
         - delta * time since the group's last item (0..1, full after 6 hours)
+        + reference_bonus if both mention the same order/booking/HW number
 
-  A group "closes" (stops accepting items) after close_h hours with nothing new.
+A group closes after close_h hours with nothing new. With safeguards on, a message
+is kept alone if its text is hidden or empty, and it cannot join a group whose
+reference number conflicts with its own.
 
-Baselines: flat (no grouping), by_app (simplified app stacks), oracle (whole-history clustering).
+Baselines: flat (no grouping) and by_app (one stack per app).
 """
+
 from dataclasses import asdict, dataclass
 
 import numpy as np
@@ -19,22 +24,34 @@ import numpy as np
 
 @dataclass(frozen=True)
 class Params:
-    tau: float = 0.5      # threshold to join a group
-    alpha: float = 1.0    # text similarity weight
-    beta: float = 0.0     # keyword weight
-    gamma: float = 0.0    # people weight
-    delta: float = 0.0    # time-gap penalty weight
+    tau: float = 0.5  # threshold to join a group
+    alpha: float = 1.0  # text similarity weight
+    beta: float = 0.0  # keyword weight
+    gamma: float = 0.0  # people weight
+    delta: float = 0.0  # time-gap penalty weight
     close_h: float = 6.0  # hours of silence before a group closes
-    link: str = "avg"     # "avg": compare with the group average; "max": with the best-matching member
+    link: str = "avg"  # "avg": compare with the group average; "max": with the best-matching member
 
-    safeguards: bool = False  # enable content/reference checks (False reproduces baseline)
-    reference_bonus: float = 0.5
-    min_text: float = 0.25
+    safeguards: bool = False  # content and reference-number checks
+    reference_bonus: float = 0.5  # added when the group shares a reference number
+    min_text: float = 0.25  # minimum text similarity unless a reference matches
 
     def __post_init__(self):
         if self.link not in ("avg", "max"):
             raise ValueError("link must be avg or max")
-        if not all(np.isfinite(v) for v in (self.tau, self.alpha, self.beta, self.gamma, self.delta, self.close_h, self.reference_bonus, self.min_text)):
+        if not all(
+            np.isfinite(v)
+            for v in (
+                self.tau,
+                self.alpha,
+                self.beta,
+                self.gamma,
+                self.delta,
+                self.close_h,
+                self.reference_bonus,
+                self.min_text,
+            )
+        ):
             raise ValueError("Grouping parameters must be finite")
         if type(self.safeguards) is not bool or not 0 <= self.min_text <= 1 or self.reference_bonus < 0:
             raise ValueError("Invalid content/reference safeguards")
@@ -46,9 +63,9 @@ class Params:
 
 
 def candidate_scores(history, i, membership, sqnorm, last, p):
-    """One scoring implementation shared by grouping and exported explanations.
+    """Score notification i against each group (one row of membership per group).
 
-    membership contains only earlier arrivals. Each row represents one group.
+    Also used by export.py, so the "why grouped?" score matches the real decision.
     """
     S, E, P = history.S, history.E, history.P
     gap = history.t[i] - last
@@ -76,7 +93,7 @@ def candidate_scores(history, i, membership, sqnorm, last, p):
 
 
 def score_members(history, i, members, p):
-    """Score one proposed join, using past members only."""
+    """Score notification i against one group of earlier notifications."""
     if not members or any(j < 0 or j >= i for j in members):
         raise ValueError("A join requires earlier notification indices")
     membership = np.zeros((1, history.n), dtype=bool)
@@ -87,7 +104,7 @@ def score_members(history, i, members, p):
 
 
 def online(history, p):
-    """Assign groups causally; abstention creates a separate, preserved notification."""
+    """Group notifications one at a time, using only earlier ones. Returns a group id per item."""
     n = history.n
     if n and history.S is None:
         raise ValueError("Set notification embeddings before grouping")
@@ -119,16 +136,3 @@ def flat(history):
 def by_app(history):
     ids = {}
     return np.array([ids.setdefault(a, len(ids)) for a in history.apps])
-
-
-def oracle(history, dist):
-    """Whole-history agglomerative baseline; not a theoretical upper bound."""
-    from sklearn.cluster import AgglomerativeClustering
-    if history.n < 2:
-        return np.zeros(history.n, int)
-    return AgglomerativeClustering(n_clusters=None, metric="cosine", linkage="average",
-                                   distance_threshold=dist).fit_predict(history.X)
-
-
-def gold(history):
-    return history.gold

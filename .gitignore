@@ -8,9 +8,6 @@ prototype/tests/artifacts/
 .env
 .env.*
 
-# Existing local submission drafts and course references.
-/submission/*.pdf
-/submission/*.pptx
-/submission/*.tex
-/submission/archive/*.html
-/sample_projects/*.pdf
+# Local drafts and reference papers (not part of the code)
+/submission/
+/sample_projects/

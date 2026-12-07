@@ -61,7 +61,7 @@ select, input { color: var(--ink); background: var(--surface); border: 1px solid
 .phone { width: 100%; max-width: 440px; background: #26352f; border-radius: 36px; padding: 7px; box-shadow: 0 12px 25px #23392a0d; }
 .screen { background: var(--shade); border-radius: 30px; height: 660px; display: flex; flex-direction: column; position: relative; overflow: hidden; }
 .status { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; padding: 12px 18px 4px; font-size: 12px; font-weight: 600; }
-.stime { text-align: left; background: transparent; border: 0; padding: 3px 0; font-weight: 600; font-size: 12px; min-height: 28px; }
+.stime { padding: 3px 0; font-weight: 600; font-size: 12px; }
 .cam { width: 8px; height: 8px; border-radius: 50%; background: #26352f; }
 .sys { justify-self: end; display: flex; align-items: center; gap: 6px; font-size: 10px; }
 .shadehead { padding: 8px 18px 0; }
@@ -106,7 +106,6 @@ mark { background: var(--hl); color: inherit; border-radius: 2px; }
 .empty { margin: auto; padding: 35px 20px; text-align: center; color: var(--muted); font-size: 12px; }
 .empty b { color: var(--ink); font-size: 16px; font-weight: 600; }
 .pane-summary { font-size: 11px; color: var(--muted); margin: 0 0 16px; line-height: 1.6; }
-.study .pane-summary { display: none; }
 .comparison-note { font-size: 11px; text-align: center; color: var(--muted); margin: 8px 0 42px; }
 .about { border-top: 1px solid var(--line); padding: 42px 0; display: grid; grid-template-columns: 1fr 1fr; gap: 64px; }
 .about h2 { font-size: 28px; line-height: 1.2; letter-spacing: -.9px; font-weight: 550; margin: 0 0 16px; }
@@ -117,9 +116,6 @@ mark { background: var(--hl); color: inherit; border-radius: 2px; }
 h3 { font-size: 13px; margin: 0 0 4px; font-weight: 650; }
 .principles p { margin: 0; font-size: 12px; }
 footer { display: flex; justify-content: space-between; gap: 12px; border-top: 1px solid var(--line); padding: 22px 0 28px; color: var(--muted); font-size: 10px; }
-.facil { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
-.facil .count { font-size: 10px; color: var(--muted); }
-#taskLabel { width: 140px; }
 dialog { border: 1px solid var(--line); border-radius: 16px; padding: 24px; width: min(420px, calc(100% - 32px)); background: white; color: var(--ink); }
 dialog::backdrop { background: #172e2566; }
 dialog h2 { font-size: 22px; margin: 0; }
@@ -127,10 +123,6 @@ dialog p { font-size: 13px; color: var(--muted); }
 dialog label { display: block; margin: 18px 0 7px; font-size: 12px; }
 dialog select { width: 100%; }
 .dialog-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 22px; }
-.study header, .study .topline, .study .colhead, .study .about, .study .comparison-note, .study footer, .study .example { display: none; }
-.study .phones { grid-template-columns: 1fr; padding-top: 20px; }
-.study .wrap { padding-top: 16px; }
-.study .screen { height: min(800px, calc(100dvh - 140px)); }
 @media (max-width: 1000px) { .phones { gap: 28px; padding-left: 0; padding-right: 0; } .stats { gap: 14px; } .stat { gap: 5px; } }
 @media (max-width: 760px) {
   .wrap { padding: 0 20px; } .brand-note { display: none; } .topline { min-height: 70px; }
@@ -142,9 +134,5 @@ dialog select { width: 100%; }
 @media (max-width: 520px) {
   .wrap { padding: 0 14px; } .stats { gap: 24px; }
   .mini { min-height: 40px; } .txt { font-size: 13px; } .meta { font-size: 11px; }
-  .study .wrap { padding: 0; } .study .phones { padding: 0; } .study .phone { max-width: none; border-radius: 0; padding: 0; }
-  .study .screen { height: 100dvh; border-radius: 0; } .study .bar { display: none; }
-  .study.showbar .bar { display: flex; position: fixed; top: 8px; left: 8px; right: 8px; z-index: 20; max-height: 70dvh; overflow: auto; box-shadow: 0 10px 40px #18372d33; }
-  .study .message:not(:empty) { position: fixed; bottom: 0; left: 0; right: 0; z-index: 25; background: white; padding: 8px; margin: 0; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; transition: none !important; } }

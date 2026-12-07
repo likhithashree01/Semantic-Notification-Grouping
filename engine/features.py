@@ -9,6 +9,7 @@ For each notification we build:
 Then, for every pair of notifications in a history, we precompute:
   S = text similarity, E = keyword overlap, P = shared person (0/1)
 """
+
 import hashlib
 import json
 import math
@@ -27,26 +28,36 @@ MODELS = {"minilm": "all-MiniLM-L6-v2", "mpnet": "all-mpnet-base-v2"}  # plus "t
 ENT_CAP = 12.0  # sum of keyword rarity (idf) that counts as a full keyword match
 
 # Filler words that say nothing about the topic
-STOP = set("""a an the and or but if then so to of in on at by for with from up about into over after before
+STOP = set(
+    """a an the and or but if then so to of in on at by for with from up about into over after before
 is are was were be been being am do does did done have has had i you he she it we they me him her us them my your
 our their this that these those there here what which who whom when where why how all any some no not can could
 will would should shall may might must just also too very really pls please thanks thank ty ok okay yes yeah
 im it's its you're we're dont don't can't cant u ur r lol omg hi hey get got via re fwd out off one two
-need want like know see let make sure still back going go come came anyone someone everyone more less""".split())
+need want like know see let make sure still back going go come came anyone someone everyone more less""".split()
+)
 # Time words and generic words: shared by many unrelated notifications
-GENERIC = set("""today tonight tomorrow tmrw tmr morning afternoon evening night week weekend day days now
+GENERIC = set(
+    """today tonight tomorrow tmrw tmr morning afternoon evening night week weekend day days now
 am pm min mins minute minutes hour hours time reminder starting start starts soon event mtg meeting
 mon tue tues wed thu thur thurs fri sat sun monday tuesday wednesday thursday friday saturday sunday
-jan feb mar apr may jun jul aug sep oct nov dec update updated new due next last""".split())
+jan feb mar apr may jun jul aug sep oct nov dec update updated new due next last""".split()
+)
 # Words in sender names that are not people
-SENDER_DROP = set("""the of and team staff office recruiting prof dr mr ms mrs support bot inc co llc
-center dept department program chairs services service""".split())
+SENDER_DROP = set(
+    """the of and team staff office recruiting prof dr mr ms mrs support bot inc co llc
+center dept department program chairs services service""".split()
+)
 
 
 def load_histories(splits=None):
     """Load every history (persona, split, records) from the data folder."""
     meta = json.loads((DATA / "histories.json").read_text())
-    return [{**m, "records": json.loads((DATA / "histories" / f"{m['history_id']}.json").read_text())} for m in meta if splits is None or m["split"] in splits]
+    return [
+        {**m, "records": json.loads((DATA / "histories" / f"{m['history_id']}.json").read_text())}
+        for m in meta
+        if splits is None or m["split"] in splits
+    ]
 
 
 # ---- text ----
@@ -95,22 +106,24 @@ def people(r):
     return senders, mentions - STOP - GENERIC
 
 
-# Extract only visible references, never dataset IDs, proposed labels or persona text.
+# Order, booking, and homework numbers that appear in the visible text.
 CODE = re.compile(r"\b[A-Z]{1,8}-?\d{2,10}\b")
 NUMBERED_REFERENCE = re.compile(
     r"\b(?:order|parcel|tracking|reservation|booking|ticket|repair|incident|work order)"
-    r"\s*(?:number|no\.?|#|:)?\s*([A-Z]{0,8}-?\d{2,10})\b", re.I
+    r"\s*(?:number|no\.?|#|:)?\s*([A-Z]{0,8}-?\d{2,10})\b",
+    re.I,
 )
 ASSIGNMENT = re.compile(r"\b(hw|homework|worksheet|quiz)\s*#?\s*(\d+|[a-z])\b", re.I)
-HIDDEN = re.compile(r"(?:preview (?:unavailable|hidden)|unlock to view|message (?:hidden|unavailable)|content unavailable)", re.I)
+HIDDEN = re.compile(
+    r"(?:preview (?:unavailable|hidden)|unlock to view|message (?:hidden|unavailable)|content unavailable)",
+    re.I,
+)
 
 
 def references(record):
-    """Conservative activity references; amounts, times and ordinary words aren't IDs.
+    """Find reference numbers like "Order 4417", "R731" or "HW 3", grouped by type.
 
-    A reference is not globally unique: matching still happens only inside one
-    person's history, within the configured inactivity window. Conflicting values
-    for the same reference type block a merge. Multi-reference messages abstain.
+    Amounts and times are not treated as references.
     """
     text = record["title"] + " " + record["body"]
     result = {}
@@ -125,7 +138,7 @@ def references(record):
 
 
 def groupable(record, refs):
-    """Abstain on missing/hidden content or multiple explicit candidate references."""
+    """False if the text is empty or hidden, or it names two different references of one type."""
     body = record["body"].strip()
     if not body or HIDDEN.search(body) or any(len(values) > 1 for values in refs.values()):
         return False
@@ -162,18 +175,20 @@ def embed_all(histories, method):
     else:
         if method == "tfidf":
             from sklearn.feature_extraction.text import TfidfVectorizer
+
             train = [text_of(r) for d in histories if d["split"] == "train" for r in d["records"]]
             vec = TfidfVectorizer(sublinear_tf=True, stop_words="english").fit(train)  # fit on train only
             X = vec.transform(texts).toarray().astype(np.float32)
         else:
             from sentence_transformers import SentenceTransformer
+
             model = SentenceTransformer(MODELS[method], device="cpu")
             X = model.encode(texts, batch_size=64, normalize_embeddings=True).astype(np.float32)
         CACHE.mkdir(exist_ok=True)
         np.save(f, X)
     out, i = [], 0
     for d in histories:
-        out.append(X[i:i + len(d["records"])])
+        out.append(X[i : i + len(d["records"])])
         i += len(d["records"])
     return out
 
@@ -196,8 +211,15 @@ class History:
         # gold labels: same number = same topic; every "none" item gets its own number
         names = {}
         self.scorable = np.array([r.get("label_status") != "ambiguous" for r in recs], dtype=bool)
-        self.gold = np.array([names.setdefault(r["gold_group"], len(names)) if r["gold_group"] not in ("none", None) else -1 - i
-                              for i, r in enumerate(recs)], dtype=int)
+        self.gold = np.array(
+            [
+                names.setdefault(r["gold_group"], len(names))
+                if r["gold_group"] not in ("none", None)
+                else -1 - i
+                for i, r in enumerate(recs)
+            ],
+            dtype=int,
+        )
         self.apps = [r["app"] for r in recs]
         # E = keyword overlap (0..1), P = shared person (0/1)
         self.E = np.zeros((n, n), np.float32)
