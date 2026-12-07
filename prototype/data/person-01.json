@@ -81,7 +81,7 @@
      "previous_ids": [
       "person-01-n004"
      ],
-     "score": 0.688529,
+     "score": 0.692696,
      "threshold": 0.6,
      "gap_hours": 0.25,
      "references": []
@@ -166,7 +166,7 @@
      "previous_ids": [
       "person-01-n007"
      ],
-     "score": 1.063201,
+     "score": 1.067924,
      "threshold": 0.6,
      "gap_hours": 0.283333,
      "references": []
@@ -235,7 +235,7 @@
      "previous_ids": [
       "person-01-n006"
      ],
-     "score": 0.803131,
+     "score": 0.811464,
      "threshold": 0.6,
      "gap_hours": 0.5,
      "references": []
@@ -292,7 +292,7 @@
       "person-01-n006",
       "person-01-n014"
      ],
-     "score": 0.686627,
+     "score": 0.693571,
      "threshold": 0.6,
      "gap_hours": 0.416667,
      "references": []
@@ -380,7 +380,7 @@
       "person-01-n007",
       "person-01-n010"
      ],
-     "score": 1.166915,
+     "score": 1.184692,
      "threshold": 0.6,
      "gap_hours": 1.066667,
      "references": []
@@ -437,7 +437,7 @@
      "previous_ids": [
       "person-01-n019"
      ],
-     "score": 1.012633,
+     "score": 1.023466,
      "threshold": 0.6,
      "gap_hours": 0.65,
      "references": []
@@ -470,7 +470,7 @@
       "person-01-n004",
       "person-01-n005"
      ],
-     "score": 1.141367,
+     "score": 1.173311,
      "threshold": 0.6,
      "gap_hours": 1.916667,
      "references": []
@@ -501,7 +501,7 @@
       "person-01-n010",
       "person-01-n022"
      ],
-     "score": 0.851957,
+     "score": 0.861957,
      "threshold": 0.6,
      "gap_hours": 0.6,
      "references": []
@@ -590,7 +590,7 @@
       "person-01-n005",
       "person-01-n026"
      ],
-     "score": 1.285009,
+     "score": 1.313342,
      "threshold": 0.6,
      "gap_hours": 1.7,
      "references": []
@@ -621,7 +621,7 @@
       "person-01-n026",
       "person-01-n032"
      ],
-     "score": 0.905477,
+     "score": 0.907144,
      "threshold": 0.6,
      "gap_hours": 0.1,
      "references": []
@@ -637,9 +637,20 @@
    "title": "Lunch",
    "body": "12:30 – 1:00 PM",
    "semantic": {
-    "group": "g23",
-    "group_title": null,
-    "why": null
+    "group": "g6",
+    "group_title": "Capstone review",
+    "why": {
+     "terms": [],
+     "people": [],
+     "similarity": 0.612732,
+     "previous_ids": [
+      "person-01-n008"
+     ],
+     "score": 0.612732,
+     "threshold": 0.6,
+     "gap_hours": 3.833333,
+     "references": []
+    }
    }
   },
   {
@@ -651,9 +662,21 @@
    "title": "Office hrs",
    "body": "1:00 – 2:00 PM · Old CS 2120",
    "semantic": {
-    "group": "g24",
-    "group_title": null,
-    "why": null
+    "group": "g6",
+    "group_title": "Capstone review",
+    "why": {
+     "terms": [],
+     "people": [],
+     "similarity": 0.683342,
+     "previous_ids": [
+      "person-01-n008",
+      "person-01-n034"
+     ],
+     "score": 0.629598,
+     "threshold": 0.6,
+     "gap_hours": 0.333333,
+     "references": []
+    }
    }
   },
   {
@@ -665,7 +688,7 @@
    "title": "ml study grp",
    "body": "anyone get Q2b to converge? loss stuck at 0.69",
    "semantic": {
-    "group": "g25",
+    "group": "g23",
     "group_title": null,
     "why": null
    }
@@ -679,7 +702,7 @@
    "title": "ml study grp",
    "body": "lr too high prob, try 1e-3",
    "semantic": {
-    "group": "g25",
+    "group": "g23",
     "group_title": "Study grp",
     "why": {
      "terms": [
@@ -693,7 +716,7 @@
      "previous_ids": [
       "person-01-n036"
      ],
-     "score": 1.233737,
+     "score": 1.235682,
      "threshold": 0.6,
      "gap_hours": 0.116667,
      "references": []
@@ -709,9 +732,23 @@
    "title": "Intake form",
    "body": "Please complete your intake form before your visit tomorrow.",
    "semantic": {
-    "group": "g26",
-    "group_title": null,
-    "why": null
+    "group": "g1",
+    "group_title": "Smile Dental",
+    "why": {
+     "terms": [],
+     "people": [
+      "dental",
+      "smile"
+     ],
+     "similarity": 0.262959,
+     "previous_ids": [
+      "person-01-n002"
+     ],
+     "score": 0.662959,
+     "threshold": 0.6,
+     "gap_hours": 5.75,
+     "references": []
+    }
    }
   },
   {
@@ -723,7 +760,7 @@
    "title": "Screen Time",
    "body": "Your screen time was down 19% last week, averaging 4h 12m a day.",
    "semantic": {
-    "group": "g27",
+    "group": "g24",
     "group_title": null,
     "why": null
    }
@@ -737,7 +774,7 @@
    "title": "Question about Q4 partial credit",
    "body": "Hi, I think my recursion answer on Q4 deserves partial credit, could you take another look?",
    "semantic": {
-    "group": "g28",
+    "group": "g25",
     "group_title": null,
     "why": null
    }
@@ -765,7 +802,7 @@
       "person-01-n019",
       "person-01-n025"
      ],
-     "score": 0.836111,
+     "score": 0.915278,
      "threshold": 0.6,
      "gap_hours": 4.75,
      "references": []
@@ -790,13 +827,15 @@
       "review"
      ],
      "people": [],
-     "similarity": 0.837703,
+     "similarity": 0.726537,
      "previous_ids": [
-      "person-01-n008"
+      "person-01-n008",
+      "person-01-n034",
+      "person-01-n035"
      ],
-     "score": 0.937703,
+     "score": 1.037703,
      "threshold": 0.6,
-     "gap_hours": 6.666667,
+     "gap_hours": 2.5,
      "references": []
     }
    }
@@ -810,7 +849,7 @@
    "title": "Delivered",
    "body": "Your package was left at the front door.",
    "semantic": {
-    "group": "g29",
+    "group": "g26",
     "group_title": null,
     "why": null
    }
@@ -837,7 +876,7 @@
      "previous_ids": [
       "person-01-n009"
      ],
-     "score": 0.891978,
+     "score": 0.991978,
      "threshold": 0.6,
      "gap_hours": 7.466667,
      "references": []
@@ -871,7 +910,7 @@
       "person-01-n032",
       "person-01-n033"
      ],
-     "score": 0.990017,
+     "score": 1.063906,
      "threshold": 0.6,
      "gap_hours": 4.433333,
      "references": []
@@ -887,7 +926,7 @@
    "title": "Spotify",
    "body": "Try Premium Family free for 1 month",
    "semantic": {
-    "group": "g30",
+    "group": "g27",
     "group_title": null,
     "why": null
    }
@@ -915,7 +954,7 @@
      "previous_ids": [
       "person-01-n012"
      ],
-     "score": 0.94474,
+     "score": 1.04474,
      "threshold": 0.6,
      "gap_hours": 8.883333,
      "references": []
@@ -931,7 +970,7 @@
    "title": "Kiran",
    "body": "running 15 late, start without me",
    "semantic": {
-    "group": "g31",
+    "group": "g28",
     "group_title": null,
     "why": null
    }
@@ -945,7 +984,7 @@
    "title": "20% off tonight only",
    "body": "Treat yourself, code GLOW20 at checkout.",
    "semantic": {
-    "group": "g32",
+    "group": "g29",
     "group_title": null,
     "why": null
    }
@@ -974,7 +1013,7 @@
       "person-01-n025",
       "person-01-n041"
      ],
-     "score": 0.725712,
+     "score": 0.802101,
      "threshold": 0.6,
      "gap_hours": 4.583333,
      "references": []
@@ -1004,7 +1043,7 @@
      "previous_ids": [
       "person-01-n016"
      ],
-     "score": 0.778314,
+     "score": 0.878314,
      "threshold": 0.6,
      "gap_hours": 10.883333,
      "references": []
@@ -1035,7 +1074,7 @@
      "previous_ids": [
       "person-01-n030"
      ],
-     "score": 1.025714,
+     "score": 1.125714,
      "threshold": 0.6,
      "gap_hours": 9.183333,
      "references": []
@@ -1051,9 +1090,23 @@
    "title": "Venmo",
    "body": "Dad sent you $110.00 · half of flight ✈️",
    "semantic": {
-    "group": "g33",
-    "group_title": null,
-    "why": null
+    "group": "g5",
+    "group_title": "Apt taco",
+    "why": {
+     "terms": [],
+     "people": [],
+     "similarity": 0.348519,
+     "previous_ids": [
+      "person-01-n007",
+      "person-01-n010",
+      "person-01-n022",
+      "person-01-n027"
+     ],
+     "score": 0.619885,
+     "threshold": 0.6,
+     "gap_hours": 10.15,
+     "references": []
+    }
    }
   },
   {
@@ -1075,16 +1128,17 @@
       "apt 4b 🏠",
       "sana"
      ],
-     "similarity": 0.678358,
+     "similarity": 0.614351,
      "previous_ids": [
       "person-01-n007",
       "person-01-n010",
       "person-01-n022",
-      "person-01-n027"
+      "person-01-n027",
+      "person-01-n053"
      ],
-     "score": 1.059656,
+     "score": 1.159656,
      "threshold": 0.6,
-     "gap_hours": 10.35,
+     "gap_hours": 0.2,
      "references": []
     }
    }
@@ -1098,7 +1152,7 @@
    "title": "TikTok",
    "body": "mila.paints posted a new video",
    "semantic": {
-    "group": "g34",
+    "group": "g30",
     "group_title": null,
     "why": null
    }
@@ -1112,7 +1166,7 @@
    "title": "ml study grp",
    "body": "@ananya you done with the SVM part? wanna compare",
    "semantic": {
-    "group": "g25",
+    "group": "g23",
     "group_title": "Study grp",
     "why": {
      "terms": [
@@ -1128,7 +1182,7 @@
       "person-01-n036",
       "person-01-n037"
      ],
-     "score": 1.109678,
+     "score": 1.209678,
      "threshold": 0.6,
      "gap_hours": 7.8,
      "references": []
@@ -1159,7 +1213,7 @@
       "person-01-n041",
       "person-01-n050"
      ],
-     "score": 0.609301,
+     "score": 0.638467,
      "threshold": 0.6,
      "gap_hours": 1.75,
      "references": []
@@ -1175,7 +1229,7 @@
    "title": "The Verge",
    "body": "Apple announces new accessibility features",
    "semantic": {
-    "group": "g35",
+    "group": "g31",
     "group_title": null,
     "why": null
    }
@@ -1189,9 +1243,22 @@
    "title": "AP News",
    "body": "Storm system brings heavy rain to the Northeast through Friday",
    "semantic": {
-    "group": "g36",
-    "group_title": null,
-    "why": null
+    "group": "g0",
+    "group_title": "Rain",
+    "why": {
+     "terms": [
+      "rain"
+     ],
+     "people": [],
+     "similarity": 0.573869,
+     "previous_ids": [
+      "person-01-n001"
+     ],
+     "score": 0.649028,
+     "threshold": 0.6,
+     "gap_hours": 13.733333,
+     "references": []
+    }
    }
   },
   {
@@ -1217,7 +1284,7 @@
       "person-01-n014",
       "person-01-n017"
      ],
-     "score": 1.161828,
+     "score": 1.261828,
      "threshold": 0.6,
      "gap_hours": 13.083333,
      "references": [
@@ -1235,7 +1302,7 @@
    "title": "CSE 512 Machine Learning",
    "body": "Grades posted for HW2.",
    "semantic": {
-    "group": "g37",
+    "group": "g32",
     "group_title": null,
     "why": null
    }

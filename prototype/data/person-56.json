@@ -1,0 +1,476 @@
+{
+ "history_id": "person-56",
+ "date": "2026-12-21",
+ "split": "test",
+ "persona": "Grace Villanueva: 45-year-old Filipino-American high school chemistry teacher in Seattle wrapping up the week before winter break.",
+ "items": [
+  {
+   "id": "person-56-n001",
+   "timestamp": "2026-12-21T07:30:00-05:00",
+   "app": "Google Classroom",
+   "app_type": "school",
+   "sender": "Chemistry P2",
+   "title": "12 turned in",
+   "body": "12 students turned in \"Titration Lab Report\".",
+   "semantic": {
+    "group": "g0",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-56-n002",
+   "timestamp": "2026-12-21T08:15:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Pacific Science Center Groups",
+   "title": "Field trip confirmed",
+   "body": "Group of 58 + 5 chaperones, Fri Jan 8, 9:30 AM. Lunchroom reserved.",
+   "semantic": {
+    "group": "g1",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-56-n003",
+   "timestamp": "2026-12-21T08:40:00-05:00",
+   "app": "Google Forms",
+   "app_type": "work",
+   "sender": "",
+   "title": "New responses",
+   "body": "\"PSC Field Trip Permission\" received 14 new responses.",
+   "semantic": {
+    "group": "g1",
+    "group_title": "Field trip",
+    "why": {
+     "terms": [
+      "field",
+      "trip"
+     ],
+     "people": [],
+     "similarity": 0.444246,
+     "previous_ids": [
+      "person-56-n002"
+     ],
+     "score": 0.643649,
+     "threshold": 0.6,
+     "gap_hours": 0.416667,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-56-n004",
+   "timestamp": "2026-12-21T09:05:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Transportation Dept",
+   "title": "Bus request #T-2291",
+   "body": "Two buses approved for Jan 8, departing 8:45 from the north loop.",
+   "semantic": {
+    "group": "g2",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-56-n005",
+   "timestamp": "2026-12-21T10:20:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Dana Holloway",
+   "title": "Nate's chemistry grade",
+   "body": "Hi Ms. Villanueva, Nate says he's failing. Could we talk before break?",
+   "semantic": {
+    "group": "g3",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-56-n006",
+   "timestamp": "2026-12-21T10:45:00-05:00",
+   "app": "Calendly",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "New event scheduled",
+   "body": "Dana Holloway booked \"Parent Conference (20 min)\" Tue Dec 22, 3:30 PM.",
+   "semantic": {
+    "group": "g4",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-56-n007",
+   "timestamp": "2026-12-21T11:50:00-05:00",
+   "app": "Google Classroom",
+   "app_type": "school",
+   "sender": "Chemistry P2",
+   "title": "Private comment",
+   "body": "Nate Holloway: my partner has our data, can I turn it in tomorrow?",
+   "semantic": {
+    "group": "g3",
+    "group_title": "Nate's",
+    "why": {
+     "terms": [
+      "nate"
+     ],
+     "people": [
+      "holloway"
+     ],
+     "similarity": 0.472156,
+     "previous_ids": [
+      "person-56-n005"
+     ],
+     "score": 1.007497,
+     "threshold": 0.6,
+     "gap_hours": 1.5,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-56-n008",
+   "timestamp": "2026-12-21T12:15:00-05:00",
+   "app": "Evite",
+   "app_type": "calendar",
+   "sender": "Ken Arakaki",
+   "title": "You're invited: Science Dept Potluck",
+   "body": "Wed Dec 23 after 6th period, Room 214. RSVP and sign up for a dish.",
+   "semantic": {
+    "group": "g1",
+    "group_title": "Field trip",
+    "why": {
+     "terms": [],
+     "people": [
+      "science"
+     ],
+     "similarity": 0.370038,
+     "previous_ids": [
+      "person-56-n002",
+      "person-56-n003"
+     ],
+     "score": 0.847559,
+     "threshold": 0.6,
+     "gap_hours": 3.583333,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-56-n009",
+   "timestamp": "2026-12-21T12:40:00-05:00",
+   "app": "Teams",
+   "app_type": "chat",
+   "sender": "Ken Arakaki",
+   "title": "Science Dept",
+   "body": "Potluck sign-up is filling up, we still need someone on rice!",
+   "semantic": {
+    "group": "g1",
+    "group_title": "Potluck Dept",
+    "why": {
+     "terms": [
+      "dept",
+      "potluck",
+      "science"
+     ],
+     "people": [
+      "arakaki",
+      "ken",
+      "science"
+     ],
+     "similarity": 0.432797,
+     "previous_ids": [
+      "person-56-n002",
+      "person-56-n003",
+      "person-56-n008"
+     ],
+     "score": 1.167182,
+     "threshold": 0.6,
+     "gap_hours": 0.416667,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-56-n010",
+   "timestamp": "2026-12-21T13:30:00-05:00",
+   "app": "Instacart",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Order arriving",
+   "body": "Your Instacart order from QFC will arrive 5:30-6:30 PM.",
+   "semantic": {
+    "group": "g5",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-56-n011",
+   "timestamp": "2026-12-21T14:10:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Ben Villanueva",
+   "title": "Ben",
+   "body": "Biscuit threw up on the rug again, I'm calling the vet",
+   "semantic": {
+    "group": "g3",
+    "group_title": "Nate's",
+    "why": {
+     "terms": [],
+     "people": [
+      "villanueva"
+     ],
+     "similarity": 0.297212,
+     "previous_ids": [
+      "person-56-n005",
+      "person-56-n007"
+     ],
+     "score": 0.660082,
+     "threshold": 0.6,
+     "gap_hours": 2.333333,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-56-n012",
+   "timestamp": "2026-12-22T07:50:00-05:00",
+   "app": "Remind",
+   "app_type": "school",
+   "sender": "Tamsin Ward",
+   "title": "Parent reply",
+   "body": "I can chaperone in January! Do I need a background check?",
+   "semantic": {
+    "group": "g6",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-56-n013",
+   "timestamp": "2026-12-22T12:05:00-05:00",
+   "app": "PowerSchool",
+   "app_type": "school",
+   "sender": "",
+   "title": "Gradebook sync",
+   "body": "P5 Chemistry gradebook synced. 3 assignments missing scores.",
+   "semantic": {
+    "group": "g0",
+    "group_title": "12 turned in",
+    "why": {
+     "terms": [],
+     "people": [
+      "chemistry"
+     ],
+     "similarity": 0.410538,
+     "previous_ids": [
+      "person-56-n001"
+     ],
+     "score": 0.810537,
+     "threshold": 0.6,
+     "gap_hours": 28.583333,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-56-n014",
+   "timestamp": "2026-12-22T15:20:00-05:00",
+   "app": "Zoom",
+   "app_type": "work",
+   "sender": "",
+   "title": "Meeting starting soon",
+   "body": "Parent Conference with Dana Holloway starts in 10 minutes.",
+   "semantic": {
+    "group": "g4",
+    "group_title": "Dana Holloway",
+    "why": {
+     "terms": [
+      "conference",
+      "dana",
+      "holloway",
+      "parent"
+     ],
+     "people": [],
+     "similarity": 0.800458,
+     "previous_ids": [
+      "person-56-n006"
+     ],
+     "score": 1.000458,
+     "threshold": 0.6,
+     "gap_hours": 28.583333,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-56-n015",
+   "timestamp": "2026-12-22T15:55:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Dana Holloway",
+   "title": "Thank you",
+   "body": "Thanks for explaining the retake policy. He'll come in Wednesday at lunch.",
+   "semantic": {
+    "group": "g3",
+    "group_title": "Nate's",
+    "why": {
+     "terms": [],
+     "people": [
+      "dana",
+      "holloway"
+     ],
+     "similarity": 0.46986,
+     "previous_ids": [
+      "person-56-n005",
+      "person-56-n007",
+      "person-56-n011"
+     ],
+     "score": 0.7859,
+     "threshold": 0.6,
+     "gap_hours": 25.75,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-56-n016",
+   "timestamp": "2026-12-22T16:10:00-05:00",
+   "app": "Todoist",
+   "app_type": "task",
+   "sender": "",
+   "title": "Grade titration labs",
+   "body": "Period 2, rubric is in Drive",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Titration",
+    "why": {
+     "terms": [
+      "titration"
+     ],
+     "people": [],
+     "similarity": 0.621007,
+     "previous_ids": [
+      "person-56-n001",
+      "person-56-n013"
+     ],
+     "score": 0.739652,
+     "threshold": 0.6,
+     "gap_hours": 4.083333,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-56-n017",
+   "timestamp": "2026-12-22T19:10:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Ben Villanueva",
+   "title": "Ben",
+   "body": "Want me to make the pancit tonight for your thing tomorrow?",
+   "semantic": {
+    "group": "g3",
+    "group_title": "Nate's",
+    "why": {
+     "terms": [
+      "ben"
+     ],
+     "people": [
+      "ben",
+      "ben",
+      "villanueva"
+     ],
+     "similarity": 0.437238,
+     "previous_ids": [
+      "person-56-n005",
+      "person-56-n007",
+      "person-56-n011",
+      "person-56-n015"
+     ],
+     "score": 0.881122,
+     "threshold": 0.6,
+     "gap_hours": 3.25,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-56-n018",
+   "timestamp": "2026-12-23T07:45:00-05:00",
+   "app": "Remind",
+   "app_type": "school",
+   "sender": "",
+   "title": "New reply",
+   "body": "You have 1 new reply. Open Remind to view.",
+   "semantic": {
+    "group": "g7",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-56-n019",
+   "timestamp": "2026-12-23T09:30:00-05:00",
+   "app": "Messenger",
+   "app_type": "chat",
+   "sender": "Tita Lorna",
+   "title": "Tita Lorna",
+   "body": "Merry Christmas anak! Did you get the package I sent?",
+   "semantic": {
+    "group": "g8",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-56-n020",
+   "timestamp": "2026-12-23T14:55:00-05:00",
+   "app": "Teams",
+   "app_type": "chat",
+   "sender": "Rosa Delgado",
+   "title": "Science Dept",
+   "body": "Grace that pancit disappeared in 5 minutes. Recipe please!",
+   "semantic": {
+    "group": "g3",
+    "group_title": "Nate's pancit",
+    "why": {
+     "terms": [
+      "pancit"
+     ],
+     "people": [],
+     "similarity": 0.386271,
+     "previous_ids": [
+      "person-56-n005",
+      "person-56-n007",
+      "person-56-n011",
+      "person-56-n015",
+      "person-56-n017"
+     ],
+     "score": 0.608395,
+     "threshold": 0.6,
+     "gap_hours": 19.75,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-56-n021",
+   "timestamp": "2026-12-23T15:00:00-05:00",
+   "app": "Google Forms",
+   "app_type": "work",
+   "sender": "",
+   "title": "New responses",
+   "body": "\"PSC Field Trip Permission\" received 21 new responses.",
+   "semantic": {
+    "group": "g9",
+    "group_title": null,
+    "why": null
+   }
+  }
+ ]
+}

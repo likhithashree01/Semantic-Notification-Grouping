@@ -1,7 +1,7 @@
 {
  "history_id": "person-45",
  "date": "2026-12-11",
- "split": "test",
+ "split": "validation",
  "persona": "Tomas Reed: fictional translator coordinating a museum visit and a parcel",
  "items": [
   {
@@ -41,7 +41,7 @@
      "previous_ids": [
       "person-45-n001"
      ],
-     "score": 1.43876,
+     "score": 1.442926,
      "threshold": 0.6,
      "gap_hours": 0.25,
      "references": [
@@ -95,11 +95,11 @@
   {
    "id": "person-45-n006",
    "timestamp": "2026-12-12T08:46:00-05:00",
-   "app": "DoorDash",
-   "app_type": "food",
+   "app": "Sephora",
+   "app_type": "shopping",
    "sender": "",
-   "title": "DoorDash",
-   "body": "$0 delivery fee on orders over $15 tonight",
+   "title": "Sephora",
+   "body": "Your Beauty Insider points expire soon ✨",
    "semantic": {
     "group": "g4",
     "group_title": null,
@@ -128,7 +128,7 @@
      "previous_ids": [
       "person-45-n003"
      ],
-     "score": 1.267739,
+     "score": 1.367739,
      "threshold": 0.6,
      "gap_hours": 14.0,
      "references": [
@@ -161,7 +161,7 @@
       "person-45-n001",
       "person-45-n002"
      ],
-     "score": 1.281979,
+     "score": 1.381979,
      "threshold": 0.6,
      "gap_hours": 15.25,
      "references": [
@@ -193,7 +193,7 @@
       "person-45-n002",
       "person-45-n008"
      ],
-     "score": 1.299421,
+     "score": 1.30081,
      "threshold": 0.6,
      "gap_hours": 0.083333,
      "references": [

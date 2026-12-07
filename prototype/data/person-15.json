@@ -42,7 +42,7 @@
      "previous_ids": [
       "person-15-n001"
      ],
-     "score": 0.981631,
+     "score": 0.999687,
      "threshold": 0.6,
      "gap_hours": 1.083333,
      "references": []
@@ -85,7 +85,7 @@
      "previous_ids": [
       "person-15-n003"
      ],
-     "score": 0.851003,
+     "score": 0.881558,
      "threshold": 0.6,
      "gap_hours": 1.833333,
      "references": []
@@ -131,7 +131,7 @@
       "person-15-n001",
       "person-15-n002"
      ],
-     "score": 0.891171,
+     "score": 0.943949,
      "threshold": 0.6,
      "gap_hours": 3.166667,
      "references": []
@@ -175,7 +175,7 @@
       "person-15-n002",
       "person-15-n006"
      ],
-     "score": 0.842759,
+     "score": 0.880259,
      "threshold": 0.6,
      "gap_hours": 2.25,
      "references": []
@@ -207,7 +207,7 @@
       "person-15-n006",
       "person-15-n008"
      ],
-     "score": 0.843085,
+     "score": 0.847251,
      "threshold": 0.6,
      "gap_hours": 0.25,
      "references": []
@@ -255,7 +255,7 @@
       "person-15-n008",
       "person-15-n009"
      ],
-     "score": 0.884614,
+     "score": 0.901281,
      "threshold": 0.6,
      "gap_hours": 1.0,
      "references": []
@@ -287,7 +287,7 @@
       "person-15-n009",
       "person-15-n011"
      ],
-     "score": 0.75068,
+     "score": 0.759014,
      "threshold": 0.6,
      "gap_hours": 0.5,
      "references": []
@@ -324,7 +324,7 @@
       "person-15-n011",
       "person-15-n012"
      ],
-     "score": 1.062359,
+     "score": 1.074859,
      "threshold": 0.6,
      "gap_hours": 0.75,
      "references": []
@@ -355,7 +355,7 @@
       "person-15-n003",
       "person-15-n004"
      ],
-     "score": 1.072195,
+     "score": 1.163861,
      "threshold": 0.6,
      "gap_hours": 5.5,
      "references": []
@@ -384,7 +384,7 @@
      "previous_ids": [
       "person-15-n010"
      ],
-     "score": 0.835256,
+     "score": 0.875534,
      "threshold": 0.6,
      "gap_hours": 2.416667,
      "references": []
@@ -420,7 +420,7 @@
       "person-15-n012",
       "person-15-n013"
      ],
-     "score": 0.622368,
+     "score": 0.643202,
      "threshold": 0.6,
      "gap_hours": 1.25,
      "references": []
@@ -448,7 +448,7 @@
      "previous_ids": [
       "person-15-n005"
      ],
-     "score": 0.628871,
+     "score": 0.728871,
      "threshold": 0.6,
      "gap_hours": 6.916667,
      "references": []
@@ -476,7 +476,7 @@
       "person-15-n005",
       "person-15-n017"
      ],
-     "score": 0.647038,
+     "score": 0.648427,
      "threshold": 0.6,
      "gap_hours": 0.083333,
      "references": []
@@ -517,7 +517,7 @@
       "person-15-n013",
       "person-15-n016"
      ],
-     "score": 1.172043,
+     "score": 1.197043,
      "threshold": 0.6,
      "gap_hours": 1.5,
      "references": []
@@ -547,9 +547,32 @@
    "title": "Jo",
    "body": "saw the showcase poster!! I'm getting tickets for the whole crew 🎟️",
    "semantic": {
-    "group": "g6",
-    "group_title": null,
-    "why": null
+    "group": "g0",
+    "group_title": "Morning-news studio",
+    "why": {
+     "terms": [
+      "showcase",
+      "ticket"
+     ],
+     "people": [],
+     "similarity": 0.524274,
+     "previous_ids": [
+      "person-15-n001",
+      "person-15-n002",
+      "person-15-n006",
+      "person-15-n008",
+      "person-15-n009",
+      "person-15-n011",
+      "person-15-n012",
+      "person-15-n013",
+      "person-15-n016",
+      "person-15-n019"
+     ],
+     "score": 0.612324,
+     "threshold": 0.6,
+     "gap_hours": 1.25,
+     "references": []
+    }
    }
   },
   {
@@ -572,7 +595,7 @@
      "people": [
       "pulse"
      ],
-     "similarity": 0.706525,
+     "similarity": 0.688284,
      "previous_ids": [
       "person-15-n001",
       "person-15-n002",
@@ -583,11 +606,12 @@
       "person-15-n012",
       "person-15-n013",
       "person-15-n016",
-      "person-15-n019"
+      "person-15-n019",
+      "person-15-n021"
      ],
-     "score": 1.045144,
+     "score": 1.092366,
      "threshold": 0.6,
-     "gap_hours": 2.833333,
+     "gap_hours": 1.583333,
      "references": []
     }
    }
@@ -616,7 +640,7 @@
       "person-15-n010",
       "person-15-n015"
      ],
-     "score": 1.01747,
+     "score": 1.114692,
      "threshold": 0.6,
      "gap_hours": 5.833333,
      "references": []
@@ -632,7 +656,7 @@
    "title": "Mom",
    "body": "which night is your dance show? I'll buy tickets",
    "semantic": {
-    "group": "g7",
+    "group": "g6",
     "group_title": null,
     "why": null
    }
@@ -660,7 +684,7 @@
       "pulse",
       "pulse dance co."
      ],
-     "similarity": 0.521208,
+     "similarity": 0.530841,
      "previous_ids": [
       "person-15-n001",
       "person-15-n002",
@@ -672,9 +696,10 @@
       "person-15-n013",
       "person-15-n016",
       "person-15-n019",
+      "person-15-n021",
       "person-15-n022"
      ],
-     "score": 1.120814,
+     "score": 1.168036,
      "threshold": 0.6,
      "gap_hours": 2.833333,
      "references": []

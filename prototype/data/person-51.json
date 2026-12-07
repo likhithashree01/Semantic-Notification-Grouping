@@ -1,0 +1,666 @@
+{
+ "history_id": "person-51",
+ "date": "2026-12-16",
+ "split": "test",
+ "persona": "Tunde Adeyemi: 45-year-old Nigerian-American owner of a small Houston bakery run with his wife, busy with holiday orders.",
+ "items": [
+  {
+   "id": "person-51-n001",
+   "timestamp": "2026-12-16T06:05:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Bayou Refrigeration",
+   "title": "Bayou Refrigeration",
+   "body": "Tech Carlos is scheduled 10-12 today for your walk-in. Reply C to confirm",
+   "semantic": {
+    "group": "g0",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-51-n002",
+   "timestamp": "2026-12-16T06:30:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Folake Adeyemi",
+   "title": "Folake",
+   "body": "Cooler says 46 this morning. I moved the butter to the reach-in",
+   "semantic": {
+    "group": "g1",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-51-n003",
+   "timestamp": "2026-12-16T07:00:00-05:00",
+   "app": "Restaurant Depot",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Order confirmed",
+   "body": "Order RD-55120: 4 cs butter, 6 bags AP flour. Pickup tomorrow 7 AM.",
+   "semantic": {
+    "group": "g2",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-51-n004",
+   "timestamp": "2026-12-16T08:20:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Renee Castillo",
+   "title": "Holiday party order",
+   "body": "Hi! Could you do 120 assorted pastries for our office party Fri 12/18? Delivery by 3pm.",
+   "semantic": {
+    "group": "g3",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-51-n005",
+   "timestamp": "2026-12-16T09:10:00-05:00",
+   "app": "Square",
+   "app_type": "finance",
+   "sender": "",
+   "title": "Invoice sent",
+   "body": "Invoice #1047 for $684.00 sent to Hollis & Grant LLP.",
+   "semantic": {
+    "group": "g4",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-51-n006",
+   "timestamp": "2026-12-16T10:00:00-05:00",
+   "app": "Homebase",
+   "app_type": "work",
+   "sender": "",
+   "title": "New team member",
+   "body": "Jasmine Ruiz accepted your invite and completed onboarding forms.",
+   "semantic": {
+    "group": "g5",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-51-n007",
+   "timestamp": "2026-12-16T10:02:00-05:00",
+   "app": "Homebase",
+   "app_type": "work",
+   "sender": "",
+   "title": "Action needed",
+   "body": "Review Jasmine Ruiz's I-9 and W-4 before her first shift.",
+   "semantic": {
+    "group": "g5",
+    "group_title": "Jasmine Ruiz",
+    "why": {
+     "terms": [
+      "jasmine",
+      "ruiz"
+     ],
+     "people": [],
+     "similarity": 0.420526,
+     "previous_ids": [
+      "person-51-n006"
+     ],
+     "score": 0.620526,
+     "threshold": 0.6,
+     "gap_hours": 0.033333,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-51-n008",
+   "timestamp": "2026-12-16T10:03:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "WSJ",
+   "body": "Stocks close mixed as investors weigh jobs data",
+   "semantic": {
+    "group": "g6",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-51-n009",
+   "timestamp": "2026-12-16T11:26:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "BBC News",
+   "body": "Scientists report record low sea ice for November",
+   "semantic": {
+    "group": "g7",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-51-n010",
+   "timestamp": "2026-12-16T11:48:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Bayou Refrigeration",
+   "title": "Bayou Refrigeration",
+   "body": "Condenser fan motor replaced. Unit now holding at 37F.",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Bayou Refrigeration",
+    "why": {
+     "terms": [
+      "bayou",
+      "refrigeration"
+     ],
+     "people": [
+      "bayou",
+      "bayou refrigeration",
+      "refrigeration"
+     ],
+     "similarity": 0.527136,
+     "previous_ids": [
+      "person-51-n001"
+     ],
+     "score": 1.127136,
+     "threshold": 0.6,
+     "gap_hours": 5.716667,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-51-n011",
+   "timestamp": "2026-12-16T12:30:00-05:00",
+   "app": "Yelp",
+   "app_type": "social",
+   "sender": "",
+   "title": "New review",
+   "body": "A customer left a 5-star review for Oja Bakehouse.",
+   "semantic": {
+    "group": "g8",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-51-n012",
+   "timestamp": "2026-12-16T14:35:00-05:00",
+   "app": "Square",
+   "app_type": "finance",
+   "sender": "",
+   "title": "Invoice paid",
+   "body": "Hollis & Grant LLP paid invoice #1047 ($684.00).",
+   "semantic": {
+    "group": "g4",
+    "group_title": "1047 684",
+    "why": {
+     "terms": [
+      "1047",
+      "684",
+      "grant",
+      "holli",
+      "invoice",
+      "llp"
+     ],
+     "people": [],
+     "similarity": 0.930135,
+     "previous_ids": [
+      "person-51-n005"
+     ],
+     "score": 1.130135,
+     "threshold": 0.6,
+     "gap_hours": 5.416667,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-51-n013",
+   "timestamp": "2026-12-16T14:40:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Hollis delivery",
+   "body": "Fri 2:15 PM - 900 Louisiana St, 22nd floor",
+   "semantic": {
+    "group": "g9",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-51-n014",
+   "timestamp": "2026-12-16T15:10:00-05:00",
+   "app": "Restaurant Depot",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Order confirmed",
+   "body": "Order RD-55187: 200 10x10 pastry boxes, 1 cs parchment. Delivery Fri.",
+   "semantic": {
+    "group": "g3",
+    "group_title": "Order Delivery",
+    "why": {
+     "terms": [
+      "delivery",
+      "order"
+     ],
+     "people": [],
+     "similarity": 0.524432,
+     "previous_ids": [
+      "person-51-n004"
+     ],
+     "score": 0.6966,
+     "threshold": 0.6,
+     "gap_hours": 6.833333,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-51-n015",
+   "timestamp": "2026-12-16T16:00:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Jasmine Ruiz",
+   "title": "Jasmine Ruiz",
+   "body": "Hi this is Jasmine! What should I wear Thursday? Is a black shirt ok?",
+   "semantic": {
+    "group": "g5",
+    "group_title": "Jasmine Ruiz",
+    "why": {
+     "terms": [
+      "jasmine",
+      "ruiz"
+     ],
+     "people": [
+      "jasmine",
+      "ruiz"
+     ],
+     "similarity": 0.288384,
+     "previous_ids": [
+      "person-51-n006",
+      "person-51-n007"
+     ],
+     "score": 0.856756,
+     "threshold": 0.6,
+     "gap_hours": 5.966667,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-51-n016",
+   "timestamp": "2026-12-16T21:11:00-05:00",
+   "app": "LinkedIn",
+   "app_type": "social",
+   "sender": "",
+   "title": "LinkedIn",
+   "body": "kev_runs viewed your profile",
+   "semantic": {
+    "group": "g10",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-51-n017",
+   "timestamp": "2026-12-17T00:58:00-05:00",
+   "app": "Duolingo",
+   "app_type": "media",
+   "sender": "",
+   "title": "Duolingo",
+   "body": "🦉 Time for your Spanish lesson! Keep your 27-day streak",
+   "semantic": {
+    "group": "g11",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-51-n018",
+   "timestamp": "2026-12-17T03:31:00-05:00",
+   "app": "Photos",
+   "app_type": "system",
+   "sender": "",
+   "title": "Photos",
+   "body": "You have a new memory: \"Fall Weekends\"",
+   "semantic": {
+    "group": "g12",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-51-n019",
+   "timestamp": "2026-12-17T06:45:00-05:00",
+   "app": "Restaurant Depot",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Ready for pickup",
+   "body": "Order RD-55120 is ready at Door 3.",
+   "semantic": {
+    "group": "g2",
+    "group_title": "RD-55120 Pickup",
+    "why": {
+     "terms": [
+      "order",
+      "pickup",
+      "rd-55120"
+     ],
+     "people": [],
+     "similarity": 0.454853,
+     "previous_ids": [
+      "person-51-n003"
+     ],
+     "score": 1.154853,
+     "threshold": 0.6,
+     "gap_hours": 23.75,
+     "references": [
+      "rd-55120"
+     ]
+    }
+   }
+  },
+  {
+   "id": "person-51-n020",
+   "timestamp": "2026-12-17T06:55:00-05:00",
+   "app": "Homebase",
+   "app_type": "work",
+   "sender": "",
+   "title": "Clock-in",
+   "body": "Jasmine Ruiz clocked in at 6:52 AM.",
+   "semantic": {
+    "group": "g5",
+    "group_title": "Jasmine Ruiz",
+    "why": {
+     "terms": [
+      "jasmine",
+      "ruiz"
+     ],
+     "people": [
+      "jasmine",
+      "ruiz"
+     ],
+     "similarity": 0.509134,
+     "previous_ids": [
+      "person-51-n006",
+      "person-51-n007",
+      "person-51-n015"
+     ],
+     "score": 0.896729,
+     "threshold": 0.6,
+     "gap_hours": 14.916667,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-51-n021",
+   "timestamp": "2026-12-17T09:00:00-05:00",
+   "app": "QuickBooks",
+   "app_type": "work",
+   "sender": "",
+   "title": "New bill",
+   "body": "Bayou Refrigeration bill for $385.00 due Dec 31.",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Bayou Refrigeration",
+    "why": {
+     "terms": [
+      "bayou",
+      "refrigeration"
+     ],
+     "people": [
+      "bayou",
+      "refrigeration"
+     ],
+     "similarity": 0.535799,
+     "previous_ids": [
+      "person-51-n001",
+      "person-51-n010"
+     ],
+     "score": 1.070485,
+     "threshold": 0.6,
+     "gap_hours": 21.2,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-51-n022",
+   "timestamp": "2026-12-17T11:05:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Renee Castillo",
+   "title": "RE: Holiday party order",
+   "body": "Small change: can 20 of them be gluten-free? Same total is fine.",
+   "semantic": {
+    "group": "g3",
+    "group_title": "Party order",
+    "why": {
+     "terms": [
+      "holiday",
+      "order",
+      "party"
+     ],
+     "people": [
+      "castillo",
+      "renee"
+     ],
+     "similarity": 0.47781,
+     "previous_ids": [
+      "person-51-n004",
+      "person-51-n014"
+     ],
+     "score": 1.10679,
+     "threshold": 0.6,
+     "gap_hours": 19.916667,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-51-n023",
+   "timestamp": "2026-12-17T11:14:00-05:00",
+   "app": "DoorDash",
+   "app_type": "food",
+   "sender": "",
+   "title": "DoorDash",
+   "body": "Your DoorDash verification code is 916142",
+   "semantic": {
+    "group": "g13",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-51-n024",
+   "timestamp": "2026-12-17T13:00:00-05:00",
+   "app": "Restaurant Depot",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Item substitution",
+   "body": "RD-55187: white 10x10 boxes out of stock, substituted kraft. Approve?",
+   "semantic": {
+    "group": "g3",
+    "group_title": "10x10 RD-55187",
+    "why": {
+     "terms": [
+      "10x10",
+      "boxe",
+      "rd-55187"
+     ],
+     "people": [],
+     "similarity": 0.498544,
+     "previous_ids": [
+      "person-51-n004",
+      "person-51-n014",
+      "person-51-n022"
+     ],
+     "score": 1.179728,
+     "threshold": 0.6,
+     "gap_hours": 1.916667,
+     "references": [
+      "rd-55187"
+     ]
+    }
+   }
+  },
+  {
+   "id": "person-51-n025",
+   "timestamp": "2026-12-17T16:24:00-05:00",
+   "app": "YouTube",
+   "app_type": "social",
+   "sender": "",
+   "title": "YouTube",
+   "body": "New from a channel you follow: \"I tried every pizza in NYC\"",
+   "semantic": {
+    "group": "g14",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-51-n026",
+   "timestamp": "2026-12-17T18:00:00-05:00",
+   "app": "Square",
+   "app_type": "finance",
+   "sender": "",
+   "title": "Transfer initiated",
+   "body": "$1,912.44 transfer to your bank account is on its way.",
+   "semantic": {
+    "group": "g15",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-51-n027",
+   "timestamp": "2026-12-17T21:09:00-05:00",
+   "app": "DoorDash",
+   "app_type": "food",
+   "sender": "",
+   "title": "DoorDash",
+   "body": "$0 delivery fee on orders over $15 tonight",
+   "semantic": {
+    "group": "g3",
+    "group_title": "Order Delivery",
+    "why": {
+     "terms": [
+      "delivery",
+      "order"
+     ],
+     "people": [],
+     "similarity": 0.492871,
+     "previous_ids": [
+      "person-51-n004",
+      "person-51-n014",
+      "person-51-n022",
+      "person-51-n024"
+     ],
+     "score": 0.641932,
+     "threshold": 0.6,
+     "gap_hours": 8.15,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-51-n028",
+   "timestamp": "2026-12-18T06:19:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "Reuters",
+   "body": "Oil prices dip as supply concerns ease",
+   "semantic": {
+    "group": "g16",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-51-n029",
+   "timestamp": "2026-12-18T08:15:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Folake Adeyemi",
+   "title": "Folake",
+   "body": "Remember Dayo has the dentist at 4, can you grab him?",
+   "semantic": {
+    "group": "g17",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-51-n030",
+   "timestamp": "2026-12-18T10:20:00-05:00",
+   "app": "Restaurant Depot",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Delivered",
+   "body": "RD-55187 delivered. Signed by F. ADEYEMI.",
+   "semantic": {
+    "group": "g3",
+    "group_title": "Delivery RD-55187",
+    "why": {
+     "terms": [
+      "rd-55187"
+     ],
+     "people": [],
+     "similarity": 0.471421,
+     "previous_ids": [
+      "person-51-n004",
+      "person-51-n014",
+      "person-51-n022",
+      "person-51-n024",
+      "person-51-n027"
+     ],
+     "score": 1.063731,
+     "threshold": 0.6,
+     "gap_hours": 13.183333,
+     "references": [
+      "rd-55187"
+     ]
+    }
+   }
+  },
+  {
+   "id": "person-51-n031",
+   "timestamp": "2026-12-18T15:54:00-05:00",
+   "app": "Microsoft",
+   "app_type": "system",
+   "sender": "",
+   "title": "Microsoft",
+   "body": "Use 040351 to verify your Microsoft account.",
+   "semantic": {
+    "group": "g18",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-51-n032",
+   "timestamp": "2026-12-18T16:50:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Renee Castillo",
+   "title": "Renee Castillo",
+   "body": "Everyone loved the puff puff. Thank you so much!",
+   "semantic": {
+    "group": "g19",
+    "group_title": null,
+    "why": null
+   }
+  }
+ ]
+}

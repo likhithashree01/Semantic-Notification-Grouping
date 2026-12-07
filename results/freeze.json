@@ -1,0 +1,18 @@
+{
+  "frozen_at_utc": "2026-12-07T01:17:42.346035+00:00",
+  "note": "Engine code, selected settings, and train/validation sources frozen before the fresh test set was read by anyone. Test evaluated once after this.",
+  "settings_sha256": "580f7145edcb0299d04a93a115049f2fce11fe225f13a59e0f461b784532dd90",
+  "files_sha256": {
+    "engine/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "engine/evaluate.py": "030ee3ab129003f38a6b6b219dc79db3da18f1bac0d7a6a8f9cb8c5ebebf0c53",
+    "engine/export.py": "2486b189eac7d6facc5764d1ef49265fe6484265a1e1841f3642743a2e8c5f6e",
+    "engine/features.py": "d5e166df3de4e6f79eb79971e0a8b35000a6328f3f0b43c8e34f49c9f0228031",
+    "engine/grouping.py": "dd33e2af008da612335e6a42848a0025ed92f9975b510f3d9038cbc6e9e26271",
+    "engine/metrics.py": "b3f5a68ee5c92d4ca04f3e664c0f022b92729b8cd29fbdfc3eec3414b3781504",
+    "engine/verify.py": "2ff0a084d7b8ac9707341d5fc3045b02f76db587b4b94b82c42c76c704124fc0",
+    "data/generate.py": "6dcd2c0c7492065871813c8801f677b5209256c43387a59ca91b295208465fa8",
+    "data/v1/source/train_histories.txt": "7a6b03a959a44cc04f2272942fa3209463e267e9580fee2d46bc989a2912ce8e",
+    "data/v1/source/validation_histories.txt": "940c569b005a1bed2ee4fe434da260210a9d15afe895611c8c531bda16165820"
+  },
+  "post_evaluation_edits": "After the single test run, only report wording strings changed in engine/evaluate.py and engine/verify.py, and one data test's allowed noise-target set (engine/tests/test_data.py). No computation, setting, or data change."
+}

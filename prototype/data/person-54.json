@@ -1,0 +1,548 @@
+{
+ "history_id": "person-54",
+ "date": "2026-12-19",
+ "split": "test",
+ "persona": "Danh Tran: 41-year-old Vietnamese-American warehouse shift lead in Sacramento with two kids and a big family birthday this weekend.",
+ "items": [
+  {
+   "id": "person-54-n001",
+   "timestamp": "2026-12-19T07:30:00-05:00",
+   "app": "Kronos",
+   "app_type": "work",
+   "sender": "",
+   "title": "Shift offered",
+   "body": "Voluntary OT: Sun 12/20 05:00-13:30, Outbound Dock B. Accept by 6 PM today.",
+   "semantic": {
+    "group": "g0",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-54-n002",
+   "timestamp": "2026-12-19T08:00:00-05:00",
+   "app": "TeamSnap",
+   "app_type": "school",
+   "sender": "Sac Tigers 10U",
+   "title": "Game today",
+   "body": "vs. Rancho Hawks, 11:00 AM, Del Paso Gym. Arrive 10:30.",
+   "semantic": {
+    "group": "g1",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-54-n003",
+   "timestamp": "2026-12-19T08:02:00-05:00",
+   "app": "TeamSnap",
+   "app_type": "school",
+   "sender": "Sac Tigers 10U",
+   "title": "Snack duty",
+   "body": "You're on snacks for today's game.",
+   "semantic": {
+    "group": "g1",
+    "group_title": "Game",
+    "why": {
+     "terms": [
+      "game"
+     ],
+     "people": [
+      "sac",
+      "tigers"
+     ],
+     "similarity": 0.409239,
+     "previous_ids": [
+      "person-54-n002"
+     ],
+     "score": 0.906203,
+     "threshold": 0.6,
+     "gap_hours": 0.033333,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-54-n004",
+   "timestamp": "2026-12-19T08:10:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Rhonda Pike",
+   "title": "Rhonda Pike",
+   "body": "Danh I really need you on the dock tomorrow, we got 3 trailers coming in",
+   "semantic": {
+    "group": "g2",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-54-n005",
+   "timestamp": "2026-12-19T08:25:00-05:00",
+   "app": "Kronos",
+   "app_type": "work",
+   "sender": "",
+   "title": "Shift accepted",
+   "body": "You accepted Sun 12/20 05:00-13:30 Outbound Dock B.",
+   "semantic": {
+    "group": "g0",
+    "group_title": "00-13 Dock",
+    "why": {
+     "terms": [
+      "00-13",
+      "dock",
+      "outbound",
+      "shift"
+     ],
+     "people": [],
+     "similarity": 0.825598,
+     "previous_ids": [
+      "person-54-n001"
+     ],
+     "score": 1.025598,
+     "threshold": 0.6,
+     "gap_hours": 0.916667,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-54-n006",
+   "timestamp": "2026-12-19T09:45:00-05:00",
+   "app": "TeamSnap",
+   "app_type": "school",
+   "sender": "Coach Mike Ellison",
+   "title": "Court change",
+   "body": "We're on Court 2 not Court 1, same time.",
+   "semantic": {
+    "group": "g3",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-54-n007",
+   "timestamp": "2026-12-19T10:00:00-05:00",
+   "app": "ClassDojo",
+   "app_type": "school",
+   "sender": "Ms. Harper",
+   "title": "Message from Ms. Harper",
+   "body": "Reminder: science fair boards due Tue 12/22. Mai's topic (plants + music) is approved!",
+   "semantic": {
+    "group": "g4",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-54-n008",
+   "timestamp": "2026-12-19T11:30:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Hung Tran",
+   "title": "Hung Tran",
+   "body": "Booked the back room at Pho Saigon Noi for Mom's 70th, Sun 6pm. 14 people",
+   "semantic": {
+    "group": "g5",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-54-n009",
+   "timestamp": "2026-12-19T11:32:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Hung Tran",
+   "title": "Hung Tran",
+   "body": "Can you pick up the cake from Lee's on the way?",
+   "semantic": {
+    "group": "g5",
+    "group_title": "Hung Tran",
+    "why": {
+     "terms": [
+      "hung",
+      "tran"
+     ],
+     "people": [
+      "hung",
+      "hung tran",
+      "tran"
+     ],
+     "similarity": 0.493038,
+     "previous_ids": [
+      "person-54-n008"
+     ],
+     "score": 1.093038,
+     "threshold": 0.6,
+     "gap_hours": 0.033333,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-54-n010",
+   "timestamp": "2026-12-19T12:40:00-05:00",
+   "app": "TeamSnap",
+   "app_type": "school",
+   "sender": "Sac Tigers 10U",
+   "title": "Final score",
+   "body": "Tigers 34, Hawks 29. Great hustle from everyone!",
+   "semantic": {
+    "group": "g1",
+    "group_title": "Game Hawks",
+    "why": {
+     "terms": [
+      "hawk"
+     ],
+     "people": [
+      "sac",
+      "tigers"
+     ],
+     "similarity": 0.541818,
+     "previous_ids": [
+      "person-54-n002",
+      "person-54-n003"
+     ],
+     "score": 1.094494,
+     "threshold": 0.6,
+     "gap_hours": 4.633333,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-54-n011",
+   "timestamp": "2026-12-19T12:42:00-05:00",
+   "app": "Find My",
+   "app_type": "system",
+   "sender": "",
+   "title": "Find My",
+   "body": "AirPods Pro left behind",
+   "semantic": {
+    "group": "g6",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-54-n012",
+   "timestamp": "2026-12-19T13:00:00-05:00",
+   "app": "Target",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Delivered",
+   "body": "Your order of paper towels and laundry pods was delivered.",
+   "semantic": {
+    "group": "g7",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-54-n013",
+   "timestamp": "2026-12-19T14:15:00-05:00",
+   "app": "Target",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Order ready",
+   "body": "Ready for Drive Up: tri-fold display board, glue sticks, markers.",
+   "semantic": {
+    "group": "g8",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-54-n014",
+   "timestamp": "2026-12-19T14:50:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Linh Tran",
+   "title": "Linh",
+   "body": "Did you grab the poster board? Mai wants to start tonight",
+   "semantic": {
+    "group": "g5",
+    "group_title": "Hung Tran",
+    "why": {
+     "terms": [],
+     "people": [
+      "tran"
+     ],
+     "similarity": 0.540646,
+     "previous_ids": [
+      "person-54-n008",
+      "person-54-n009"
+     ],
+     "score": 0.876735,
+     "threshold": 0.6,
+     "gap_hours": 3.3,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-54-n015",
+   "timestamp": "2026-12-19T16:20:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Hung Tran",
+   "title": "Hung Tran",
+   "body": "Did you ever return my ladder? lol",
+   "semantic": {
+    "group": "g5",
+    "group_title": "Hung Tran",
+    "why": {
+     "terms": [
+      "hung",
+      "tran"
+     ],
+     "people": [
+      "hung",
+      "hung tran",
+      "tran"
+     ],
+     "similarity": 0.562577,
+     "previous_ids": [
+      "person-54-n008",
+      "person-54-n009",
+      "person-54-n014"
+     ],
+     "score": 1.104239,
+     "threshold": 0.6,
+     "gap_hours": 1.5,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-54-n016",
+   "timestamp": "2026-12-19T19:55:00-05:00",
+   "app": "Duolingo",
+   "app_type": "media",
+   "sender": "",
+   "title": "Duolingo",
+   "body": "🦉 Time for your Spanish lesson! Keep your 60-day streak",
+   "semantic": {
+    "group": "g9",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-54-n017",
+   "timestamp": "2026-12-20T03:41:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "WSJ",
+   "body": "Stocks close mixed as investors weigh jobs data",
+   "semantic": {
+    "group": "g10",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-54-n018",
+   "timestamp": "2026-12-20T04:40:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Rhonda Pike",
+   "title": "Rhonda Pike",
+   "body": "Use the north gate, south one is locked for the paving crew",
+   "semantic": {
+    "group": "g2",
+    "group_title": "Rhonda Pike",
+    "why": {
+     "terms": [
+      "pike",
+      "rhonda"
+     ],
+     "people": [
+      "pike",
+      "rhonda",
+      "rhonda pike"
+     ],
+     "similarity": 0.59195,
+     "previous_ids": [
+      "person-54-n004"
+     ],
+     "score": 1.19195,
+     "threshold": 0.6,
+     "gap_hours": 20.5,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-54-n019",
+   "timestamp": "2026-12-20T15:00:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Linh Tran",
+   "title": "Linh",
+   "body": "Where are you?",
+   "semantic": {
+    "group": "g5",
+    "group_title": "Hung Tran",
+    "why": {
+     "terms": [
+      "linh"
+     ],
+     "people": [
+      "linh",
+      "linh",
+      "tran"
+     ],
+     "similarity": 0.579957,
+     "previous_ids": [
+      "person-54-n008",
+      "person-54-n009",
+      "person-54-n014",
+      "person-54-n015"
+     ],
+     "score": 1.048311,
+     "threshold": 0.6,
+     "gap_hours": 22.666667,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-54-n020",
+   "timestamp": "2026-12-20T17:50:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Linh Tran",
+   "title": "Linh",
+   "body": "We're parking now, save us seats near Ba",
+   "semantic": {
+    "group": "g5",
+    "group_title": "Hung Linh",
+    "why": {
+     "terms": [
+      "linh"
+     ],
+     "people": [
+      "linh",
+      "linh",
+      "tran"
+     ],
+     "similarity": 0.607391,
+     "previous_ids": [
+      "person-54-n008",
+      "person-54-n009",
+      "person-54-n014",
+      "person-54-n015",
+      "person-54-n019"
+     ],
+     "score": 1.185717,
+     "threshold": 0.6,
+     "gap_hours": 2.833333,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-54-n021",
+   "timestamp": "2026-12-20T19:30:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Mai",
+   "title": "Mai",
+   "body": "Daddy can you print my graphs? They're in my email",
+   "semantic": {
+    "group": "g5",
+    "group_title": "Hung Linh",
+    "why": {
+     "terms": [
+      "mai"
+     ],
+     "people": [
+      "mai"
+     ],
+     "similarity": 0.513681,
+     "previous_ids": [
+      "person-54-n008",
+      "person-54-n009",
+      "person-54-n014",
+      "person-54-n015",
+      "person-54-n019",
+      "person-54-n020"
+     ],
+     "score": 0.986808,
+     "threshold": 0.6,
+     "gap_hours": 1.666667,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-54-n022",
+   "timestamp": "2026-12-20T21:10:00-05:00",
+   "app": "Zelle",
+   "app_type": "finance",
+   "sender": "Hung Tran",
+   "title": "Payment request",
+   "body": "Hung Tran requested $86.00 - \"Mom's dinner share\"",
+   "semantic": {
+    "group": "g5",
+    "group_title": "Mom's",
+    "why": {
+     "terms": [
+      "hung",
+      "mom",
+      "tran"
+     ],
+     "people": [
+      "hung",
+      "tran"
+     ],
+     "similarity": 0.395417,
+     "previous_ids": [
+      "person-54-n008",
+      "person-54-n009",
+      "person-54-n014",
+      "person-54-n015",
+      "person-54-n019",
+      "person-54-n020",
+      "person-54-n021"
+     ],
+     "score": 1.059206,
+     "threshold": 0.6,
+     "gap_hours": 1.666667,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-54-n023",
+   "timestamp": "2026-12-21T04:32:00-05:00",
+   "app": "Photos",
+   "app_type": "system",
+   "sender": "",
+   "title": "Photos",
+   "body": "You have a new memory: \"Fall Weekends\"",
+   "semantic": {
+    "group": "g11",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-54-n024",
+   "timestamp": "2026-12-21T06:00:00-05:00",
+   "app": "Chase",
+   "app_type": "finance",
+   "sender": "",
+   "title": "Deposit posted",
+   "body": "Direct deposit of $1,284.17 from NORCAL FULFILLMENT posted.",
+   "semantic": {
+    "group": "g12",
+    "group_title": null,
+    "why": null
+   }
+  }
+ ]
+}

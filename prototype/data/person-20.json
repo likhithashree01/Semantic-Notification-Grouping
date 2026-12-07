@@ -108,7 +108,7 @@
      "previous_ids": [
       "person-20-n001"
      ],
-     "score": 0.649997,
+     "score": 0.694441,
      "threshold": 0.6,
      "gap_hours": 2.666667,
      "references": []
@@ -194,7 +194,7 @@
      "previous_ids": [
       "person-20-n011"
      ],
-     "score": 1.318286,
+     "score": 1.323841,
      "threshold": 0.6,
      "gap_hours": 0.333333,
      "references": []
@@ -277,7 +277,7 @@
      "previous_ids": [
       "person-20-n008"
      ],
-     "score": 0.668124,
+     "score": 0.707013,
      "threshold": 0.6,
      "gap_hours": 2.333333,
      "references": []
@@ -318,7 +318,7 @@
      "previous_ids": [
       "person-20-n002"
      ],
-     "score": 0.649153,
+     "score": 0.738042,
      "threshold": 0.6,
      "gap_hours": 5.333333,
      "references": []
@@ -348,9 +348,23 @@
    "title": "NUR 210 study 💉",
    "body": "can someone explain digoxin toxicity again 😩",
    "semantic": {
-    "group": "g16",
-    "group_title": null,
-    "why": null
+    "group": "g2",
+    "group_title": "210",
+    "why": {
+     "terms": [
+      "210",
+      "nur"
+     ],
+     "people": [],
+     "similarity": 0.418722,
+     "previous_ids": [
+      "person-20-n003"
+     ],
+     "score": 0.618722,
+     "threshold": 0.6,
+     "gap_hours": 5.75,
+     "references": []
+    }
    }
   },
   {
@@ -362,8 +376,8 @@
    "title": "NUR 210 study 💉",
    "body": "low K makes it worse, that's the main thing",
    "semantic": {
-    "group": "g16",
-    "group_title": "NUR 210",
+    "group": "g2",
+    "group_title": "210 study",
     "why": {
      "terms": [
       "210",
@@ -373,11 +387,12 @@
      "people": [
       "nur 210 study 💉"
      ],
-     "similarity": 0.38936,
+     "similarity": 0.482929,
      "previous_ids": [
+      "person-20-n003",
       "person-20-n021"
      ],
-     "score": 0.985193,
+     "score": 0.98936,
      "threshold": 0.6,
      "gap_hours": 0.25,
      "references": []
@@ -393,9 +408,22 @@
    "title": "AP News",
    "body": "Storm system brings heavy rain to the Northeast through Friday",
    "semantic": {
-    "group": "g17",
-    "group_title": null,
-    "why": null
+    "group": "g4",
+    "group_title": "Rain",
+    "why": {
+     "terms": [
+      "rain"
+     ],
+     "people": [],
+     "similarity": 0.573869,
+     "previous_ids": [
+      "person-20-n005"
+     ],
+     "score": 0.649028,
+     "threshold": 0.6,
+     "gap_hours": 5.6,
+     "references": []
+    }
    }
   },
   {
@@ -407,7 +435,7 @@
    "title": "Instagram",
    "body": "723912 is your Instagram code.",
    "semantic": {
-    "group": "g18",
+    "group": "g16",
     "group_title": null,
     "why": null
    }
@@ -434,7 +462,7 @@
       "person-20-n008",
       "person-20-n017"
      ],
-     "score": 0.727259,
+     "score": 0.774481,
      "threshold": 0.6,
      "gap_hours": 2.833333,
      "references": []
@@ -467,7 +495,7 @@
       "person-20-n017",
       "person-20-n025"
      ],
-     "score": 1.134235,
+     "score": 1.135624,
      "threshold": 0.6,
      "gap_hours": 0.083333,
      "references": []
@@ -483,7 +511,7 @@
    "title": "Uber Eats",
    "body": "Hungry? Get $10 off your next order",
    "semantic": {
-    "group": "g19",
+    "group": "g17",
     "group_title": null,
     "why": null
    }
@@ -509,7 +537,7 @@
       "person-20-n002",
       "person-20-n019"
      ],
-     "score": 0.676396,
+     "score": 0.730563,
      "threshold": 0.6,
      "gap_hours": 3.25,
      "references": []
@@ -525,7 +553,7 @@
    "title": "Hawa ❤️",
    "body": "daycare called me too. can you get her? I'm at work till 6",
    "semantic": {
-    "group": "g20",
+    "group": "g18",
     "group_title": null,
     "why": null
    }
@@ -539,7 +567,7 @@
    "title": "NCLEX prep sale",
    "body": "Save 25% this week.",
    "semantic": {
-    "group": "g21",
+    "group": "g19",
     "group_title": null,
     "why": null
    }
@@ -553,7 +581,7 @@
    "title": "The Verge",
    "body": "Apple announces new accessibility features",
    "semantic": {
-    "group": "g22",
+    "group": "g20",
     "group_title": null,
     "why": null
    }
@@ -582,7 +610,7 @@
       "person-20-n019",
       "person-20-n028"
      ],
-     "score": 1.158229,
+     "score": 1.170729,
      "threshold": 0.6,
      "gap_hours": 0.75,
      "references": []
@@ -612,7 +640,7 @@
       "person-20-n001",
       "person-20-n007"
      ],
-     "score": 1.019772,
+     "score": 1.119772,
      "threshold": 0.6,
      "gap_hours": 8.833333,
      "references": []
@@ -643,7 +671,7 @@
      "previous_ids": [
       "person-20-n006"
      ],
-     "score": 0.753303,
+     "score": 0.853303,
      "threshold": 0.6,
      "gap_hours": 9.833333,
      "references": []
@@ -678,7 +706,7 @@
      "previous_ids": [
       "person-20-n013"
      ],
-     "score": 1.367336,
+     "score": 1.467336,
      "threshold": 0.6,
      "gap_hours": 8.333333,
      "references": []
@@ -694,7 +722,7 @@
    "title": "Screen Time",
    "body": "Your screen time was down 43% last week, averaging 4h 12m a day.",
    "semantic": {
-    "group": "g23",
+    "group": "g21",
     "group_title": null,
     "why": null
    }
@@ -722,7 +750,7 @@
      "previous_ids": [
       "person-20-n010"
      ],
-     "score": 0.754204,
+     "score": 0.854204,
      "threshold": 0.6,
      "gap_hours": 10.0,
      "references": []
@@ -755,7 +783,7 @@
       "person-20-n010",
       "person-20-n037"
      ],
-     "score": 1.340417,
+     "score": 1.340695,
      "threshold": 0.6,
      "gap_hours": 0.016667,
      "references": []
@@ -771,7 +799,7 @@
    "title": "TikTok",
    "body": "jdev_22 posted a new video",
    "semantic": {
-    "group": "g24",
+    "group": "g22",
     "group_title": null,
     "why": null
    }
@@ -799,7 +827,7 @@
       "person-20-n006",
       "person-20-n034"
      ],
-     "score": 0.693347,
+     "score": 0.725292,
      "threshold": 0.6,
      "gap_hours": 1.916667,
      "references": []
@@ -815,7 +843,7 @@
    "title": "Target",
    "body": "Circle Week starts now: up to 40% off home essentials",
    "semantic": {
-    "group": "g25",
+    "group": "g23",
     "group_title": null,
     "why": null
    }
@@ -829,7 +857,7 @@
    "title": "Instagram",
    "body": "mila.paints liked your photo",
    "semantic": {
-    "group": "g26",
+    "group": "g24",
     "group_title": null,
     "why": null
    }
@@ -843,8 +871,8 @@
    "title": "NUR 210 study 💉",
    "body": "zoom review sunday 8pm? @ibrahim",
    "semantic": {
-    "group": "g16",
-    "group_title": "NUR 210",
+    "group": "g2",
+    "group_title": "210 study",
     "why": {
      "terms": [
       "210",
@@ -855,12 +883,13 @@
       "gloria",
       "nur 210 study 💉"
      ],
-     "similarity": 0.513166,
+     "similarity": 0.541269,
      "previous_ids": [
+      "person-20-n003",
       "person-20-n021",
       "person-20-n022"
      ],
-     "score": 1.02708,
+     "score": 1.12708,
      "threshold": 0.6,
      "gap_hours": 7.166667,
      "references": []
@@ -876,7 +905,7 @@
    "title": "Chase Fraud Alert",
    "body": "Did you make a $28.39 purchase at SHELL OIL? Reply YES or NO.",
    "semantic": {
-    "group": "g27",
+    "group": "g25",
     "group_title": null,
     "why": null
    }
@@ -890,9 +919,25 @@
    "title": "Quizlet",
    "body": "You studied 40 cards in \"Cardiac meds\". Keep going!",
    "semantic": {
-    "group": "g28",
-    "group_title": null,
-    "why": null
+    "group": "g2",
+    "group_title": "210 study",
+    "why": {
+     "terms": [
+      "cardiac"
+     ],
+     "people": [],
+     "similarity": 0.400193,
+     "previous_ids": [
+      "person-20-n003",
+      "person-20-n021",
+      "person-20-n022",
+      "person-20-n043"
+     ],
+     "score": 0.602924,
+     "threshold": 0.6,
+     "gap_hours": 0.833333,
+     "references": []
+    }
    }
   },
   {
@@ -904,7 +949,7 @@
    "title": "Software Update",
    "body": "iOS 27.1 is available. Install tonight?",
    "semantic": {
-    "group": "g29",
+    "group": "g26",
     "group_title": null,
     "why": null
    }
@@ -935,7 +980,7 @@
       "person-20-n011",
       "person-20-n012"
      ],
-     "score": 1.094301,
+     "score": 1.194301,
      "threshold": 0.6,
      "gap_hours": 11.666667,
      "references": []

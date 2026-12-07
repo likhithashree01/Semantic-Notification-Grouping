@@ -26,10 +26,10 @@ Run `python -m data.generate` from the project root. Python 3.11+ with IANA time
 | Split | People/streams | Notifications | Role |
 | --- | ---: | ---: | --- |
 | Training | 35 | 1,236 | Fit TF-IDF vocabulary/weights and keyword rarity |
-| Validation | 7 | 198 | Select grouping thresholds and cue weights |
-| Test | 6 | 63 | Evaluate the selected settings; never use scores to select settings |
+| Validation | 13 | 261 | Select grouping thresholds and cue weights |
+| Test | 8 | 198 | Evaluate the selected settings; never use scores to select settings |
 
-The six original held-out examples were already inspected during development, so they are now validation examples. One additional validation history was added. The six new test histories were authored and label-reviewed before parameter search. They are still AI-authored synthetic examples, not independently authored or representative real-user data. Once results are inspected, further algorithm development requires a new final test set for a fresh confirmatory claim.
+Earlier test histories (person-43 to person-48) were inspected during development, so they are now validation examples. The current test histories (person-49 to person-56) were written on December 6, 2026 by a separate AI agent that had only the format and labeling rules, with no access to the engine, results, or other data, after the engine and settings were frozen (`results/freeze.json`). They were evaluated once. They are still AI-authored synthetic examples, not real-user data, and have not had independent human label review. Any further algorithm development needs another new test set for a fresh claim.
 
 ## Read and edit the source
 
@@ -74,7 +74,7 @@ New examples cover same-app/same-sender competing assignments and orders, equal 
 
 The generator rejects detected cross-split normalized title/body duplication. This is an exact/template-overlap check, not semantic paraphrase detection. Similar activity types may appear across splits, intentionally testing new examples of familiar tasks. People and background templates do not cross splits.
 
-The revised dataset contains 16 ambiguous records (8 training, 4 validation, 4 test). No release directories or separate catalog/pipeline are used. Previous data and results remain recoverable through Git history, not mixed into the current outputs.
+The revised dataset contains 19 ambiguous records (8 training, 8 validation, 3 test). No release directories or separate catalog/pipeline are used. Previous data and results remain recoverable through Git history, not mixed into the current outputs.
 
 ## Limits
 

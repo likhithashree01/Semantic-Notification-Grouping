@@ -311,3 +311,117 @@
 # ambiguous | Content without an identifiable activity
 09:00 | Messages | Civic Center | Preview hidden | Unlock to view this message. |
 09:01 | Messages | Civic Center | | 👍 |
+
+# Former test histories (inspected during development), moved to validation on 2026-12-06.
+
+@history person-43 2026-12-09 validation
+@persona Inez Okoro: fictional musician booking two recording appointments
+@noise 0.1
+
+# vocal | Vocal recording V63
+08:00 | Gmail | Copper Studio | Booking V63 | Vocal recording V63 booked for tomorrow 14:00, booth 2. |
+08:05 | Calendar | | V63 vocals | Thursday 14:00, Copper Studio booth 2. |
+08:20 | Messages | Copper Studio | V63 moved | Engineer unavailable at 14:00; V63 now starts at 16:00. |
++1/15:30 | Messages | Copper Studio | V63 reminder | Your vocal recording V63 starts in 30 minutes. |
+
+# bass | Bass recording B64
+08:02 | Gmail | Copper Studio | Booking B64 | Bass recording B64 booked for Friday 14:00, booth 2. |
+08:22 | Messages | Copper Studio | B64 unchanged | Friday bass slot B64 remains at 14:00. |
++1/09:00 | Calendar | | B64 bass | Reminder: bass recording tomorrow at 14:00. |
+
+# none | Unrelated notifications
+12:00 | Gmail | Copper Store | Copper cookware | New copper saucepans now in stock. |
+13:00 | Spotify | | Listening recap | You listened to 26 artists this week. |
+
+# ambiguous | Hidden studio message
+09:00 | Messages | Copper Studio | New message | Preview unavailable. |
+
+@history person-44 2026-12-10 validation
+@persona Devika Park: fictional customer returning a kettle and receiving a toaster
+@noise 0.5
+
+# kettle | Kettle return R731
+09:00 | Gmail | Elm Appliances | Return R731 | Return accepted for kettle R731; print the enclosed label. | A
+10:00 | UPS | | Return R731 scan | Kettle R731 handed to courier. |
++1/10:00 | Gmail | Elm Appliances | R731 refund | Refund of $48 for kettle return R731 has been issued. |
+
+# toaster | Toaster purchase P732
+09:02 | Gmail | Elm Appliances | Purchase P732 | Toaster order P732 paid: $48. |
+10:02 | UPS | | P732 delivery | Toaster P732 scheduled for tomorrow morning. |
++1/10:02 | UPS | | P732 delivered | Toaster P732 left at the side door. |
++1/10:02 | UPS | | P732 delivered | Toaster P732 left at the side door. |
+
+# none | Distinct financial activity
+11:00 | Venmo | Robin | Restaurant share | Robin requested $48 for yesterday's lunch. | A
+
+# ambiguous | Short message with competing candidates
+11:05 | Messages | Elm Appliances | Order change | Please confirm which item you meant. | A
+
+@history person-45 2026-12-11 validation
+@persona Tomas Reed: fictional translator coordinating a museum visit and a parcel
+@noise 0.3
+
+# museum | Museum accessibility tour M55
+18:00 | Gmail | Museo Central | Visita M55 | Tu visita accesible M55 es mañana a las 10:00. |
+18:15 | Messages | Museo Central | M55 access | Your accessible museum tour M55 uses the east entrance. |
++1/09:30 | Calendar | | M55 museum tour | Starts at 10:00; enter from the east. |
++1/09:35 | Messages | Ana | Museum M55 | Nos vemos en la entrada este para M55. |
+
+# parcel | Dictionary parcel D56
+19:00 | Gmail | Book Dispatch | D56 shipped | Your bilingual dictionary parcel D56 has shipped. |
++1/09:00 | USPS | | D56 delivered | Dictionary parcel D56 delivered to locker 8. |
+
+# none | Text that must remain literal
+19:20 | Messages | Demo sandbox | HTML sample | <script>alert('sample')</script> is text in this notification. |
+20:00 | Gmail | Museum Friends | Donation drive | Annual fund donations close next month. |
+
+@history person-46 2026-12-12 validation
+@persona Amelie Costa: fictional engineer handling two incidents on the same service
+@noise 0.5
+
+# outage-one | Checkout incident INC-601
+23:40 | PagerDuty | | INC-601 opened | Checkout timeout incident INC-601 opened. | A
+23:45 | Slack | Ops Bot | #checkout | INC-601: investigating database saturation. |
++1/00:15 | PagerDuty | | INC-601 resolved | Checkout timeout incident INC-601 resolved. |
++1/08:30 | Gmail | Operations | INC-601 summary | Postmortem for INC-601 is ready for comments. | A
+
+# outage-two | Checkout incident INC-602
++1/00:20 | PagerDuty | | INC-602 opened | New checkout incident INC-602: certificate expired. | A
++1/00:25 | Slack | Ops Bot | #checkout | INC-602 is a certificate issue, not the earlier database timeout. |
++1/00:45 | PagerDuty | | INC-602 resolved | Replacement certificate restored checkout for INC-602. |
+
+# none | Unrelated incident language
++1/09:00 | Gmail | Training Team | Incident writing class | Learn to write incident reports at next month's workshop. |
+
+# ambiguous | Truncated incident identifier
++1/00:26 | Slack | Ops Bot | #checkout | Update for INC-60… |
+
+@history person-47 2026-12-13 validation
+@persona Sora Ellis: fictional renter coordinating a repair and a different appointment
+@noise 0.1
+
+# leak | Ceiling leak ticket L90
+08:00 | Gmail | Building Office | Ticket L90 | Ceiling leak L90 assigned to plumber, visit Tuesday 09:00. |
++1/08:00 | Messages | Plumber | L90 appointment | Tomorrow at 09:00 for leak ticket L90; please allow entry. | A
++2/08:50 | Messages | Plumber | L90 arrival | Arriving in ten minutes for ceiling leak L90. |
++2/10:00 | Gmail | Building Office | L90 complete | Ceiling leak L90 repaired; ticket closed. |
+
+# meter | Meter reading M91
+08:05 | Gmail | Building Office | Meter visit M91 | Electricity meter reading M91 scheduled Tuesday 11:00. |
++2/10:45 | Messages | Meter Team | M91 access | Meter reading M91 in fifteen minutes; access required. | A
+
+# none | Separate recurring appointment
++1/12:00 | Calendar | | Weekly language lesson | Wednesday 17:00, online tutoring. |
+
+# ambiguous | Two activities in one notification
++1/12:10 | Messages | Building Office | Tuesday visits | The leak repair and meter reading both need access; can you confirm both? | A
+
+@history person-48 2026-12-14 validation
+@persona Jonah West: fictional volunteer with unrelated alerts only
+@noise 0
+
+# none | All notifications represent separate activities
+07:00 | Battery | | Battery warning | Charge level is 12 percent. |
+08:00 | Gmail | Library Desk | Card expiry | Your library membership expires in February. |
+09:00 | Messages | Rowan | Lost scarf | I found your blue scarf at the park. |
+10:00 | Calendar | | Window cleaning | Window cleaner booked for Saturday afternoon. |

@@ -117,14 +117,14 @@ def main():
            "tuned": {k: v.as_dict() for k, v in tuned.items()}, "oracle_distance": round(float(dist), 3),
            "selection_split": "validation", "feature_fit_split": "train",
            "dataset_sha256": hashlib.sha256((F.DATA / "notifications.jsonl").read_bytes()).hexdigest(),
-           "test_policy": "Previously inspected synthetic test. Scores are exploratory, not a fresh final evaluation; no test scores enter parameter selection.",
+           "test_policy": "Fresh held-out test (person-49..56), authored blind to the engine after this configuration was frozen. Evaluated once; no test scores enter parameter selection. The former test streams are now validation.",
            "engine_protocol": "Reference safeguards and avg/max linking; fixed reference bonus 0.5 and minimum text support 0.25. Validation-only grid search."}
     (OUT / "config.json").write_text(json.dumps(cfg, indent=2) + "\n")
     # All primary settings have now been selected and saved, before test scoring.
     histories, idf = F.build()
     held = [d for d in histories if d.meta["split"] == "test"]
     if not held:
-        raise ValueError("Test histories are required for exploratory evaluation")
+        raise ValueError("Test histories are required for held-out evaluation")
     rows_held.append(("Flat list (no grouping)", M.score(held, [G.flat(d) for d in held])))
     rows_held.append(("By app (simplified baseline)", M.score(held, [G.by_app(d) for d in held])))
     for method, p in tuned.items():
@@ -173,7 +173,7 @@ def main():
         f"# Offline evaluation\n\nFeatures fitted on {len(train)} training streams; settings selected on {len(validation)} validation streams. Scores below are on "
         f"{len(held)} test histories ({sum(d.n for d in held)} notifications). "
         f"Rule for picking settings: best recall with validation precision >= {min_p}.\n\n"
-        f"The test set was previously inspected during development. These test results are exploratory; a fresh independently authored final set remains necessary.\n\n## Main comparison (exploratory test)\n\n{table(rows_held)}\n"
+        f"The test set (person-49 to person-56) was authored by a separate AI agent with no access to the engine, results, or earlier data, after the engine and settings were frozen (results/freeze.json). It was evaluated once. It is still synthetic, not real user data.\n\n## Main comparison (held-out test)\n\n{table(rows_held)}\n"
         f"## Validation scores of the chosen settings\n\n{table(rows_train)}\n"
         f"## Ablation, MiniLM (test)\n\n{table(rows_abl)}\n"
         f"## Chosen settings\n\n```json\n{json.dumps(cfg['tuned'], indent=1)}\n```\n\n"

@@ -181,9 +181,22 @@
    "title": "Coach Ben",
    "body": "rink moved our practice to wed 6pm",
    "semantic": {
-    "group": "g12",
-    "group_title": null,
-    "why": null
+    "group": "g2",
+    "group_title": "Rink",
+    "why": {
+     "terms": [
+      "rink"
+     ],
+     "people": [],
+     "similarity": 0.513654,
+     "previous_ids": [
+      "person-26-n003"
+     ],
+     "score": 0.62589,
+     "threshold": 0.6,
+     "gap_hours": 4.0,
+     "references": []
+    }
    }
   },
   {
@@ -195,7 +208,7 @@
    "title": "TeamSnap",
    "body": "Practice moved: Wed 6:00 PM, Rink 1",
    "semantic": {
-    "group": "g12",
+    "group": "g2",
     "group_title": "Rink moved",
     "why": {
      "terms": [
@@ -204,11 +217,12 @@
       "rink"
      ],
      "people": [],
-     "similarity": 0.688028,
+     "similarity": 0.833075,
      "previous_ids": [
+      "person-26-n003",
       "person-26-n013"
      ],
-     "score": 0.886639,
+     "score": 0.888028,
      "threshold": 0.6,
      "gap_hours": 0.083333,
      "references": []
@@ -239,7 +253,7 @@
      "previous_ids": [
       "person-26-n007"
      ],
-     "score": 0.965219,
+     "score": 1.023552,
      "threshold": 0.6,
      "gap_hours": 3.5,
      "references": []
@@ -268,7 +282,7 @@
      "previous_ids": [
       "person-26-n009"
      ],
-     "score": 0.842697,
+     "score": 0.898253,
      "threshold": 0.6,
      "gap_hours": 3.333333,
      "references": []
@@ -284,7 +298,7 @@
    "title": "TikTok",
    "body": "sana.k posted a new video",
    "semantic": {
-    "group": "g13",
+    "group": "g12",
     "group_title": null,
     "why": null
    }
@@ -313,7 +327,7 @@
       "person-26-n007",
       "person-26-n015"
      ],
-     "score": 0.921717,
+     "score": 0.934217,
      "threshold": 0.6,
      "gap_hours": 0.75,
      "references": []
@@ -329,7 +343,7 @@
    "title": "Spotify",
    "body": "Try Premium Family free for 1 month",
    "semantic": {
-    "group": "g14",
+    "group": "g13",
     "group_title": null,
     "why": null
    }
@@ -354,7 +368,7 @@
      "previous_ids": [
       "person-26-n005"
      ],
-     "score": 0.687408,
+     "score": 0.770741,
      "threshold": 0.6,
      "gap_hours": 5.0,
      "references": []
@@ -382,7 +396,7 @@
       "person-26-n005",
       "person-26-n020"
      ],
-     "score": 0.827201,
+     "score": 0.828589,
      "threshold": 0.6,
      "gap_hours": 0.083333,
      "references": []
@@ -398,7 +412,7 @@
    "title": "Screen Time",
    "body": "Your screen time was down 21% last week, averaging 4h 12m a day.",
    "semantic": {
-    "group": "g15",
+    "group": "g14",
     "group_title": null,
     "why": null
    }
@@ -412,7 +426,7 @@
    "title": "Uber Eats",
    "body": "Hungry? Get $10 off your next order",
    "semantic": {
-    "group": "g16",
+    "group": "g15",
     "group_title": null,
     "why": null
    }
@@ -426,7 +440,7 @@
    "title": "Bathroom remodel ideas",
    "body": "Tile, vanities, and more.",
    "semantic": {
-    "group": "g17",
+    "group": "g16",
     "group_title": null,
     "why": null
    }
@@ -453,7 +467,7 @@
       "person-26-n015",
       "person-26-n018"
      ],
-     "score": 0.601583,
+     "score": 0.622416,
      "threshold": 0.6,
      "gap_hours": 1.25,
      "references": []
@@ -469,7 +483,7 @@
    "title": "AP News",
    "body": "Storm system brings heavy rain to the Northeast through Friday",
    "semantic": {
-    "group": "g18",
+    "group": "g17",
     "group_title": null,
     "why": null
    }
@@ -483,7 +497,7 @@
    "title": "Chase",
    "body": "Your one-time code is 037061. Don't share it with anyone.",
    "semantic": {
-    "group": "g19",
+    "group": "g18",
     "group_title": null,
     "why": null
    }
@@ -497,7 +511,7 @@
    "title": "NYT",
    "body": "Opinion: The case for a four-day school week",
    "semantic": {
-    "group": "g20",
+    "group": "g19",
     "group_title": null,
     "why": null
    }
@@ -511,7 +525,7 @@
    "title": "Weather",
    "body": "Rain starting around 4 PM",
    "semantic": {
-    "group": "g18",
+    "group": "g17",
     "group_title": "Rain",
     "why": {
      "terms": [
@@ -522,7 +536,7 @@
      "previous_ids": [
       "person-26-n026"
      ],
-     "score": 0.628472,
+     "score": 0.649028,
      "threshold": 0.6,
      "gap_hours": 1.233333,
      "references": []
@@ -553,7 +567,7 @@
       "person-26-n009",
       "person-26-n016"
      ],
-     "score": 0.761456,
+     "score": 0.814234,
      "threshold": 0.6,
      "gap_hours": 3.166667,
      "references": []
@@ -583,7 +597,7 @@
      "previous_ids": [
       "person-26-n012"
      ],
-     "score": 1.139439,
+     "score": 1.235272,
      "threshold": 0.6,
      "gap_hours": 5.75,
      "references": []
@@ -599,7 +613,7 @@
    "title": "Instagram",
    "body": "328715 is your Instagram code.",
    "semantic": {
-    "group": "g21",
+    "group": "g20",
     "group_title": null,
     "why": null
    }
@@ -626,7 +640,7 @@
      "previous_ids": [
       "person-26-n004"
      ],
-     "score": 0.851695,
+     "score": 0.951695,
      "threshold": 0.6,
      "gap_hours": 9.0,
      "references": []
@@ -642,7 +656,7 @@
    "title": "Newsday",
    "body": "LIRR delays expected this weekend for track work",
    "semantic": {
-    "group": "g22",
+    "group": "g21",
     "group_title": null,
     "why": null
    }
@@ -673,7 +687,7 @@
       "person-26-n018",
       "person-26-n025"
      ],
-     "score": 0.962122,
+     "score": 1.017677,
      "threshold": 0.6,
      "gap_hours": 3.333333,
      "references": []
@@ -689,7 +703,7 @@
    "title": "TeamSnap",
    "body": "9 of 14 players RSVP'd yes for Sunday",
    "semantic": {
-    "group": "g23",
+    "group": "g22",
     "group_title": null,
     "why": null
    }
@@ -703,7 +717,7 @@
    "title": "Software Update",
    "body": "iOS 27.1 is available. Install tonight?",
    "semantic": {
-    "group": "g24",
+    "group": "g23",
     "group_title": null,
     "why": null
    }
@@ -731,7 +745,7 @@
       "person-26-n012",
       "person-26-n031"
      ],
-     "score": 1.077985,
+     "score": 1.123819,
      "threshold": 0.6,
      "gap_hours": 2.75,
      "references": []
@@ -747,9 +761,20 @@
    "title": "Instagram",
    "body": "nyc.eats liked your photo",
    "semantic": {
-    "group": "g25",
-    "group_title": null,
-    "why": null
+    "group": "g20",
+    "group_title": "Instagram",
+    "why": {
+     "terms": [],
+     "people": [],
+     "similarity": 0.604069,
+     "previous_ids": [
+      "person-26-n032"
+     ],
+     "score": 0.604069,
+     "threshold": 0.6,
+     "gap_hours": 3.133333,
+     "references": []
+    }
    }
   },
   {
@@ -777,7 +802,7 @@
       "person-26-n016",
       "person-26-n030"
      ],
-     "score": 0.909936,
+     "score": 0.976602,
      "threshold": 0.6,
      "gap_hours": 4.0,
      "references": []
@@ -793,7 +818,7 @@
    "title": "Chase Fraud Alert",
    "body": "Did you make a $20.07 purchase at SHELL OIL? Reply YES or NO.",
    "semantic": {
-    "group": "g26",
+    "group": "g24",
     "group_title": null,
     "why": null
    }
@@ -821,7 +846,7 @@
       "person-26-n030",
       "person-26-n040"
      ],
-     "score": 0.79677,
+     "score": 0.805104,
      "threshold": 0.6,
      "gap_hours": 0.5,
      "references": []

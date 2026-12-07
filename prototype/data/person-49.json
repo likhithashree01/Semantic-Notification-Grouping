@@ -1,0 +1,531 @@
+{
+ "history_id": "person-49",
+ "date": "2026-12-14",
+ "split": "test",
+ "persona": "Marisol Ortega: 34-year-old ER night-shift nurse in Phoenix juggling shift trades, car trouble and family events.",
+ "items": [
+  {
+   "id": "person-49-n001",
+   "timestamp": "2026-12-14T08:10:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Dana Whitfield",
+   "title": "Dana Whitfield",
+   "body": "Any chance you'd take my Thu night? I'll cover your Sat 7p in return",
+   "semantic": {
+    "group": "g0",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-49-n002",
+   "timestamp": "2026-12-14T08:42:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Dana Whitfield",
+   "title": "Dana Whitfield",
+   "body": "You're a lifesaver. Putting the request in now",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Dana Whitfield",
+    "why": {
+     "terms": [
+      "dana",
+      "whitfield"
+     ],
+     "people": [
+      "dana",
+      "dana whitfield",
+      "whitfield"
+     ],
+     "similarity": 0.614716,
+     "previous_ids": [
+      "person-49-n001"
+     ],
+     "score": 1.214716,
+     "threshold": 0.6,
+     "gap_hours": 0.533333,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-49-n003",
+   "timestamp": "2026-12-14T09:05:00-05:00",
+   "app": "Kronos",
+   "app_type": "work",
+   "sender": "",
+   "title": "Shift trade request",
+   "body": "Dana Whitfield requested trade: Thu 12/17 19:00 for Sat 12/19 19:00. Accept?",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Request",
+    "why": {
+     "terms": [
+      "dana",
+      "request",
+      "whitfield"
+     ],
+     "people": [
+      "dana",
+      "whitfield"
+     ],
+     "similarity": 0.593925,
+     "previous_ids": [
+      "person-49-n001",
+      "person-49-n002"
+     ],
+     "score": 1.14178,
+     "threshold": 0.6,
+     "gap_hours": 0.383333,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-49-n004",
+   "timestamp": "2026-12-14T09:40:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Desert Line Auto",
+   "title": "Desert Line Auto",
+   "body": "Hi Marisol, front pads and rotors quote is $412. Reply YES to approve",
+   "semantic": {
+    "group": "g1",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-49-n005",
+   "timestamp": "2026-12-14T09:52:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Drop off car",
+   "body": "Tomorrow 7:45 AM - Desert Line Auto, 2210 W Camelback",
+   "semantic": {
+    "group": "g1",
+    "group_title": "Desert Line",
+    "why": {
+     "terms": [
+      "auto",
+      "desert",
+      "line"
+     ],
+     "people": [
+      "auto",
+      "desert",
+      "line"
+     ],
+     "similarity": 0.389071,
+     "previous_ids": [
+      "person-49-n004"
+     ],
+     "score": 0.989071,
+     "threshold": 0.6,
+     "gap_hours": 0.2,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-49-n006",
+   "timestamp": "2026-12-14T10:15:00-05:00",
+   "app": "Partiful",
+   "app_type": "calendar",
+   "sender": "Ana Ortega",
+   "title": "Leah turns 7!",
+   "body": "Ana invited you to Leah's unicorn party, Sat Dec 19 at 2 PM. RSVP",
+   "semantic": {
+    "group": "g2",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-49-n007",
+   "timestamp": "2026-12-14T10:18:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Ana Ortega",
+   "title": "Ana",
+   "body": "Did you see the invite? She keeps asking if Tia Mari is coming",
+   "semantic": {
+    "group": "g2",
+    "group_title": "Ana",
+    "why": {
+     "terms": [
+      "ana"
+     ],
+     "people": [
+      "ana",
+      "ortega"
+     ],
+     "similarity": 0.515796,
+     "previous_ids": [
+      "person-49-n006"
+     ],
+     "score": 1.051137,
+     "threshold": 0.6,
+     "gap_hours": 0.05,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-49-n008",
+   "timestamp": "2026-12-14T11:02:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Valley Life Support Training",
+   "title": "Registration confirmed: BLS Provider Renewal",
+   "body": "Wed Dec 16, 9:00 AM, Room 3B. Bring your current card.",
+   "semantic": {
+    "group": "g3",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-49-n009",
+   "timestamp": "2026-12-14T11:03:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "BLS Renewal",
+   "body": "Wed 9:00 AM - 1:00 PM - Valley Life Support Training",
+   "semantic": {
+    "group": "g3",
+    "group_title": "BLS Renewal",
+    "why": {
+     "terms": [
+      "bls",
+      "renewal"
+     ],
+     "people": [
+      "life",
+      "training",
+      "valley"
+     ],
+     "similarity": 0.67787,
+     "previous_ids": [
+      "person-49-n008"
+     ],
+     "score": 1.27787,
+     "threshold": 0.6,
+     "gap_hours": 0.016667,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-49-n010",
+   "timestamp": "2026-12-14T11:30:00-05:00",
+   "app": "Outlook",
+   "app_type": "email",
+   "sender": "Greg Palmer",
+   "title": "RE: Thu/Sat trade",
+   "body": "Approved on my end. Make sure the staffing grid reflects it before Wed.",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Trade request",
+    "why": {
+     "terms": [
+      "trade"
+     ],
+     "people": [],
+     "similarity": 0.519572,
+     "previous_ids": [
+      "person-49-n001",
+      "person-49-n002",
+      "person-49-n003"
+     ],
+     "score": 0.742486,
+     "threshold": 0.6,
+     "gap_hours": 2.416667,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-49-n011",
+   "timestamp": "2026-12-14T12:30:00-05:00",
+   "app": "Amazon",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Order placed",
+   "body": "Your order of \"Glitter Slime Lab Kit\" will arrive Wed, Dec 16.",
+   "semantic": {
+    "group": "g4",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-49-n012",
+   "timestamp": "2026-12-14T13:10:00-05:00",
+   "app": "Venmo",
+   "app_type": "finance",
+   "sender": "Priya Raman",
+   "title": "Priya Raman paid you $14.50",
+   "body": "Thai lunch",
+   "semantic": {
+    "group": "g5",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-49-n013",
+   "timestamp": "2026-12-14T15:45:00-05:00",
+   "app": "Amazon",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Shipped",
+   "body": "Your order of \"OtterBox Commuter Case\" has shipped.",
+   "semantic": {
+    "group": "g6",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-49-n014",
+   "timestamp": "2026-12-15T07:15:00-05:00",
+   "app": "Kronos",
+   "app_type": "work",
+   "sender": "",
+   "title": "Schedule updated",
+   "body": "Your schedule changed: Thu 12/17 19:00-07:30 ED Main added.",
+   "semantic": {
+    "group": "g7",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-49-n015",
+   "timestamp": "2026-12-15T10:00:00-05:00",
+   "app": "MyChart",
+   "app_type": "health",
+   "sender": "Banner Health",
+   "title": "New test result",
+   "body": "A new result is available from your annual physical.",
+   "semantic": {
+    "group": "g8",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-49-n016",
+   "timestamp": "2026-12-15T12:12:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Dana Whitfield",
+   "title": "Dana Whitfield",
+   "body": "Btw did you leave a blue jacket in the break room?",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Trade request",
+    "why": {
+     "terms": [
+      "dana",
+      "whitfield"
+     ],
+     "people": [
+      "dana",
+      "dana whitfield",
+      "whitfield"
+     ],
+     "similarity": 0.486001,
+     "previous_ids": [
+      "person-49-n001",
+      "person-49-n002",
+      "person-49-n003",
+      "person-49-n010"
+     ],
+     "score": 1.206383,
+     "threshold": 0.6,
+     "gap_hours": 24.7,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-49-n017",
+   "timestamp": "2026-12-15T14:20:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Desert Line Auto",
+   "title": "Desert Line Auto",
+   "body": "Your vehicle is ready for pickup. We close at 6 today.",
+   "semantic": {
+    "group": "g1",
+    "group_title": "Desert Line",
+    "why": {
+     "terms": [
+      "auto",
+      "desert",
+      "line"
+     ],
+     "people": [
+      "auto",
+      "desert",
+      "desert line auto",
+      "line"
+     ],
+     "similarity": 0.691289,
+     "previous_ids": [
+      "person-49-n004",
+      "person-49-n005"
+     ],
+     "score": 1.210586,
+     "threshold": 0.6,
+     "gap_hours": 28.466667,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-49-n018",
+   "timestamp": "2026-12-15T16:05:00-05:00",
+   "app": "Chase",
+   "app_type": "finance",
+   "sender": "",
+   "title": "Card transaction",
+   "body": "$412.38 at DESERT LINE AUTO approved on card ending 0921",
+   "semantic": {
+    "group": "g1",
+    "group_title": "412",
+    "why": {
+     "terms": [
+      "412",
+      "auto",
+      "desert",
+      "line"
+     ],
+     "people": [],
+     "similarity": 0.607114,
+     "previous_ids": [
+      "person-49-n004",
+      "person-49-n005",
+      "person-49-n017"
+     ],
+     "score": 0.784874,
+     "threshold": 0.6,
+     "gap_hours": 1.75,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-49-n019",
+   "timestamp": "2026-12-15T18:40:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Ana Ortega",
+   "title": "Ana",
+   "body": "Can you bring a bag of ice Saturday too? The store will be chaos",
+   "semantic": {
+    "group": "g2",
+    "group_title": "Ana",
+    "why": {
+     "terms": [
+      "ana"
+     ],
+     "people": [
+      "ana",
+      "ana",
+      "ortega"
+     ],
+     "similarity": 0.454988,
+     "previous_ids": [
+      "person-49-n006",
+      "person-49-n007"
+     ],
+     "score": 0.975584,
+     "threshold": 0.6,
+     "gap_hours": 32.366667,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-49-n020",
+   "timestamp": "2026-12-15T20:30:00-05:00",
+   "app": "Todoist",
+   "app_type": "task",
+   "sender": "",
+   "title": "Finish BLS pre-test",
+   "body": "Complete the online pre-test before class",
+   "semantic": {
+    "group": "g9",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-49-n021",
+   "timestamp": "2026-12-16T08:15:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Valley Life Support Training",
+   "title": "Class reminder",
+   "body": "Your class starts in 45 minutes. Parking is in the north lot.",
+   "semantic": {
+    "group": "g3",
+    "group_title": "BLS Renewal",
+    "why": {
+     "terms": [],
+     "people": [
+      "life",
+      "training",
+      "valley"
+     ],
+     "similarity": 0.377853,
+     "previous_ids": [
+      "person-49-n008",
+      "person-49-n009"
+     ],
+     "score": 0.749803,
+     "threshold": 0.6,
+     "gap_hours": 45.2,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-49-n022",
+   "timestamp": "2026-12-16T09:10:00-05:00",
+   "app": "Amazon",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Delivered",
+   "body": "Glitter Slime Lab Kit was delivered to your front porch.",
+   "semantic": {
+    "group": "g4",
+    "group_title": "Glitter Slime",
+    "why": {
+     "terms": [
+      "glitter",
+      "kit",
+      "lab",
+      "slime"
+     ],
+     "people": [],
+     "similarity": 0.794945,
+     "previous_ids": [
+      "person-49-n011"
+     ],
+     "score": 0.994945,
+     "threshold": 0.6,
+     "gap_hours": 44.666667,
+     "references": []
+    }
+   }
+  }
+ ]
+}

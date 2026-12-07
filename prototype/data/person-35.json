@@ -40,7 +40,7 @@
      "previous_ids": [
       "person-35-n001"
      ],
-     "score": 1.016774,
+     "score": 1.038996,
      "threshold": 0.6,
      "gap_hours": 1.333333,
      "references": [
@@ -155,7 +155,7 @@
      "previous_ids": [
       "person-35-n004"
      ],
-     "score": 0.783418,
+     "score": 0.850085,
      "threshold": 0.6,
      "gap_hours": 4.0,
      "references": []
@@ -189,7 +189,7 @@
       "person-35-n004",
       "person-35-n009"
      ],
-     "score": 0.990331,
+     "score": 0.995886,
      "threshold": 0.6,
      "gap_hours": 0.333333,
      "references": []
@@ -219,9 +219,20 @@
    "title": "Instagram",
    "body": "jdev_22 liked your photo",
    "semantic": {
-    "group": "g8",
-    "group_title": null,
-    "why": null
+    "group": "g5",
+    "group_title": "Instagram",
+    "why": {
+     "terms": [],
+     "people": [],
+     "similarity": 0.607847,
+     "previous_ids": [
+      "person-35-n007"
+     ],
+     "score": 0.607847,
+     "threshold": 0.6,
+     "gap_hours": 1.433333,
+     "references": []
+    }
    }
   },
   {
@@ -233,7 +244,7 @@
    "title": "Screen Time",
    "body": "Your screen time was down 3% last week, averaging 4h 12m a day.",
    "semantic": {
-    "group": "g9",
+    "group": "g8",
     "group_title": null,
     "why": null
    }
@@ -247,7 +258,7 @@
    "title": "Choir robes and hymnals",
    "body": "Recommended for you.",
    "semantic": {
-    "group": "g10",
+    "group": "g9",
     "group_title": null,
     "why": null
    }
@@ -261,7 +272,7 @@
    "title": "The Verge",
    "body": "Apple announces new accessibility features",
    "semantic": {
-    "group": "g11",
+    "group": "g10",
     "group_title": null,
     "why": null
    }
@@ -290,7 +301,7 @@
       "person-35-n001",
       "person-35-n002"
      ],
-     "score": 1.38081,
+     "score": 1.48081,
      "threshold": 0.6,
      "gap_hours": 7.333333,
      "references": [
@@ -323,7 +334,7 @@
      "previous_ids": [
       "person-35-n005"
      ],
-     "score": 0.970618,
+     "score": 1.049784,
      "threshold": 0.6,
      "gap_hours": 4.75,
      "references": []
@@ -354,7 +365,7 @@
       "person-35-n002",
       "person-35-n016"
      ],
-     "score": 1.207003,
+     "score": 1.229225,
      "threshold": 0.6,
      "gap_hours": 1.333333,
      "references": [
@@ -372,7 +383,7 @@
    "title": "Weekend service changes",
    "body": "Check your route.",
    "semantic": {
-    "group": "g12",
+    "group": "g11",
     "group_title": null,
     "why": null
    }
@@ -386,7 +397,7 @@
    "title": "AP News",
    "body": "Storm system brings heavy rain to the Northeast through Friday",
    "semantic": {
-    "group": "g13",
+    "group": "g12",
     "group_title": null,
     "why": null
    }
@@ -400,7 +411,7 @@
    "title": "Target",
    "body": "Circle Week starts now: up to 40% off home essentials",
    "semantic": {
-    "group": "g14",
+    "group": "g13",
     "group_title": null,
     "why": null
    }
@@ -414,7 +425,7 @@
    "title": "Software Update",
    "body": "iOS 27.1 is available. Install tonight?",
    "semantic": {
-    "group": "g15",
+    "group": "g14",
     "group_title": null,
     "why": null
    }
@@ -446,7 +457,7 @@
       "person-35-n009",
       "person-35-n010"
      ],
-     "score": 0.985022,
+     "score": 1.071133,
      "threshold": 0.6,
      "gap_hours": 5.166667,
      "references": []
@@ -462,7 +473,7 @@
    "title": "Weather",
    "body": "Rain starting around 4 PM",
    "semantic": {
-    "group": "g13",
+    "group": "g12",
     "group_title": "Rain",
     "why": {
      "terms": [
@@ -473,7 +484,7 @@
      "previous_ids": [
       "person-35-n020"
      ],
-     "score": 0.633472,
+     "score": 0.649028,
      "threshold": 0.6,
      "gap_hours": 0.933333,
      "references": []
@@ -489,7 +500,7 @@
    "title": "NYT",
    "body": "Opinion: The case for a four-day school week",
    "semantic": {
-    "group": "g16",
+    "group": "g15",
     "group_title": null,
     "why": null
    }
@@ -518,7 +529,7 @@
      "previous_ids": [
       "person-35-n006"
      ],
-     "score": 1.16576,
+     "score": 1.26576,
      "threshold": 0.6,
      "gap_hours": 8.25,
      "references": []
@@ -534,7 +545,7 @@
    "title": "YouTube",
    "body": "Shared with you: \"O Holy Night - tenor practice track\"",
    "semantic": {
-    "group": "g17",
+    "group": "g16",
     "group_title": null,
     "why": null
    }
@@ -548,7 +559,7 @@
    "title": "FaceTime",
    "body": "Missed FaceTime from Gabriel",
    "semantic": {
-    "group": "g18",
+    "group": "g17",
     "group_title": null,
     "why": null
    }
@@ -583,7 +594,7 @@
       "person-35-n010",
       "person-35-n023"
      ],
-     "score": 0.955957,
+     "score": 1.01429,
      "threshold": 0.6,
      "gap_hours": 3.5,
      "references": []
@@ -613,7 +624,7 @@
       "person-35-n005",
       "person-35-n017"
      ],
-     "score": 0.961054,
+     "score": 1.061054,
      "threshold": 0.6,
      "gap_hours": 7.25,
      "references": []

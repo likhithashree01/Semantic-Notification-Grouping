@@ -3,7 +3,7 @@
   "id": "person-48-n001",
   "history_id": "person-48",
   "person_id": "person-48",
-  "split": "test",
+  "split": "validation",
   "timestamp": "2026-12-14T07:00:00-05:00",
   "app": "Battery",
   "app_type": "system",
@@ -14,14 +14,14 @@
   "label_status": "standalone",
   "needs_action": false,
   "kind": "trap",
-  "source_line": 112,
+  "source_line": 424,
   "annotation_status": "ai_reviewed_not_human_validated"
  },
  {
   "id": "person-48-n002",
   "history_id": "person-48",
   "person_id": "person-48",
-  "split": "test",
+  "split": "validation",
   "timestamp": "2026-12-14T08:00:00-05:00",
   "app": "Gmail",
   "app_type": "email",
@@ -32,14 +32,14 @@
   "label_status": "standalone",
   "needs_action": false,
   "kind": "trap",
-  "source_line": 113,
+  "source_line": 425,
   "annotation_status": "ai_reviewed_not_human_validated"
  },
  {
   "id": "person-48-n003",
   "history_id": "person-48",
   "person_id": "person-48",
-  "split": "test",
+  "split": "validation",
   "timestamp": "2026-12-14T09:00:00-05:00",
   "app": "Messages",
   "app_type": "sms",
@@ -50,14 +50,14 @@
   "label_status": "standalone",
   "needs_action": false,
   "kind": "trap",
-  "source_line": 114,
+  "source_line": 426,
   "annotation_status": "ai_reviewed_not_human_validated"
  },
  {
   "id": "person-48-n004",
   "history_id": "person-48",
   "person_id": "person-48",
-  "split": "test",
+  "split": "validation",
   "timestamp": "2026-12-14T10:00:00-05:00",
   "app": "Calendar",
   "app_type": "calendar",
@@ -68,7 +68,7 @@
   "label_status": "standalone",
   "needs_action": false,
   "kind": "trap",
-  "source_line": 115,
+  "source_line": 427,
   "annotation_status": "ai_reviewed_not_human_validated"
  }
 ]

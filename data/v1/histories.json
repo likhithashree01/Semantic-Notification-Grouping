@@ -888,7 +888,7 @@
   "history_id": "person-43",
   "person_id": "person-43",
   "date": "2026-12-09",
-  "split": "test",
+  "split": "validation",
   "persona": "Inez Okoro: fictional musician booking two recording appointments",
   "threads": {
    "person-43-vocal": "Vocal recording V63",
@@ -905,7 +905,7 @@
   "history_id": "person-44",
   "person_id": "person-44",
   "date": "2026-12-10",
-  "split": "test",
+  "split": "validation",
   "persona": "Devika Park: fictional customer returning a kettle and receiving a toaster",
   "threads": {
    "person-44-kettle": "Kettle return R731",
@@ -922,7 +922,7 @@
   "history_id": "person-45",
   "person_id": "person-45",
   "date": "2026-12-11",
-  "split": "test",
+  "split": "validation",
   "persona": "Tomas Reed: fictional translator coordinating a museum visit and a parcel",
   "threads": {
    "person-45-museum": "Museum accessibility tour M55",
@@ -939,7 +939,7 @@
   "history_id": "person-46",
   "person_id": "person-46",
   "date": "2026-12-12",
-  "split": "test",
+  "split": "validation",
   "persona": "Amelie Costa: fictional engineer handling two incidents on the same service",
   "threads": {
    "person-46-outage-one": "Checkout incident INC-601",
@@ -956,7 +956,7 @@
   "history_id": "person-47",
   "person_id": "person-47",
   "date": "2026-12-13",
-  "split": "test",
+  "split": "validation",
   "persona": "Sora Ellis: fictional renter coordinating a repair and a different appointment",
   "threads": {
    "person-47-leak": "Ceiling leak ticket L90",
@@ -973,7 +973,7 @@
   "history_id": "person-48",
   "person_id": "person-48",
   "date": "2026-12-14",
-  "split": "test",
+  "split": "validation",
   "persona": "Jonah West: fictional volunteer with unrelated alerts only",
   "threads": {},
   "n": 4,
@@ -982,5 +982,159 @@
   "background_pool_exhausted": false,
   "actual_standalone_share": 1.0,
   "calendar_days": 1
+ },
+ {
+  "history_id": "person-49",
+  "person_id": "person-49",
+  "date": "2026-12-14",
+  "split": "test",
+  "persona": "Marisol Ortega: 34-year-old ER night-shift nurse in Phoenix juggling shift trades, car trouble and family events.",
+  "threads": {
+   "person-49-shift-swap": "Trading Thursday night shift with coworker Dana",
+   "person-49-brake-repair": "Front brake job at Desert Line Auto",
+   "person-49-leah-party": "Niece Leah's 7th birthday party on Saturday",
+   "person-49-bls-renewal": "BLS provider recertification class Wednesday"
+  },
+  "n": 22,
+  "target_standalone_share": 0.2,
+  "added_background": 0,
+  "background_pool_exhausted": false,
+  "actual_standalone_share": 0.18181818181818182,
+  "calendar_days": 3
+ },
+ {
+  "history_id": "person-50",
+  "person_id": "person-50",
+  "date": "2026-12-15",
+  "split": "test",
+  "persona": "Min-seo Park: 27-year-old Korean materials-science PhD student in Ann Arbor taking a stats course and flying home for winter break.",
+  "threads": {
+   "person-50-stat-hw5": "STAT 601 Homework 5",
+   "person-50-stat-proposal": "STAT 601 final project proposal with Arjun",
+   "person-50-group-meeting": "Presenting XRD results at lab group meeting",
+   "person-50-flight-seoul": "Flight home to Seoul for winter break"
+  },
+  "n": 26,
+  "target_standalone_share": 0.3,
+  "added_background": 4,
+  "background_pool_exhausted": false,
+  "actual_standalone_share": 0.3076923076923077,
+  "calendar_days": 3
+ },
+ {
+  "history_id": "person-51",
+  "person_id": "person-51",
+  "date": "2026-12-16",
+  "split": "test",
+  "persona": "Tunde Adeyemi: 45-year-old Nigerian-American owner of a small Houston bakery run with his wife, busy with holiday orders.",
+  "threads": {
+   "person-51-catering-hollis": "120 holiday pastries for Hollis & Grant office party",
+   "person-51-cooler-repair": "Walk-in cooler not holding temperature",
+   "person-51-rd-butter-flour": "Restaurant Depot butter and flour pickup",
+   "person-51-rd-boxes": "Restaurant Depot pastry box delivery",
+   "person-51-new-hire-jasmine": "Onboarding new counter hire Jasmine"
+  },
+  "n": 32,
+  "target_standalone_share": 0.4,
+  "added_background": 10,
+  "background_pool_exhausted": false,
+  "actual_standalone_share": 0.40625,
+  "calendar_days": 3
+ },
+ {
+  "history_id": "person-52",
+  "person_id": "person-52",
+  "date": "2026-12-17",
+  "split": "test",
+  "persona": "Harold Brennan: 71-year-old retired machinist in Duluth expecting his daughter and grandkids for Christmas.",
+  "threads": {
+   "person-52-cardiology": "Cardiology follow-up with Dr. Okafor (rescheduled)",
+   "person-52-kate-visit": "Daughter Kate and kids flying in for Christmas",
+   "person-52-furnace": "Furnace service and igniter replacement",
+   "person-52-chorale-concert": "Holiday concert tickets for Sunday with grandkids"
+  },
+  "n": 19,
+  "target_standalone_share": 0.1,
+  "added_background": 0,
+  "background_pool_exhausted": false,
+  "actual_standalone_share": 0.21052631578947367,
+  "calendar_days": 3
+ },
+ {
+  "history_id": "person-53",
+  "person_id": "person-53",
+  "date": "2026-12-18",
+  "split": "test",
+  "persona": "Aisha Rahman: 29-year-old freelance video editor in Brooklyn balancing client cuts, apartment hunting and a friend's birthday.",
+  "threads": {
+   "person-53-fernway-spot": "Fernway Coffee 60-second brand spot revisions",
+   "person-53-okoro-wedding": "Wedding highlight film for Ngozi and Sam",
+   "person-53-halden-invoice": "Overdue invoice to Halden Studio",
+   "person-53-halsey-viewing": "Viewing a 2BR on Halsey St (moved to 12:30)",
+   "person-53-jas-birthday": "Birthday dinner for Jas on Saturday"
+  },
+  "n": 35,
+  "target_standalone_share": 0.5,
+  "added_background": 13,
+  "background_pool_exhausted": true,
+  "actual_standalone_share": 0.45714285714285713,
+  "calendar_days": 3
+ },
+ {
+  "history_id": "person-54",
+  "person_id": "person-54",
+  "date": "2026-12-19",
+  "split": "test",
+  "persona": "Danh Tran: 41-year-old Vietnamese-American warehouse shift lead in Sacramento with two kids and a big family birthday this weekend.",
+  "threads": {
+   "person-54-ot-sunday": "Peak-season overtime shift Sunday",
+   "person-54-tigers-game": "Son's 10U basketball game Saturday",
+   "person-54-science-fair": "Daughter Mai's science fair board",
+   "person-54-ba-noi-70th": "Mom's 70th birthday dinner Sunday"
+  },
+  "n": 24,
+  "target_standalone_share": 0.3,
+  "added_background": 4,
+  "background_pool_exhausted": false,
+  "actual_standalone_share": 0.2916666666666667,
+  "calendar_days": 3
+ },
+ {
+  "history_id": "person-55",
+  "person_id": "person-55",
+  "date": "2026-12-20",
+  "split": "test",
+  "persona": "Ramesh Iyer: 58-year-old retired engineer in Jersey City who manages his own three-unit rental building.",
+  "threads": {
+   "person-55-unit2-leak": "Kitchen sink leak in Unit 2",
+   "person-55-unit3-lease": "New tenant application and lease for Unit 3",
+   "person-55-unit1-rent": "Unit 1 December rent paid late in two parts",
+   "person-55-q4-estimate": "Q4 estimated tax payment"
+  },
+  "n": 19,
+  "target_standalone_share": 0.0,
+  "added_background": 0,
+  "background_pool_exhausted": false,
+  "actual_standalone_share": 0.15789473684210525,
+  "calendar_days": 3
+ },
+ {
+  "history_id": "person-56",
+  "person_id": "person-56",
+  "date": "2026-12-21",
+  "split": "test",
+  "persona": "Grace Villanueva: 45-year-old Filipino-American high school chemistry teacher in Seattle wrapping up the week before winter break.",
+  "threads": {
+   "person-56-lab-report-p2": "Period 2 titration lab reports",
+   "person-56-field-trip": "Pacific Science Center field trip on Jan 8",
+   "person-56-holloway-conference": "Parent meeting about Nate Holloway's grade",
+   "person-56-dept-potluck": "Science department holiday potluck Wednesday"
+  },
+  "n": 21,
+  "target_standalone_share": 0.1,
+  "added_background": 0,
+  "background_pool_exhausted": false,
+  "actual_standalone_share": 0.19047619047619047,
+  "calendar_days": 3
  }
 ]

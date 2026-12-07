@@ -111,7 +111,8 @@ class DataTests(unittest.TestCase):
         self.assertEqual(scores['f1'], 1)
 
     def test_noise_profiles_and_singletons_are_not_fixed_size(self):
-        self.assertEqual({d['target_standalone_share'] for d in self.raw}, {0, .1, .3, .5})
+        shares = {d['target_standalone_share'] for d in self.raw}
+        self.assertTrue(shares <= {0, .1, .2, .3, .4, .5} and {0, .5} <= shares)
         self.assertGreater(max(d['n'] for d in self.raw), min(d['n'] for d in self.raw)*5)
         d = next(d for d in self.histories if d.meta['history_id'] == 'person-48')
         self.assertEqual(len(set(d.gold)), d.n)

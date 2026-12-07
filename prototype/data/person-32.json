@@ -53,7 +53,7 @@
      "previous_ids": [
       "person-32-n002"
      ],
-     "score": 0.730339,
+     "score": 0.735894,
      "threshold": 0.6,
      "gap_hours": 0.333333,
      "references": []
@@ -195,7 +195,7 @@
      "previous_ids": [
       "person-32-n010"
      ],
-     "score": 1.117658,
+     "score": 1.123213,
      "threshold": 0.6,
      "gap_hours": 0.333333,
      "references": []
@@ -227,7 +227,7 @@
       "person-32-n002",
       "person-32-n003"
      ],
-     "score": 1.202495,
+     "score": 1.249717,
      "threshold": 0.6,
      "gap_hours": 2.833333,
      "references": []
@@ -258,7 +258,7 @@
       "person-32-n003",
       "person-32-n013"
      ],
-     "score": 1.181986,
+     "score": 1.183375,
      "threshold": 0.6,
      "gap_hours": 0.083333,
      "references": []
@@ -369,7 +369,7 @@
      "previous_ids": [
       "person-32-n017"
      ],
-     "score": 0.676279,
+     "score": 0.702668,
      "threshold": 0.6,
      "gap_hours": 1.583333,
      "references": []
@@ -396,7 +396,7 @@
      "previous_ids": [
       "person-32-n008"
      ],
-     "score": 0.676835,
+     "score": 0.743502,
      "threshold": 0.6,
      "gap_hours": 4.0,
      "references": []
@@ -428,7 +428,7 @@
       "person-32-n013",
       "person-32-n014"
      ],
-     "score": 0.897996,
+     "score": 0.941051,
      "threshold": 0.6,
      "gap_hours": 2.583333,
      "references": []
@@ -459,7 +459,7 @@
      "previous_ids": [
       "person-32-n001"
      ],
-     "score": 1.092022,
+     "score": 1.192022,
      "threshold": 0.6,
      "gap_hours": 8.333333,
      "references": []
@@ -518,7 +518,7 @@
       "person-32-n014",
       "person-32-n023"
      ],
-     "score": 0.724308,
+     "score": 0.749308,
      "threshold": 0.6,
      "gap_hours": 1.5,
      "references": []
@@ -553,7 +553,7 @@
       "person-32-n023",
       "person-32-n027"
      ],
-     "score": 1.057886,
+     "score": 1.085664,
      "threshold": 0.6,
      "gap_hours": 1.666667,
      "references": []
@@ -587,7 +587,7 @@
       "person-32-n027",
       "person-32-n028"
      ],
-     "score": 0.732259,
+     "score": 0.737815,
      "threshold": 0.6,
      "gap_hours": 0.333333,
      "references": []
@@ -619,7 +619,7 @@
       "person-32-n010",
       "person-32-n012"
      ],
-     "score": 1.055217,
+     "score": 1.155217,
      "threshold": 0.6,
      "gap_hours": 7.833333,
      "references": []
@@ -648,7 +648,7 @@
       "person-32-n017",
       "person-32-n021"
      ],
-     "score": 0.721231,
+     "score": 0.821231,
      "threshold": 0.6,
      "gap_hours": 6.25,
      "references": []

@@ -63,24 +63,22 @@ python -m engine.verify
 
 ## Revised dataset and results
 
-The dataset contains **1,497 notifications across 48 fictional people**: 1,236 training records, 198 validation records, and 63 test records. Seven histories span multiple dates; grouping continues across midnight within the same person. The older inspected held-out examples now serve as validation data. See [data/README.md](data/README.md) for source format, the review log, and limitations.
+The dataset contains **1,695 notifications across 56 fictional people**: 1,236 training records (35 people), 261 validation records (13 people), and 198 test records (8 people). Several histories span multiple dates; grouping continues across midnight within the same person. See [data/README.md](data/README.md) for source format, the review log, and limitations.
 
-The test set is synthetic material that was authored and reviewed before the previous parameter-selection run; it has since been inspected. It is not independently human-authored. Four ambiguous test messages are excluded from labeled-pair metrics but remain in the incoming stream. The table reports full-stream card counts for the other methods; the gold row refers only to the 59 scorable messages.
+**How the held-out test was made.** The earlier test histories had been inspected during engine development, so they were moved to validation. Settings were then re-selected on validation only, and the engine code, settings, and training/validation sources were frozen with hashes in `results/freeze.json`. A separate AI agent, given only the file format and labeling rules and no access to the engine, results, or existing data, then wrote 8 new test histories. They were evaluated once, and the hashes were confirmed unchanged. The test set is still AI-authored synthetic data, not real user notifications. Three ambiguous test messages are excluded from labeled-pair metrics but remain in the incoming stream.
 
-| Exploratory test method | Precision | Recall | F1 | Full-stream cards |
+| Held-out test method | Precision | Recall | F1 | Full-stream cards |
 | --- | ---: | ---: | ---: | ---: |
-| flat | 1.000 | 0.000 | 0.000 | 63 |
-| by_app | 0.244 | 0.244 | 0.244 | 33 |
-| tfidf | 1.000 | 0.756 | 0.861 | 43 |
-| minilm | 0.921 | 0.854 | 0.886 | 40 |
-| mpnet | 0.921 | 0.854 | 0.886 | 40 |
-| agglomerative | 0.683 | 0.683 | 0.683 | 39 |
+| flat | 1.000 | 0.000 | 0.000 | 198 |
+| by_app | 0.310 | 0.281 | 0.295 | 101 |
+| tfidf | 0.641 | 0.272 | 0.382 | 140 |
+| minilm | 0.642 | 0.594 | 0.617 | 101 |
+| mpnet | 0.597 | 0.553 | 0.574 | 103 |
+| agglomerative | 0.763 | 0.415 | 0.537 | 125 |
 
-Flat-list precision is defined as 1 when no pairs are merged; it does not indicate useful grouping. The gold partition has 36 groups among 59 scorable messages; no unique complete gold partition is defined for ambiguous messages.
+Flat-list precision is defined as 1 when no pairs are merged; it does not indicate useful grouping. Gold grouping produces 93 cards for the 195 scorable messages.
 
-The grouping engine now checks explicit references and sparse content, and validation selects between average-group and best-member matching. MiniLM validation precision/recall/F1 changed from **0.853 / 0.410 / 0.554** to **0.852 / 0.683 / 0.758**. The previous engine is recorded in `results/engine_baseline.json`. This comparison includes revised parameter selection as well as the safeguards.
-
-The existing test set was inspected before this engine revision. The table is therefore an **exploratory comparison**, not a fresh final evaluation. Parameter selection uses validation only; no test scores enter the search. A new independently authored final test set is still required for a fresh confirmatory claim.
+MiniLM roughly doubles the by-app F1 (0.617 vs 0.295) and puts 73% of multi-item groups across two or more apps. Held-out precision (0.642) is below the 0.85 validation target, so the engine over-merges on unseen data more than on validation (validation precision 0.853, F1 0.792). These are the reported final numbers; no changes were made after seeing them.
 
 By-app grouping is a simplified baseline; whole-stream agglomerative clustering sees the complete stream and is not a causal mobile implementation. No participant task-time, workload, or trust improvement has been demonstrated.
 

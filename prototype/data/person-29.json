@@ -40,7 +40,7 @@
      "previous_ids": [
       "person-29-n001"
      ],
-     "score": 1.000165,
+     "score": 1.004332,
      "threshold": 0.6,
      "gap_hours": 0.25,
      "references": []
@@ -93,7 +93,7 @@
      "previous_ids": [
       "person-29-n004"
      ],
-     "score": 0.602958,
+     "score": 0.604069,
      "threshold": 0.6,
      "gap_hours": 0.066667,
      "references": []
@@ -206,7 +206,7 @@
      "previous_ids": [
       "person-29-n010"
      ],
-     "score": 0.930695,
+     "score": 0.951529,
      "threshold": 0.6,
      "gap_hours": 1.25,
      "references": []
@@ -239,7 +239,7 @@
      "previous_ids": [
       "person-29-n006"
      ],
-     "score": 1.078269,
+     "score": 1.124102,
      "threshold": 0.6,
      "gap_hours": 2.75,
      "references": []
@@ -310,7 +310,7 @@
      "previous_ids": [
       "person-29-n016"
      ],
-     "score": 0.922796,
+     "score": 0.925573,
      "threshold": 0.6,
      "gap_hours": 0.166667,
      "references": []
@@ -356,7 +356,7 @@
       "person-29-n001",
       "person-29-n002"
      ],
-     "score": 0.943675,
+     "score": 1.043675,
      "threshold": 0.6,
      "gap_hours": 6.5,
      "references": []
@@ -384,7 +384,7 @@
      "previous_ids": [
       "person-29-n008"
      ],
-     "score": 0.74141,
+     "score": 0.833077,
      "threshold": 0.6,
      "gap_hours": 5.5,
      "references": []
@@ -443,7 +443,7 @@
      "previous_ids": [
       "person-29-n022"
      ],
-     "score": 1.200378,
+     "score": 1.203155,
      "threshold": 0.6,
      "gap_hours": 0.166667,
      "references": []
@@ -487,7 +487,7 @@
       "person-29-n010",
       "person-29-n012"
      ],
-     "score": 0.722463,
+     "score": 0.809963,
      "threshold": 0.6,
      "gap_hours": 5.25,
      "references": []
@@ -517,7 +517,7 @@
       "person-29-n002",
       "person-29-n019"
      ],
-     "score": 0.693762,
+     "score": 0.749318,
      "threshold": 0.6,
      "gap_hours": 3.333333,
      "references": []
@@ -600,7 +600,7 @@
       "person-29-n012",
       "person-29-n025"
      ],
-     "score": 0.636398,
+     "score": 0.689176,
      "threshold": 0.6,
      "gap_hours": 3.166667,
      "references": []
@@ -630,7 +630,7 @@
       "person-29-n025",
       "person-29-n031"
      ],
-     "score": 0.600771,
+     "score": 0.606327,
      "threshold": 0.6,
      "gap_hours": 0.333333,
      "references": []
@@ -660,9 +660,22 @@
    "title": "AP News",
    "body": "Storm system brings heavy rain to the Northeast through Friday",
    "semantic": {
-    "group": "g21",
-    "group_title": null,
-    "why": null
+    "group": "g13",
+    "group_title": "Rain",
+    "why": {
+     "terms": [
+      "rain"
+     ],
+     "people": [],
+     "similarity": 0.573869,
+     "previous_ids": [
+      "person-29-n021"
+     ],
+     "score": 0.649028,
+     "threshold": 0.6,
+     "gap_hours": 5.866667,
+     "references": []
+    }
    }
   },
   {
@@ -689,7 +702,7 @@
       "person-29-n016",
       "person-29-n017"
      ],
-     "score": 0.970767,
+     "score": 1.070767,
      "threshold": 0.6,
      "gap_hours": 7.333333,
      "references": []
@@ -705,7 +718,7 @@
    "title": "Your still life",
    "body": "Great improvement. Try a darker background before critique.",
    "semantic": {
-    "group": "g22",
+    "group": "g21",
     "group_title": null,
     "why": null
    }
@@ -719,7 +732,7 @@
    "title": "TikTok",
    "body": "kev_runs posted a new video",
    "semantic": {
-    "group": "g23",
+    "group": "g22",
     "group_title": null,
     "why": null
    }
@@ -750,7 +763,7 @@
       "person-29-n022",
       "person-29-n023"
      ],
-     "score": 1.157051,
+     "score": 1.257051,
      "threshold": 0.6,
      "gap_hours": 7.083333,
      "references": []

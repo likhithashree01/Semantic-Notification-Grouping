@@ -1,115 +1,291 @@
-# New synthetic test examples. AI-authored; not independently human-authored.
-# Use only after validation selection is frozen. Do not optimize from these results.
-# +N/HH:MM is N days after the stream's start date. Same person, continuous groups.
+# Fresh held-out test set, authored blind to the grouping engine (AI agent, 2026-12-06).
+# Do not tune any parameter or code using these records.
 
-@history person-43 2026-12-09 test
-@persona Inez Okoro: fictional musician booking two recording appointments
-@noise 0.1
+@history person-49 2026-12-14 test
+@persona Marisol Ortega: 34-year-old ER night-shift nurse in Phoenix juggling shift trades, car trouble and family events.
+@noise 0.2
 
-# vocal | Vocal recording V63
-08:00 | Gmail | Copper Studio | Booking V63 | Vocal recording V63 booked for tomorrow 14:00, booth 2. |
-08:05 | Calendar | | V63 vocals | Thursday 14:00, Copper Studio booth 2. |
-08:20 | Messages | Copper Studio | V63 moved | Engineer unavailable at 14:00; V63 now starts at 16:00. |
-+1/15:30 | Messages | Copper Studio | V63 reminder | Your vocal recording V63 starts in 30 minutes. |
+# shift-swap | Trading Thursday night shift with coworker Dana
+08:10 | Messages | Dana Whitfield | Dana Whitfield | Any chance you'd take my Thu night? I'll cover your Sat 7p in return |
+08:42 | Messages | Dana Whitfield | Dana Whitfield | You're a lifesaver. Putting the request in now |
+09:05 | Kronos | | Shift trade request | Dana Whitfield requested trade: Thu 12/17 19:00 for Sat 12/19 19:00. Accept? | A
+11:30 | Outlook | Greg Palmer | RE: Thu/Sat trade | Approved on my end. Make sure the staffing grid reflects it before Wed. | A
++1/07:15 | Kronos | | Schedule updated | Your schedule changed: Thu 12/17 19:00-07:30 ED Main added. |
 
-# bass | Bass recording B64
-08:02 | Gmail | Copper Studio | Booking B64 | Bass recording B64 booked for Friday 14:00, booth 2. |
-08:22 | Messages | Copper Studio | B64 unchanged | Friday bass slot B64 remains at 14:00. |
-+1/09:00 | Calendar | | B64 bass | Reminder: bass recording tomorrow at 14:00. |
+# brake-repair | Front brake job at Desert Line Auto
+09:40 | Messages | Desert Line Auto | Desert Line Auto | Hi Marisol, front pads and rotors quote is $412. Reply YES to approve | A
+09:52 | Calendar | | Drop off car | Tomorrow 7:45 AM - Desert Line Auto, 2210 W Camelback |
++1/14:20 | Messages | Desert Line Auto | Desert Line Auto | Your vehicle is ready for pickup. We close at 6 today. |
++1/16:05 | Chase | | Card transaction | $412.38 at DESERT LINE AUTO approved on card ending 0921 |
 
-# none | Unrelated notifications
-12:00 | Gmail | Copper Store | Copper cookware | New copper saucepans now in stock. |
-13:00 | Spotify | | Listening recap | You listened to 26 artists this week. |
+# leah-party | Niece Leah's 7th birthday party on Saturday
+10:15 | Partiful | Ana Ortega | Leah turns 7! | Ana invited you to Leah's unicorn party, Sat Dec 19 at 2 PM. RSVP | A
+10:18 | WhatsApp | Ana Ortega | Ana | Did you see the invite? She keeps asking if Tia Mari is coming |
+12:30 | Amazon | | Order placed | Your order of "Glitter Slime Lab Kit" will arrive Wed, Dec 16. |
++1/18:40 | WhatsApp | Ana Ortega | Ana | Can you bring a bag of ice Saturday too? The store will be chaos | A
++2/09:10 | Amazon | | Delivered | Glitter Slime Lab Kit was delivered to your front porch. |
 
-# ambiguous | Hidden studio message
-09:00 | Messages | Copper Studio | New message | Preview unavailable. |
+# bls-renewal | BLS provider recertification class Wednesday
+11:02 | Gmail | Valley Life Support Training | Registration confirmed: BLS Provider Renewal | Wed Dec 16, 9:00 AM, Room 3B. Bring your current card. |
+11:03 | Calendar | | BLS Renewal | Wed 9:00 AM - 1:00 PM - Valley Life Support Training |
++1/20:30 | Todoist | | Finish BLS pre-test | Complete the online pre-test before class | A
++2/08:15 | Gmail | Valley Life Support Training | Class reminder | Your class starts in 45 minutes. Parking is in the north lot. |
 
-@history person-44 2026-12-10 test
-@persona Devika Park: fictional customer returning a kettle and receiving a toaster
-@noise 0.5
+# none | Unrelated personal messages
+13:10 | Venmo | Priya Raman | Priya Raman paid you $14.50 | Thai lunch |
+15:45 | Amazon | | Shipped | Your order of "OtterBox Commuter Case" has shipped. |
++1/10:00 | MyChart | Banner Health | New test result | A new result is available from your annual physical. |
++1/12:12 | Messages | Dana Whitfield | Dana Whitfield | Btw did you leave a blue jacket in the break room? |
 
-# kettle | Kettle return R731
-09:00 | Gmail | Elm Appliances | Return R731 | Return accepted for kettle R731; print the enclosed label. | A
-10:00 | UPS | | Return R731 scan | Kettle R731 handed to courier. |
-+1/10:00 | Gmail | Elm Appliances | R731 refund | Refund of $48 for kettle return R731 has been issued. |
-
-# toaster | Toaster purchase P732
-09:02 | Gmail | Elm Appliances | Purchase P732 | Toaster order P732 paid: $48. |
-10:02 | UPS | | P732 delivery | Toaster P732 scheduled for tomorrow morning. |
-+1/10:02 | UPS | | P732 delivered | Toaster P732 left at the side door. |
-+1/10:02 | UPS | | P732 delivered | Toaster P732 left at the side door. |
-
-# none | Distinct financial activity
-11:00 | Venmo | Robin | Restaurant share | Robin requested $48 for yesterday's lunch. | A
-
-# ambiguous | Short message with competing candidates
-11:05 | Messages | Elm Appliances | Order change | Please confirm which item you meant. | A
-
-@history person-45 2026-12-11 test
-@persona Tomas Reed: fictional translator coordinating a museum visit and a parcel
+@history person-50 2026-12-15 test
+@persona Min-seo Park: 27-year-old Korean materials-science PhD student in Ann Arbor taking a stats course and flying home for winter break.
 @noise 0.3
 
-# museum | Museum accessibility tour M55
-18:00 | Gmail | Museo Central | Visita M55 | Tu visita accesible M55 es mañana a las 10:00. |
-18:15 | Messages | Museo Central | M55 access | Your accessible museum tour M55 uses the east entrance. |
-+1/09:30 | Calendar | | M55 museum tour | Starts at 10:00; enter from the east. |
-+1/09:35 | Messages | Ana | Museum M55 | Nos vemos en la entrada este para M55. |
+# stat-hw5 | STAT 601 Homework 5
+09:00 | Canvas | STAT 601 | Homework 5 | Homework 5 (bootstrap and permutation tests) is due Thu 11:59 PM. |
++1/22:10 | Todoist | | Finish HW5 Q3 | Permutation test simulation still left | A
++1/23:48 | Canvas | STAT 601 | Submission confirmation: Homework 5 | You submitted Homework 5 at 11:47 PM. |
 
-# parcel | Dictionary parcel D56
-19:00 | Gmail | Book Dispatch | D56 shipped | Your bilingual dictionary parcel D56 has shipped. |
-+1/09:00 | USPS | | D56 delivered | Dictionary parcel D56 delivered to locker 8. |
+# stat-proposal | STAT 601 final project proposal with Arjun
+09:01 | Canvas | STAT 601 | Final Project Proposal | One-page proposal due Fri Dec 18. Groups of 2 allowed. |
+11:20 | Messages | Arjun Mehta | Arjun Mehta | Want to team up for the 601 project? I have a dataset on grain boundaries |
+11:35 | Messages | Arjun Mehta | Arjun Mehta | Cool. I started a doc, sharing now |
+11:37 | Google Docs | Arjun Mehta | Arjun Mehta shared a document | "601 proposal draft" - Arjun Mehta shared a document with you |
++2/15:00 | Google Docs | Arjun Mehta | Comment on 601 proposal draft | Arjun: can you tighten the methods paragraph? | A
 
-# none | Text that must remain literal
-19:20 | Messages | Demo sandbox | HTML sample | <script>alert('sample')</script> is text in this notification. |
-20:00 | Gmail | Museum Friends | Donation drive | Annual fund donations close next month. |
+# group-meeting | Presenting XRD results at lab group meeting
+10:05 | Slack | Prof. Daniel Hart | #hart-lab | @Min-seo you're up for group meeting Thursday. 20 min on the XRD results please | A
+10:30 | Calendar | | Hart group meeting | Thu 10:00 AM - 2140 GG Brown |
++1/16:30 | Slack | Prof. Daniel Hart | Direct message | Send me the slides tonight if you want feedback before tomorrow | A
++2/11:15 | Slack | Lucas Ferreira | Direct message | Great talk. Can you send me the peak fitting script you mentioned? | A
 
-@history person-46 2026-12-12 test
-@persona Amelie Costa: fictional engineer handling two incidents on the same service
-@noise 0.5
+# flight-seoul | Flight home to Seoul for winter break
+13:00 | United | | Booking confirmed | DTW to ICN via SFO, Sat Dec 19. Confirmation K7QW2R. |
+13:02 | Gmail | United Airlines | Your trip confirmation - K7QW2R | Thanks for booking. View your itinerary and add bags. |
+13:20 | KakaoTalk | 엄마 | 엄마 | 비행기 표 샀어? 몇 시에 도착해? 아빠가 공항 갈게 |
+13:45 | KakaoTalk | 엄마 | 엄마 | 알았어~ 일요일 저녁 7시 반. 조심히 와 |
++2/08:00 | United | | Schedule change | Your SFO departure on Dec 19 moved to 11:40 AM. Review your connection. | A
 
-# outage-one | Checkout incident INC-601
-23:40 | PagerDuty | | INC-601 opened | Checkout timeout incident INC-601 opened. | A
-23:45 | Slack | Ops Bot | #checkout | INC-601: investigating database saturation. |
-+1/00:15 | PagerDuty | | INC-601 resolved | Checkout timeout incident INC-601 resolved. |
-+1/08:30 | Gmail | Operations | INC-601 summary | Postmortem for INC-601 is ready for comments. | A
+# none | Unrelated personal messages
+14:10 | Slack | Lucas Ferreira | #hart-lab | LN2 dewar is empty again, who's filling it today? |
++1/12:00 | Canvas | STAT 601 | Announcement: Office hours moved | Friday office hours are moved to 2-3 PM this week. |
++1/19:30 | KakaoTalk | Jiwoo Han | Jiwoo Han | 언니 이번 주말에 훠궈 먹으러 갈래? |
++2/09:45 | Venmo | Arjun Mehta | Arjun Mehta requested $22.00 | Boba run + parking | A
 
-# outage-two | Checkout incident INC-602
-+1/00:20 | PagerDuty | | INC-602 opened | New checkout incident INC-602: certificate expired. | A
-+1/00:25 | Slack | Ops Bot | #checkout | INC-602 is a certificate issue, not the earlier database timeout. |
-+1/00:45 | PagerDuty | | INC-602 resolved | Replacement certificate restored checkout for INC-602. |
+# ambiguous | Could be either STAT 601 assignment
++2/09:00 | Canvas | STAT 601 | Reminder | An assignment in STAT 601 is due soon. |
 
-# none | Unrelated incident language
-+1/09:00 | Gmail | Training Team | Incident writing class | Learn to write incident reports at next month's workshop. |
+@history person-51 2026-12-16 test
+@persona Tunde Adeyemi: 45-year-old Nigerian-American owner of a small Houston bakery run with his wife, busy with holiday orders.
+@noise 0.4
 
-# ambiguous | Truncated incident identifier
-+1/00:26 | Slack | Ops Bot | #checkout | Update for INC-60… |
+# catering-hollis | 120 holiday pastries for Hollis & Grant office party
+08:20 | Gmail | Renee Castillo | Holiday party order | Hi! Could you do 120 assorted pastries for our office party Fri 12/18? Delivery by 3pm. | A
+09:10 | Square | | Invoice sent | Invoice #1047 for $684.00 sent to Hollis & Grant LLP. |
+14:35 | Square | | Invoice paid | Hollis & Grant LLP paid invoice #1047 ($684.00). |
+14:40 | Calendar | | Hollis delivery | Fri 2:15 PM - 900 Louisiana St, 22nd floor |
++1/11:05 | Gmail | Renee Castillo | RE: Holiday party order | Small change: can 20 of them be gluten-free? Same total is fine. | A
++2/16:50 | Messages | Renee Castillo | Renee Castillo | Everyone loved the puff puff. Thank you so much! |
 
-@history person-47 2026-12-13 test
-@persona Sora Ellis: fictional renter coordinating a repair and a different appointment
+# cooler-repair | Walk-in cooler not holding temperature
+06:05 | Messages | Bayou Refrigeration | Bayou Refrigeration | Tech Carlos is scheduled 10-12 today for your walk-in. Reply C to confirm | A
+06:30 | Messages | Folake Adeyemi | Folake | Cooler says 46 this morning. I moved the butter to the reach-in |
+11:48 | Messages | Bayou Refrigeration | Bayou Refrigeration | Condenser fan motor replaced. Unit now holding at 37F. |
++1/09:00 | QuickBooks | | New bill | Bayou Refrigeration bill for $385.00 due Dec 31. | A
+
+# rd-butter-flour | Restaurant Depot butter and flour pickup
+07:00 | Restaurant Depot | | Order confirmed | Order RD-55120: 4 cs butter, 6 bags AP flour. Pickup tomorrow 7 AM. |
++1/06:45 | Restaurant Depot | | Ready for pickup | Order RD-55120 is ready at Door 3. |
+
+# rd-boxes | Restaurant Depot pastry box delivery
+15:10 | Restaurant Depot | | Order confirmed | Order RD-55187: 200 10x10 pastry boxes, 1 cs parchment. Delivery Fri. |
++1/13:00 | Restaurant Depot | | Item substitution | RD-55187: white 10x10 boxes out of stock, substituted kraft. Approve? | A
++2/10:20 | Restaurant Depot | | Delivered | RD-55187 delivered. Signed by F. ADEYEMI. |
+
+# new-hire-jasmine | Onboarding new counter hire Jasmine
+10:00 | Homebase | | New team member | Jasmine Ruiz accepted your invite and completed onboarding forms. |
+10:02 | Homebase | | Action needed | Review Jasmine Ruiz's I-9 and W-4 before her first shift. | A
+16:00 | Messages | Jasmine Ruiz | Jasmine Ruiz | Hi this is Jasmine! What should I wear Thursday? Is a black shirt ok? |
++1/06:55 | Homebase | | Clock-in | Jasmine Ruiz clocked in at 6:52 AM. |
+
+# none | Unrelated personal messages
+12:30 | Yelp | | New review | A customer left a 5-star review for Oja Bakehouse. |
++1/18:00 | Square | | Transfer initiated | $1,912.44 transfer to your bank account is on its way. |
++2/08:15 | Messages | Folake Adeyemi | Folake | Remember Dayo has the dentist at 4, can you grab him? | A
+
+@history person-52 2026-12-17 test
+@persona Harold Brennan: 71-year-old retired machinist in Duluth expecting his daughter and grandkids for Christmas.
 @noise 0.1
 
-# leak | Ceiling leak ticket L90
-08:00 | Gmail | Building Office | Ticket L90 | Ceiling leak L90 assigned to plumber, visit Tuesday 09:00. |
-+1/08:00 | Messages | Plumber | L90 appointment | Tomorrow at 09:00 for leak ticket L90; please allow entry. | A
-+2/08:50 | Messages | Plumber | L90 arrival | Arriving in ten minutes for ceiling leak L90. |
-+2/10:00 | Gmail | Building Office | L90 complete | Ceiling leak L90 repaired; ticket closed. |
+# cardiology | Cardiology follow-up with Dr. Okafor (rescheduled)
+09:00 | MyChart | Essentia Health | Appointment reminder | Cardiology follow-up with Dr. Okafor, Mon Dec 21 at 10:30 AM. Confirm or reschedule. | A
+11:15 | MyChart | Essentia Health | Message from Dr. Okafor's office | We need to move your Monday visit. Could you do Tue Dec 22 at 1:40 PM? | A
+11:40 | MyChart | Essentia Health | Appointment rescheduled | Your visit is now Tue Dec 22, 1:40 PM. Please arrive 15 min early for an EKG. |
+11:41 | Calendar | | Heart doctor | Tue 1:40 PM - Essentia Heart & Vascular, 2nd floor |
++1/10:00 | Messages | Linda Brennan | Linda | Saw your appointment moved. I wrote Tuesday on the fridge calendar |
 
-# meter | Meter reading M91
-08:05 | Gmail | Building Office | Meter visit M91 | Electricity meter reading M91 scheduled Tuesday 11:00. |
-+2/10:45 | Messages | Meter Team | M91 access | Meter reading M91 in fifteen minutes; access required. | A
+# kate-visit | Daughter Kate and kids flying in for Christmas
+08:05 | Messages | Kate Sorensen | Kate | Flights booked! We land Sat 4:10pm. Can you and Mom pick us up? | A
+08:30 | Gmail | Kate Sorensen | Fwd: Your United itinerary | MSP to DLH, Sat Dec 19, arrives 4:10 PM. 2 adults, 2 children. |
+08:45 | Calendar | | Pick up Kate and kids | Sat 4:00 PM - Duluth Intl Airport |
++2/12:30 | Messages | Kate Sorensen | Kate | Delayed about 40 min out of MSP, will text when we land |
 
-# none | Separate recurring appointment
-+1/12:00 | Calendar | | Weekly language lesson | Wednesday 17:00, online tutoring. |
+# furnace | Furnace service and igniter replacement
+07:30 | Messages | Northland Heating | Northland Heating | Reminder: furnace service tomorrow between 8-10 AM. Reply R to reschedule. |
++1/09:50 | Messages | Northland Heating | Northland Heating | Tech found a cracked igniter. Part ordered, we'll be back Monday to install. |
++1/10:05 | Gmail | Northland Heating & Air | Invoice 33018 | Service call $129.00. Igniter replacement will be billed on install. |
 
-# ambiguous | Two activities in one notification
-+1/12:10 | Messages | Building Office | Tuesday visits | The leak repair and meter reading both need access; can you confirm both? | A
+# chorale-concert | Holiday concert tickets for Sunday with grandkids
+13:00 | Eventbrite | | Order confirmation | 4 tickets: Lakeside Chorale Holiday Concert, Sun Dec 20, 3 PM, First Lutheran Church. |
+13:25 | Messenger | Ruth Ahlgren | Ruth | So glad you're bringing the grandkids Sunday! Find me in the lobby after |
++1/15:00 | Messages | Linda Brennan | Linda | Did you print those concert tickets or are they on your phone? | A
 
-@history person-48 2026-12-14 test
-@persona Jonah West: fictional volunteer with unrelated alerts only
+# none | Unrelated personal messages
+10:30 | CVS | | Prescription ready | Your latanoprost eye drops are ready at CVS on London Rd. | A
+14:20 | Messenger | Gary Lindqvist | Gary | Hey Hal, retirees lunch at the Pickwick in January, you in? |
++1/17:45 | Messages | Tom Halvorsen | Tom | Mind if I borrow the snowblower Saturday morning? | A
++2/09:00 | Messages | Linda Brennan | Linda | Get milk and eggs on your way home please | A
+
+@history person-53 2026-12-18 test
+@persona Aisha Rahman: 29-year-old freelance video editor in Brooklyn balancing client cuts, apartment hunting and a friend's birthday.
+@noise 0.5
+
+# fernway-spot | Fernway Coffee 60-second brand spot revisions
+09:15 | Gmail | Theo Nakamura | Fernway spot - round 2 notes | Overall great! Notes are in Frame.io. Can we get v3 by Monday? | A
+09:16 | Frame.io | Theo Nakamura | 6 new comments | Theo left 6 comments on Fernway_Spot_v2.mp4 |
+11:00 | DocuSign | Fernway Coffee Co. | Please sign: SOW amendment | Theo Nakamura sent you "Fernway SOW - additional cutdowns" to sign. | A
++1/21:30 | Frame.io | | Upload complete | Fernway_Spot_v3.mp4 uploaded to Fernway / Brand Spot. |
++2/10:12 | Frame.io | Theo Nakamura | Approved | Theo Nakamura marked Fernway_Spot_v3.mp4 as Approved. |
+
+# okoro-wedding | Wedding highlight film for Ngozi and Sam
+10:40 | WhatsApp | Ngozi Okoro | Ngozi | Hiii! Can we swap the first dance song? Sam's mom wants the Asa track lol | A
+10:52 | WhatsApp | Ngozi Okoro | Ngozi | Sending the mp3 now. You're the best |
+14:30 | Frame.io | Ngozi Okoro | 2 new comments | Ngozi left 2 comments on Okoro_Highlight_v1.mp4 |
++1/16:00 | Stripe | | Payment received | $1,200.00 from Ngozi Okoro - final balance, wedding film. |
+
+# halden-invoice | Overdue invoice to Halden Studio
+08:30 | Stripe | | Invoice overdue | INV-0219 to Halden Studio ($850.00) is 14 days past due. Send a reminder? | A
+12:10 | Gmail | Priya Desai | RE: INV-0219 | So sorry, our AP person was out. Paying this today. |
+17:20 | Stripe | | Payment received | $850.00 from Halden Studio for INV-0219. |
+
+# halsey-viewing | Viewing a 2BR on Halsey St (moved to 12:30)
+12:00 | StreetEasy | | Viewing confirmed | 2BR at 418 Halsey St, Sat Dec 19 at 11:00 AM with Marco Bellini. |
++1/08:20 | Messages | Marco Bellini | Marco Bellini | Morning, current tenant asked to push to 12:30, does that work? | A
++1/08:40 | Messages | Marco Bellini | Marco Bellini | Perfect see you at 12:30, buzzer 3R |
++1/13:30 | Messages | Marco Bellini | Marco Bellini | Application link if you want it. Landlord wants 2 months + fee |
+
+# jas-birthday | Birthday dinner for Jas on Saturday
+13:10 | OpenTable | | Reservation confirmed | Party of 6 at Ostra Verde, Sat Dec 19, 8:00 PM. |
+13:15 | WhatsApp | Dee Alvarez | Jas bday plan | Ok you're the best for booking. Don't tell Jas!! |
++1/19:55 | WhatsApp | Dee Alvarez | Jas bday plan | Running 10 min late, save me a seat |
+
+# none | Unrelated personal messages
+15:00 | Venmo | Kezia Moore | Kezia Moore requested $61.30 | Con Ed - December | A
++1/11:10 | Amazon | | Shipped | SanDisk 256GB SD cards (2-pack) arriving Monday. |
++2/14:00 | Stripe | | Payment received | $850.00 from Brightline Media for INV-0224. |
+
+@history person-54 2026-12-19 test
+@persona Danh Tran: 41-year-old Vietnamese-American warehouse shift lead in Sacramento with two kids and a big family birthday this weekend.
+@noise 0.3
+
+# ot-sunday | Peak-season overtime shift Sunday
+07:30 | Kronos | | Shift offered | Voluntary OT: Sun 12/20 05:00-13:30, Outbound Dock B. Accept by 6 PM today. | A
+08:10 | Messages | Rhonda Pike | Rhonda Pike | Danh I really need you on the dock tomorrow, we got 3 trailers coming in | A
+08:25 | Kronos | | Shift accepted | You accepted Sun 12/20 05:00-13:30 Outbound Dock B. |
++1/04:40 | Messages | Rhonda Pike | Rhonda Pike | Use the north gate, south one is locked for the paving crew |
+
+# tigers-game | Son's 10U basketball game Saturday
+08:00 | TeamSnap | Sac Tigers 10U | Game today | vs. Rancho Hawks, 11:00 AM, Del Paso Gym. Arrive 10:30. |
+08:02 | TeamSnap | Sac Tigers 10U | Snack duty | You're on snacks for today's game. | A
+09:45 | TeamSnap | Coach Mike Ellison | Court change | We're on Court 2 not Court 1, same time. |
+12:40 | TeamSnap | Sac Tigers 10U | Final score | Tigers 34, Hawks 29. Great hustle from everyone! |
+
+# science-fair | Daughter Mai's science fair board
+10:00 | ClassDojo | Ms. Harper | Message from Ms. Harper | Reminder: science fair boards due Tue 12/22. Mai's topic (plants + music) is approved! |
+14:15 | Target | | Order ready | Ready for Drive Up: tri-fold display board, glue sticks, markers. |
+14:50 | Messages | Linh Tran | Linh | Did you grab the poster board? Mai wants to start tonight | A
++1/19:30 | Messages | Mai | Mai | Daddy can you print my graphs? They're in my email | A
+
+# ba-noi-70th | Mom's 70th birthday dinner Sunday
+11:30 | Messages | Hung Tran | Hung Tran | Booked the back room at Pho Saigon Noi for Mom's 70th, Sun 6pm. 14 people |
+11:32 | Messages | Hung Tran | Hung Tran | Can you pick up the cake from Lee's on the way? | A
++1/17:50 | Messages | Linh Tran | Linh | We're parking now, save us seats near Ba |
++1/21:10 | Zelle | Hung Tran | Payment request | Hung Tran requested $86.00 - "Mom's dinner share" | A
+
+# none | Unrelated personal messages
+13:00 | Target | | Delivered | Your order of paper towels and laundry pods was delivered. |
+16:20 | Messages | Hung Tran | Hung Tran | Did you ever return my ladder? lol |
++2/06:00 | Chase | | Deposit posted | Direct deposit of $1,284.17 from NORCAL FULFILLMENT posted. |
+
+# ambiguous | Unclear what this refers to
++1/15:00 | Messages | Linh Tran | Linh | Where are you? |
+
+@history person-55 2026-12-20 test
+@persona Ramesh Iyer: 58-year-old retired engineer in Jersey City who manages his own three-unit rental building.
 @noise 0
 
-# none | All notifications represent separate activities
-07:00 | Battery | | Battery warning | Charge level is 12 percent. |
-08:00 | Gmail | Library Desk | Card expiry | Your library membership expires in February. |
-09:00 | Messages | Rowan | Lost scarf | I found your blue scarf at the park. |
-10:00 | Calendar | | Window cleaning | Window cleaner booked for Saturday afternoon. |
+# unit2-leak | Kitchen sink leak in Unit 2
+08:10 | WhatsApp | Carla Mendes | Carla Mendes | Good morning Mr. Iyer, water under the kitchen sink again, cabinet floor is soaked | A
+08:25 | Messages | Rivera Plumbing | Rivera Plumbing | Sunday emergency rate $180 + parts. Can be at 42 Pavonia Ave by 1pm. Confirm? | A
+08:31 | WhatsApp | Carla Mendes | Carla Mendes | Ok I will be home, thank you |
+13:55 | Messages | Rivera Plumbing | Rivera Plumbing | Replaced P-trap and supply line. Cabinet base is swollen, may need replacing later. |
+14:10 | Square | Rivera Plumbing | Receipt | $236.40 paid to Rivera Plumbing. |
+
+# unit3-lease | New tenant application and lease for Unit 3
+09:30 | Zillow | | New rental application | Jordan Pierce applied for 42 Pavonia Ave #3. Screening report is ready. | A
++1/10:00 | Messages | Jordan Pierce | Jordan Pierce | Hi, just checking if you had a chance to review my application? |
++1/11:30 | DocuSign | | Envelope sent | "Lease - 42 Pavonia #3 - Pierce" was sent to Jordan Pierce. |
++1/16:45 | DocuSign | | Completed | All parties have signed "Lease - 42 Pavonia #3 - Pierce". |
++2/09:15 | Zelle | | You received $4,200.00 | Jordan Pierce sent you $4,200.00 - "Security + Jan rent" |
+
+# unit1-rent | Unit 1 December rent paid late in two parts
+10:15 | Messages | Ben Kowalczyk | Ben Kowalczyk | So sorry about December, paycheck got delayed. Ok if I send half Tuesday and half Friday? | A
++2/08:00 | Zelle | | You received $975.00 | Ben Kowalczyk sent you $975.00 - "Dec rent part 1" |
++2/08:02 | Messages | Ben Kowalczyk | Ben Kowalczyk | Sent the first half. Thanks for working with me |
+
+# q4-estimate | Q4 estimated tax payment
+11:00 | Gmail | Meera Shah CPA | Q4 estimate - please review | Attached is your 1040-ES voucher. Suggested payment $3,150 by Jan 15. | A
+11:05 | Todoist | | Pay Q4 estimated tax | Due Jan 15 - see Meera's email | A
++1/20:00 | Chase | | Payment scheduled | $3,150.00 to US TREASURY 1040ES scheduled for Dec 28. |
+
+# none | Unrelated personal messages
+12:20 | Amazon | | Delivered | Kidde smoke + CO detector (3-pack) was delivered. |
+15:40 | WhatsApp | Suresh Iyer | Suresh | Amma is asking if you're coming for Pongal this year |
++1/18:30 | Zelle | | You received $40.00 | Vikram Rao sent you $40.00 - "cricket club dues" |
+
+@history person-56 2026-12-21 test
+@persona Grace Villanueva: 45-year-old Filipino-American high school chemistry teacher in Seattle wrapping up the week before winter break.
+@noise 0.1
+
+# lab-report-p2 | Period 2 titration lab reports
+07:30 | Google Classroom | Chemistry P2 | 12 turned in | 12 students turned in "Titration Lab Report". |
+11:50 | Google Classroom | Chemistry P2 | Private comment | Nate Holloway: my partner has our data, can I turn it in tomorrow? | A
++1/16:10 | Todoist | | Grade titration labs | Period 2, rubric is in Drive | A
+
+# field-trip | Pacific Science Center field trip on Jan 8
+08:15 | Gmail | Pacific Science Center Groups | Field trip confirmed | Group of 58 + 5 chaperones, Fri Jan 8, 9:30 AM. Lunchroom reserved. |
+08:40 | Google Forms | | New responses | "PSC Field Trip Permission" received 14 new responses. |
+09:05 | Gmail | Transportation Dept | Bus request #T-2291 | Two buses approved for Jan 8, departing 8:45 from the north loop. |
++1/07:50 | Remind | Tamsin Ward | Parent reply | I can chaperone in January! Do I need a background check? | A
++2/15:00 | Google Forms | | New responses | "PSC Field Trip Permission" received 21 new responses. |
+
+# holloway-conference | Parent meeting about Nate Holloway's grade
+10:20 | Gmail | Dana Holloway | Nate's chemistry grade | Hi Ms. Villanueva, Nate says he's failing. Could we talk before break? | A
+10:45 | Calendly | | New event scheduled | Dana Holloway booked "Parent Conference (20 min)" Tue Dec 22, 3:30 PM. |
++1/15:20 | Zoom | | Meeting starting soon | Parent Conference with Dana Holloway starts in 10 minutes. |
++1/15:55 | Gmail | Dana Holloway | Thank you | Thanks for explaining the retake policy. He'll come in Wednesday at lunch. |
+
+# dept-potluck | Science department holiday potluck Wednesday
+12:15 | Evite | Ken Arakaki | You're invited: Science Dept Potluck | Wed Dec 23 after 6th period, Room 214. RSVP and sign up for a dish. | A
+12:40 | Teams | Ken Arakaki | Science Dept | Potluck sign-up is filling up, we still need someone on rice! | A
++1/19:10 | Messages | Ben Villanueva | Ben | Want me to make the pancit tonight for your thing tomorrow? |
++2/14:55 | Teams | Rosa Delgado | Science Dept | Grace that pancit disappeared in 5 minutes. Recipe please! | A
+
+# none | Unrelated personal messages
+13:30 | Instacart | | Order arriving | Your Instacart order from QFC will arrive 5:30-6:30 PM. |
+14:10 | Messages | Ben Villanueva | Ben | Biscuit threw up on the rug again, I'm calling the vet |
++1/12:05 | PowerSchool | | Gradebook sync | P5 Chemistry gradebook synced. 3 assignments missing scores. |
++2/09:30 | Messenger | Tita Lorna | Tita Lorna | Merry Christmas anak! Did you get the package I sent? |
+
+# ambiguous | Unspecified parent reply
++2/07:45 | Remind | | New reply | You have 1 new reply. Open Remind to view. |

@@ -124,7 +124,7 @@
      "previous_ids": [
       "person-23-n004"
      ],
-     "score": 0.822469,
+     "score": 0.851635,
      "threshold": 0.6,
      "gap_hours": 1.75,
      "references": []
@@ -197,7 +197,7 @@
      "previous_ids": [
       "person-23-n001"
      ],
-     "score": 0.933008,
+     "score": 0.987174,
      "threshold": 0.6,
      "gap_hours": 3.25,
      "references": []
@@ -269,9 +269,20 @@
    "title": "Instagram",
    "body": "851094 is your Instagram code.",
    "semantic": {
-    "group": "g14",
-    "group_title": null,
-    "why": null
+    "group": "g8",
+    "group_title": "Instagram",
+    "why": {
+     "terms": [],
+     "people": [],
+     "similarity": 0.607847,
+     "previous_ids": [
+      "person-23-n010"
+     ],
+     "score": 0.607847,
+     "threshold": 0.6,
+     "gap_hours": 1.083333,
+     "references": []
+    }
    }
   },
   {
@@ -296,7 +307,7 @@
      "previous_ids": [
       "person-23-n005"
      ],
-     "score": 0.743808,
+     "score": 0.802141,
      "threshold": 0.6,
      "gap_hours": 3.5,
      "references": []
@@ -312,7 +323,7 @@
    "title": "Margaret",
    "body": "Pat, will you run the quilt raffle again this year?",
    "semantic": {
-    "group": "g15",
+    "group": "g14",
     "group_title": null,
     "why": null
    }
@@ -326,7 +337,7 @@
    "title": "Screen Time",
    "body": "Your screen time was down 19% last week, averaging 4h 12m a day.",
    "semantic": {
-    "group": "g16",
+    "group": "g15",
     "group_title": null,
     "why": null
    }
@@ -340,9 +351,20 @@
    "title": "MyChart",
    "body": "Please complete your pre-visit questionnaire",
    "semantic": {
-    "group": "g17",
-    "group_title": null,
-    "why": null
+    "group": "g1",
+    "group_title": "MyChart",
+    "why": {
+     "terms": [],
+     "people": [],
+     "similarity": 0.680183,
+     "previous_ids": [
+      "person-23-n002"
+     ],
+     "score": 0.680183,
+     "threshold": 0.6,
+     "gap_hours": 5.333333,
+     "references": []
+    }
    }
   },
   {
@@ -354,7 +376,7 @@
    "title": "Facebook",
    "body": "4 new posts in \"Maple Grove Book Club\"",
    "semantic": {
-    "group": "g18",
+    "group": "g16",
     "group_title": null,
     "why": null
    }
@@ -368,7 +390,7 @@
    "title": "George ❤️",
    "body": "did you call about the drug plan? the letter says Dec 7",
    "semantic": {
-    "group": "g19",
+    "group": "g17",
     "group_title": null,
     "why": null
    }
@@ -382,7 +404,7 @@
    "title": "Software Update",
    "body": "iOS 27.1 is available. Install tonight?",
    "semantic": {
-    "group": "g20",
+    "group": "g18",
     "group_title": null,
     "why": null
    }
@@ -396,7 +418,7 @@
    "title": "Recommended for you: book club picks",
    "body": "Popular this month.",
    "semantic": {
-    "group": "g21",
+    "group": "g19",
     "group_title": null,
     "why": null
    }
@@ -410,7 +432,7 @@
    "title": "The Verge",
    "body": "Apple announces new accessibility features",
    "semantic": {
-    "group": "g22",
+    "group": "g20",
     "group_title": null,
     "why": null
    }
@@ -424,7 +446,7 @@
    "title": "Ruth",
    "body": "thank you for story time!! the kids loved the reindeer book",
    "semantic": {
-    "group": "g23",
+    "group": "g21",
     "group_title": null,
     "why": null
    }
@@ -438,7 +460,7 @@
    "title": "CVS Pharmacy",
    "body": "Your prescription (atorvastatin) is ready for pickup",
    "semantic": {
-    "group": "g24",
+    "group": "g22",
     "group_title": null,
     "why": null
    }
@@ -452,7 +474,7 @@
    "title": "Chase",
    "body": "Your one-time code is 803722. Don't share it with anyone.",
    "semantic": {
-    "group": "g25",
+    "group": "g23",
     "group_title": null,
     "why": null
    }
@@ -479,7 +501,7 @@
      "previous_ids": [
       "person-23-n006"
      ],
-     "score": 0.802639,
+     "score": 0.902639,
      "threshold": 0.6,
      "gap_hours": 7.25,
      "references": []
@@ -495,7 +517,7 @@
    "title": "Weather",
    "body": "Rain starting around 4 PM",
    "semantic": {
-    "group": "g26",
+    "group": "g24",
     "group_title": null,
     "why": null
    }
@@ -509,7 +531,7 @@
    "title": "Joan",
    "body": "I'm only halfway through the book 😅 don't spoil it",
    "semantic": {
-    "group": "g27",
+    "group": "g25",
     "group_title": null,
     "why": null
    }
@@ -523,7 +545,7 @@
    "title": "FaceTime",
    "body": "Missed FaceTime call from Lily",
    "semantic": {
-    "group": "g28",
+    "group": "g26",
     "group_title": null,
     "why": null
    }
@@ -551,7 +573,7 @@
       "person-23-n001",
       "person-23-n012"
      ],
-     "score": 0.94139,
+     "score": 1.04139,
      "threshold": 0.6,
      "gap_hours": 7.666667,
      "references": []
@@ -567,7 +589,7 @@
    "title": "Netflix",
    "body": "Book adaptations you might like",
    "semantic": {
-    "group": "g29",
+    "group": "g27",
     "group_title": null,
     "why": null
    }
@@ -597,7 +619,7 @@
       "person-23-n004",
       "person-23-n008"
      ],
-     "score": 1.093861,
+     "score": 1.193861,
      "threshold": 0.6,
      "gap_hours": 9.5,
      "references": []
@@ -613,7 +635,7 @@
    "title": "AP News",
    "body": "Storm system brings heavy rain to the Northeast through Friday",
    "semantic": {
-    "group": "g26",
+    "group": "g24",
     "group_title": "Rain",
     "why": {
      "terms": [
@@ -624,7 +646,7 @@
      "previous_ids": [
       "person-23-n031"
      ],
-     "score": 0.607361,
+     "score": 0.649028,
      "threshold": 0.6,
      "gap_hours": 2.5,
      "references": []
@@ -654,7 +676,7 @@
      "previous_ids": [
       "person-23-n007"
      ],
-     "score": 0.947453,
+     "score": 1.047453,
      "threshold": 0.6,
      "gap_hours": 10.0,
      "references": []

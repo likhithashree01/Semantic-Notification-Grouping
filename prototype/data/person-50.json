@@ -1,0 +1,655 @@
+{
+ "history_id": "person-50",
+ "date": "2026-12-15",
+ "split": "test",
+ "persona": "Min-seo Park: 27-year-old Korean materials-science PhD student in Ann Arbor taking a stats course and flying home for winter break.",
+ "items": [
+  {
+   "id": "person-50-n001",
+   "timestamp": "2026-12-15T09:00:00-05:00",
+   "app": "Canvas",
+   "app_type": "task",
+   "sender": "STAT 601",
+   "title": "Homework 5",
+   "body": "Homework 5 (bootstrap and permutation tests) is due Thu 11:59 PM.",
+   "semantic": {
+    "group": "g0",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-50-n002",
+   "timestamp": "2026-12-15T09:01:00-05:00",
+   "app": "Canvas",
+   "app_type": "task",
+   "sender": "STAT 601",
+   "title": "Final Project Proposal",
+   "body": "One-page proposal due Fri Dec 18. Groups of 2 allowed.",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Homework 5",
+    "why": {
+     "terms": [],
+     "people": [
+      "stat"
+     ],
+     "similarity": 0.344005,
+     "previous_ids": [
+      "person-50-n001"
+     ],
+     "score": 0.744005,
+     "threshold": 0.6,
+     "gap_hours": 0.016667,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-50-n003",
+   "timestamp": "2026-12-15T10:05:00-05:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Prof. Daniel Hart",
+   "title": "#hart-lab",
+   "body": "@Min-seo you're up for group meeting Thursday. 20 min on the XRD results please",
+   "semantic": {
+    "group": "g1",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-50-n004",
+   "timestamp": "2026-12-15T10:30:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Hart group meeting",
+   "body": "Thu 10:00 AM - 2140 GG Brown",
+   "semantic": {
+    "group": "g1",
+    "group_title": "Group",
+    "why": {
+     "terms": [
+      "group"
+     ],
+     "people": [
+      "hart"
+     ],
+     "similarity": 0.55469,
+     "previous_ids": [
+      "person-50-n003"
+     ],
+     "score": 1.051654,
+     "threshold": 0.6,
+     "gap_hours": 0.416667,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-50-n005",
+   "timestamp": "2026-12-15T11:20:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Arjun Mehta",
+   "title": "Arjun Mehta",
+   "body": "Want to team up for the 601 project? I have a dataset on grain boundaries",
+   "semantic": {
+    "group": "g2",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-50-n006",
+   "timestamp": "2026-12-15T11:35:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Arjun Mehta",
+   "title": "Arjun Mehta",
+   "body": "Cool. I started a doc, sharing now",
+   "semantic": {
+    "group": "g2",
+    "group_title": "Arjun Mehta",
+    "why": {
+     "terms": [
+      "arjun",
+      "mehta"
+     ],
+     "people": [
+      "arjun",
+      "arjun mehta",
+      "mehta"
+     ],
+     "similarity": 0.561447,
+     "previous_ids": [
+      "person-50-n005"
+     ],
+     "score": 1.161447,
+     "threshold": 0.6,
+     "gap_hours": 0.25,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-50-n007",
+   "timestamp": "2026-12-15T11:37:00-05:00",
+   "app": "Google Docs",
+   "app_type": "work",
+   "sender": "Arjun Mehta",
+   "title": "Arjun Mehta shared a document",
+   "body": "\"601 proposal draft\" - Arjun Mehta shared a document with you",
+   "semantic": {
+    "group": "g2",
+    "group_title": "601",
+    "why": {
+     "terms": [
+      "601",
+      "arjun",
+      "mehta"
+     ],
+     "people": [
+      "arjun",
+      "mehta"
+     ],
+     "similarity": 0.669423,
+     "previous_ids": [
+      "person-50-n005",
+      "person-50-n006"
+     ],
+     "score": 1.236311,
+     "threshold": 0.6,
+     "gap_hours": 0.033333,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-50-n008",
+   "timestamp": "2026-12-15T13:00:00-05:00",
+   "app": "United",
+   "app_type": "travel",
+   "sender": "",
+   "title": "Booking confirmed",
+   "body": "DTW to ICN via SFO, Sat Dec 19. Confirmation K7QW2R.",
+   "semantic": {
+    "group": "g3",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-50-n009",
+   "timestamp": "2026-12-15T13:02:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "United Airlines",
+   "title": "Your trip confirmation - K7QW2R",
+   "body": "Thanks for booking. View your itinerary and add bags.",
+   "semantic": {
+    "group": "g3",
+    "group_title": "Confirmation K7QW2R",
+    "why": {
+     "terms": [
+      "booking",
+      "confirmation",
+      "k7qw2r"
+     ],
+     "people": [],
+     "similarity": 0.602847,
+     "previous_ids": [
+      "person-50-n008"
+     ],
+     "score": 0.802847,
+     "threshold": 0.6,
+     "gap_hours": 0.033333,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-50-n010",
+   "timestamp": "2026-12-15T13:20:00-05:00",
+   "app": "KakaoTalk",
+   "app_type": "chat",
+   "sender": "엄마",
+   "title": "엄마",
+   "body": "비행기 표 샀어? 몇 시에 도착해? 아빠가 공항 갈게",
+   "semantic": {
+    "group": "g4",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-50-n011",
+   "timestamp": "2026-12-15T13:45:00-05:00",
+   "app": "KakaoTalk",
+   "app_type": "chat",
+   "sender": "엄마",
+   "title": "엄마",
+   "body": "알았어~ 일요일 저녁 7시 반. 조심히 와",
+   "semantic": {
+    "group": "g4",
+    "group_title": "엄마",
+    "why": {
+     "terms": [],
+     "people": [
+      "엄마"
+     ],
+     "similarity": 0.911041,
+     "previous_ids": [
+      "person-50-n010"
+     ],
+     "score": 1.311041,
+     "threshold": 0.6,
+     "gap_hours": 0.416667,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-50-n012",
+   "timestamp": "2026-12-15T14:10:00-05:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Lucas Ferreira",
+   "title": "#hart-lab",
+   "body": "LN2 dewar is empty again, who's filling it today?",
+   "semantic": {
+    "group": "g1",
+    "group_title": "Hart-lab group",
+    "why": {
+     "terms": [
+      "hart-lab"
+     ],
+     "people": [
+      "#hart-lab"
+     ],
+     "similarity": 0.486733,
+     "previous_ids": [
+      "person-50-n003",
+      "person-50-n004"
+     ],
+     "score": 1.037927,
+     "threshold": 0.6,
+     "gap_hours": 3.666667,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-50-n013",
+   "timestamp": "2026-12-16T12:00:00-05:00",
+   "app": "Canvas",
+   "app_type": "task",
+   "sender": "STAT 601",
+   "title": "Announcement: Office hours moved",
+   "body": "Friday office hours are moved to 2-3 PM this week.",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Homework 5",
+    "why": {
+     "terms": [],
+     "people": [
+      "stat"
+     ],
+     "similarity": 0.324716,
+     "previous_ids": [
+      "person-50-n001",
+      "person-50-n002"
+     ],
+     "score": 0.702448,
+     "threshold": 0.6,
+     "gap_hours": 26.983333,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-50-n014",
+   "timestamp": "2026-12-16T12:14:00-05:00",
+   "app": "LinkedIn",
+   "app_type": "social",
+   "sender": "",
+   "title": "LinkedIn",
+   "body": "kev_runs viewed your profile",
+   "semantic": {
+    "group": "g5",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-50-n015",
+   "timestamp": "2026-12-16T13:08:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "Reuters",
+   "body": "Oil prices dip as supply concerns ease",
+   "semantic": {
+    "group": "g6",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-50-n016",
+   "timestamp": "2026-12-16T13:55:00-05:00",
+   "app": "YouTube",
+   "app_type": "social",
+   "sender": "",
+   "title": "YouTube",
+   "body": "New from a channel you follow: \"I tried every pizza in NYC\"",
+   "semantic": {
+    "group": "g7",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-50-n017",
+   "timestamp": "2026-12-16T16:30:00-05:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Prof. Daniel Hart",
+   "title": "Direct message",
+   "body": "Send me the slides tonight if you want feedback before tomorrow",
+   "semantic": {
+    "group": "g1",
+    "group_title": "Hart-lab group",
+    "why": {
+     "terms": [],
+     "people": [
+      "daniel",
+      "hart"
+     ],
+     "similarity": 0.38299,
+     "previous_ids": [
+      "person-50-n003",
+      "person-50-n004",
+      "person-50-n012"
+     ],
+     "score": 0.832264,
+     "threshold": 0.6,
+     "gap_hours": 26.333333,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-50-n018",
+   "timestamp": "2026-12-16T19:30:00-05:00",
+   "app": "KakaoTalk",
+   "app_type": "chat",
+   "sender": "Jiwoo Han",
+   "title": "Jiwoo Han",
+   "body": "언니 이번 주말에 훠궈 먹으러 갈래?",
+   "semantic": {
+    "group": "g4",
+    "group_title": "엄마",
+    "why": {
+     "terms": [],
+     "people": [],
+     "similarity": 0.732103,
+     "previous_ids": [
+      "person-50-n010",
+      "person-50-n011"
+     ],
+     "score": 0.729259,
+     "threshold": 0.6,
+     "gap_hours": 29.75,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-50-n019",
+   "timestamp": "2026-12-16T20:57:00-05:00",
+   "app": "Duolingo",
+   "app_type": "media",
+   "sender": "",
+   "title": "Duolingo",
+   "body": "🦉 Time for your Spanish lesson! Keep your 59-day streak",
+   "semantic": {
+    "group": "g8",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-50-n020",
+   "timestamp": "2026-12-16T22:10:00-05:00",
+   "app": "Todoist",
+   "app_type": "task",
+   "sender": "",
+   "title": "Finish HW5 Q3",
+   "body": "Permutation test simulation still left",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Permutation tests",
+    "why": {
+     "terms": [
+      "permutation",
+      "test"
+     ],
+     "people": [],
+     "similarity": 0.38076,
+     "previous_ids": [
+      "person-50-n001",
+      "person-50-n002",
+      "person-50-n013"
+     ],
+     "score": 1.151756,
+     "threshold": 0.6,
+     "gap_hours": 10.166667,
+     "references": [
+      "5"
+     ]
+    }
+   }
+  },
+  {
+   "id": "person-50-n021",
+   "timestamp": "2026-12-16T23:48:00-05:00",
+   "app": "Canvas",
+   "app_type": "task",
+   "sender": "STAT 601",
+   "title": "Submission confirmation: Homework 5",
+   "body": "You submitted Homework 5 at 11:47 PM.",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Homework permutation",
+    "why": {
+     "terms": [
+      "homework"
+     ],
+     "people": [
+      "stat"
+     ],
+     "similarity": 0.656091,
+     "previous_ids": [
+      "person-50-n001",
+      "person-50-n002",
+      "person-50-n013",
+      "person-50-n020"
+     ],
+     "score": 1.668284,
+     "threshold": 0.6,
+     "gap_hours": 1.633333,
+     "references": [
+      "5"
+     ]
+    }
+   }
+  },
+  {
+   "id": "person-50-n022",
+   "timestamp": "2026-12-17T08:00:00-05:00",
+   "app": "United",
+   "app_type": "travel",
+   "sender": "",
+   "title": "Schedule change",
+   "body": "Your SFO departure on Dec 19 moved to 11:40 AM. Review your connection.",
+   "semantic": {
+    "group": "g3",
+    "group_title": "SFO K7QW2R",
+    "why": {
+     "terms": [
+      "sfo"
+     ],
+     "people": [],
+     "similarity": 0.502857,
+     "previous_ids": [
+      "person-50-n008",
+      "person-50-n009"
+     ],
+     "score": 0.693369,
+     "threshold": 0.6,
+     "gap_hours": 42.966667,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-50-n023",
+   "timestamp": "2026-12-17T09:00:00-05:00",
+   "app": "Canvas",
+   "app_type": "task",
+   "sender": "STAT 601",
+   "title": "Reminder",
+   "body": "An assignment in STAT 601 is due soon.",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Homework permutation",
+    "why": {
+     "terms": [],
+     "people": [
+      "stat"
+     ],
+     "similarity": 0.551698,
+     "previous_ids": [
+      "person-50-n001",
+      "person-50-n002",
+      "person-50-n013",
+      "person-50-n020",
+      "person-50-n021"
+     ],
+     "score": 0.910762,
+     "threshold": 0.6,
+     "gap_hours": 9.2,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-50-n024",
+   "timestamp": "2026-12-17T09:45:00-05:00",
+   "app": "Venmo",
+   "app_type": "finance",
+   "sender": "Arjun Mehta",
+   "title": "Arjun Mehta requested $22.00",
+   "body": "Boba run + parking",
+   "semantic": {
+    "group": "g2",
+    "group_title": "601",
+    "why": {
+     "terms": [
+      "arjun",
+      "mehta"
+     ],
+     "people": [
+      "arjun",
+      "mehta"
+     ],
+     "similarity": 0.446448,
+     "previous_ids": [
+      "person-50-n005",
+      "person-50-n006",
+      "person-50-n007"
+     ],
+     "score": 1.027089,
+     "threshold": 0.6,
+     "gap_hours": 46.133333,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-50-n025",
+   "timestamp": "2026-12-17T11:15:00-05:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Lucas Ferreira",
+   "title": "Direct message",
+   "body": "Great talk. Can you send me the peak fitting script you mentioned?",
+   "semantic": {
+    "group": "g1",
+    "group_title": "Hart-lab Direct",
+    "why": {
+     "terms": [
+      "direct",
+      "message",
+      "send"
+     ],
+     "people": [
+      "direct message",
+      "ferreira",
+      "lucas"
+     ],
+     "similarity": 0.445142,
+     "previous_ids": [
+      "person-50-n003",
+      "person-50-n004",
+      "person-50-n012",
+      "person-50-n017"
+     ],
+     "score": 1.03595,
+     "threshold": 0.6,
+     "gap_hours": 18.75,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-50-n026",
+   "timestamp": "2026-12-17T15:00:00-05:00",
+   "app": "Google Docs",
+   "app_type": "work",
+   "sender": "Arjun Mehta",
+   "title": "Comment on 601 proposal draft",
+   "body": "Arjun: can you tighten the methods paragraph?",
+   "semantic": {
+    "group": "g2",
+    "group_title": "601 proposal",
+    "why": {
+     "terms": [
+      "601",
+      "arjun",
+      "draft",
+      "proposal"
+     ],
+     "people": [
+      "arjun",
+      "mehta"
+     ],
+     "similarity": 0.587515,
+     "previous_ids": [
+      "person-50-n005",
+      "person-50-n006",
+      "person-50-n007",
+      "person-50-n024"
+     ],
+     "score": 1.27264,
+     "threshold": 0.6,
+     "gap_hours": 5.25,
+     "references": []
+    }
+   }
+  }
+ ]
+}

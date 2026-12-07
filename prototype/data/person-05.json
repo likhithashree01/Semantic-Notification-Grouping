@@ -137,7 +137,7 @@
      "previous_ids": [
       "person-05-n001"
      ],
-     "score": 1.028183,
+     "score": 1.058738,
      "threshold": 0.6,
      "gap_hours": 1.833333,
      "references": []
@@ -167,7 +167,7 @@
      "previous_ids": [
       "person-05-n008"
      ],
-     "score": 1.04554,
+     "score": 1.053873,
      "threshold": 0.6,
      "gap_hours": 0.5,
      "references": []
@@ -236,7 +236,7 @@
      "previous_ids": [
       "person-05-n006"
      ],
-     "score": 0.638499,
+     "score": 0.667666,
      "threshold": 0.6,
      "gap_hours": 1.75,
      "references": []
@@ -282,7 +282,7 @@
       "person-05-n008",
       "person-05-n010"
      ],
-     "score": 1.160728,
+     "score": 1.184339,
      "threshold": 0.6,
      "gap_hours": 1.416667,
      "references": []
@@ -340,9 +340,21 @@
    "title": "ISO travel sig",
    "body": "Wed 2:00 PM · Admin 210",
    "semantic": {
-    "group": "g15",
-    "group_title": null,
-    "why": null
+    "group": "g0",
+    "group_title": "Lab 3311",
+    "why": {
+     "terms": [],
+     "people": [],
+     "similarity": 0.630654,
+     "previous_ids": [
+      "person-05-n001",
+      "person-05-n009"
+     ],
+     "score": 0.615022,
+     "threshold": 0.6,
+     "gap_hours": 3.333333,
+     "references": []
+    }
    }
   },
   {
@@ -354,7 +366,7 @@
    "title": "Starbucks",
    "body": "Double Star Day! Earn 2x Stars until 2 PM",
    "semantic": {
-    "group": "g16",
+    "group": "g15",
     "group_title": null,
     "why": null
    }
@@ -383,7 +395,7 @@
      "previous_ids": [
       "person-05-n011"
      ],
-     "score": 1.037382,
+     "score": 1.098493,
      "threshold": 0.6,
      "gap_hours": 3.666667,
      "references": []
@@ -399,7 +411,7 @@
    "title": "Uber Eats",
    "body": "Hungry? Get $10 off your next order",
    "semantic": {
-    "group": "g17",
+    "group": "g16",
     "group_title": null,
     "why": null
    }
@@ -413,7 +425,7 @@
    "title": "DM",
    "body": "rerun the ablation with 3 seeds? I can take seeds 2–3",
    "semantic": {
-    "group": "g18",
+    "group": "g17",
     "group_title": null,
     "why": null
    }
@@ -427,7 +439,7 @@
    "title": "Your weekly writing stats",
    "body": "You were more productive than 82% of users.",
    "semantic": {
-    "group": "g19",
+    "group": "g18",
     "group_title": null,
     "why": null
    }
@@ -441,7 +453,7 @@
    "title": "Service start request",
    "body": "Electric service at 48 Maple Ave starts Nov 21.",
    "semantic": {
-    "group": "g20",
+    "group": "g19",
     "group_title": null,
     "why": null
    }
@@ -455,7 +467,7 @@
    "title": "TikTok",
    "body": "nyc.eats posted a new video",
    "semantic": {
-    "group": "g21",
+    "group": "g20",
     "group_title": null,
     "why": null
    }
@@ -469,7 +481,7 @@
    "title": "Gary (landlord)",
    "body": "keys ready, can you pick up friday after 5?",
    "semantic": {
-    "group": "g22",
+    "group": "g21",
     "group_title": null,
     "why": null
    }
@@ -483,7 +495,7 @@
    "title": "NYT",
    "body": "Opinion: The case for a four-day school week",
    "semantic": {
-    "group": "g23",
+    "group": "g22",
     "group_title": null,
     "why": null
    }
@@ -510,7 +522,7 @@
      "previous_ids": [
       "person-05-n007"
      ],
-     "score": 0.854893,
+     "score": 0.954893,
      "threshold": 0.6,
      "gap_hours": 7.666667,
      "references": []
@@ -526,7 +538,7 @@
    "title": "Spotify",
    "body": "Try Premium Family free for 1 month",
    "semantic": {
-    "group": "g24",
+    "group": "g23",
     "group_title": null,
     "why": null
    }
@@ -540,7 +552,7 @@
    "title": "Instagram",
    "body": "543302 is your Instagram code.",
    "semantic": {
-    "group": "g25",
+    "group": "g24",
     "group_title": null,
     "why": null
    }
@@ -554,9 +566,22 @@
    "title": "Paper",
    "body": "Camera-ready: update Table 2, fix fig 3, add ack",
    "semantic": {
-    "group": "g26",
-    "group_title": null,
-    "why": null
+    "group": "g3",
+    "group_title": "Camera-ready",
+    "why": {
+     "terms": [
+      "camera-ready"
+     ],
+     "people": [],
+     "similarity": 0.488737,
+     "previous_ids": [
+      "person-05-n004"
+     ],
+     "score": 0.600973,
+     "threshold": 0.6,
+     "gap_hours": 9.0,
+     "references": []
+    }
    }
   },
   {
@@ -581,7 +606,7 @@
       "person-05-n010",
       "person-05-n016"
      ],
-     "score": 0.747655,
+     "score": 0.847655,
      "threshold": 0.6,
      "gap_hours": 6.833333,
      "references": []
@@ -597,7 +622,7 @@
    "title": "Newsday",
    "body": "LIRR delays expected this weekend for track work",
    "semantic": {
-    "group": "g27",
+    "group": "g25",
     "group_title": null,
     "why": null
    }
@@ -611,7 +636,7 @@
    "title": "Chase",
    "body": "Your one-time code is 694728. Don't share it with anyone.",
    "semantic": {
-    "group": "g28",
+    "group": "g26",
     "group_title": null,
     "why": null
    }
@@ -625,7 +650,7 @@
    "title": "Instagram",
    "body": "sana.k liked your photo",
    "semantic": {
-    "group": "g29",
+    "group": "g27",
     "group_title": null,
     "why": null
    }
@@ -639,7 +664,7 @@
    "title": "Lin",
    "body": "did you print the DS-160 page? they always ask for it",
    "semantic": {
-    "group": "g30",
+    "group": "g28",
     "group_title": null,
     "why": null
    }
@@ -653,9 +678,20 @@
    "title": "Uber Eats",
    "body": "Your favorite noodle place has 20% off tonight",
    "semantic": {
-    "group": "g31",
-    "group_title": null,
-    "why": null
+    "group": "g16",
+    "group_title": "Uber Eats",
+    "why": {
+     "terms": [],
+     "people": [],
+     "similarity": 0.665651,
+     "previous_ids": [
+      "person-05-n023"
+     ],
+     "score": 0.665651,
+     "threshold": 0.6,
+     "gap_hours": 6.05,
+     "references": []
+    }
    }
   },
   {
@@ -667,7 +703,7 @@
    "title": "Screen Time",
    "body": "Your screen time was down 52% last week, averaging 4h 12m a day.",
    "semantic": {
-    "group": "g32",
+    "group": "g29",
     "group_title": null,
     "why": null
    }
@@ -681,7 +717,7 @@
    "title": "Move",
    "body": "Change address on bank + USPS forwarding",
    "semantic": {
-    "group": "g33",
+    "group": "g30",
     "group_title": null,
     "why": null
    }
@@ -710,7 +746,7 @@
       "person-05-n011",
       "person-05-n022"
      ],
-     "score": 0.976731,
+     "score": 1.076731,
      "threshold": 0.6,
      "gap_hours": 7.75,
      "references": []
@@ -726,9 +762,22 @@
    "title": "Weather",
    "body": "Rain starting around 4 PM",
    "semantic": {
-    "group": "g34",
-    "group_title": null,
-    "why": null
+    "group": "g10",
+    "group_title": "Rain",
+    "why": {
+     "terms": [
+      "rain"
+     ],
+     "people": [],
+     "similarity": 0.573869,
+     "previous_ids": [
+      "person-05-n013"
+     ],
+     "score": 0.649028,
+     "threshold": 0.6,
+     "gap_hours": 11.5,
+     "references": []
+    }
    }
   },
   {
@@ -740,9 +789,24 @@
    "title": "Paper",
    "body": "Read review paper #2 (retrieval baselines)",
    "semantic": {
-    "group": "g35",
-    "group_title": null,
-    "why": null
+    "group": "g6",
+    "group_title": "Review papers",
+    "why": {
+     "terms": [
+      "paper",
+      "review"
+     ],
+     "people": [],
+     "similarity": 0.40083,
+     "previous_ids": [
+      "person-05-n007",
+      "person-05-n030"
+     ],
+     "score": 0.612929,
+     "threshold": 0.6,
+     "gap_hours": 5.333333,
+     "references": []
+    }
    }
   }
  ]

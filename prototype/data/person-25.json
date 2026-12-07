@@ -110,7 +110,7 @@
      "previous_ids": [
       "person-25-n002"
      ],
-     "score": 0.935549,
+     "score": 0.964716,
      "threshold": 0.6,
      "gap_hours": 1.75,
      "references": []
@@ -225,7 +225,7 @@
      "previous_ids": [
       "person-25-n013"
      ],
-     "score": 1.020742,
+     "score": 1.026298,
      "threshold": 0.6,
      "gap_hours": 0.333333,
      "references": []
@@ -256,7 +256,7 @@
       "person-25-n002",
       "person-25-n007"
      ],
-     "score": 0.622885,
+     "score": 0.683996,
      "threshold": 0.6,
      "gap_hours": 3.666667,
      "references": []
@@ -300,7 +300,7 @@
      "previous_ids": [
       "person-25-n010"
      ],
-     "score": 1.102626,
+     "score": 1.16096,
      "threshold": 0.6,
      "gap_hours": 3.5,
      "references": []
@@ -328,7 +328,7 @@
      "previous_ids": [
       "person-25-n006"
      ],
-     "score": 0.706347,
+     "score": 0.803569,
      "threshold": 0.6,
      "gap_hours": 5.833333,
      "references": []
@@ -358,7 +358,7 @@
       "person-25-n006",
       "person-25-n018"
      ],
-     "score": 0.789834,
+     "score": 0.791223,
      "threshold": 0.6,
      "gap_hours": 0.083333,
      "references": []
@@ -374,9 +374,22 @@
    "title": "Weather",
    "body": "Rain starting around 4 PM",
    "semantic": {
-    "group": "g13",
-    "group_title": null,
-    "why": null
+    "group": "g2",
+    "group_title": "Rain",
+    "why": {
+     "terms": [
+      "rain"
+     ],
+     "people": [],
+     "similarity": 0.573869,
+     "previous_ids": [
+      "person-25-n003"
+     ],
+     "score": 0.649028,
+     "threshold": 0.6,
+     "gap_hours": 7.033333,
+     "references": []
+    }
    }
   },
   {
@@ -401,7 +414,7 @@
       "person-25-n018",
       "person-25-n019"
      ],
-     "score": 0.810433,
+     "score": 0.820156,
      "threshold": 0.6,
      "gap_hours": 0.583333,
      "references": []
@@ -429,7 +442,7 @@
       "person-25-n019",
       "person-25-n021"
      ],
-     "score": 0.622169,
+     "score": 0.638836,
      "threshold": 0.6,
      "gap_hours": 1.0,
      "references": []
@@ -461,7 +474,7 @@
      "previous_ids": [
       "person-25-n001"
      ],
-     "score": 1.441807,
+     "score": 1.541807,
      "threshold": 0.6,
      "gap_hours": 9.666667,
      "references": []
@@ -488,7 +501,7 @@
      "previous_ids": [
       "person-25-n004"
      ],
-     "score": 0.617193,
+     "score": 0.717193,
      "threshold": 0.6,
      "gap_hours": 9.0,
      "references": []
@@ -517,7 +530,7 @@
       "person-25-n010",
       "person-25-n017"
      ],
-     "score": 0.645393,
+     "score": 0.720393,
      "threshold": 0.6,
      "gap_hours": 4.5,
      "references": []
@@ -549,7 +562,7 @@
       "person-25-n007",
       "person-25-n015"
      ],
-     "score": 0.908434,
+     "score": 1.005657,
      "threshold": 0.6,
      "gap_hours": 5.833333,
      "references": []
@@ -581,7 +594,7 @@
       "person-25-n017",
       "person-25-n025"
      ],
-     "score": 0.983288,
+     "score": 1.008288,
      "threshold": 0.6,
      "gap_hours": 1.5,
      "references": []
@@ -597,7 +610,7 @@
    "title": "Price drop: LGA → MDW",
    "body": "Dec 24 fares now $129.",
    "semantic": {
-    "group": "g14",
+    "group": "g13",
     "group_title": null,
     "why": null
    }
@@ -627,7 +640,7 @@
       "person-25-n013",
       "person-25-n014"
      ],
-     "score": 1.059433,
+     "score": 1.159433,
      "threshold": 0.6,
      "gap_hours": 9.333333,
      "references": []
@@ -659,7 +672,7 @@
       "person-25-n021",
       "person-25-n022"
      ],
-     "score": 0.794068,
+     "score": 0.894068,
      "threshold": 0.6,
      "gap_hours": 6.0,
      "references": []

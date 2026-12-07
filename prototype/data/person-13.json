@@ -110,7 +110,7 @@
      "previous_ids": [
       "person-13-n006"
      ],
-     "score": 0.984322,
+     "score": 0.989877,
      "threshold": 0.6,
      "gap_hours": 0.333333,
      "references": []
@@ -180,7 +180,7 @@
       "person-13-n006",
       "person-13-n007"
      ],
-     "score": 0.622797,
+     "score": 0.653353,
      "threshold": 0.6,
      "gap_hours": 1.833333,
      "references": []
@@ -222,7 +222,7 @@
      "previous_ids": [
       "person-13-n002"
      ],
-     "score": 0.600208,
+     "score": 0.686319,
      "threshold": 0.6,
      "gap_hours": 5.166667,
      "references": []
@@ -251,7 +251,7 @@
      "previous_ids": [
       "person-13-n009"
      ],
-     "score": 0.865988,
+     "score": 0.907655,
      "threshold": 0.6,
      "gap_hours": 2.5,
      "references": []
@@ -280,7 +280,7 @@
      "previous_ids": [
       "person-13-n008"
      ],
-     "score": 0.927872,
+     "score": 0.984816,
      "threshold": 0.6,
      "gap_hours": 3.416667,
      "references": []
@@ -326,7 +326,7 @@
       "person-13-n007",
       "person-13-n011"
      ],
-     "score": 1.122338,
+     "score": 1.175116,
      "threshold": 0.6,
      "gap_hours": 3.166667,
      "references": []
@@ -361,7 +361,7 @@
       "person-13-n011",
       "person-13-n017"
      ],
-     "score": 0.887076,
+     "score": 0.888464,
      "threshold": 0.6,
      "gap_hours": 0.083333,
      "references": []
@@ -448,7 +448,7 @@
       "person-13-n002",
       "person-13-n013"
      ],
-     "score": 0.819966,
+     "score": 0.892188,
      "threshold": 0.6,
      "gap_hours": 4.333333,
      "references": []
@@ -510,7 +510,7 @@
       "person-13-n017",
       "person-13-n018"
      ],
-     "score": 0.81126,
+     "score": 0.864038,
      "threshold": 0.6,
      "gap_hours": 3.166667,
      "references": []
@@ -542,7 +542,7 @@
       "person-13-n013",
       "person-13-n023"
      ],
-     "score": 1.047847,
+     "score": 1.070069,
      "threshold": 0.6,
      "gap_hours": 1.333333,
      "references": []
@@ -558,9 +558,24 @@
    "title": "Bridge engineering webinar",
    "body": "New research on sensor monitoring.",
    "semantic": {
-    "group": "g17",
-    "group_title": null,
-    "why": null
+    "group": "g6",
+    "group_title": "Bridge sensor",
+    "why": {
+     "terms": [
+      "bridge",
+      "sensor"
+     ],
+     "people": [],
+     "similarity": 0.413374,
+     "previous_ids": [
+      "person-13-n008",
+      "person-13-n015"
+     ],
+     "score": 0.673945,
+     "threshold": 0.6,
+     "gap_hours": 5.583333,
+     "references": []
+    }
    }
   },
   {
@@ -572,7 +587,7 @@
    "title": "Evite",
    "body": "3 new RSVPs for \"Ada & Tobi turn 8! 🎉\"",
    "semantic": {
-    "group": "g18",
+    "group": "g17",
     "group_title": null,
     "why": null
    }
@@ -586,7 +601,7 @@
    "title": "Uber Eats",
    "body": "Hungry? Get $10 off your next order",
    "semantic": {
-    "group": "g19",
+    "group": "g18",
     "group_title": null,
     "why": null
    }
@@ -601,22 +616,24 @@
    "body": "Rewrite broader impacts (CAREER)",
    "semantic": {
     "group": "g6",
-    "group_title": "CAREER broader",
+    "group_title": "CAREER bridge",
     "why": {
      "terms": [
       "broader",
       "career",
-      "impact"
+      "impact",
+      "research"
      ],
      "people": [],
-     "similarity": 0.627799,
+     "similarity": 0.524156,
      "previous_ids": [
       "person-13-n008",
-      "person-13-n015"
+      "person-13-n015",
+      "person-13-n028"
      ],
-     "score": 0.774708,
+     "score": 0.874708,
      "threshold": 0.6,
-     "gap_hours": 7.583333,
+     "gap_hours": 2.0,
      "references": []
     }
    }

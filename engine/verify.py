@@ -57,7 +57,7 @@ def main():
     payload = {
         'schema_version': 1,
         'verified_at_utc': datetime.now(timezone.utc).isoformat(),
-        'evaluation': 'Parameters selected on validation only; features fitted on training only. The existing test was previously inspected; these scores are exploratory. Pairwise metrics within person streams, including across midnight. Ambiguous records masked at scoring; full-stream cards reported separately.',
+        'evaluation': 'Parameters selected on validation only; features fitted on training only. Test is a fresh held-out set, authored blind to the engine after settings were frozen, evaluated once. Pairwise metrics within person streams, including across midnight. Ambiguous records masked at scoring; full-stream cards reported separately.',
         'dataset': {'total': sum(d.n for d in histories), 'train_histories': len(train), 'validation_histories': len(validation), 'validation_n': sum(d.n for d in validation),
                     'test_histories': len(held), 'train_n': sum(d.n for d in train),
                     'test_n': sum(d.n for d in held),

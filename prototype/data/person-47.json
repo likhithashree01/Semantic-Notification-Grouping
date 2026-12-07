@@ -1,7 +1,7 @@
 {
  "history_id": "person-47",
  "date": "2026-12-13",
- "split": "test",
+ "split": "validation",
  "persona": "Sora Ellis: fictional renter coordinating a repair and a different appointment",
  "items": [
   {
@@ -54,7 +54,7 @@
      "previous_ids": [
       "person-47-n001"
      ],
-     "score": 1.260552,
+     "score": 1.360552,
      "threshold": 0.6,
      "gap_hours": 24.0,
      "references": [
@@ -86,24 +86,24 @@
    "title": "Tuesday visits",
    "body": "The leak repair and meter reading both need access; can you confirm both?",
    "semantic": {
-    "group": "g0",
-    "group_title": "L90 leak",
+    "group": "g1",
+    "group_title": "Meter reading",
     "why": {
      "terms": [
-      "leak",
+      "meter",
+      "reading",
       "visit"
      ],
      "people": [
       "building"
      ],
-     "similarity": 0.555607,
+     "similarity": 0.506209,
      "previous_ids": [
-      "person-47-n001",
-      "person-47-n003"
+      "person-47-n002"
      ],
-     "score": 0.983323,
+     "score": 1.106209,
      "threshold": 0.6,
-     "gap_hours": 4.166667,
+     "gap_hours": 28.083333,
      "references": []
     }
    }
@@ -128,15 +128,14 @@
      "people": [
       "plumber"
      ],
-     "similarity": 0.821254,
+     "similarity": 0.834377,
      "previous_ids": [
       "person-47-n001",
-      "person-47-n003",
-      "person-47-n005"
+      "person-47-n003"
      ],
-     "score": 1.763455,
+     "score": 1.863455,
      "threshold": 0.6,
-     "gap_hours": 20.666667,
+     "gap_hours": 24.833333,
      "references": [
       "l90"
      ]
@@ -164,14 +163,13 @@
      "people": [
       "building"
      ],
-     "similarity": 0.77568,
+     "similarity": 0.809796,
      "previous_ids": [
       "person-47-n001",
       "person-47-n003",
-      "person-47-n005",
       "person-47-n006"
      ],
-     "score": 1.958137,
+     "score": 1.977582,
      "threshold": 0.6,
      "gap_hours": 1.166667,
      "references": [
@@ -189,9 +187,30 @@
    "title": "M91 access",
    "body": "Meter reading M91 in fifteen minutes; access required.",
    "semantic": {
-    "group": "g3",
-    "group_title": null,
-    "why": null
+    "group": "g1",
+    "group_title": "Reading access",
+    "why": {
+     "terms": [
+      "access",
+      "m91",
+      "meter",
+      "reading"
+     ],
+     "people": [
+      "meter"
+     ],
+     "similarity": 0.72607,
+     "previous_ids": [
+      "person-47-n002",
+      "person-47-n005"
+     ],
+     "score": 1.740039,
+     "threshold": 0.6,
+     "gap_hours": 22.583333,
+     "references": [
+      "m91"
+     ]
+    }
    }
   }
  ]

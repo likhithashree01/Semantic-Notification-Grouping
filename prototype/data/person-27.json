@@ -39,7 +39,7 @@
      "previous_ids": [
       "person-27-n001"
      ],
-     "score": 1.050434,
+     "score": 1.069879,
      "threshold": 0.6,
      "gap_hours": 1.166667,
      "references": []
@@ -182,7 +182,7 @@
      "previous_ids": [
       "person-27-n010"
      ],
-     "score": 1.219323,
+     "score": 1.220711,
      "threshold": 0.6,
      "gap_hours": 0.083333,
      "references": []
@@ -280,7 +280,7 @@
      "previous_ids": [
       "person-27-n004"
      ],
-     "score": 0.641372,
+     "score": 0.741372,
      "threshold": 0.6,
      "gap_hours": 7.0,
      "references": []
@@ -301,11 +301,11 @@
     "why": {
      "terms": [],
      "people": [],
-     "similarity": 0.708269,
+     "similarity": 0.70827,
      "previous_ids": [
       "person-27-n008"
      ],
-     "score": 0.60827,
+     "score": 0.70827,
      "threshold": 0.6,
      "gap_hours": 6.25,
      "references": []
@@ -333,7 +333,7 @@
      "previous_ids": [
       "person-27-n006"
      ],
-     "score": 0.652145,
+     "score": 0.752145,
      "threshold": 0.6,
      "gap_hours": 7.666667,
      "references": []
@@ -364,7 +364,7 @@
       "person-27-n010",
       "person-27-n011"
      ],
-     "score": 1.107674,
+     "score": 1.207674,
      "threshold": 0.6,
      "gap_hours": 6.416667,
      "references": []
@@ -410,7 +410,7 @@
      "previous_ids": [
       "person-27-n013"
      ],
-     "score": 1.073335,
+     "score": 1.173335,
      "threshold": 0.6,
      "gap_hours": 7.0,
      "references": []
@@ -438,7 +438,7 @@
       "person-27-n001",
       "person-27-n002"
      ],
-     "score": 0.797052,
+     "score": 0.897052,
      "threshold": 0.6,
      "gap_hours": 12.833333,
      "references": []
@@ -470,7 +470,7 @@
      "previous_ids": [
       "person-27-n012"
      ],
-     "score": 1.110131,
+     "score": 1.210131,
      "threshold": 0.6,
      "gap_hours": 8.5,
      "references": []
@@ -514,7 +514,7 @@
       "person-27-n006",
       "person-27-n019"
      ],
-     "score": 0.730045,
+     "score": 0.821712,
      "threshold": 0.6,
      "gap_hours": 5.5,
      "references": []

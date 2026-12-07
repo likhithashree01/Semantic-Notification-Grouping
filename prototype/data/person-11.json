@@ -67,7 +67,7 @@
      "previous_ids": [
       "person-11-n003"
      ],
-     "score": 0.728448,
+     "score": 0.736782,
      "threshold": 0.6,
      "gap_hours": 0.5,
      "references": []
@@ -194,7 +194,7 @@
       "person-11-n003",
       "person-11-n004"
      ],
-     "score": 0.648191,
+     "score": 0.695414,
      "threshold": 0.6,
      "gap_hours": 2.833333,
      "references": []
@@ -253,7 +253,7 @@
      "previous_ids": [
       "person-11-n007"
      ],
-     "score": 1.033277,
+     "score": 1.074943,
      "threshold": 0.6,
      "gap_hours": 2.5,
      "references": []
@@ -380,7 +380,7 @@
       "person-11-n004",
       "person-11-n012"
      ],
-     "score": 0.638698,
+     "score": 0.683142,
      "threshold": 0.6,
      "gap_hours": 2.666667,
      "references": []
@@ -415,7 +415,7 @@
       "person-11-n012",
       "person-11-n023"
      ],
-     "score": 1.175655,
+     "score": 1.177044,
      "threshold": 0.6,
      "gap_hours": 0.083333,
      "references": []
@@ -445,7 +445,7 @@
      "previous_ids": [
       "person-11-n005"
      ],
-     "score": 1.040485,
+     "score": 1.129374,
      "threshold": 0.6,
      "gap_hours": 5.333333,
      "references": []
@@ -520,7 +520,7 @@
       "person-11-n023",
       "person-11-n024"
      ],
-     "score": 0.928808,
+     "score": 0.952419,
      "threshold": 0.6,
      "gap_hours": 1.416667,
      "references": []
@@ -536,9 +536,20 @@
    "title": "Instagram",
    "body": "jdev_22 liked your photo",
    "semantic": {
-    "group": "g22",
-    "group_title": null,
-    "why": null
+    "group": "g20",
+    "group_title": "Instagram",
+    "why": {
+     "terms": [],
+     "people": [],
+     "similarity": 0.607847,
+     "previous_ids": [
+      "person-11-n027"
+     ],
+     "score": 0.607847,
+     "threshold": 0.6,
+     "gap_hours": 0.733333,
+     "references": []
+    }
    }
   },
   {
@@ -563,7 +574,7 @@
      "previous_ids": [
       "person-11-n001"
      ],
-     "score": 0.887225,
+     "score": 0.987225,
      "threshold": 0.6,
      "gap_hours": 9.0,
      "references": []
@@ -591,7 +602,7 @@
       "person-11-n005",
       "person-11-n025"
      ],
-     "score": 0.721679,
+     "score": 0.766123,
      "threshold": 0.6,
      "gap_hours": 2.666667,
      "references": []
@@ -607,7 +618,7 @@
    "title": "AP News",
    "body": "Storm system brings heavy rain to the Northeast through Friday",
    "semantic": {
-    "group": "g23",
+    "group": "g22",
     "group_title": null,
     "why": null
    }
@@ -621,7 +632,7 @@
    "title": "Weather",
    "body": "Rain starting around 4 PM",
    "semantic": {
-    "group": "g23",
+    "group": "g22",
     "group_title": "Rain",
     "why": {
      "terms": [
@@ -648,7 +659,7 @@
    "title": "Software Update",
    "body": "iOS 27.1 is available. Install tonight?",
    "semantic": {
-    "group": "g24",
+    "group": "g23",
     "group_title": null,
     "why": null
    }
@@ -677,7 +688,7 @@
      "previous_ids": [
       "person-11-n008"
      ],
-     "score": 1.171408,
+     "score": 1.271408,
      "threshold": 0.6,
      "gap_hours": 8.166667,
      "references": []
@@ -709,7 +720,7 @@
       "person-11-n025",
       "person-11-n032"
      ],
-     "score": 1.074489,
+     "score": 1.116155,
      "threshold": 0.6,
      "gap_hours": 2.5,
      "references": []
@@ -725,7 +736,7 @@
    "title": "Amazon",
    "body": "Your order \"girls black flats size 5\" has shipped",
    "semantic": {
-    "group": "g25",
+    "group": "g24",
     "group_title": null,
     "why": null
    }
@@ -739,7 +750,7 @@
    "title": "Local 12",
    "body": "School board approves new calendar for 2027",
    "semantic": {
-    "group": "g26",
+    "group": "g25",
     "group_title": null,
     "why": null
    }
@@ -753,7 +764,7 @@
    "title": "The Verge",
    "body": "Apple announces new accessibility features",
    "semantic": {
-    "group": "g27",
+    "group": "g26",
     "group_title": null,
     "why": null
    }
@@ -767,7 +778,7 @@
    "title": "Home",
    "body": "Thaw turkey Sunday night!!",
    "semantic": {
-    "group": "g28",
+    "group": "g27",
     "group_title": null,
     "why": null
    }
@@ -795,7 +806,7 @@
       "person-11-n001",
       "person-11-n031"
      ],
-     "score": 0.885701,
+     "score": 0.963478,
      "threshold": 0.6,
      "gap_hours": 4.666667,
      "references": []

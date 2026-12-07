@@ -39,7 +39,7 @@
      "previous_ids": [
       "person-02-n001"
      ],
-     "score": 0.694007,
+     "score": 0.694563,
      "threshold": 0.6,
      "gap_hours": 0.033333,
      "references": []
@@ -69,7 +69,7 @@
       "person-02-n001",
       "person-02-n002"
      ],
-     "score": 0.889084,
+     "score": 0.893251,
      "threshold": 0.6,
      "gap_hours": 0.25,
      "references": []
@@ -100,7 +100,7 @@
       "person-02-n002",
       "person-02-n003"
      ],
-     "score": 1.083369,
+     "score": 1.090869,
      "threshold": 0.6,
      "gap_hours": 0.45,
      "references": []
@@ -169,7 +169,7 @@
      "previous_ids": [
       "person-02-n007"
      ],
-     "score": 0.614985,
+     "score": 0.626096,
      "threshold": 0.6,
      "gap_hours": 0.666667,
      "references": []
@@ -257,7 +257,7 @@
       "person-02-n003",
       "person-02-n004"
      ],
-     "score": 0.926244,
+     "score": 1.026244,
      "threshold": 0.6,
      "gap_hours": 6.533333,
      "references": [
@@ -305,7 +305,7 @@
       "person-02-n004",
       "person-02-n013"
      ],
-     "score": 1.308714,
+     "score": 1.311491,
      "threshold": 0.6,
      "gap_hours": 0.166667,
      "references": [
@@ -396,7 +396,7 @@
       "person-02-n013",
       "person-02-n015"
      ],
-     "score": 0.620422,
+     "score": 0.639867,
      "threshold": 0.6,
      "gap_hours": 1.166667,
      "references": []
@@ -425,7 +425,7 @@
      "previous_ids": [
       "person-02-n010"
      ],
-     "score": 0.939445,
+     "score": 0.975556,
      "threshold": 0.6,
      "gap_hours": 2.166667,
      "references": []
@@ -470,7 +470,7 @@
      "previous_ids": [
       "person-02-n022"
      ],
-     "score": 1.173602,
+     "score": 1.174713,
      "threshold": 0.6,
      "gap_hours": 0.066667,
      "references": []
@@ -497,7 +497,7 @@
      "previous_ids": [
       "person-02-n014"
      ],
-     "score": 0.605694,
+     "score": 0.649028,
      "threshold": 0.6,
      "gap_hours": 2.6,
      "references": []
@@ -555,7 +555,7 @@
      "previous_ids": [
       "person-02-n025"
      ],
-     "score": 0.863255,
+     "score": 0.864644,
      "threshold": 0.6,
      "gap_hours": 0.083333,
      "references": []
@@ -658,7 +658,7 @@
       "person-02-n015",
       "person-02-n020"
      ],
-     "score": 0.628373,
+     "score": 0.682539,
      "threshold": 0.6,
      "gap_hours": 3.25,
      "references": []
@@ -690,7 +690,7 @@
       "person-02-n010",
       "person-02-n021"
      ],
-     "score": 1.276041,
+     "score": 1.340763,
      "threshold": 0.6,
      "gap_hours": 3.883333,
      "references": []
@@ -740,7 +740,7 @@
       "person-02-n020",
       "person-02-n033"
      ],
-     "score": 1.581655,
+     "score": 1.610822,
      "threshold": 0.6,
      "gap_hours": 1.75,
      "references": [
@@ -809,7 +809,7 @@
       "person-02-n033",
       "person-02-n036"
      ],
-     "score": 0.994869,
+     "score": 1.009036,
      "threshold": 0.6,
      "gap_hours": 0.85,
      "references": []
@@ -879,7 +879,7 @@
      "previous_ids": [
       "person-02-n005"
      ],
-     "score": 0.758541,
+     "score": 0.858541,
      "threshold": 0.6,
      "gap_hours": 11.416667,
      "references": []
@@ -912,7 +912,7 @@
      "previous_ids": [
       "person-02-n011"
      ],
-     "score": 1.332776,
+     "score": 1.432776,
      "threshold": 0.6,
      "gap_hours": 8.833333,
      "references": []
@@ -959,7 +959,7 @@
       "person-02-n022",
       "person-02-n023"
      ],
-     "score": 1.23389,
+     "score": 1.33389,
      "threshold": 0.6,
      "gap_hours": 7.516667,
      "references": []
@@ -989,9 +989,20 @@
    "title": "Instagram",
    "body": "jdev_22 liked your photo",
    "semantic": {
-    "group": "g29",
-    "group_title": null,
-    "why": null
+    "group": "g10",
+    "group_title": "Instagram",
+    "why": {
+     "terms": [],
+     "people": [],
+     "similarity": 0.607847,
+     "previous_ids": [
+      "person-02-n017"
+     ],
+     "score": 0.607847,
+     "threshold": 0.6,
+     "gap_hours": 9.6,
+     "references": []
+    }
    }
   },
   {
@@ -1016,7 +1027,7 @@
      "previous_ids": [
       "person-02-n029"
      ],
-     "score": 0.93324,
+     "score": 1.03324,
      "threshold": 0.6,
      "gap_hours": 7.133333,
      "references": []
@@ -1032,7 +1043,7 @@
    "title": "Target",
    "body": "Circle Week starts now: up to 40% off home essentials",
    "semantic": {
-    "group": "g30",
+    "group": "g29",
     "group_title": null,
     "why": null
    }
@@ -1059,7 +1070,7 @@
       "person-02-n011",
       "person-02-n044"
      ],
-     "score": 0.744738,
+     "score": 0.790015,
      "threshold": 0.6,
      "gap_hours": 2.716667,
      "references": []
@@ -1075,7 +1086,7 @@
    "title": "Chase",
    "body": "Your one-time code is 581222. Don't share it with anyone.",
    "semantic": {
-    "group": "g31",
+    "group": "g30",
     "group_title": null,
     "why": null
    }
@@ -1113,7 +1124,7 @@
       "person-02-n036",
       "person-02-n039"
      ],
-     "score": 0.864143,
+     "score": 0.936087,
      "threshold": 0.6,
      "gap_hours": 4.316667,
      "references": []

@@ -1,7 +1,7 @@
 {
  "history_id": "person-44",
  "date": "2026-12-10",
- "split": "test",
+ "split": "validation",
  "persona": "Devika Park: fictional customer returning a kettle and receiving a toaster",
  "items": [
   {
@@ -54,7 +54,7 @@
      "previous_ids": [
       "person-44-n001"
      ],
-     "score": 1.298468,
+     "score": 1.315135,
      "threshold": 0.6,
      "gap_hours": 1.0,
      "references": [
@@ -84,7 +84,7 @@
      "previous_ids": [
       "person-44-n002"
      ],
-     "score": 1.373064,
+     "score": 1.389731,
      "threshold": 0.6,
      "gap_hours": 1.0,
      "references": [
@@ -96,11 +96,11 @@
   {
    "id": "person-44-n005",
    "timestamp": "2026-12-10T10:08:00-05:00",
-   "app": "Microsoft",
-   "app_type": "system",
+   "app": "News",
+   "app_type": "news",
    "sender": "",
-   "title": "Microsoft",
-   "body": "Use 268814 to verify your Microsoft account.",
+   "title": "ESPN",
+   "body": "Knicks win in overtime behind 41-point night",
    "semantic": {
     "group": "g2",
     "group_title": null,
@@ -145,7 +145,7 @@
       "person-44-n002",
       "person-44-n004"
      ],
-     "score": 0.737675,
+     "score": 0.755175,
      "threshold": 0.6,
      "gap_hours": 1.05,
      "references": []
@@ -155,11 +155,11 @@
   {
    "id": "person-44-n008",
    "timestamp": "2026-12-10T16:07:00-05:00",
-   "app": "LinkedIn",
-   "app_type": "social",
+   "app": "Weather",
+   "app_type": "system",
    "sender": "",
-   "title": "LinkedIn",
-   "body": "mila.paints viewed your profile",
+   "title": "Weather",
+   "body": "Wind advisory in effect until 8 PM",
    "semantic": {
     "group": "g4",
     "group_title": null,
@@ -168,12 +168,12 @@
   },
   {
    "id": "person-44-n009",
-   "timestamp": "2026-12-10T18:46:00-05:00",
-   "app": "Find My",
-   "app_type": "system",
+   "timestamp": "2026-12-10T19:21:00-05:00",
+   "app": "News",
+   "app_type": "news",
    "sender": "",
-   "title": "Find My",
-   "body": "AirPods Pro left behind",
+   "title": "NPR",
+   "body": "Measles cases rise in three states, health officials say",
    "semantic": {
     "group": "g5",
     "group_title": null,
@@ -182,12 +182,12 @@
   },
   {
    "id": "person-44-n010",
-   "timestamp": "2026-12-10T19:21:00-05:00",
-   "app": "News",
-   "app_type": "news",
+   "timestamp": "2026-12-11T02:24:00-05:00",
+   "app": "iCloud",
+   "app_type": "system",
    "sender": "",
-   "title": "BBC News",
-   "body": "Scientists report record low sea ice for November",
+   "title": "iCloud",
+   "body": "iCloud storage is almost full",
    "semantic": {
     "group": "g6",
     "group_title": null,
@@ -197,11 +197,11 @@
   {
    "id": "person-44-n011",
    "timestamp": "2026-12-11T07:04:00-05:00",
-   "app": "Photos",
+   "app": "Battery",
    "app_type": "system",
    "sender": "",
-   "title": "Photos",
-   "body": "You have a new memory: \"Fall Weekends\"",
+   "title": "Low Battery",
+   "body": "20% battery remaining",
    "semantic": {
     "group": "g7",
     "group_title": null,
@@ -214,8 +214,8 @@
    "app": "News",
    "app_type": "news",
    "sender": "",
-   "title": "WSJ",
-   "body": "Stocks close mixed as investors weigh jobs data",
+   "title": "CNN",
+   "body": "Supreme Court agrees to hear major data privacy case",
    "semantic": {
     "group": "g8",
     "group_title": null,
@@ -225,11 +225,11 @@
   {
    "id": "person-44-n013",
    "timestamp": "2026-12-11T07:38:00-05:00",
-   "app": "News",
-   "app_type": "news",
+   "app": "Instagram",
+   "app_type": "social",
    "sender": "",
-   "title": "Reuters",
-   "body": "Oil prices dip as supply concerns ease",
+   "title": "Instagram",
+   "body": "mila.paints and 48 others liked your story",
    "semantic": {
     "group": "g9",
     "group_title": null,
@@ -262,7 +262,7 @@
       "person-44-n001",
       "person-44-n003"
      ],
-     "score": 1.6614,
+     "score": 1.7614,
      "threshold": 0.6,
      "gap_hours": 24.0,
      "references": [
@@ -294,7 +294,7 @@
       "person-44-n004",
       "person-44-n007"
      ],
-     "score": 1.424838,
+     "score": 1.524838,
      "threshold": 0.6,
      "gap_hours": 22.95,
      "references": [

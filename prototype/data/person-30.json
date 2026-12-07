@@ -126,7 +126,7 @@
      "previous_ids": [
       "person-30-n007"
      ],
-     "score": 1.254526,
+     "score": 1.255915,
      "threshold": 0.6,
      "gap_hours": 0.083333,
      "references": []
@@ -159,7 +159,7 @@
      "previous_ids": [
       "person-30-n004"
      ],
-     "score": 1.218543,
+     "score": 1.264377,
      "threshold": 0.6,
      "gap_hours": 2.75,
      "references": []
@@ -188,7 +188,7 @@
       "person-30-n004",
       "person-30-n009"
      ],
-     "score": 0.61862,
+     "score": 0.620009,
      "threshold": 0.6,
      "gap_hours": 0.083333,
      "references": []
@@ -247,7 +247,7 @@
      "previous_ids": [
       "person-30-n012"
      ],
-     "score": 1.290188,
+     "score": 1.292965,
      "threshold": 0.6,
      "gap_hours": 0.166667,
      "references": []
@@ -306,7 +306,7 @@
       "person-30-n009",
       "person-30-n010"
      ],
-     "score": 0.852832,
+     "score": 0.897276,
      "threshold": 0.6,
      "gap_hours": 2.666667,
      "references": []
@@ -337,7 +337,7 @@
      "previous_ids": [
       "person-30-n003"
      ],
-     "score": 1.12308,
+     "score": 1.22308,
      "threshold": 0.6,
      "gap_hours": 7.583333,
      "references": []
@@ -395,7 +395,7 @@
      "previous_ids": [
       "person-30-n011"
      ],
-     "score": 0.957408,
+     "score": 1.039352,
      "threshold": 0.6,
      "gap_hours": 4.916667,
      "references": []
@@ -425,9 +425,23 @@
    "title": "Room checks Thursday",
    "body": "RAs will check rooms from 6–9 PM.",
    "semantic": {
-    "group": "g14",
-    "group_title": null,
-    "why": null
+    "group": "g6",
+    "group_title": "Roomie check",
+    "why": {
+     "terms": [
+      "check"
+     ],
+     "people": [],
+     "similarity": 0.43376,
+     "previous_ids": [
+      "person-30-n007",
+      "person-30-n008"
+     ],
+     "score": 0.622897,
+     "threshold": 0.6,
+     "gap_hours": 7.916667,
+     "references": []
+    }
    }
   },
   {
@@ -456,7 +470,7 @@
       "person-30-n010",
       "person-30-n016"
      ],
-     "score": 1.049854,
+     "score": 1.144299,
      "threshold": 0.6,
      "gap_hours": 5.666667,
      "references": []
@@ -472,7 +486,7 @@
    "title": "TikTok",
    "body": "theatrekid posted \"tech week be like\"",
    "semantic": {
-    "group": "g15",
+    "group": "g14",
     "group_title": null,
     "why": null
    }
@@ -486,7 +500,7 @@
    "title": "Instagram",
    "body": "uni.theater posted \"opening night is FRIDAY 🎭\"",
    "semantic": {
-    "group": "g16",
+    "group": "g15",
     "group_title": null,
     "why": null
    }
@@ -500,7 +514,7 @@
    "title": "laundry",
    "body": "10 PM",
    "semantic": {
-    "group": "g17",
+    "group": "g16",
     "group_title": null,
     "why": null
    }
@@ -528,7 +542,7 @@
       "person-30-n012",
       "person-30-n013"
      ],
-     "score": 0.728879,
+     "score": 0.828879,
      "threshold": 0.6,
      "gap_hours": 9.5,
      "references": []
@@ -561,7 +575,7 @@
       "person-30-n013",
       "person-30-n027"
      ],
-     "score": 1.135743,
+     "score": 1.157966,
      "threshold": 0.6,
      "gap_hours": 1.333333,
      "references": []

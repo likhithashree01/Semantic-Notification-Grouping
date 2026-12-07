@@ -1,0 +1,471 @@
+{
+ "history_id": "person-55",
+ "date": "2026-12-20",
+ "split": "test",
+ "persona": "Ramesh Iyer: 58-year-old retired engineer in Jersey City who manages his own three-unit rental building.",
+ "items": [
+  {
+   "id": "person-55-n001",
+   "timestamp": "2026-12-20T08:10:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Carla Mendes",
+   "title": "Carla Mendes",
+   "body": "Good morning Mr. Iyer, water under the kitchen sink again, cabinet floor is soaked",
+   "semantic": {
+    "group": "g0",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-55-n002",
+   "timestamp": "2026-12-20T08:25:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Rivera Plumbing",
+   "title": "Rivera Plumbing",
+   "body": "Sunday emergency rate $180 + parts. Can be at 42 Pavonia Ave by 1pm. Confirm?",
+   "semantic": {
+    "group": "g1",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-55-n003",
+   "timestamp": "2026-12-20T08:31:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Carla Mendes",
+   "title": "Carla Mendes",
+   "body": "Ok I will be home, thank you",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Mendes",
+    "why": {
+     "terms": [
+      "carla",
+      "mende"
+     ],
+     "people": [
+      "carla",
+      "carla mendes",
+      "mendes"
+     ],
+     "similarity": 0.484751,
+     "previous_ids": [
+      "person-55-n001"
+     ],
+     "score": 1.084751,
+     "threshold": 0.6,
+     "gap_hours": 0.35,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-55-n004",
+   "timestamp": "2026-12-20T09:30:00-05:00",
+   "app": "Zillow",
+   "app_type": "work",
+   "sender": "",
+   "title": "New rental application",
+   "body": "Jordan Pierce applied for 42 Pavonia Ave #3. Screening report is ready.",
+   "semantic": {
+    "group": "g2",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-55-n005",
+   "timestamp": "2026-12-20T10:15:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Ben Kowalczyk",
+   "title": "Ben Kowalczyk",
+   "body": "So sorry about December, paycheck got delayed. Ok if I send half Tuesday and half Friday?",
+   "semantic": {
+    "group": "g3",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-55-n006",
+   "timestamp": "2026-12-20T11:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Meera Shah CPA",
+   "title": "Q4 estimate - please review",
+   "body": "Attached is your 1040-ES voucher. Suggested payment $3,150 by Jan 15.",
+   "semantic": {
+    "group": "g4",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-55-n007",
+   "timestamp": "2026-12-20T11:05:00-05:00",
+   "app": "Todoist",
+   "app_type": "task",
+   "sender": "",
+   "title": "Pay Q4 estimated tax",
+   "body": "Due Jan 15 - see Meera's email",
+   "semantic": {
+    "group": "g4",
+    "group_title": "Q4 estimate - please review",
+    "why": {
+     "terms": [],
+     "people": [
+      "meera"
+     ],
+     "similarity": 0.619084,
+     "previous_ids": [
+      "person-55-n006"
+     ],
+     "score": 1.019084,
+     "threshold": 0.6,
+     "gap_hours": 0.083333,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-55-n008",
+   "timestamp": "2026-12-20T12:20:00-05:00",
+   "app": "Amazon",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Delivered",
+   "body": "Kidde smoke + CO detector (3-pack) was delivered.",
+   "semantic": {
+    "group": "g5",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-55-n009",
+   "timestamp": "2026-12-20T13:55:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Rivera Plumbing",
+   "title": "Rivera Plumbing",
+   "body": "Replaced P-trap and supply line. Cabinet base is swollen, may need replacing later.",
+   "semantic": {
+    "group": "g1",
+    "group_title": "Rivera Plumbing",
+    "why": {
+     "terms": [
+      "plumbing",
+      "rivera"
+     ],
+     "people": [
+      "plumbing",
+      "rivera",
+      "rivera plumbing"
+     ],
+     "similarity": 0.539013,
+     "previous_ids": [
+      "person-55-n002"
+     ],
+     "score": 1.139012,
+     "threshold": 0.6,
+     "gap_hours": 5.5,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-55-n010",
+   "timestamp": "2026-12-20T14:10:00-05:00",
+   "app": "Square",
+   "app_type": "finance",
+   "sender": "Rivera Plumbing",
+   "title": "Receipt",
+   "body": "$236.40 paid to Rivera Plumbing.",
+   "semantic": {
+    "group": "g1",
+    "group_title": "Rivera Plumbing",
+    "why": {
+     "terms": [
+      "plumbing",
+      "rivera"
+     ],
+     "people": [
+      "plumbing",
+      "rivera"
+     ],
+     "similarity": 0.690445,
+     "previous_ids": [
+      "person-55-n002",
+      "person-55-n009"
+     ],
+     "score": 1.283349,
+     "threshold": 0.6,
+     "gap_hours": 0.25,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-55-n011",
+   "timestamp": "2026-12-20T15:40:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Suresh Iyer",
+   "title": "Suresh",
+   "body": "Amma is asking if you're coming for Pongal this year",
+   "semantic": {
+    "group": "g6",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-55-n012",
+   "timestamp": "2026-12-21T10:00:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Jordan Pierce",
+   "title": "Jordan Pierce",
+   "body": "Hi, just checking if you had a chance to review my application?",
+   "semantic": {
+    "group": "g2",
+    "group_title": "Application",
+    "why": {
+     "terms": [
+      "application",
+      "jordan",
+      "pierce"
+     ],
+     "people": [
+      "jordan",
+      "pierce"
+     ],
+     "similarity": 0.455224,
+     "previous_ids": [
+      "person-55-n004"
+     ],
+     "score": 1.055224,
+     "threshold": 0.6,
+     "gap_hours": 24.5,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-55-n013",
+   "timestamp": "2026-12-21T11:30:00-05:00",
+   "app": "DocuSign",
+   "app_type": "work",
+   "sender": "",
+   "title": "Envelope sent",
+   "body": "\"Lease - 42 Pavonia #3 - Pierce\" was sent to Jordan Pierce.",
+   "semantic": {
+    "group": "g2",
+    "group_title": "Application Pavonia",
+    "why": {
+     "terms": [
+      "jordan",
+      "pavonia",
+      "pierce"
+     ],
+     "people": [
+      "jordan",
+      "pierce"
+     ],
+     "similarity": 0.641525,
+     "previous_ids": [
+      "person-55-n004",
+      "person-55-n012"
+     ],
+     "score": 1.068994,
+     "threshold": 0.6,
+     "gap_hours": 1.5,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-55-n014",
+   "timestamp": "2026-12-21T16:45:00-05:00",
+   "app": "DocuSign",
+   "app_type": "work",
+   "sender": "",
+   "title": "Completed",
+   "body": "All parties have signed \"Lease - 42 Pavonia #3 - Pierce\".",
+   "semantic": {
+    "group": "g2",
+    "group_title": "Application Pavonia",
+    "why": {
+     "terms": [
+      "lease",
+      "pavonia",
+      "pierce"
+     ],
+     "people": [
+      "pierce"
+     ],
+     "similarity": 0.725161,
+     "previous_ids": [
+      "person-55-n004",
+      "person-55-n012",
+      "person-55-n013"
+     ],
+     "score": 1.008964,
+     "threshold": 0.6,
+     "gap_hours": 5.25,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-55-n015",
+   "timestamp": "2026-12-21T18:30:00-05:00",
+   "app": "Zelle",
+   "app_type": "finance",
+   "sender": "",
+   "title": "You received $40.00",
+   "body": "Vikram Rao sent you $40.00 - \"cricket club dues\"",
+   "semantic": {
+    "group": "g7",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-55-n016",
+   "timestamp": "2026-12-21T20:00:00-05:00",
+   "app": "Chase",
+   "app_type": "finance",
+   "sender": "",
+   "title": "Payment scheduled",
+   "body": "$3,150.00 to US TREASURY 1040ES scheduled for Dec 28.",
+   "semantic": {
+    "group": "g4",
+    "group_title": "Payment 150",
+    "why": {
+     "terms": [
+      "150",
+      "payment"
+     ],
+     "people": [],
+     "similarity": 0.550549,
+     "previous_ids": [
+      "person-55-n006",
+      "person-55-n007"
+     ],
+     "score": 0.778247,
+     "threshold": 0.6,
+     "gap_hours": 32.916667,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-55-n017",
+   "timestamp": "2026-12-22T08:00:00-05:00",
+   "app": "Zelle",
+   "app_type": "finance",
+   "sender": "",
+   "title": "You received $975.00",
+   "body": "Ben Kowalczyk sent you $975.00 - \"Dec rent part 1\"",
+   "semantic": {
+    "group": "g3",
+    "group_title": "Ben Kowalczyk",
+    "why": {
+     "terms": [
+      "ben",
+      "kowalczyk"
+     ],
+     "people": [
+      "ben",
+      "kowalczyk"
+     ],
+     "similarity": 0.448829,
+     "previous_ids": [
+      "person-55-n005"
+     ],
+     "score": 1.048829,
+     "threshold": 0.6,
+     "gap_hours": 45.75,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-55-n018",
+   "timestamp": "2026-12-22T08:02:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Ben Kowalczyk",
+   "title": "Ben Kowalczyk",
+   "body": "Sent the first half. Thanks for working with me",
+   "semantic": {
+    "group": "g3",
+    "group_title": "Half sent",
+    "why": {
+     "terms": [
+      "ben",
+      "half",
+      "kowalczyk",
+      "sent"
+     ],
+     "people": [
+      "ben",
+      "ben kowalczyk",
+      "kowalczyk"
+     ],
+     "similarity": 0.582845,
+     "previous_ids": [
+      "person-55-n005",
+      "person-55-n017"
+     ],
+     "score": 1.225017,
+     "threshold": 0.6,
+     "gap_hours": 0.033333,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-55-n019",
+   "timestamp": "2026-12-22T09:15:00-05:00",
+   "app": "Zelle",
+   "app_type": "finance",
+   "sender": "",
+   "title": "You received $4,200.00",
+   "body": "Jordan Pierce sent you $4,200.00 - \"Security + Jan rent\"",
+   "semantic": {
+    "group": "g2",
+    "group_title": "Application Pavonia",
+    "why": {
+     "terms": [
+      "jordan",
+      "pierce",
+      "sent"
+     ],
+     "people": [
+      "jordan",
+      "pierce"
+     ],
+     "similarity": 0.600796,
+     "previous_ids": [
+      "person-55-n004",
+      "person-55-n012",
+      "person-55-n013",
+      "person-55-n014"
+     ],
+     "score": 1.014352,
+     "threshold": 0.6,
+     "gap_hours": 16.5,
+     "references": []
+    }
+   }
+  }
+ ]
+}

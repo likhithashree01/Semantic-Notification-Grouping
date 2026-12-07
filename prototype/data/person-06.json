@@ -67,7 +67,7 @@
      "previous_ids": [
       "person-06-n001"
      ],
-     "score": 0.741242,
+     "score": 0.760687,
      "threshold": 0.6,
      "gap_hours": 1.166667,
      "references": []
@@ -109,7 +109,7 @@
      "previous_ids": [
       "person-06-n005"
      ],
-     "score": 0.706292,
+     "score": 0.713236,
      "threshold": 0.6,
      "gap_hours": 0.416667,
      "references": []
@@ -150,7 +150,7 @@
      "previous_ids": [
       "person-06-n007"
      ],
-     "score": 0.74757,
+     "score": 0.753126,
      "threshold": 0.6,
      "gap_hours": 0.333333,
      "references": []
@@ -179,7 +179,7 @@
       "person-06-n005",
       "person-06-n006"
      ],
-     "score": 0.7528,
+     "score": 0.769467,
      "threshold": 0.6,
      "gap_hours": 1.0,
      "references": []
@@ -207,7 +207,7 @@
      "previous_ids": [
       "person-06-n003"
      ],
-     "score": 0.72269,
+     "score": 0.764356,
      "threshold": 0.6,
      "gap_hours": 2.5,
      "references": []
@@ -251,7 +251,7 @@
      "previous_ids": [
       "person-06-n011"
      ],
-     "score": 1.089941,
+     "score": 1.094108,
      "threshold": 0.6,
      "gap_hours": 0.25,
      "references": []
@@ -281,7 +281,7 @@
      "previous_ids": [
       "person-06-n002"
      ],
-     "score": 0.940861,
+     "score": 1.018638,
      "threshold": 0.6,
      "gap_hours": 4.666667,
      "references": []
@@ -310,7 +310,7 @@
       "person-06-n002",
       "person-06-n013"
      ],
-     "score": 0.763629,
+     "score": 0.763906,
      "threshold": 0.6,
      "gap_hours": 0.016667,
      "references": []
@@ -358,7 +358,7 @@
       "person-06-n006",
       "person-06-n009"
      ],
-     "score": 1.144662,
+     "score": 1.191884,
      "threshold": 0.6,
      "gap_hours": 2.833333,
      "references": []
@@ -404,7 +404,7 @@
       "person-06-n011",
       "person-06-n012"
      ],
-     "score": 0.982318,
+     "score": 1.040652,
      "threshold": 0.6,
      "gap_hours": 3.5,
      "references": []
@@ -436,7 +436,7 @@
       "person-06-n009",
       "person-06-n016"
      ],
-     "score": 0.621207,
+     "score": 0.665651,
      "threshold": 0.6,
      "gap_hours": 2.666667,
      "references": []
@@ -538,7 +538,7 @@
       "person-06-n003",
       "person-06-n010"
      ],
-     "score": 1.006834,
+     "score": 1.106834,
      "threshold": 0.6,
      "gap_hours": 8.333333,
      "references": []
@@ -554,9 +554,24 @@
    "title": "Chewy",
    "body": "Biscuit's food autoship arrives Tuesday",
    "semantic": {
-    "group": "g13",
-    "group_title": null,
-    "why": null
+    "group": "g1",
+    "group_title": "Biscuit",
+    "why": {
+     "terms": [
+      "biscuit"
+     ],
+     "people": [],
+     "similarity": 0.539967,
+     "previous_ids": [
+      "person-06-n002",
+      "person-06-n013",
+      "person-06-n014"
+     ],
+     "score": 0.617713,
+     "threshold": 0.6,
+     "gap_hours": 7.566667,
+     "references": []
+    }
    }
   },
   {
@@ -568,7 +583,7 @@
    "title": "Bass strings BOGO",
    "body": "This weekend only.",
    "semantic": {
-    "group": "g14",
+    "group": "g13",
     "group_title": null,
     "why": null
    }
@@ -582,9 +597,20 @@
    "title": "Instagram",
    "body": "thevelvetroom mentioned you in their story",
    "semantic": {
-    "group": "g15",
-    "group_title": null,
-    "why": null
+    "group": "g6",
+    "group_title": "Instagram",
+    "why": {
+     "terms": [],
+     "people": [],
+     "similarity": 0.611377,
+     "previous_ids": [
+      "person-06-n015"
+     ],
+     "score": 0.611377,
+     "threshold": 0.6,
+     "gap_hours": 8.666667,
+     "references": []
+    }
    }
   }
  ]

@@ -1,7 +1,7 @@
 {
  "history_id": "person-43",
  "date": "2026-12-09",
- "split": "test",
+ "split": "validation",
  "persona": "Inez Okoro: fictional musician booking two recording appointments",
  "items": [
   {
@@ -57,7 +57,7 @@
      "previous_ids": [
       "person-43-n001"
      ],
-     "score": 1.849523,
+     "score": 1.850912,
      "threshold": 0.6,
      "gap_hours": 0.083333,
      "references": [
@@ -90,7 +90,7 @@
       "person-43-n001",
       "person-43-n003"
      ],
-     "score": 1.347006,
+     "score": 1.351172,
      "threshold": 0.6,
      "gap_hours": 0.25,
      "references": [
@@ -123,7 +123,7 @@
      "previous_ids": [
       "person-43-n002"
      ],
-     "score": 1.693045,
+     "score": 1.698601,
      "threshold": 0.6,
      "gap_hours": 0.333333,
      "references": [
@@ -170,7 +170,7 @@
       "person-43-n003",
       "person-43-n004"
      ],
-     "score": 0.742212,
+     "score": 0.803323,
      "threshold": 0.6,
      "gap_hours": 3.666667,
      "references": []
@@ -200,9 +200,27 @@
    "title": "B64 bass",
    "body": "Reminder: bass recording tomorrow at 14:00.",
    "semantic": {
-    "group": "g4",
-    "group_title": null,
-    "why": null
+    "group": "g1",
+    "group_title": "B64 Bass",
+    "why": {
+     "terms": [
+      "b64",
+      "bass",
+      "recording"
+     ],
+     "people": [],
+     "similarity": 0.752451,
+     "previous_ids": [
+      "person-43-n002",
+      "person-43-n005"
+     ],
+     "score": 1.432988,
+     "threshold": 0.6,
+     "gap_hours": 24.633333,
+     "references": [
+      "b64"
+     ]
+    }
    }
   },
   {
@@ -214,9 +232,32 @@
    "title": "V63 reminder",
    "body": "Your vocal recording V63 starts in 30 minutes.",
    "semantic": {
-    "group": "g5",
-    "group_title": null,
-    "why": null
+    "group": "g0",
+    "group_title": "V63 Vocal",
+    "why": {
+     "terms": [
+      "recording",
+      "v63",
+      "vocal"
+     ],
+     "people": [
+      "copper",
+      "studio"
+     ],
+     "similarity": 0.578548,
+     "previous_ids": [
+      "person-43-n001",
+      "person-43-n003",
+      "person-43-n004",
+      "person-43-n007"
+     ],
+     "score": 1.662814,
+     "threshold": 0.6,
+     "gap_hours": 27.5,
+     "references": [
+      "v63"
+     ]
+    }
    }
   }
  ]

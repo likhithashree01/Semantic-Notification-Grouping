@@ -1,0 +1,426 @@
+{
+ "history_id": "person-52",
+ "date": "2026-12-17",
+ "split": "test",
+ "persona": "Harold Brennan: 71-year-old retired machinist in Duluth expecting his daughter and grandkids for Christmas.",
+ "items": [
+  {
+   "id": "person-52-n001",
+   "timestamp": "2026-12-17T07:30:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Northland Heating",
+   "title": "Northland Heating",
+   "body": "Reminder: furnace service tomorrow between 8-10 AM. Reply R to reschedule.",
+   "semantic": {
+    "group": "g0",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-52-n002",
+   "timestamp": "2026-12-17T08:05:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Kate Sorensen",
+   "title": "Kate",
+   "body": "Flights booked! We land Sat 4:10pm. Can you and Mom pick us up?",
+   "semantic": {
+    "group": "g1",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-52-n003",
+   "timestamp": "2026-12-17T08:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Kate Sorensen",
+   "title": "Fwd: Your United itinerary",
+   "body": "MSP to DLH, Sat Dec 19, arrives 4:10 PM. 2 adults, 2 children.",
+   "semantic": {
+    "group": "g1",
+    "group_title": "Kate",
+    "why": {
+     "terms": [],
+     "people": [
+      "kate",
+      "sorensen"
+     ],
+     "similarity": 0.468172,
+     "previous_ids": [
+      "person-52-n002"
+     ],
+     "score": 0.868172,
+     "threshold": 0.6,
+     "gap_hours": 0.416667,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-52-n004",
+   "timestamp": "2026-12-17T08:45:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Pick up Kate and kids",
+   "body": "Sat 4:00 PM - Duluth Intl Airport",
+   "semantic": {
+    "group": "g1",
+    "group_title": "Pick",
+    "why": {
+     "terms": [
+      "kate",
+      "pick"
+     ],
+     "people": [
+      "kate"
+     ],
+     "similarity": 0.627389,
+     "previous_ids": [
+      "person-52-n002",
+      "person-52-n003"
+     ],
+     "score": 1.198569,
+     "threshold": 0.6,
+     "gap_hours": 0.25,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-52-n005",
+   "timestamp": "2026-12-17T09:00:00-05:00",
+   "app": "MyChart",
+   "app_type": "health",
+   "sender": "Essentia Health",
+   "title": "Appointment reminder",
+   "body": "Cardiology follow-up with Dr. Okafor, Mon Dec 21 at 10:30 AM. Confirm or reschedule.",
+   "semantic": {
+    "group": "g2",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-52-n006",
+   "timestamp": "2026-12-17T10:30:00-05:00",
+   "app": "CVS",
+   "app_type": "health",
+   "sender": "",
+   "title": "Prescription ready",
+   "body": "Your latanoprost eye drops are ready at CVS on London Rd.",
+   "semantic": {
+    "group": "g3",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-52-n007",
+   "timestamp": "2026-12-17T11:15:00-05:00",
+   "app": "MyChart",
+   "app_type": "health",
+   "sender": "Essentia Health",
+   "title": "Message from Dr. Okafor's office",
+   "body": "We need to move your Monday visit. Could you do Tue Dec 22 at 1:40 PM?",
+   "semantic": {
+    "group": "g2",
+    "group_title": "Okafor",
+    "why": {
+     "terms": [
+      "okafor"
+     ],
+     "people": [
+      "essentia",
+      "health"
+     ],
+     "similarity": 0.659288,
+     "previous_ids": [
+      "person-52-n005"
+     ],
+     "score": 1.194629,
+     "threshold": 0.6,
+     "gap_hours": 2.25,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-52-n008",
+   "timestamp": "2026-12-17T11:40:00-05:00",
+   "app": "MyChart",
+   "app_type": "health",
+   "sender": "Essentia Health",
+   "title": "Appointment rescheduled",
+   "body": "Your visit is now Tue Dec 22, 1:40 PM. Please arrive 15 min early for an EKG.",
+   "semantic": {
+    "group": "g2",
+    "group_title": "Appointment Okafor",
+    "why": {
+     "terms": [
+      "appointment",
+      "visit"
+     ],
+     "people": [
+      "essentia",
+      "health"
+     ],
+     "similarity": 0.686221,
+     "previous_ids": [
+      "person-52-n005",
+      "person-52-n007"
+     ],
+     "score": 1.172224,
+     "threshold": 0.6,
+     "gap_hours": 0.416667,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-52-n009",
+   "timestamp": "2026-12-17T11:41:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Heart doctor",
+   "body": "Tue 1:40 PM - Essentia Heart & Vascular, 2nd floor",
+   "semantic": {
+    "group": "g2",
+    "group_title": "Appointment Okafor",
+    "why": {
+     "terms": [],
+     "people": [
+      "essentia"
+     ],
+     "similarity": 0.644525,
+     "previous_ids": [
+      "person-52-n005",
+      "person-52-n007",
+      "person-52-n008"
+     ],
+     "score": 1.033062,
+     "threshold": 0.6,
+     "gap_hours": 0.016667,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-52-n010",
+   "timestamp": "2026-12-17T13:00:00-05:00",
+   "app": "Eventbrite",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Order confirmation",
+   "body": "4 tickets: Lakeside Chorale Holiday Concert, Sun Dec 20, 3 PM, First Lutheran Church.",
+   "semantic": {
+    "group": "g4",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-52-n011",
+   "timestamp": "2026-12-17T13:25:00-05:00",
+   "app": "Messenger",
+   "app_type": "chat",
+   "sender": "Ruth Ahlgren",
+   "title": "Ruth",
+   "body": "So glad you're bringing the grandkids Sunday! Find me in the lobby after",
+   "semantic": {
+    "group": "g5",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-52-n012",
+   "timestamp": "2026-12-17T14:20:00-05:00",
+   "app": "Messenger",
+   "app_type": "chat",
+   "sender": "Gary Lindqvist",
+   "title": "Gary",
+   "body": "Hey Hal, retirees lunch at the Pickwick in January, you in?",
+   "semantic": {
+    "group": "g6",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-52-n013",
+   "timestamp": "2026-12-18T09:50:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Northland Heating",
+   "title": "Northland Heating",
+   "body": "Tech found a cracked igniter. Part ordered, we'll be back Monday to install.",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Northland Heating",
+    "why": {
+     "terms": [
+      "heating",
+      "northland"
+     ],
+     "people": [
+      "heating",
+      "northland",
+      "northland heating"
+     ],
+     "similarity": 0.564422,
+     "previous_ids": [
+      "person-52-n001"
+     ],
+     "score": 1.164422,
+     "threshold": 0.6,
+     "gap_hours": 26.333333,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-52-n014",
+   "timestamp": "2026-12-18T10:00:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Linda Brennan",
+   "title": "Linda",
+   "body": "Saw your appointment moved. I wrote Tuesday on the fridge calendar",
+   "semantic": {
+    "group": "g7",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-52-n015",
+   "timestamp": "2026-12-18T10:05:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Northland Heating & Air",
+   "title": "Invoice 33018",
+   "body": "Service call $129.00. Igniter replacement will be billed on install.",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Service igniter",
+    "why": {
+     "terms": [
+      "igniter",
+      "install",
+      "service"
+     ],
+     "people": [
+      "heating",
+      "northland"
+     ],
+     "similarity": 0.489989,
+     "previous_ids": [
+      "person-52-n001",
+      "person-52-n013"
+     ],
+     "score": 1.214311,
+     "threshold": 0.6,
+     "gap_hours": 0.25,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-52-n016",
+   "timestamp": "2026-12-18T15:00:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Linda Brennan",
+   "title": "Linda",
+   "body": "Did you print those concert tickets or are they on your phone?",
+   "semantic": {
+    "group": "g7",
+    "group_title": "Linda",
+    "why": {
+     "terms": [
+      "linda"
+     ],
+     "people": [
+      "brennan",
+      "linda",
+      "linda"
+     ],
+     "similarity": 0.545829,
+     "previous_ids": [
+      "person-52-n014"
+     ],
+     "score": 1.08117,
+     "threshold": 0.6,
+     "gap_hours": 5.0,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-52-n017",
+   "timestamp": "2026-12-18T17:45:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Tom Halvorsen",
+   "title": "Tom",
+   "body": "Mind if I borrow the snowblower Saturday morning?",
+   "semantic": {
+    "group": "g8",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-52-n018",
+   "timestamp": "2026-12-19T09:00:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Linda Brennan",
+   "title": "Linda",
+   "body": "Get milk and eggs on your way home please",
+   "semantic": {
+    "group": "g7",
+    "group_title": "Linda",
+    "why": {
+     "terms": [
+      "linda"
+     ],
+     "people": [
+      "brennan",
+      "linda",
+      "linda"
+     ],
+     "similarity": 0.549036,
+     "previous_ids": [
+      "person-52-n014",
+      "person-52-n016"
+     ],
+     "score": 1.078903,
+     "threshold": 0.6,
+     "gap_hours": 18.0,
+     "references": []
+    }
+   }
+  },
+  {
+   "id": "person-52-n019",
+   "timestamp": "2026-12-19T12:30:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Kate Sorensen",
+   "title": "Kate",
+   "body": "Delayed about 40 min out of MSP, will text when we land",
+   "semantic": {
+    "group": "g9",
+    "group_title": null,
+    "why": null
+   }
+  }
+ ]
+}

@@ -209,7 +209,7 @@
      "previous_ids": [
       "person-22-n013"
      ],
-     "score": 1.162984,
+     "score": 1.164373,
      "threshold": 0.6,
      "gap_hours": 0.083333,
      "references": []
@@ -250,7 +250,7 @@
      "previous_ids": [
       "person-22-n005"
      ],
-     "score": 0.681808,
+     "score": 0.735975,
      "threshold": 0.6,
      "gap_hours": 3.25,
      "references": []
@@ -297,7 +297,7 @@
       "person-22-n005",
       "person-22-n016"
      ],
-     "score": 1.22991,
+     "score": 1.25491,
      "threshold": 0.6,
      "gap_hours": 1.5,
      "references": []
@@ -340,7 +340,7 @@
      "previous_ids": [
       "person-22-n004"
      ],
-     "score": 0.847747,
+     "score": 0.947747,
      "threshold": 0.6,
      "gap_hours": 6.0,
      "references": []
@@ -371,7 +371,7 @@
      "previous_ids": [
       "person-22-n001"
      ],
-     "score": 1.114907,
+     "score": 1.214906,
      "threshold": 0.6,
      "gap_hours": 7.5,
      "references": []
@@ -403,7 +403,7 @@
       "person-22-n013",
       "person-22-n014"
      ],
-     "score": 1.192979,
+     "score": 1.261034,
      "threshold": 0.6,
      "gap_hours": 4.083333,
      "references": []
@@ -503,7 +503,7 @@
      "previous_ids": [
       "person-22-n006"
      ],
-     "score": 0.797181,
+     "score": 0.897181,
      "threshold": 0.6,
      "gap_hours": 8.5,
      "references": []
@@ -546,7 +546,7 @@
      "previous_ids": [
       "person-22-n008"
      ],
-     "score": 0.78164,
+     "score": 0.88164,
      "threshold": 0.6,
      "gap_hours": 9.5,
      "references": []
@@ -576,7 +576,7 @@
       "person-22-n006",
       "person-22-n028"
      ],
-     "score": 0.761604,
+     "score": 0.800493,
      "threshold": 0.6,
      "gap_hours": 2.333333,
      "references": []
@@ -637,7 +637,7 @@
       "person-22-n014",
       "person-22-n022"
      ],
-     "score": 1.125709,
+     "score": 1.225709,
      "threshold": 0.6,
      "gap_hours": 6.083333,
      "references": []
@@ -669,7 +669,7 @@
       "person-22-n004",
       "person-22-n020"
      ],
-     "score": 0.7527,
+     "score": 0.8527,
      "threshold": 0.6,
      "gap_hours": 7.0,
      "references": []
@@ -699,9 +699,22 @@
    "title": "USCIS",
    "body": "Case status: biometrics notice was mailed",
    "semantic": {
-    "group": "g25",
-    "group_title": null,
-    "why": null
+    "group": "g9",
+    "group_title": "USCIS",
+    "why": {
+     "terms": [
+      "usci"
+     ],
+     "people": [],
+     "similarity": 0.49294,
+     "previous_ids": [
+      "person-22-n010"
+     ],
+     "score": 0.609971,
+     "threshold": 0.6,
+     "gap_hours": 11.483333,
+     "references": []
+    }
    }
   }
  ]

@@ -95,7 +95,7 @@
      "previous_ids": [
       "person-28-n001"
      ],
-     "score": 0.803462,
+     "score": 0.845129,
      "threshold": 0.6,
      "gap_hours": 2.5,
      "references": []
@@ -138,7 +138,7 @@
      "previous_ids": [
       "person-28-n007"
      ],
-     "score": 1.07654,
+     "score": 1.077929,
      "threshold": 0.6,
      "gap_hours": 0.083333,
      "references": []
@@ -166,7 +166,7 @@
       "person-28-n001",
       "person-28-n006"
      ],
-     "score": 0.652201,
+     "score": 0.677201,
      "threshold": 0.6,
      "gap_hours": 1.5,
      "references": []
@@ -196,7 +196,7 @@
      "previous_ids": [
       "person-28-n002"
      ],
-     "score": 1.189404,
+     "score": 1.260238,
      "threshold": 0.6,
      "gap_hours": 4.25,
      "references": []
@@ -227,7 +227,7 @@
       "person-28-n002",
       "person-28-n010"
      ],
-     "score": 1.28177,
+     "score": 1.285937,
      "threshold": 0.6,
      "gap_hours": 0.25,
      "references": []
@@ -283,7 +283,7 @@
      "previous_ids": [
       "person-28-n013"
      ],
-     "score": 1.112797,
+     "score": 1.118352,
      "threshold": 0.6,
      "gap_hours": 0.333333,
      "references": []
@@ -314,7 +314,7 @@
       "person-28-n007",
       "person-28-n008"
      ],
-     "score": 0.918272,
+     "score": 0.98355,
      "threshold": 0.6,
      "gap_hours": 3.916667,
      "references": []
@@ -345,7 +345,7 @@
       "person-28-n010",
       "person-28-n011"
      ],
-     "score": 0.771137,
+     "score": 0.808637,
      "threshold": 0.6,
      "gap_hours": 2.25,
      "references": []
@@ -361,9 +361,24 @@
    "title": "Welcome to Purdue!",
    "body": "Next steps: housing deposit due May 1.",
    "semantic": {
-    "group": "g8",
-    "group_title": null,
-    "why": null
+    "group": "g5",
+    "group_title": "PURDUE Yumi",
+    "why": {
+     "terms": [
+      "purdue"
+     ],
+     "people": [],
+     "similarity": 0.33991,
+     "previous_ids": [
+      "person-28-n007",
+      "person-28-n008",
+      "person-28-n015"
+     ],
+     "score": 0.623389,
+     "threshold": 0.6,
+     "gap_hours": 1.5,
+     "references": []
+    }
    }
   },
   {
@@ -390,7 +405,7 @@
      "previous_ids": [
       "person-28-n005"
      ],
-     "score": 1.224962,
+     "score": 1.324962,
      "threshold": 0.6,
      "gap_hours": 7.166667,
      "references": []
@@ -422,7 +437,7 @@
       "person-28-n006",
       "person-28-n009"
      ],
-     "score": 0.956142,
+     "score": 1.051975,
      "threshold": 0.6,
      "gap_hours": 5.75,
      "references": []
@@ -438,7 +453,7 @@
    "title": "Screen Time",
    "body": "Your screen time was down 49% last week, averaging 4h 12m a day.",
    "semantic": {
-    "group": "g9",
+    "group": "g8",
     "group_title": null,
     "why": null
    }
@@ -452,9 +467,22 @@
    "title": "Your quotes are ready",
    "body": "4 home insurance quotes from $1,520/yr.",
    "semantic": {
-    "group": "g10",
-    "group_title": null,
-    "why": null
+    "group": "g2",
+    "group_title": "Home",
+    "why": {
+     "terms": [
+      "home"
+     ],
+     "people": [],
+     "similarity": 0.608612,
+     "previous_ids": [
+      "person-28-n003"
+     ],
+     "score": 0.690305,
+     "threshold": 0.6,
+     "gap_hours": 9.0,
+     "references": []
+    }
    }
   },
   {
@@ -480,7 +508,7 @@
       "person-28-n005",
       "person-28-n018"
      ],
-     "score": 0.869834,
+     "score": 0.90039,
      "threshold": 0.6,
      "gap_hours": 1.833333,
      "references": []
@@ -510,7 +538,7 @@
       "person-28-n011",
       "person-28-n016"
      ],
-     "score": 0.668914,
+     "score": 0.741136,
      "threshold": 0.6,
      "gap_hours": 4.333333,
      "references": []
@@ -527,7 +555,7 @@
    "body": "can we celebrate with sushi tonight 🍣",
    "semantic": {
     "group": "g5",
-    "group_title": "Hiro Yumi",
+    "group_title": "Hiro PURDUE",
     "why": {
      "terms": [
       "hiro"
@@ -536,15 +564,16 @@
       "hiro",
       "hiro"
      ],
-     "similarity": 0.542794,
+     "similarity": 0.482504,
      "previous_ids": [
       "person-28-n007",
       "person-28-n008",
-      "person-28-n015"
+      "person-28-n015",
+      "person-28-n017"
      ],
-     "score": 0.984174,
+     "score": 1.084174,
      "threshold": 0.6,
-     "gap_hours": 6.0,
+     "gap_hours": 4.5,
      "references": []
     }
    }
@@ -558,7 +587,7 @@
    "title": "AP scores and college credit",
    "body": "Learn how credits transfer.",
    "semantic": {
-    "group": "g11",
+    "group": "g9",
     "group_title": null,
     "why": null
    }
@@ -572,7 +601,7 @@
    "title": "Chase Fraud Alert",
    "body": "Did you make a $53.95 purchase at SHELL OIL? Reply YES or NO.",
    "semantic": {
-    "group": "g12",
+    "group": "g10",
     "group_title": null,
     "why": null
    }

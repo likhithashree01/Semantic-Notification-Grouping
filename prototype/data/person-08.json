@@ -122,7 +122,7 @@
      "previous_ids": [
       "person-08-n002"
      ],
-     "score": 0.703529,
+     "score": 0.725751,
      "threshold": 0.6,
      "gap_hours": 1.333333,
      "references": []
@@ -167,7 +167,7 @@
       "person-08-n002",
       "person-08-n008"
      ],
-     "score": 1.029533,
+     "score": 1.039255,
      "threshold": 0.6,
      "gap_hours": 0.583333,
      "references": []
@@ -239,7 +239,7 @@
      "previous_ids": [
       "person-08-n011"
      ],
-     "score": 1.071517,
+     "score": 1.078461,
      "threshold": 0.6,
      "gap_hours": 0.416667,
      "references": []
@@ -325,7 +325,7 @@
      "previous_ids": [
       "person-08-n006"
      ],
-     "score": 1.072198,
+     "score": 1.111087,
      "threshold": 0.6,
      "gap_hours": 2.333333,
      "references": []
@@ -354,7 +354,7 @@
      "previous_ids": [
       "person-08-n017"
      ],
-     "score": 0.970716,
+     "score": 0.979049,
      "threshold": 0.6,
      "gap_hours": 0.5,
      "references": []
@@ -384,7 +384,7 @@
      "previous_ids": [
       "person-08-n005"
      ],
-     "score": 1.285141,
+     "score": 1.343475,
      "threshold": 0.6,
      "gap_hours": 3.5,
      "references": []
@@ -414,7 +414,7 @@
       "person-08-n006",
       "person-08-n019"
      ],
-     "score": 0.887748,
+     "score": 0.915526,
      "threshold": 0.6,
      "gap_hours": 1.666667,
      "references": []
@@ -445,7 +445,7 @@
       "person-08-n019",
       "person-08-n022"
      ],
-     "score": 0.86857,
+     "score": 0.876903,
      "threshold": 0.6,
      "gap_hours": 0.5,
      "references": []
@@ -503,9 +503,20 @@
    "title": "Instagram",
    "body": "jdev_22 liked your photo",
    "semantic": {
-    "group": "g18",
-    "group_title": null,
-    "why": null
+    "group": "g12",
+    "group_title": "Instagram",
+    "why": {
+     "terms": [],
+     "people": [],
+     "similarity": 0.607847,
+     "previous_ids": [
+      "person-08-n016"
+     ],
+     "score": 0.607847,
+     "threshold": 0.6,
+     "gap_hours": 3.85,
+     "references": []
+    }
    }
   },
   {
@@ -533,7 +544,7 @@
      "previous_ids": [
       "person-08-n009"
      ],
-     "score": 1.348737,
+     "score": 1.436237,
      "threshold": 0.6,
      "gap_hours": 5.25,
      "references": []
@@ -563,7 +574,7 @@
       "person-08-n009",
       "person-08-n028"
      ],
-     "score": 0.762643,
+     "score": 0.765421,
      "threshold": 0.6,
      "gap_hours": 0.166667,
      "references": []
@@ -596,7 +607,7 @@
       "person-08-n008",
       "person-08-n010"
      ],
-     "score": 0.744914,
+     "score": 0.837969,
      "threshold": 0.6,
      "gap_hours": 5.583333,
      "references": []
@@ -628,7 +639,7 @@
       "person-08-n022",
       "person-08-n023"
      ],
-     "score": 0.887563,
+     "score": 0.92923,
      "threshold": 0.6,
      "gap_hours": 2.5,
      "references": []
@@ -644,7 +655,7 @@
    "title": "NYT",
    "body": "Opinion: The case for a four-day school week",
    "semantic": {
-    "group": "g19",
+    "group": "g18",
     "group_title": null,
     "why": null
    }
@@ -675,7 +686,7 @@
       "person-08-n023",
       "person-08-n031"
      ],
-     "score": 0.780545,
+     "score": 0.788878,
      "threshold": 0.6,
      "gap_hours": 0.5,
      "references": []
@@ -707,7 +718,7 @@
       "person-08-n031",
       "person-08-n033"
      ],
-     "score": 0.700544,
+     "score": 0.708877,
      "threshold": 0.6,
      "gap_hours": 0.5,
      "references": []
@@ -723,7 +734,7 @@
    "title": "Uber Eats",
    "body": "Hungry? Get $10 off your next order",
    "semantic": {
-    "group": "g20",
+    "group": "g19",
     "group_title": null,
     "why": null
    }
@@ -737,7 +748,7 @@
    "title": "Jules (roommate)",
    "body": "someone is coming to see your room sat? just lmk when",
    "semantic": {
-    "group": "g21",
+    "group": "g20",
     "group_title": null,
     "why": null
    }
@@ -751,9 +762,22 @@
    "title": "Weather",
    "body": "Rain starting around 4 PM",
    "semantic": {
-    "group": "g22",
-    "group_title": null,
-    "why": null
+    "group": "g2",
+    "group_title": "Rain",
+    "why": {
+     "terms": [
+      "rain"
+     ],
+     "people": [],
+     "similarity": 0.573869,
+     "previous_ids": [
+      "person-08-n003"
+     ],
+     "score": 0.649028,
+     "threshold": 0.6,
+     "gap_hours": 9.75,
+     "references": []
+    }
    }
   },
   {
@@ -765,7 +789,7 @@
    "title": "Spotify",
    "body": "Try Premium Family free for 1 month",
    "semantic": {
-    "group": "g23",
+    "group": "g21",
     "group_title": null,
     "why": null
    }
@@ -796,7 +820,7 @@
       "person-08-n011",
       "person-08-n014"
      ],
-     "score": 1.048699,
+     "score": 1.148699,
      "threshold": 0.6,
      "gap_hours": 9.166667,
      "references": []
@@ -812,7 +836,7 @@
    "title": "Starbucks",
    "body": "Double Star Day! Earn 2x Stars until 2 PM",
    "semantic": {
-    "group": "g24",
+    "group": "g22",
     "group_title": null,
     "why": null
    }
@@ -841,7 +865,7 @@
       "person-08-n017",
       "person-08-n020"
      ],
-     "score": 1.11015,
+     "score": 1.21015,
      "threshold": 0.6,
      "gap_hours": 9.0,
      "references": []
@@ -874,7 +898,7 @@
       "person-08-n020",
       "person-08-n041"
      ],
-     "score": 1.201115,
+     "score": 1.205281,
      "threshold": 0.6,
      "gap_hours": 0.25,
      "references": []
@@ -890,7 +914,7 @@
    "title": "Overleaf",
    "body": "Prof. Lindqvist commented on \"thesis.tex\": \"Chapter 4 needs a related work para\"",
    "semantic": {
-    "group": "g25",
+    "group": "g23",
     "group_title": null,
     "why": null
    }
@@ -917,7 +941,7 @@
      "previous_ids": [
       "person-08-n026"
      ],
-     "score": 1.004035,
+     "score": 1.104035,
      "threshold": 0.6,
      "gap_hours": 7.666667,
      "references": []

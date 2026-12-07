@@ -154,7 +154,7 @@
      "previous_ids": [
       "person-34-n009"
      ],
-     "score": 1.161379,
+     "score": 1.164157,
      "threshold": 0.6,
      "gap_hours": 0.166667,
      "references": []
@@ -197,7 +197,7 @@
      "previous_ids": [
       "person-34-n008"
      ],
-     "score": 1.053092,
+     "score": 1.09337,
      "threshold": 0.6,
      "gap_hours": 2.416667,
      "references": []
@@ -226,7 +226,7 @@
      "previous_ids": [
       "person-34-n001"
      ],
-     "score": 0.704488,
+     "score": 0.798932,
      "threshold": 0.6,
      "gap_hours": 5.666667,
      "references": []
@@ -268,7 +268,7 @@
      "previous_ids": [
       "person-34-n014"
      ],
-     "score": 1.101639,
+     "score": 1.115528,
      "threshold": 0.6,
      "gap_hours": 0.833333,
      "references": []
@@ -313,7 +313,7 @@
      "previous_ids": [
       "person-34-n011"
      ],
-     "score": 1.112104,
+     "score": 1.178771,
      "threshold": 0.6,
      "gap_hours": 4.0,
      "references": []
@@ -344,7 +344,7 @@
       "person-34-n008",
       "person-34-n012"
      ],
-     "score": 1.178277,
+     "score": 1.23661,
      "threshold": 0.6,
      "gap_hours": 3.5,
      "references": []
@@ -390,7 +390,7 @@
       "person-34-n009",
       "person-34-n010"
      ],
-     "score": 1.176486,
+     "score": 1.276486,
      "threshold": 0.6,
      "gap_hours": 6.583333,
      "references": []
@@ -450,7 +450,7 @@
       "person-34-n010",
       "person-34-n020"
      ],
-     "score": 1.142075,
+     "score": 1.171242,
      "threshold": 0.6,
      "gap_hours": 1.75,
      "references": []
@@ -511,7 +511,7 @@
       "person-34-n020",
       "person-34-n023"
      ],
-     "score": 1.109195,
+     "score": 1.120306,
      "threshold": 0.6,
      "gap_hours": 0.666667,
      "references": []
@@ -541,7 +541,7 @@
       "person-34-n011",
       "person-34-n017"
      ],
-     "score": 0.681908,
+     "score": 0.777741,
      "threshold": 0.6,
      "gap_hours": 5.75,
      "references": []

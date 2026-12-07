@@ -94,7 +94,7 @@
      "previous_ids": [
       "person-24-n001"
      ],
-     "score": 0.717921,
+     "score": 0.74431,
      "threshold": 0.6,
      "gap_hours": 1.583333,
      "references": []
@@ -151,7 +151,7 @@
      "previous_ids": [
       "person-24-n003"
      ],
-     "score": 0.886484,
+     "score": 0.926762,
      "threshold": 0.6,
      "gap_hours": 2.416667,
      "references": []
@@ -186,7 +186,7 @@
       "person-24-n003",
       "person-24-n009"
      ],
-     "score": 1.387001,
+     "score": 1.38839,
      "threshold": 0.6,
      "gap_hours": 0.083333,
      "references": []
@@ -258,7 +258,7 @@
      "previous_ids": [
       "person-24-n012"
      ],
-     "score": 1.202138,
+     "score": 1.210472,
      "threshold": 0.6,
      "gap_hours": 0.5,
      "references": []
@@ -304,7 +304,7 @@
      "previous_ids": [
       "person-24-n015"
      ],
-     "score": 0.968923,
+     "score": 0.971701,
      "threshold": 0.6,
      "gap_hours": 0.166667,
      "references": []
@@ -320,9 +320,22 @@
    "title": "Print specs",
    "body": "Please send 16x20 prints, matted, by Dec 8.",
    "semantic": {
-    "group": "g11",
-    "group_title": null,
-    "why": null
+    "group": "g6",
+    "group_title": "You're in the group show!",
+    "why": {
+     "terms": [],
+     "people": [
+      "gallery"
+     ],
+     "similarity": 0.253071,
+     "previous_ids": [
+      "person-24-n008"
+     ],
+     "score": 0.653071,
+     "threshold": 0.6,
+     "gap_hours": 3.5,
+     "references": []
+    }
    }
   },
   {
@@ -334,7 +347,7 @@
    "title": "Gallery-quality prints 20% off",
    "body": "This week only.",
    "semantic": {
-    "group": "g11",
+    "group": "g6",
     "group_title": "Print",
     "why": {
      "terms": [
@@ -343,11 +356,12 @@
      "people": [
       "gallery"
      ],
-     "similarity": 0.559683,
+     "similarity": 0.564574,
      "previous_ids": [
+      "person-24-n008",
       "person-24-n017"
      ],
-     "score": 1.052033,
+     "score": 1.060366,
      "threshold": 0.6,
      "gap_hours": 0.5,
      "references": []
@@ -379,7 +393,7 @@
       "person-24-n001",
       "person-24-n006"
      ],
-     "score": 1.059539,
+     "score": 1.152595,
      "threshold": 0.6,
      "gap_hours": 5.583333,
      "references": []
@@ -408,7 +422,7 @@
      "previous_ids": [
       "person-24-n004"
      ],
-     "score": 0.966207,
+     "score": 1.066207,
      "threshold": 0.6,
      "gap_hours": 6.75,
      "references": []
@@ -424,7 +438,7 @@
    "title": "Chase",
    "body": "You spent $180.00 at CANON USA",
    "semantic": {
-    "group": "g12",
+    "group": "g11",
     "group_title": null,
     "why": null
    }
@@ -438,7 +452,7 @@
    "title": "Pine call w/ client",
    "body": "Thu 10:00 AM · Conf 12B",
    "semantic": {
-    "group": "g13",
+    "group": "g12",
     "group_title": null,
     "why": null
    }
@@ -468,7 +482,7 @@
       "person-24-n009",
       "person-24-n010"
      ],
-     "score": 1.041665,
+     "score": 1.141665,
      "threshold": 0.6,
      "gap_hours": 6.333333,
      "references": []
@@ -503,7 +517,7 @@
       "person-24-n010",
       "person-24-n023"
      ],
-     "score": 1.219165,
+     "score": 1.220554,
      "threshold": 0.6,
      "gap_hours": 0.083333,
      "references": []
@@ -519,9 +533,22 @@
    "title": "Clio",
    "body": "Reminder: submit today's time entries",
    "semantic": {
-    "group": "g14",
-    "group_title": null,
-    "why": null
+    "group": "g4",
+    "group_title": "Entries",
+    "why": {
+     "terms": [
+      "entrie"
+     ],
+     "people": [],
+     "similarity": 0.500707,
+     "previous_ids": [
+      "person-24-n005"
+     ],
+     "score": 0.617737,
+     "threshold": 0.6,
+     "gap_hours": 9.0,
+     "references": []
+    }
    }
   },
   {
@@ -549,7 +576,7 @@
       "person-24-n012",
       "person-24-n014"
      ],
-     "score": 1.129806,
+     "score": 1.221472,
      "threshold": 0.6,
      "gap_hours": 5.5,
      "references": []
@@ -565,9 +592,24 @@
    "title": "Shutterfly",
    "body": "Your photo book \"40 Years\" is ready to order",
    "semantic": {
-    "group": "g15",
-    "group_title": null,
-    "why": null
+    "group": "g10",
+    "group_title": "Cho book",
+    "why": {
+     "terms": [
+      "book",
+      "photo"
+     ],
+     "people": [],
+     "similarity": 0.36154,
+     "previous_ids": [
+      "person-24-n015",
+      "person-24-n016"
+     ],
+     "score": 0.64679,
+     "threshold": 0.6,
+     "gap_hours": 5.833333,
+     "references": []
+    }
    }
   },
   {
@@ -598,7 +640,7 @@
       "person-24-n006",
       "person-24-n019"
      ],
-     "score": 1.118949,
+     "score": 1.199505,
      "threshold": 0.6,
      "gap_hours": 4.833333,
      "references": []
@@ -614,7 +656,7 @@
    "title": "Order shipped",
    "body": "2 × 16x20 archival prints are on the way.",
    "semantic": {
-    "group": "g11",
+    "group": "g6",
     "group_title": "Print 16x20",
     "why": {
      "terms": [
@@ -622,12 +664,13 @@
       "print"
      ],
      "people": [],
-     "similarity": 0.64636,
+     "similarity": 0.6412,
      "previous_ids": [
+      "person-24-n008",
       "person-24-n017",
       "person-24-n018"
      ],
-     "score": 0.82013,
+     "score": 0.92013,
      "threshold": 0.6,
      "gap_hours": 6.25,
      "references": []
@@ -643,7 +686,7 @@
    "title": "CLE credits due",
    "body": "4 credits needed by Jan 31.",
    "semantic": {
-    "group": "g16",
+    "group": "g13",
     "group_title": null,
     "why": null
    }
@@ -657,7 +700,7 @@
    "title": "Jenny",
    "body": "YOUR PHOTOS ARE IN A GALLERY?? 😭 when's the opening",
    "semantic": {
-    "group": "g17",
+    "group": "g14",
     "group_title": null,
     "why": null
    }
@@ -671,7 +714,7 @@
    "title": "Clio",
    "body": "Weekly total: 47.5 billable hours",
    "semantic": {
-    "group": "g18",
+    "group": "g15",
     "group_title": null,
     "why": null
    }

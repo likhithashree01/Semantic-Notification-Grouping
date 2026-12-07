@@ -151,7 +151,7 @@
      "previous_ids": [
       "person-19-n003"
      ],
-     "score": 0.62248,
+     "score": 0.679424,
      "threshold": 0.6,
      "gap_hours": 3.416667,
      "references": []
@@ -221,7 +221,7 @@
      "previous_ids": [
       "person-19-n012"
      ],
-     "score": 0.959847,
+     "score": 0.961236,
      "threshold": 0.6,
      "gap_hours": 0.083333,
      "references": []
@@ -252,7 +252,7 @@
      "previous_ids": [
       "person-19-n001"
      ],
-     "score": 0.902033,
+     "score": 0.9937,
      "threshold": 0.6,
      "gap_hours": 5.5,
      "references": []
@@ -268,19 +268,21 @@
    "title": "Chens: Elm St tour",
    "body": "Sun 10:00 AM",
    "semantic": {
-    "group": "g10",
-    "group_title": "Closing Oak",
+    "group": "g3",
+    "group_title": "Elm",
     "why": {
-     "terms": [],
-     "people": [],
-     "similarity": 0.559027,
-     "previous_ids": [
-      "person-19-n012",
-      "person-19-n014"
+     "terms": [
+      "chen",
+      "elm"
      ],
-     "score": 0.613368,
+     "people": [],
+     "similarity": 0.426049,
+     "previous_ids": [
+      "person-19-n004"
+     ],
+     "score": 0.626049,
      "threshold": 0.6,
-     "gap_hours": 0.75,
+     "gap_hours": 4.166667,
      "references": []
     }
    }
@@ -308,7 +310,7 @@
      "previous_ids": [
       "person-19-n009"
      ],
-     "score": 0.956843,
+     "score": 0.99851,
      "threshold": 0.6,
      "gap_hours": 2.5,
      "references": []
@@ -337,7 +339,7 @@
       "person-19-n009",
       "person-19-n017"
      ],
-     "score": 0.633696,
+     "score": 0.635085,
      "threshold": 0.6,
      "gap_hours": 0.083333,
      "references": []
@@ -393,7 +395,7 @@
      "previous_ids": [
       "person-19-n020"
      ],
-     "score": 0.865199,
+     "score": 0.873532,
      "threshold": 0.6,
      "gap_hours": 0.5,
      "references": []
@@ -463,7 +465,7 @@
      "previous_ids": [
       "person-19-n007"
      ],
-     "score": 0.676256,
+     "score": 0.776256,
      "threshold": 0.6,
      "gap_hours": 7.5,
      "references": []
@@ -507,7 +509,7 @@
       "person-19-n003",
       "person-19-n010"
      ],
-     "score": 0.780714,
+     "score": 0.880714,
      "threshold": 0.6,
      "gap_hours": 6.75,
      "references": []
@@ -540,7 +542,7 @@
       "person-19-n001",
       "person-19-n015"
      ],
-     "score": 0.905392,
+     "score": 1.005392,
      "threshold": 0.6,
      "gap_hours": 6.833333,
      "references": []
@@ -557,7 +559,7 @@
    "body": "we LOVED the kitchen. what would you offer?",
    "semantic": {
     "group": "g3",
-    "group_title": "Chen",
+    "group_title": "Elm",
     "why": {
      "terms": [
       "chen"
@@ -565,13 +567,14 @@
      "people": [
       "chen"
      ],
-     "similarity": 0.267915,
+     "similarity": 0.338515,
      "previous_ids": [
-      "person-19-n004"
+      "person-19-n004",
+      "person-19-n016"
      ],
-     "score": 0.670824,
+     "score": 0.770824,
      "threshold": 0.6,
-     "gap_hours": 10.833333,
+     "gap_hours": 6.666667,
      "references": []
     }
    }
@@ -601,7 +604,7 @@
       "person-19-n015",
       "person-19-n028"
      ],
-     "score": 0.796694,
+     "score": 0.824472,
      "threshold": 0.6,
      "gap_hours": 1.666667,
      "references": []
@@ -617,9 +620,22 @@
    "title": "Daniel",
    "body": "I'll pick mom up after, you drop her off ok?",
    "semantic": {
-    "group": "g18",
-    "group_title": null,
-    "why": null
+    "group": "g1",
+    "group_title": "Mom",
+    "why": {
+     "terms": [
+      "mom"
+     ],
+     "people": [],
+     "similarity": 0.53767,
+     "previous_ids": [
+      "person-19-n002"
+     ],
+     "score": 0.629027,
+     "threshold": 0.6,
+     "gap_hours": 13.5,
+     "references": []
+    }
    }
   }
  ]

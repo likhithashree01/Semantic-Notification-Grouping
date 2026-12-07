@@ -56,7 +56,7 @@
      "previous_ids": [
       "person-14-n002"
      ],
-     "score": 1.286022,
+     "score": 1.290188,
      "threshold": 0.6,
      "gap_hours": 0.25,
      "references": []
@@ -86,7 +86,7 @@
       "person-14-n002",
       "person-14-n003"
      ],
-     "score": 0.913403,
+     "score": 0.917569,
      "threshold": 0.6,
      "gap_hours": 0.25,
      "references": []
@@ -200,7 +200,7 @@
      "previous_ids": [
       "person-14-n001"
      ],
-     "score": 1.425388,
+     "score": 1.480943,
      "threshold": 0.6,
      "gap_hours": 3.333333,
      "references": [
@@ -342,7 +342,7 @@
      "previous_ids": [
       "person-14-n005"
      ],
-     "score": 0.673958,
+     "score": 0.74618,
      "threshold": 0.6,
      "gap_hours": 4.333333,
      "references": []
@@ -387,7 +387,7 @@
       "person-14-n005",
       "person-14-n020"
      ],
-     "score": 1.293501,
+     "score": 1.297667,
      "threshold": 0.6,
      "gap_hours": 0.25,
      "references": []
@@ -414,7 +414,7 @@
      "previous_ids": [
       "person-14-n010"
      ],
-     "score": 0.712558,
+     "score": 0.770892,
      "threshold": 0.6,
      "gap_hours": 3.5,
      "references": []
@@ -444,7 +444,7 @@
      "previous_ids": [
       "person-14-n016"
      ],
-     "score": 0.714299,
+     "score": 0.755965,
      "threshold": 0.6,
      "gap_hours": 2.5,
      "references": []
@@ -478,7 +478,7 @@
      "previous_ids": [
       "person-14-n008"
      ],
-     "score": 1.050466,
+     "score": 1.129633,
      "threshold": 0.6,
      "gap_hours": 4.75,
      "references": []
@@ -551,7 +551,7 @@
      "previous_ids": [
       "person-14-n018"
      ],
-     "score": 1.214606,
+     "score": 1.278494,
      "threshold": 0.6,
      "gap_hours": 3.833333,
      "references": []
@@ -611,7 +611,7 @@
       "person-14-n010",
       "person-14-n023"
      ],
-     "score": 1.039039,
+     "score": 1.130705,
      "threshold": 0.6,
      "gap_hours": 5.5,
      "references": []
@@ -661,7 +661,7 @@
       "person-14-n023",
       "person-14-n032"
      ],
-     "score": 1.282683,
+     "score": 1.28685,
      "threshold": 0.6,
      "gap_hours": 0.25,
      "references": []
@@ -691,9 +691,22 @@
    "title": "AP News",
    "body": "Storm system brings heavy rain to the Northeast through Friday",
    "semantic": {
-    "group": "g24",
-    "group_title": null,
-    "why": null
+    "group": "g13",
+    "group_title": "Rain",
+    "why": {
+     "terms": [
+      "rain"
+     ],
+     "people": [],
+     "similarity": 0.573869,
+     "previous_ids": [
+      "person-14-n017"
+     ],
+     "score": 0.649028,
+     "threshold": 0.6,
+     "gap_hours": 7.933333,
+     "references": []
+    }
    }
   },
   {
@@ -705,7 +718,7 @@
    "title": "Instagram",
    "body": "nyc.eats liked your photo",
    "semantic": {
-    "group": "g25",
+    "group": "g24",
     "group_title": null,
     "why": null
    }
@@ -735,7 +748,7 @@
       "person-14-n018",
       "person-14-n029"
      ],
-     "score": 1.06077,
+     "score": 1.141326,
      "threshold": 0.6,
      "gap_hours": 4.833333,
      "references": []
@@ -751,7 +764,7 @@
    "title": "TikTok",
    "body": "kev_runs posted a new video",
    "semantic": {
-    "group": "g26",
+    "group": "g25",
     "group_title": null,
     "why": null
    }
@@ -765,9 +778,20 @@
    "title": "Instagram",
    "body": "057159 is your Instagram code.",
    "semantic": {
-    "group": "g27",
-    "group_title": null,
-    "why": null
+    "group": "g24",
+    "group_title": "Instagram",
+    "why": {
+     "terms": [],
+     "people": [],
+     "similarity": 0.604069,
+     "previous_ids": [
+      "person-14-n037"
+     ],
+     "score": 0.604069,
+     "threshold": 0.6,
+     "gap_hours": 1.55,
+     "references": []
+    }
    }
   },
   {
@@ -796,7 +820,7 @@
       "person-14-n020",
       "person-14-n022"
      ],
-     "score": 1.143046,
+     "score": 1.243046,
      "threshold": 0.6,
      "gap_hours": 9.416667,
      "references": []
