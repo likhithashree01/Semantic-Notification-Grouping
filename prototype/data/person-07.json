@@ -1,0 +1,621 @@
+{
+ "history_id": "person-07",
+ "date": "2026-11-16",
+ "split": "train",
+ "persona": "Devon Price: product manager at a fintech company, running a hiring loop, training for a half marathon",
+ "items": [
+  {
+   "id": "person-07-n001",
+   "timestamp": "2026-11-16T06:00:00-05:00",
+   "app": "Strava",
+   "app_type": "health",
+   "sender": "",
+   "title": "Strava",
+   "body": "Weekly plan: 6 mi tempo today",
+   "semantic": {
+    "group": "g0",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-07-n002",
+   "timestamp": "2026-11-16T06:55:00-05:00",
+   "app": "Strava",
+   "app_type": "health",
+   "sender": "",
+   "title": "Strava",
+   "body": "Nice run! 6.1 mi at 8:12/mi",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Strava",
+    "why": {
+     "terms": [],
+     "people": [],
+     "similarity": 0.748703,
+     "previous_ids": [
+      "person-07-n001"
+     ],
+     "score": 0.748703,
+     "threshold": 0.7,
+     "gap_hours": 0.916667
+    }
+   }
+  },
+  {
+   "id": "person-07-n003",
+   "timestamp": "2026-11-16T07:10:00-05:00",
+   "app": "Optimum",
+   "app_type": "utility",
+   "sender": "",
+   "title": "Optimum",
+   "body": "We're aware of an outage in your area. Est. restore 2 PM.",
+   "semantic": {
+    "group": "g1",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-07-n004",
+   "timestamp": "2026-11-16T07:20:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Chris",
+   "title": "Chris",
+   "body": "wifi's down again 🙄 I'm working from the cafe",
+   "semantic": {
+    "group": "g2",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-07-n005",
+   "timestamp": "2026-11-16T07:58:00-05:00",
+   "app": "Weather",
+   "app_type": "system",
+   "sender": "",
+   "title": "Weather",
+   "body": "Rain starting around 4 PM",
+   "semantic": {
+    "group": "g3",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-07-n006",
+   "timestamp": "2026-11-16T08:15:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "UXR sesh #3",
+   "body": "1:00 – 1:45 PM · Zoom",
+   "semantic": {
+    "group": "g4",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-07-n007",
+   "timestamp": "2026-11-16T08:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Ruth Alvarez",
+   "title": "Q1 planning doc",
+   "body": "Please add your top 3 bets and sizing by Wednesday.",
+   "semantic": {
+    "group": "g5",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-07-n008",
+   "timestamp": "2026-11-16T09:00:00-05:00",
+   "app": "Greenhouse",
+   "app_type": "work",
+   "sender": "",
+   "title": "Greenhouse",
+   "body": "You're interviewing Jordan Avery (Senior PM) today at 3:00 PM",
+   "semantic": {
+    "group": "g6",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-07-n009",
+   "timestamp": "2026-11-16T09:10:00-05:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Ruth",
+   "title": "#pm-leads",
+   "body": "reminder that Q1 bets are due wed, keep them to 1 pager",
+   "semantic": {
+    "group": "g5",
+    "group_title": "Bets",
+    "why": {
+     "terms": [
+      "bets"
+     ],
+     "people": [
+      "ruth"
+     ],
+     "similarity": 0.56182,
+     "previous_ids": [
+      "person-07-n007"
+     ],
+     "score": 0.96182,
+     "threshold": 0.7,
+     "gap_hours": 0.666667
+    }
+   }
+  },
+  {
+   "id": "person-07-n010",
+   "timestamp": "2026-11-16T09:45:00-05:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Grace",
+   "title": "#research",
+   "body": "session 3 participant confirmed, she uses bill pay weekly",
+   "semantic": {
+    "group": "g7",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-07-n011",
+   "timestamp": "2026-11-16T10:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Ops",
+   "title": "Offsite logistics",
+   "body": "Bus leaves Dec 9 at 8 AM from the office. Hotel: The Maker.",
+   "semantic": {
+    "group": "g8",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-07-n012",
+   "timestamp": "2026-11-16T10:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Talent Team",
+   "title": "Interview kit: Jordan Avery",
+   "body": "Focus areas: product sense and stakeholder management.",
+   "semantic": {
+    "group": "g9",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-07-n013",
+   "timestamp": "2026-11-16T11:00:00-05:00",
+   "app": "Confluence",
+   "app_type": "work",
+   "sender": "",
+   "title": "Confluence",
+   "body": "Ruth mentioned you in \"Q1 2027 Roadmap\": \"@Devon can you own the bill-pay bet?\"",
+   "semantic": {
+    "group": "g5",
+    "group_title": "Bets",
+    "why": {
+     "terms": [],
+     "people": [
+      "ruth"
+     ],
+     "similarity": 0.428985,
+     "previous_ids": [
+      "person-07-n007",
+      "person-07-n009"
+     ],
+     "score": 0.828984,
+     "threshold": 0.7,
+     "gap_hours": 1.833333
+    }
+   }
+  },
+  {
+   "id": "person-07-n014",
+   "timestamp": "2026-11-16T11:30:00-05:00",
+   "app": "LinkedIn",
+   "app_type": "social",
+   "sender": "",
+   "title": "LinkedIn",
+   "body": "You appeared in 23 searches this week",
+   "semantic": {
+    "group": "g10",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-07-n015",
+   "timestamp": "2026-11-16T11:56:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "Newsday",
+   "body": "LIRR delays expected this weekend for track work",
+   "semantic": {
+    "group": "g11",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-07-n016",
+   "timestamp": "2026-11-16T12:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Brooklyn Half",
+   "title": "Bib pickup info",
+   "body": "Pick up your bib Dec 11–12 at the Expo Center.",
+   "semantic": {
+    "group": "g12",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-07-n017",
+   "timestamp": "2026-11-16T12:50:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Starting in 10 min",
+   "body": "UXR sesh #3 · Zoom",
+   "semantic": {
+    "group": "g4",
+    "group_title": "UXR sesh",
+    "why": {
+     "terms": [
+      "sesh",
+      "uxr",
+      "zoom"
+     ],
+     "people": [],
+     "similarity": 0.886078,
+     "previous_ids": [
+      "person-07-n006"
+     ],
+     "score": 0.886078,
+     "threshold": 0.7,
+     "gap_hours": 4.583333
+    }
+   }
+  },
+  {
+   "id": "person-07-n018",
+   "timestamp": "2026-11-16T13:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Mailchimp",
+   "title": "Your Q1 marketing roadmap template",
+   "body": "Plan your best quarter yet.",
+   "semantic": {
+    "group": "g13",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-07-n019",
+   "timestamp": "2026-11-16T13:15:00-05:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Ruth",
+   "title": "#product-team",
+   "body": "offsite form closes tomorrow, fill in dietary + roommate pref",
+   "semantic": {
+    "group": "g5",
+    "group_title": "Bets",
+    "why": {
+     "terms": [],
+     "people": [
+      "ruth"
+     ],
+     "similarity": 0.424897,
+     "previous_ids": [
+      "person-07-n007",
+      "person-07-n009",
+      "person-07-n013"
+     ],
+     "score": 0.824897,
+     "threshold": 0.7,
+     "gap_hours": 2.25
+    }
+   }
+  },
+  {
+   "id": "person-07-n020",
+   "timestamp": "2026-11-16T13:16:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "AP News",
+   "body": "Storm system brings heavy rain to the Northeast through Friday",
+   "semantic": {
+    "group": "g14",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-07-n021",
+   "timestamp": "2026-11-16T14:00:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Roadmap review",
+   "body": "Thu 2:00 – 3:30 PM · Atlas room",
+   "semantic": {
+    "group": "g15",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-07-n022",
+   "timestamp": "2026-11-16T14:00:00-05:00",
+   "app": "Dovetail",
+   "app_type": "work",
+   "sender": "",
+   "title": "Dovetail",
+   "body": "Grace tagged 14 highlights in \"Bill pay interviews\"",
+   "semantic": {
+    "group": "g7",
+    "group_title": "Bill pay",
+    "why": {
+     "terms": [
+      "bill",
+      "pay"
+     ],
+     "people": [
+      "grace"
+     ],
+     "similarity": 0.421223,
+     "previous_ids": [
+      "person-07-n010"
+     ],
+     "score": 0.821223,
+     "threshold": 0.7,
+     "gap_hours": 4.25
+    }
+   }
+  },
+  {
+   "id": "person-07-n023",
+   "timestamp": "2026-11-16T14:20:00-05:00",
+   "app": "Optimum",
+   "app_type": "utility",
+   "sender": "",
+   "title": "Optimum",
+   "body": "Service in your area has been restored.",
+   "semantic": {
+    "group": "g1",
+    "group_title": "Area",
+    "why": {
+     "terms": [
+      "area"
+     ],
+     "people": [],
+     "similarity": 0.789211,
+     "previous_ids": [
+      "person-07-n003"
+     ],
+     "score": 0.789211,
+     "threshold": 0.7,
+     "gap_hours": 7.166667
+    }
+   }
+  },
+  {
+   "id": "person-07-n024",
+   "timestamp": "2026-11-16T14:25:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Optimum",
+   "title": "Outage credit",
+   "body": "A $5.00 credit has been applied for today's outage.",
+   "semantic": {
+    "group": "g16",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-07-n025",
+   "timestamp": "2026-11-16T14:50:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Interview: J. Avery",
+   "body": "3:00 – 3:45 PM · Atlas room",
+   "semantic": {
+    "group": "g17",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-07-n026",
+   "timestamp": "2026-11-16T15:00:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "Axios",
+   "body": "Fintech hiring rebounds in Q4",
+   "semantic": {
+    "group": "g18",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-07-n027",
+   "timestamp": "2026-11-16T15:30:00-05:00",
+   "app": "Google Forms",
+   "app_type": "work",
+   "sender": "",
+   "title": "Google Forms",
+   "body": "Reminder: \"Product Offsite 2026\" form closes tomorrow",
+   "semantic": {
+    "group": "g19",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-07-n028",
+   "timestamp": "2026-11-16T16:00:00-05:00",
+   "app": "Greenhouse",
+   "app_type": "work",
+   "sender": "",
+   "title": "Greenhouse",
+   "body": "Scorecard due for Jordan Avery",
+   "semantic": {
+    "group": "g20",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-07-n029",
+   "timestamp": "2026-11-16T16:10:00-05:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Grace",
+   "title": "#research",
+   "body": "can you write the synthesis for sessions 1–3 by fri?",
+   "semantic": {
+    "group": "g7",
+    "group_title": "Research bill",
+    "why": {
+     "terms": [
+      "research",
+      "session"
+     ],
+     "people": [
+      "#research",
+      "grace"
+     ],
+     "similarity": 0.304517,
+     "previous_ids": [
+      "person-07-n010",
+      "person-07-n022"
+     ],
+     "score": 0.704517,
+     "threshold": 0.7,
+     "gap_hours": 2.166667
+    }
+   }
+  },
+  {
+   "id": "person-07-n030",
+   "timestamp": "2026-11-16T17:19:00-05:00",
+   "app": "Screen Time",
+   "app_type": "system",
+   "sender": "",
+   "title": "Screen Time",
+   "body": "Your screen time was down 36% last week, averaging 4h 12m a day.",
+   "semantic": {
+    "group": "g21",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-07-n031",
+   "timestamp": "2026-11-16T17:30:00-05:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Omar",
+   "title": "DM",
+   "body": "eng estimate for bill-pay is ~6 sprints fyi",
+   "semantic": {
+    "group": "g22",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-07-n032",
+   "timestamp": "2026-11-16T18:05:00-05:00",
+   "app": "Chase",
+   "app_type": "finance",
+   "sender": "",
+   "title": "Chase",
+   "body": "Your one-time code is 309552. Don't share it with anyone.",
+   "semantic": {
+    "group": "g23",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-07-n033",
+   "timestamp": "2026-11-16T18:20:00-05:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Ruth",
+   "title": "DM",
+   "body": "how was Jordan? leaning hire?",
+   "semantic": {
+    "group": "g24",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-07-n034",
+   "timestamp": "2026-11-16T19:40:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Mia",
+   "title": "Run club",
+   "body": "long run sat 7am prospect park?",
+   "semantic": {
+    "group": "g25",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-07-n035",
+   "timestamp": "2026-11-16T19:57:00-05:00",
+   "app": "Uber Eats",
+   "app_type": "food",
+   "sender": "",
+   "title": "Uber Eats",
+   "body": "Hungry? Get $10 off your next order",
+   "semantic": {
+    "group": "g26",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-07-n036",
+   "timestamp": "2026-11-16T20:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Nike",
+   "title": "Running shoe sale",
+   "body": "Pegasus 42 now 25% off.",
+   "semantic": {
+    "group": "g27",
+    "group_title": null,
+    "why": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,860 @@
+{
+ "history_id": "person-08",
+ "date": "2026-11-17",
+ "split": "train",
+ "persona": "Kai Nakamura: final-semester MS student with two job processes at once, finishing a thesis, subletting a room",
+ "items": [
+  {
+   "id": "person-08-n001",
+   "timestamp": "2026-11-17T07:06:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "Newsday",
+   "body": "LIRR delays expected this weekend for track work",
+   "semantic": {
+    "group": "g0",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-08-n002",
+   "timestamp": "2026-11-17T08:10:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Orbitly Recruiting",
+   "title": "Final round · Thursday",
+   "body": "Your virtual onsite is Thu Nov 19, 10 AM – 2 PM ET. Agenda attached.",
+   "semantic": {
+    "group": "g1",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-08-n003",
+   "timestamp": "2026-11-17T08:16:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "AP News",
+   "body": "Storm system brings heavy rain to the Northeast through Friday",
+   "semantic": {
+    "group": "g2",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-08-n004",
+   "timestamp": "2026-11-17T08:27:00-05:00",
+   "app": "Target",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Target",
+   "body": "Circle Week starts now: up to 40% off home essentials",
+   "semantic": {
+    "group": "g3",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-08-n005",
+   "timestamp": "2026-11-17T08:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Prof. Lindqvist",
+   "title": "Committee meeting date",
+   "body": "Can we do Dec 4 at 2 PM? Please confirm with Dr. Osei.",
+   "semantic": {
+    "group": "g4",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-08-n006",
+   "timestamp": "2026-11-17T09:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Quanta Health Recruiting",
+   "title": "Your offer from Quanta Health",
+   "body": "We're excited to offer you the Data Engineer role. Details attached.",
+   "semantic": {
+    "group": "g5",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-08-n007",
+   "timestamp": "2026-11-17T09:15:00-05:00",
+   "app": "LinkedIn",
+   "app_type": "social",
+   "sender": "",
+   "title": "LinkedIn",
+   "body": "Congratulate Sam on 3 years at Orbit Media",
+   "semantic": {
+    "group": "g6",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-08-n008",
+   "timestamp": "2026-11-17T09:30:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Ben (Orbitly)",
+   "title": "Ben (Orbitly)",
+   "body": "Hey Kai, can you send your availability for the team-match chat?",
+   "semantic": {
+    "group": "g1",
+    "group_title": "Final round · Thursday",
+    "why": {
+     "terms": [],
+     "people": [
+      "orbitly"
+     ],
+     "similarity": 0.325751,
+     "previous_ids": [
+      "person-08-n002"
+     ],
+     "score": 0.725751,
+     "threshold": 0.7,
+     "gap_hours": 1.333333
+    }
+   }
+  },
+  {
+   "id": "person-08-n009",
+   "timestamp": "2026-11-17T09:45:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Apple",
+   "title": "Repair status: In progress",
+   "body": "Your MacBook Pro repair is in progress.",
+   "semantic": {
+    "group": "g7",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-08-n010",
+   "timestamp": "2026-11-17T10:05:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Orbitly onsite",
+   "body": "Thu 10:00 AM – 2:00 PM",
+   "semantic": {
+    "group": "g1",
+    "group_title": "Onsite",
+    "why": {
+     "terms": [
+      "onsite",
+      "orbitly"
+     ],
+     "people": [
+      "orbitly"
+     ],
+     "similarity": 0.531393,
+     "previous_ids": [
+      "person-08-n002",
+      "person-08-n008"
+     ],
+     "score": 0.931393,
+     "threshold": 0.7,
+     "gap_hours": 0.583333
+    }
+   }
+  },
+  {
+   "id": "person-08-n011",
+   "timestamp": "2026-11-17T10:15:00-05:00",
+   "app": "Facebook",
+   "app_type": "social",
+   "sender": "",
+   "title": "Marketplace",
+   "body": "Ava asked about \"Furnished room Jan–May, $950\"",
+   "semantic": {
+    "group": "g8",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-08-n012",
+   "timestamp": "2026-11-17T10:30:00-05:00",
+   "app": "Settings",
+   "app_type": "system",
+   "sender": "",
+   "title": "Software Update",
+   "body": "iOS 27.1 is available. Install tonight?",
+   "semantic": {
+    "group": "g9",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-08-n013",
+   "timestamp": "2026-11-17T10:32:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "The Verge",
+   "body": "Apple announces new accessibility features",
+   "semantic": {
+    "group": "g10",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-08-n014",
+   "timestamp": "2026-11-17T10:40:00-05:00",
+   "app": "Messenger",
+   "app_type": "chat",
+   "sender": "Ava Chen",
+   "title": "Ava Chen",
+   "body": "Hi! Is the room still available? could I see it Saturday?",
+   "semantic": {
+    "group": "g8",
+    "group_title": "Room",
+    "why": {
+     "terms": [
+      "ava",
+      "room"
+     ],
+     "people": [
+      "ava"
+     ],
+     "similarity": 0.492573,
+     "previous_ids": [
+      "person-08-n011"
+     ],
+     "score": 0.892573,
+     "threshold": 0.7,
+     "gap_hours": 0.416667
+    }
+   }
+  },
+  {
+   "id": "person-08-n015",
+   "timestamp": "2026-11-17T10:45:00-05:00",
+   "app": "Chase",
+   "app_type": "finance",
+   "sender": "",
+   "title": "Chase",
+   "body": "Your one-time code is 002809. Don't share it with anyone.",
+   "semantic": {
+    "group": "g11",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-08-n016",
+   "timestamp": "2026-11-17T10:59:00-05:00",
+   "app": "Instagram",
+   "app_type": "social",
+   "sender": "",
+   "title": "Instagram",
+   "body": "884889 is your Instagram code.",
+   "semantic": {
+    "group": "g12",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-08-n017",
+   "timestamp": "2026-11-17T11:00:00-05:00",
+   "app": "Partiful",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Partiful",
+   "body": "Mira invited you to \"Friendsgiving 🦃\" · Sat Nov 21, 6 PM",
+   "semantic": {
+    "group": "g13",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-08-n018",
+   "timestamp": "2026-11-17T11:16:00-05:00",
+   "app": "Screen Time",
+   "app_type": "system",
+   "sender": "",
+   "title": "Screen Time",
+   "body": "Your screen time was down 33% last week, averaging 4h 12m a day.",
+   "semantic": {
+    "group": "g14",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-08-n019",
+   "timestamp": "2026-11-17T11:20:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Ellen (Quanta)",
+   "title": "Ellen (Quanta)",
+   "body": "Hi Kai! Any questions on the offer? We'd love an answer by Monday",
+   "semantic": {
+    "group": "g5",
+    "group_title": "Offer",
+    "why": {
+     "terms": [
+      "offer",
+      "quanta"
+     ],
+     "people": [
+      "quanta"
+     ],
+     "similarity": 0.511087,
+     "previous_ids": [
+      "person-08-n006"
+     ],
+     "score": 0.911087,
+     "threshold": 0.7,
+     "gap_hours": 2.333333
+    }
+   }
+  },
+  {
+   "id": "person-08-n020",
+   "timestamp": "2026-11-17T11:30:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Mira",
+   "title": "Friendsgiving crew",
+   "body": "sign up for a dish in the sheet!!",
+   "semantic": {
+    "group": "g13",
+    "group_title": "Friendsgiving",
+    "why": {
+     "terms": [
+      "friendsgiving"
+     ],
+     "people": [
+      "mira"
+     ],
+     "similarity": 0.470532,
+     "previous_ids": [
+      "person-08-n017"
+     ],
+     "score": 0.870532,
+     "threshold": 0.7,
+     "gap_hours": 0.5
+    }
+   }
+  },
+  {
+   "id": "person-08-n021",
+   "timestamp": "2026-11-17T12:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Dr. Osei",
+   "title": "Re: Committee meeting date",
+   "body": "Dec 4 at 2 works for me.",
+   "semantic": {
+    "group": "g4",
+    "group_title": "Committee date",
+    "why": {
+     "terms": [
+      "committee",
+      "date"
+     ],
+     "people": [
+      "osei"
+     ],
+     "similarity": 0.746034,
+     "previous_ids": [
+      "person-08-n005"
+     ],
+     "score": 1.146034,
+     "threshold": 0.7,
+     "gap_hours": 3.5
+    }
+   }
+  },
+  {
+   "id": "person-08-n022",
+   "timestamp": "2026-11-17T13:00:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Call w/ Ellen",
+   "body": "4:00 – 4:20 PM · Phone",
+   "semantic": {
+    "group": "g5",
+    "group_title": "Offer",
+    "why": {
+     "terms": [
+      "ellen"
+     ],
+     "people": [
+      "ellen"
+     ],
+     "similarity": 0.377254,
+     "previous_ids": [
+      "person-08-n006",
+      "person-08-n019"
+     ],
+     "score": 0.777254,
+     "threshold": 0.7,
+     "gap_hours": 1.666667
+    }
+   }
+  },
+  {
+   "id": "person-08-n023",
+   "timestamp": "2026-11-17T13:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Handshake",
+   "title": "5 new data engineer roles",
+   "body": "Based on your profile.",
+   "semantic": {
+    "group": "g15",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-08-n024",
+   "timestamp": "2026-11-17T13:41:00-05:00",
+   "app": "Chase",
+   "app_type": "finance",
+   "sender": "",
+   "title": "Chase Fraud Alert",
+   "body": "Did you make a $26.58 purchase at SHELL OIL? Reply YES or NO.",
+   "semantic": {
+    "group": "g16",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-08-n025",
+   "timestamp": "2026-11-17T13:48:00-05:00",
+   "app": "TikTok",
+   "app_type": "social",
+   "sender": "",
+   "title": "TikTok",
+   "body": "kev_runs posted a new video",
+   "semantic": {
+    "group": "g17",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-08-n026",
+   "timestamp": "2026-11-17T14:20:00-05:00",
+   "app": "Todoist",
+   "app_type": "task",
+   "sender": "",
+   "title": "Thesis",
+   "body": "Send ch. 4 draft to committee by Nov 27",
+   "semantic": {
+    "group": "g18",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-08-n027",
+   "timestamp": "2026-11-17T14:50:00-05:00",
+   "app": "Instagram",
+   "app_type": "social",
+   "sender": "",
+   "title": "Instagram",
+   "body": "jdev_22 liked your photo",
+   "semantic": {
+    "group": "g19",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-08-n028",
+   "timestamp": "2026-11-17T15:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Apple",
+   "title": "Repair status: Ready for pickup",
+   "body": "Your MacBook Pro is ready at Apple Roosevelt Field.",
+   "semantic": {
+    "group": "g7",
+    "group_title": "Pro MacBook",
+    "why": {
+     "terms": [
+      "macbook",
+      "pro",
+      "repair",
+      "statu"
+     ],
+     "people": [
+      "apple"
+     ],
+     "similarity": 0.836237,
+     "previous_ids": [
+      "person-08-n009"
+     ],
+     "score": 1.236237,
+     "threshold": 0.7,
+     "gap_hours": 5.25
+    }
+   }
+  },
+  {
+   "id": "person-08-n029",
+   "timestamp": "2026-11-17T15:10:00-05:00",
+   "app": "Wallet",
+   "app_type": "finance",
+   "sender": "",
+   "title": "Wallet",
+   "body": "Apple Store: $279.00",
+   "semantic": {
+    "group": "g20",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-08-n030",
+   "timestamp": "2026-11-17T15:40:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Ben Torres",
+   "title": "Orbitly prep materials",
+   "body": "Here's the coding round format + a sample question.",
+   "semantic": {
+    "group": "g1",
+    "group_title": "Round onsite",
+    "why": {
+     "terms": [
+      "orbitly",
+      "round"
+     ],
+     "people": [
+      "ben",
+      "orbitly"
+     ],
+     "similarity": 0.394449,
+     "previous_ids": [
+      "person-08-n002",
+      "person-08-n008",
+      "person-08-n010"
+     ],
+     "score": 0.794449,
+     "threshold": 0.7,
+     "gap_hours": 5.583333
+    }
+   }
+  },
+  {
+   "id": "person-08-n031",
+   "timestamp": "2026-11-17T16:00:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "CNBC",
+   "body": "Health tech funding slows in Q3",
+   "semantic": {
+    "group": "g5",
+    "group_title": "Offer",
+    "why": {
+     "terms": [
+      "health"
+     ],
+     "people": [
+      "health"
+     ],
+     "similarity": 0.333985,
+     "previous_ids": [
+      "person-08-n006",
+      "person-08-n019",
+      "person-08-n022"
+     ],
+     "score": 0.733985,
+     "threshold": 0.7,
+     "gap_hours": 3.0
+    }
+   }
+  },
+  {
+   "id": "person-08-n032",
+   "timestamp": "2026-11-17T16:22:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "NYT",
+   "body": "Opinion: The case for a four-day school week",
+   "semantic": {
+    "group": "g21",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-08-n033",
+   "timestamp": "2026-11-17T16:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Ellen Brooks",
+   "title": "Revised offer",
+   "body": "We were able to raise the base to $128k and add a $10k sign-on.",
+   "semantic": {
+    "group": "g5",
+    "group_title": "Offer",
+    "why": {
+     "terms": [
+      "offer"
+     ],
+     "people": [
+      "ellen"
+     ],
+     "similarity": 0.319936,
+     "previous_ids": [
+      "person-08-n006",
+      "person-08-n019",
+      "person-08-n022",
+      "person-08-n031"
+     ],
+     "score": 0.719936,
+     "threshold": 0.7,
+     "gap_hours": 0.5
+    }
+   }
+  },
+  {
+   "id": "person-08-n034",
+   "timestamp": "2026-11-17T17:00:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Hiro",
+   "title": "Hiro (brother)",
+   "body": "did quanta budge? also ask about remote days",
+   "semantic": {
+    "group": "g22",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-08-n035",
+   "timestamp": "2026-11-17T17:13:00-05:00",
+   "app": "Uber Eats",
+   "app_type": "food",
+   "sender": "",
+   "title": "Uber Eats",
+   "body": "Hungry? Get $10 off your next order",
+   "semantic": {
+    "group": "g23",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-08-n036",
+   "timestamp": "2026-11-17T18:00:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Jules",
+   "title": "Jules (roommate)",
+   "body": "someone is coming to see your room sat? just lmk when",
+   "semantic": {
+    "group": "g24",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-08-n037",
+   "timestamp": "2026-11-17T18:01:00-05:00",
+   "app": "Weather",
+   "app_type": "system",
+   "sender": "",
+   "title": "Weather",
+   "body": "Rain starting around 4 PM",
+   "semantic": {
+    "group": "g25",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-08-n038",
+   "timestamp": "2026-11-17T18:18:00-05:00",
+   "app": "Spotify",
+   "app_type": "media",
+   "sender": "",
+   "title": "Spotify",
+   "body": "Try Premium Family free for 1 month",
+   "semantic": {
+    "group": "g26",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-08-n039",
+   "timestamp": "2026-11-17T19:50:00-05:00",
+   "app": "Messenger",
+   "app_type": "chat",
+   "sender": "Ava Chen",
+   "title": "Ava Chen",
+   "body": "Sat 11 works, thank you!",
+   "semantic": {
+    "group": "g8",
+    "group_title": "Room",
+    "why": {
+     "terms": [
+      "ava",
+      "chen"
+     ],
+     "people": [
+      "ava",
+      "ava chen",
+      "chen"
+     ],
+     "similarity": 0.494781,
+     "previous_ids": [
+      "person-08-n011",
+      "person-08-n014"
+     ],
+     "score": 0.894781,
+     "threshold": 0.7,
+     "gap_hours": 9.166667
+    }
+   }
+  },
+  {
+   "id": "person-08-n040",
+   "timestamp": "2026-11-17T19:59:00-05:00",
+   "app": "Starbucks",
+   "app_type": "food",
+   "sender": "",
+   "title": "Starbucks",
+   "body": "Double Star Day! Earn 2x Stars until 2 PM",
+   "semantic": {
+    "group": "g27",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-08-n041",
+   "timestamp": "2026-11-17T20:30:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Leo",
+   "title": "Friendsgiving crew",
+   "body": "kai you're doing the mac n cheese right? 👀",
+   "semantic": {
+    "group": "g13",
+    "group_title": "Friendsgiving crew",
+    "why": {
+     "terms": [
+      "crew",
+      "friendsgiving"
+     ],
+     "people": [
+      "friendsgiving crew"
+     ],
+     "similarity": 0.579562,
+     "previous_ids": [
+      "person-08-n017",
+      "person-08-n020"
+     ],
+     "score": 0.979562,
+     "threshold": 0.7,
+     "gap_hours": 9.0
+    }
+   }
+  },
+  {
+   "id": "person-08-n042",
+   "timestamp": "2026-11-17T20:45:00-05:00",
+   "app": "Google Sheets",
+   "app_type": "work",
+   "sender": "",
+   "title": "Google Sheets",
+   "body": "Mira edited \"Friendsgiving dishes\"",
+   "semantic": {
+    "group": "g13",
+    "group_title": "Friendsgiving sheet",
+    "why": {
+     "terms": [
+      "friendsgiving",
+      "mira",
+      "sheet"
+     ],
+     "people": [
+      "mira"
+     ],
+     "similarity": 0.611813,
+     "previous_ids": [
+      "person-08-n017",
+      "person-08-n020",
+      "person-08-n041"
+     ],
+     "score": 1.011813,
+     "threshold": 0.7,
+     "gap_hours": 0.25
+    }
+   }
+  },
+  {
+   "id": "person-08-n043",
+   "timestamp": "2026-11-17T21:15:00-05:00",
+   "app": "Overleaf",
+   "app_type": "work",
+   "sender": "",
+   "title": "Overleaf",
+   "body": "Prof. Lindqvist commented on \"thesis.tex\": \"Chapter 4 needs a related work para\"",
+   "semantic": {
+    "group": "g28",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-08-n044",
+   "timestamp": "2026-11-17T22:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Thesis Whisperer",
+   "title": "How to finish your thesis",
+   "body": "Our newsletter this week.",
+   "semantic": {
+    "group": "g18",
+    "group_title": "Thesis",
+    "why": {
+     "terms": [
+      "thesi"
+     ],
+     "people": [
+      "thesis"
+     ],
+     "similarity": 0.601126,
+     "previous_ids": [
+      "person-08-n026"
+     ],
+     "score": 1.001126,
+     "threshold": 0.7,
+     "gap_hours": 7.666667
+    }
+   }
+  }
+ ]
+}

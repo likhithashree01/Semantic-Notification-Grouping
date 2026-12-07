@@ -1,6 +1,6 @@
 """Scores: compare predicted groups with gold_group (the answer key).
 
-Pairwise: look at every pair of notifications in a day.
+Pairwise: look at every pair of notifications in a history.
   precision = of pairs we put together, share that truly belong together  (low = wrong merges)
   recall    = of pairs that belong together, share we put together         (low = wrong splits)
 clutter reduction = 1 - groups shown / notifications received
@@ -11,22 +11,27 @@ import numpy as np
 from sklearn.metrics import adjusted_rand_score
 
 
-def score(days, preds):
-    if not days or len(days) != len(preds):
-        raise ValueError("Provide one prediction array per nonempty set of days")
+def score(histories, preds):
+    if not histories or len(histories) != len(preds):
+        raise ValueError("Provide one prediction array per nonempty set of histories")
     tp = fp = fn = 0
+    ambiguous = observed = display_cards = 0
     shown = total = 0
     multi = cross = 0
     none_total = none_alone = 0
     g_all, p_all = [], []
-    for k, (day, pred) in enumerate(zip(days, preds)):
+    for k, (history, pred) in enumerate(zip(histories, preds)):
         pred = np.asarray(pred)
-        if pred.shape != (day.n,):
-            raise ValueError("Prediction count must match the day's notifications")
-        if hasattr(day, "scorable") and not day.scorable.all():
-            raise ValueError("Ambiguous annotations require explicit masking before scoring; use engine.benchmark_v2")
-        gold = day.gold
-        iu = np.triu_indices(day.n, 1)
+        if pred.shape != (history.n,):
+            raise ValueError("Prediction count must match the history's notifications")
+        mask = getattr(history, "scorable", np.ones(history.n, dtype=bool))
+        observed += history.n
+        ambiguous += int((~mask).sum())
+        display_cards += len(set(pred))
+        gold, pred = history.gold[mask], pred[mask]
+        apps = [app for app, keep in zip(history.apps, mask) if keep]
+        n = len(gold)
+        iu = np.triu_indices(n, 1)
         g = (gold[:, None] == gold[None, :])[iu]
         p = (pred[:, None] == pred[None, :])[iu]
         tp += int((g & p).sum())
@@ -36,19 +41,22 @@ def score(days, preds):
         for i, lab in enumerate(pred):
             groups.setdefault(lab, []).append(i)
         shown += len(groups)
-        total += day.n
+        total += n
         for members in groups.values():
             if len(members) > 1:
                 multi += 1
-                cross += len({day.apps[i] for i in members}) > 1
+                cross += len({apps[i] for i in members}) > 1
         for i in np.where(gold < 0)[0]:
             none_total += 1
             none_alone += len(groups[pred[i]]) == 1
-        g_all += [f"{k}:{x}" for x in gold]  # keep days apart
+        g_all += [f"{k}:{x}" for x in gold]  # keep histories apart
         p_all += [f"{k}:{x}" for x in pred]
     prec = tp / (tp + fp) if tp + fp else 1.0
     rec = tp / (tp + fn) if tp + fn else 1.0
     return {
+        "observed_records": observed, "ambiguous_excluded": ambiguous,
+        "display_cards": display_cards,
+        "full_stream_clutter": 1 - display_cards / observed if observed else 0.0,
         "precision": prec,
         "recall": rec,
         "f1": 2 * prec * rec / (prec + rec) if prec + rec else 0.0,

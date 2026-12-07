@@ -1,43 +1,51 @@
 {
- "method": "minilm",
- "params": {
-  "tau": 0.95,
-  "alpha": 1.0,
-  "beta": 0.4,
-  "gamma": 0.4,
-  "delta": 0.1,
-  "close_h": 24,
-  "link": "avg"
- },
- "min_precision": 0.85,
- "tuned": {
-  "tfidf": {
-   "tau": 0.85,
-   "alpha": 1.0,
-   "beta": 0.6,
-   "gamma": 0.2,
-   "delta": 0,
-   "close_h": 24,
-   "link": "avg"
+  "method": "minilm",
+  "params": {
+    "tau": 0.7,
+    "alpha": 1.0,
+    "beta": 0,
+    "gamma": 0.4,
+    "delta": 0,
+    "close_h": 24,
+    "link": "avg"
   },
-  "minilm": {
-   "tau": 0.95,
-   "alpha": 1.0,
-   "beta": 0.4,
-   "gamma": 0.4,
-   "delta": 0.1,
-   "close_h": 24,
-   "link": "avg"
+  "min_precision": 0.85,
+  "tuned": {
+    "tfidf": {
+      "tau": 1.05,
+      "alpha": 1.0,
+      "beta": 0.6,
+      "gamma": 0.2,
+      "delta": 0,
+      "close_h": 6,
+      "link": "avg"
+    },
+    "minilm": {
+      "tau": 0.7,
+      "alpha": 1.0,
+      "beta": 0,
+      "gamma": 0.4,
+      "delta": 0,
+      "close_h": 24,
+      "link": "avg"
+    },
+    "mpnet": {
+      "tau": 0.7,
+      "alpha": 1.0,
+      "beta": 0,
+      "gamma": 0.4,
+      "delta": 0,
+      "close_h": 24,
+      "link": "avg"
+    }
   },
-  "mpnet": {
-   "tau": 0.8,
-   "alpha": 1.0,
-   "beta": 0.2,
-   "gamma": 0.2,
-   "delta": 0,
-   "close_h": 24,
-   "link": "avg"
+  "oracle_distance": 0.45,
+  "selection_split": "validation",
+  "feature_fit_split": "train",
+  "dataset_sha256": "30015f08e4276150da5d365eb69c8a3fe0fcc7d135088d7e0da308724fd3f97f",
+  "test_policy": "AI-authored synthetic test; no parameter selection from test scores.",
+  "identifier_migration": {
+    "previous_dataset_sha256": "029788a3b375d0bc3fe1e3df902d388c7823da790081270cb8f7129dd35db1ec",
+    "change": "Rename day IDs and fields to person history identifiers; all notification content and labels equivalent."
   }
- },
- "oracle_distance": 0.55
 }

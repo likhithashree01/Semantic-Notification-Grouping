@@ -1,0 +1,733 @@
+{
+ "history_id": "person-11",
+ "date": "2026-11-20",
+ "split": "train",
+ "persona": "Laura Bennett: 5th-grade teacher and mom of Ella (12) and Max (6)",
+ "items": [
+  {
+   "id": "person-11-n001",
+   "timestamp": "2026-11-20T07:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Principal Moore",
+   "title": "Report cards due Monday",
+   "body": "Please have all comments entered in PowerSchool by Monday 8 AM.",
+   "semantic": {
+    "group": "g0",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-11-n002",
+   "timestamp": "2026-11-20T07:52:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "NYT",
+   "body": "Opinion: The case for a four-day school week",
+   "semantic": {
+    "group": "g1",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-11-n003",
+   "timestamp": "2026-11-20T08:10:00-05:00",
+   "app": "Remind",
+   "app_type": "school",
+   "sender": "Mrs. Alvarez",
+   "title": "Mrs. Alvarez (Sofia's mom)",
+   "body": "Can we move Sofia's conference to Thursday 3:30?",
+   "semantic": {
+    "group": "g2",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-11-n004",
+   "timestamp": "2026-11-20T08:40:00-05:00",
+   "app": "ClassDojo",
+   "app_type": "school",
+   "sender": "Mrs. Patel",
+   "title": "Mrs. Patel (1st grade)",
+   "body": "Hi! Max's conference is Wed at 4:15. Does that work?",
+   "semantic": {
+    "group": "g3",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-11-n005",
+   "timestamp": "2026-11-20T09:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Harmony Music Studio",
+   "title": "Winter recital: Dec 6",
+   "body": "Ella plays 3rd. Arrive by 1:30 PM, dress is concert black.",
+   "semantic": {
+    "group": "g4",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-11-n006",
+   "timestamp": "2026-11-20T09:43:00-05:00",
+   "app": "Target",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Target",
+   "body": "Circle Week starts now: up to 40% off home essentials",
+   "semantic": {
+    "group": "g5",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-11-n007",
+   "timestamp": "2026-11-20T09:45:00-05:00",
+   "app": "Teams",
+   "app_type": "chat",
+   "sender": "Mr. Diaz",
+   "title": "5th Grade Team",
+   "body": "anyone have a good comment bank for reading growth?",
+   "semantic": {
+    "group": "g6",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-11-n008",
+   "timestamp": "2026-11-20T10:05:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Aunt Rita",
+   "title": "Bennett Family",
+   "body": "how many are we this year? I'll bring 2 pies",
+   "semantic": {
+    "group": "g7",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-11-n009",
+   "timestamp": "2026-11-20T10:10:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "Newsday",
+   "body": "LIRR delays expected this weekend for track work",
+   "semantic": {
+    "group": "g8",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-11-n010",
+   "timestamp": "2026-11-20T10:20:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Front Office",
+   "title": "Conference schedule",
+   "body": "Your conferences run Tue–Thu, 3:15–5:00 PM, Room 112.",
+   "semantic": {
+    "group": "g9",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-11-n011",
+   "timestamp": "2026-11-20T11:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "NEA Today",
+   "title": "Conference season tips for new teachers",
+   "body": "5 ways to make parent meetings easier.",
+   "semantic": {
+    "group": "g10",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-11-n012",
+   "timestamp": "2026-11-20T11:30:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Tom",
+   "title": "Tom ❤️",
+   "body": "I can do max's conference if you have yours that day",
+   "semantic": {
+    "group": "g11",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-11-n013",
+   "timestamp": "2026-11-20T11:44:00-05:00",
+   "app": "Spotify",
+   "app_type": "media",
+   "sender": "",
+   "title": "Spotify",
+   "body": "Try Premium Family free for 1 month",
+   "semantic": {
+    "group": "g12",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-11-n014",
+   "timestamp": "2026-11-20T11:45:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Max conf",
+   "body": "Wed 4:15 PM · Lincoln Elem",
+   "semantic": {
+    "group": "g13",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-11-n015",
+   "timestamp": "2026-11-20T12:15:00-05:00",
+   "app": "Teams",
+   "app_type": "chat",
+   "sender": "Ms. Kim",
+   "title": "5th Grade Team",
+   "body": "shared mine in the team folder 📂",
+   "semantic": {
+    "group": "g6",
+    "group_title": "5th Grade",
+    "why": {
+     "terms": [
+      "5th",
+      "grade",
+      "team"
+     ],
+     "people": [
+      "5th grade team"
+     ],
+     "similarity": 0.474943,
+     "previous_ids": [
+      "person-11-n007"
+     ],
+     "score": 0.874943,
+     "threshold": 0.7,
+     "gap_hours": 2.5
+    }
+   }
+  },
+  {
+   "id": "person-11-n016",
+   "timestamp": "2026-11-20T13:01:00-05:00",
+   "app": "Starbucks",
+   "app_type": "food",
+   "sender": "",
+   "title": "Starbucks",
+   "body": "Double Star Day! Earn 2x Stars until 2 PM",
+   "semantic": {
+    "group": "g14",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-11-n017",
+   "timestamp": "2026-11-20T13:05:00-05:00",
+   "app": "Remind",
+   "app_type": "school",
+   "sender": "Mr. Okoye",
+   "title": "Mr. Okoye (Daniel's dad)",
+   "body": "Thank you for the update on Daniel's math 🙏",
+   "semantic": {
+    "group": "g15",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-11-n018",
+   "timestamp": "2026-11-20T13:30:00-05:00",
+   "app": "Screen Time",
+   "app_type": "system",
+   "sender": "",
+   "title": "Screen Time",
+   "body": "Your screen time was down 23% last week, averaging 4h 12m a day.",
+   "semantic": {
+    "group": "g16",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-11-n019",
+   "timestamp": "2026-11-20T13:37:00-05:00",
+   "app": "Chase",
+   "app_type": "finance",
+   "sender": "",
+   "title": "Chase",
+   "body": "Your one-time code is 827974. Don't share it with anyone.",
+   "semantic": {
+    "group": "g17",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-11-n020",
+   "timestamp": "2026-11-20T13:40:00-05:00",
+   "app": "Instacart",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Instacart",
+   "body": "Your turkey pre-order (16 lb) is confirmed for Nov 25 pickup",
+   "semantic": {
+    "group": "g18",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-11-n021",
+   "timestamp": "2026-11-20T13:46:00-05:00",
+   "app": "Chase",
+   "app_type": "finance",
+   "sender": "",
+   "title": "Chase Fraud Alert",
+   "body": "Did you make a $59.78 purchase at SHELL OIL? Reply YES or NO.",
+   "semantic": {
+    "group": "g19",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-11-n022",
+   "timestamp": "2026-11-20T13:52:00-05:00",
+   "app": "TikTok",
+   "app_type": "social",
+   "sender": "",
+   "title": "TikTok",
+   "body": "sana.k posted a new video",
+   "semantic": {
+    "group": "g20",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-11-n023",
+   "timestamp": "2026-11-20T14:10:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Jen (carpool)",
+   "title": "Jen (carpool)",
+   "body": "can you grab Max today? I have a dentist thing at 3",
+   "semantic": {
+    "group": "g21",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-11-n024",
+   "timestamp": "2026-11-20T14:15:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Jen (carpool)",
+   "title": "Jen (carpool)",
+   "body": "I'll do mon + tues next week to make up for it",
+   "semantic": {
+    "group": "g21",
+    "group_title": "Jen carpool",
+    "why": {
+     "terms": [
+      "carpool",
+      "jen"
+     ],
+     "people": [
+      "carpool",
+      "jen",
+      "jen (carpool)"
+     ],
+     "similarity": 0.577044,
+     "previous_ids": [
+      "person-11-n023"
+     ],
+     "score": 0.977044,
+     "threshold": 0.7,
+     "gap_hours": 0.083333
+    }
+   }
+  },
+  {
+   "id": "person-11-n025",
+   "timestamp": "2026-11-20T14:20:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Ella",
+   "title": "Ella 🎹",
+   "body": "mom can I get new shoes for the recital??",
+   "semantic": {
+    "group": "g4",
+    "group_title": "Recital",
+    "why": {
+     "terms": [
+      "ella",
+      "recital"
+     ],
+     "people": [
+      "ella"
+     ],
+     "similarity": 0.529374,
+     "previous_ids": [
+      "person-11-n005"
+     ],
+     "score": 0.929374,
+     "threshold": 0.7,
+     "gap_hours": 5.333333
+    }
+   }
+  },
+  {
+   "id": "person-11-n026",
+   "timestamp": "2026-11-20T14:46:00-05:00",
+   "app": "Uber Eats",
+   "app_type": "food",
+   "sender": "",
+   "title": "Uber Eats",
+   "body": "Hungry? Get $10 off your next order",
+   "semantic": {
+    "group": "g22",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-11-n027",
+   "timestamp": "2026-11-20T15:02:00-05:00",
+   "app": "Instagram",
+   "app_type": "social",
+   "sender": "",
+   "title": "Instagram",
+   "body": "947150 is your Instagram code.",
+   "semantic": {
+    "group": "g23",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-11-n028",
+   "timestamp": "2026-11-20T15:05:00-05:00",
+   "app": "Life360",
+   "app_type": "system",
+   "sender": "",
+   "title": "Life360",
+   "body": "Tom arrived at Lincoln Elementary",
+   "semantic": {
+    "group": "g24",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-11-n029",
+   "timestamp": "2026-11-20T15:40:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Conf: Alvarez",
+   "body": "Thu 3:30 PM · Rm 112",
+   "semantic": {
+    "group": "g2",
+    "group_title": "Alvarez",
+    "why": {
+     "terms": [
+      "alvarez"
+     ],
+     "people": [
+      "alvarez"
+     ],
+     "similarity": 0.435389,
+     "previous_ids": [
+      "person-11-n003"
+     ],
+     "score": 0.835389,
+     "threshold": 0.7,
+     "gap_hours": 7.5
+    }
+   }
+  },
+  {
+   "id": "person-11-n030",
+   "timestamp": "2026-11-20T15:46:00-05:00",
+   "app": "Instagram",
+   "app_type": "social",
+   "sender": "",
+   "title": "Instagram",
+   "body": "jdev_22 liked your photo",
+   "semantic": {
+    "group": "g25",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-11-n031",
+   "timestamp": "2026-11-20T16:30:00-05:00",
+   "app": "PowerSchool",
+   "app_type": "school",
+   "sender": "",
+   "title": "PowerSchool",
+   "body": "14 of 26 report card comments complete",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Cards comments",
+    "why": {
+     "terms": [
+      "card",
+      "comment",
+      "report"
+     ],
+     "people": [],
+     "similarity": 0.787225,
+     "previous_ids": [
+      "person-11-n001"
+     ],
+     "score": 0.787225,
+     "threshold": 0.7,
+     "gap_hours": 9.0
+    }
+   }
+  },
+  {
+   "id": "person-11-n032",
+   "timestamp": "2026-11-20T17:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Kohl's",
+   "title": "Recital season: dresses 30% off",
+   "body": "Shop formal wear for girls.",
+   "semantic": {
+    "group": "g4",
+    "group_title": "Recital",
+    "why": {
+     "terms": [
+      "recital"
+     ],
+     "people": [],
+     "similarity": 0.707317,
+     "previous_ids": [
+      "person-11-n005",
+      "person-11-n025"
+     ],
+     "score": 0.707317,
+     "threshold": 0.7,
+     "gap_hours": 2.666667
+    }
+   }
+  },
+  {
+   "id": "person-11-n033",
+   "timestamp": "2026-11-20T17:30:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "AP News",
+   "body": "Storm system brings heavy rain to the Northeast through Friday",
+   "semantic": {
+    "group": "g26",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-11-n034",
+   "timestamp": "2026-11-20T17:30:00-05:00",
+   "app": "Weather",
+   "app_type": "system",
+   "sender": "",
+   "title": "Weather",
+   "body": "Rain starting around 4 PM",
+   "semantic": {
+    "group": "g27",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-11-n035",
+   "timestamp": "2026-11-20T18:01:00-05:00",
+   "app": "Settings",
+   "app_type": "system",
+   "sender": "",
+   "title": "Software Update",
+   "body": "iOS 27.1 is available. Install tonight?",
+   "semantic": {
+    "group": "g28",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-11-n036",
+   "timestamp": "2026-11-20T18:15:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Tom",
+   "title": "Bennett Family",
+   "body": "we need 4 more chairs, I'll borrow from the Hendersons",
+   "semantic": {
+    "group": "g7",
+    "group_title": "Bennett I'll",
+    "why": {
+     "terms": [
+      "bennett",
+      "family",
+      "i'll"
+     ],
+     "people": [
+      "bennett family"
+     ],
+     "similarity": 0.671408,
+     "previous_ids": [
+      "person-11-n008"
+     ],
+     "score": 1.071408,
+     "threshold": 0.7,
+     "gap_hours": 8.166667
+    }
+   }
+  },
+  {
+   "id": "person-11-n037",
+   "timestamp": "2026-11-20T19:30:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Grandma June",
+   "title": "Grandma June",
+   "body": "What time is Ella's recital? Grandpa and I want to come!",
+   "semantic": {
+    "group": "g4",
+    "group_title": "Recital",
+    "why": {
+     "terms": [
+      "ella",
+      "recital"
+     ],
+     "people": [
+      "ella"
+     ],
+     "similarity": 0.647678,
+     "previous_ids": [
+      "person-11-n005",
+      "person-11-n025",
+      "person-11-n032"
+     ],
+     "score": 1.047678,
+     "threshold": 0.7,
+     "gap_hours": 2.5
+    }
+   }
+  },
+  {
+   "id": "person-11-n038",
+   "timestamp": "2026-11-20T19:50:00-05:00",
+   "app": "Amazon",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Amazon",
+   "body": "Your order \"girls black flats size 5\" has shipped",
+   "semantic": {
+    "group": "g29",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-11-n039",
+   "timestamp": "2026-11-20T20:00:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "Local 12",
+   "body": "School board approves new calendar for 2027",
+   "semantic": {
+    "group": "g30",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-11-n040",
+   "timestamp": "2026-11-20T20:04:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "The Verge",
+   "body": "Apple announces new accessibility features",
+   "semantic": {
+    "group": "g31",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-11-n041",
+   "timestamp": "2026-11-20T20:40:00-05:00",
+   "app": "Todoist",
+   "app_type": "task",
+   "sender": "",
+   "title": "Home",
+   "body": "Thaw turkey Sunday night!!",
+   "semantic": {
+    "group": "g32",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-11-n042",
+   "timestamp": "2026-11-20T21:10:00-05:00",
+   "app": "Todoist",
+   "app_type": "task",
+   "sender": "",
+   "title": "School",
+   "body": "Finish report card comments (12 left)",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Cards comments",
+    "why": {
+     "terms": [
+      "card",
+      "comment",
+      "report"
+     ],
+     "people": [],
+     "similarity": 0.731085,
+     "previous_ids": [
+      "person-11-n001",
+      "person-11-n031"
+     ],
+     "score": 0.731085,
+     "threshold": 0.7,
+     "gap_hours": 4.666667
+    }
+   }
+  }
+ ]
+}

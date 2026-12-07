@@ -1,0 +1,812 @@
+{
+ "history_id": "person-17",
+ "date": "2026-11-26",
+ "split": "train",
+ "persona": "Hannah Lee: 2nd-year internal medicine resident, just married, planning a honeymoon",
+ "items": [
+  {
+   "id": "person-17-n001",
+   "timestamp": "2026-11-26T05:40:00-05:00",
+   "app": "Kronos",
+   "app_type": "work",
+   "sender": "",
+   "title": "Kronos",
+   "body": "You are scheduled: ICU 6:00 AM – 6:00 PM",
+   "semantic": {
+    "group": "g0",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-17-n002",
+   "timestamp": "2026-11-26T06:15:00-05:00",
+   "app": "Teams",
+   "app_type": "chat",
+   "sender": "Dr. Patel",
+   "title": "ICU Team",
+   "body": "Bed 4 family meeting at 2 in the ICU conference room.",
+   "semantic": {
+    "group": "g1",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-17-n003",
+   "timestamp": "2026-11-26T07:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "UWorld",
+   "title": "Your study plan",
+   "body": "40 questions planned for today. You're 62% through.",
+   "semantic": {
+    "group": "g2",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-17-n004",
+   "timestamp": "2026-11-26T07:17:00-05:00",
+   "app": "Chase",
+   "app_type": "finance",
+   "sender": "",
+   "title": "Chase Fraud Alert",
+   "body": "Did you make a $65.53 purchase at SHELL OIL? Reply YES or NO.",
+   "semantic": {
+    "group": "g3",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-17-n005",
+   "timestamp": "2026-11-26T08:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "NY DMV",
+   "title": "Registration renewal",
+   "body": "Your registration for plate KLM-2291 expires Dec 15.",
+   "semantic": {
+    "group": "g4",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-17-n006",
+   "timestamp": "2026-11-26T08:30:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "NPR",
+   "body": "Hospitals report staffing shortages ahead of flu season",
+   "semantic": {
+    "group": "g5",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-17-n007",
+   "timestamp": "2026-11-26T08:45:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Japan Airlines",
+   "title": "Booking confirmed",
+   "body": "JFK → HND · Feb 14 · 2 passengers",
+   "semantic": {
+    "group": "g6",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-17-n008",
+   "timestamp": "2026-11-26T09:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Minted",
+   "title": "Thank-you cards shipped",
+   "body": "120 cards arrive by Dec 1.",
+   "semantic": {
+    "group": "g7",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-17-n009",
+   "timestamp": "2026-11-26T09:10:00-05:00",
+   "app": "Target",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Target",
+   "body": "Circle Week starts now: up to 40% off home essentials",
+   "semantic": {
+    "group": "g8",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-17-n010",
+   "timestamp": "2026-11-26T10:00:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Mia",
+   "title": "Mia",
+   "body": "she's here!! 7lb 2oz 👶💕",
+   "semantic": {
+    "group": "g9",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-17-n011",
+   "timestamp": "2026-11-26T10:05:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Rachel",
+   "title": "Med school girls",
+   "body": "MIA HAD THE BABY",
+   "semantic": {
+    "group": "g10",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-17-n012",
+   "timestamp": "2026-11-26T10:07:00-05:00",
+   "app": "Settings",
+   "app_type": "system",
+   "sender": "",
+   "title": "Software Update",
+   "body": "iOS 27.1 is available. Install tonight?",
+   "semantic": {
+    "group": "g11",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-17-n013",
+   "timestamp": "2026-11-26T10:08:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "AP News",
+   "body": "Storm system brings heavy rain to the Northeast through Friday",
+   "semantic": {
+    "group": "g12",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-17-n014",
+   "timestamp": "2026-11-26T10:16:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "NYT",
+   "body": "Opinion: The case for a four-day school week",
+   "semantic": {
+    "group": "g13",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-17-n015",
+   "timestamp": "2026-11-26T10:20:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Josh",
+   "title": "Josh ❤️",
+   "body": "the ryokan in hakone only has the 17th–19th open, book it?",
+   "semantic": {
+    "group": "g14",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-17-n016",
+   "timestamp": "2026-11-26T10:40:00-05:00",
+   "app": "Airbnb",
+   "app_type": "travel",
+   "sender": "",
+   "title": "Airbnb",
+   "body": "Your reservation in Kyoto (Feb 19–23) is confirmed",
+   "semantic": {
+    "group": "g15",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-17-n017",
+   "timestamp": "2026-11-26T11:30:00-05:00",
+   "app": "Teams",
+   "app_type": "chat",
+   "sender": "Dr. Patel",
+   "title": "ICU Team",
+   "body": "Hannah can you present bed 7 tomorrow?",
+   "semantic": {
+    "group": "g1",
+    "group_title": "ICU Bed",
+    "why": {
+     "terms": [
+      "bed",
+      "icu",
+      "team"
+     ],
+     "people": [
+      "icu team",
+      "patel"
+     ],
+     "similarity": 0.684528,
+     "previous_ids": [
+      "person-17-n002"
+     ],
+     "score": 1.084528,
+     "threshold": 0.7,
+     "gap_hours": 5.25
+    }
+   }
+  },
+  {
+   "id": "person-17-n018",
+   "timestamp": "2026-11-26T11:31:00-05:00",
+   "app": "Instagram",
+   "app_type": "social",
+   "sender": "",
+   "title": "Instagram",
+   "body": "kev_runs liked your photo",
+   "semantic": {
+    "group": "g16",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-17-n019",
+   "timestamp": "2026-11-26T11:50:00-05:00",
+   "app": "Weather",
+   "app_type": "system",
+   "sender": "",
+   "title": "Weather",
+   "body": "Rain starting around 4 PM",
+   "semantic": {
+    "group": "g17",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-17-n020",
+   "timestamp": "2026-11-26T12:30:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Priya",
+   "title": "Board study grp",
+   "body": "quiz tonight at 9? cardio block",
+   "semantic": {
+    "group": "g18",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-17-n021",
+   "timestamp": "2026-11-26T12:45:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Mom",
+   "title": "Mom",
+   "body": "did you send the thank you to Aunt Sue yet? she asked 🙈",
+   "semantic": {
+    "group": "g19",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-17-n022",
+   "timestamp": "2026-11-26T12:51:00-05:00",
+   "app": "Starbucks",
+   "app_type": "food",
+   "sender": "",
+   "title": "Starbucks",
+   "body": "Double Star Day! Earn 2x Stars until 2 PM",
+   "semantic": {
+    "group": "g20",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-17-n023",
+   "timestamp": "2026-11-26T13:03:00-05:00",
+   "app": "Screen Time",
+   "app_type": "system",
+   "sender": "",
+   "title": "Screen Time",
+   "body": "Your screen time was down 39% last week, averaging 4h 12m a day.",
+   "semantic": {
+    "group": "g21",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-17-n024",
+   "timestamp": "2026-11-26T13:50:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Fam mtg bed 4",
+   "body": "2:00 PM · ICU conf room",
+   "semantic": {
+    "group": "g22",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-17-n025",
+   "timestamp": "2026-11-26T13:50:00-05:00",
+   "app": "Chase",
+   "app_type": "finance",
+   "sender": "",
+   "title": "Chase",
+   "body": "Your one-time code is 506733. Don't share it with anyone.",
+   "semantic": {
+    "group": "g23",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-17-n026",
+   "timestamp": "2026-11-26T14:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Hilton",
+   "title": "Japan getaways from $199/night",
+   "body": "Book your next trip.",
+   "semantic": {
+    "group": "g6",
+    "group_title": "Booking confirmed",
+    "why": {
+     "terms": [],
+     "people": [
+      "japan"
+     ],
+     "similarity": 0.33273,
+     "previous_ids": [
+      "person-17-n007"
+     ],
+     "score": 0.73273,
+     "threshold": 0.7,
+     "gap_hours": 5.25
+    }
+   }
+  },
+  {
+   "id": "person-17-n027",
+   "timestamp": "2026-11-26T14:20:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Josh",
+   "title": "Josh ❤️",
+   "body": "btw the dmv letter came for your car",
+   "semantic": {
+    "group": "g14",
+    "group_title": "Josh",
+    "why": {
+     "terms": [
+      "josh"
+     ],
+     "people": [
+      "josh",
+      "josh ❤️"
+     ],
+     "similarity": 0.3646,
+     "previous_ids": [
+      "person-17-n015"
+     ],
+     "score": 0.7646,
+     "threshold": 0.7,
+     "gap_hours": 4.0
+    }
+   }
+  },
+  {
+   "id": "person-17-n028",
+   "timestamp": "2026-11-26T15:30:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Rachel",
+   "title": "Med school girls",
+   "body": "let's do a meal train, sign up here",
+   "semantic": {
+    "group": "g10",
+    "group_title": "Med girls",
+    "why": {
+     "terms": [
+      "girl",
+      "med",
+      "school"
+     ],
+     "people": [
+      "med school girls",
+      "rachel"
+     ],
+     "similarity": 0.505349,
+     "previous_ids": [
+      "person-17-n011"
+     ],
+     "score": 0.905349,
+     "threshold": 0.7,
+     "gap_hours": 5.416667
+    }
+   }
+  },
+  {
+   "id": "person-17-n029",
+   "timestamp": "2026-11-26T16:30:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Josh",
+   "title": "Josh ❤️",
+   "body": "booked hakone!! 🗻",
+   "semantic": {
+    "group": "g14",
+    "group_title": "Hakone",
+    "why": {
+     "terms": [
+      "hakone",
+      "josh"
+     ],
+     "people": [
+      "josh",
+      "josh ❤️"
+     ],
+     "similarity": 0.738865,
+     "previous_ids": [
+      "person-17-n015",
+      "person-17-n027"
+     ],
+     "score": 1.138865,
+     "threshold": 0.7,
+     "gap_hours": 2.166667
+    }
+   }
+  },
+  {
+   "id": "person-17-n030",
+   "timestamp": "2026-11-26T17:56:00-05:00",
+   "app": "Uber Eats",
+   "app_type": "food",
+   "sender": "",
+   "title": "Uber Eats",
+   "body": "Hungry? Get $10 off your next order",
+   "semantic": {
+    "group": "g24",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-17-n031",
+   "timestamp": "2026-11-26T18:10:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Chief Residents",
+   "title": "Jan schedule posted",
+   "body": "Your January block is ICU nights. Swaps due by Dec 5.",
+   "semantic": {
+    "group": "g25",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-17-n032",
+   "timestamp": "2026-11-26T18:19:00-05:00",
+   "app": "Instagram",
+   "app_type": "social",
+   "sender": "",
+   "title": "Instagram",
+   "body": "914772 is your Instagram code.",
+   "semantic": {
+    "group": "g26",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-17-n033",
+   "timestamp": "2026-11-26T18:30:00-05:00",
+   "app": "Teams",
+   "app_type": "chat",
+   "sender": "Kevin",
+   "title": "Residents 2027",
+   "body": "anyone want to swap jan ICU nights for wards?",
+   "semantic": {
+    "group": "g25",
+    "group_title": "ICU Swaps",
+    "why": {
+     "terms": [
+      "icu",
+      "swap"
+     ],
+     "people": [
+      "residents"
+     ],
+     "similarity": 0.567172,
+     "previous_ids": [
+      "person-17-n031"
+     ],
+     "score": 0.967172,
+     "threshold": 0.7,
+     "gap_hours": 0.333333
+    }
+   }
+  },
+  {
+   "id": "person-17-n034",
+   "timestamp": "2026-11-26T19:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Medscape",
+   "title": "Board review: cardiology quiz",
+   "body": "Test your knowledge.",
+   "semantic": {
+    "group": "g27",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-17-n035",
+   "timestamp": "2026-11-26T19:15:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Josh",
+   "title": "Josh ❤️",
+   "body": "I'll do my side of the thank you cards this weekend",
+   "semantic": {
+    "group": "g14",
+    "group_title": "Hakone",
+    "why": {
+     "terms": [
+      "josh"
+     ],
+     "people": [
+      "josh",
+      "josh ❤️"
+     ],
+     "similarity": 0.646874,
+     "previous_ids": [
+      "person-17-n015",
+      "person-17-n027",
+      "person-17-n029"
+     ],
+     "score": 1.046874,
+     "threshold": 0.7,
+     "gap_hours": 2.75
+    }
+   }
+  },
+  {
+   "id": "person-17-n036",
+   "timestamp": "2026-11-26T19:19:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "The Verge",
+   "body": "Apple announces new accessibility features",
+   "semantic": {
+    "group": "g28",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-17-n037",
+   "timestamp": "2026-11-26T19:40:00-05:00",
+   "app": "Instagram",
+   "app_type": "social",
+   "sender": "",
+   "title": "Instagram",
+   "body": "mia.chen posted a new photo",
+   "semantic": {
+    "group": "g29",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-17-n038",
+   "timestamp": "2026-11-26T20:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Expedia",
+   "title": "Trip itinerary: Japan Feb 2027",
+   "body": "3 bookings · Tokyo, Hakone, Kyoto",
+   "semantic": {
+    "group": "g6",
+    "group_title": "Booking trip",
+    "why": {
+     "terms": [
+      "booking",
+      "japan",
+      "trip"
+     ],
+     "people": [
+      "japan"
+     ],
+     "similarity": 0.683856,
+     "previous_ids": [
+      "person-17-n007",
+      "person-17-n026"
+     ],
+     "score": 1.083856,
+     "threshold": 0.7,
+     "gap_hours": 6.0
+    }
+   }
+  },
+  {
+   "id": "person-17-n039",
+   "timestamp": "2026-11-26T20:08:00-05:00",
+   "app": "TikTok",
+   "app_type": "social",
+   "sender": "",
+   "title": "TikTok",
+   "body": "jdev_22 posted a new video",
+   "semantic": {
+    "group": "g30",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-17-n040",
+   "timestamp": "2026-11-26T20:31:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "Newsday",
+   "body": "LIRR delays expected this weekend for track work",
+   "semantic": {
+    "group": "g31",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-17-n041",
+   "timestamp": "2026-11-26T21:00:00-05:00",
+   "app": "Zoom",
+   "app_type": "work",
+   "sender": "",
+   "title": "Zoom",
+   "body": "Priya started \"Board study grp\" meeting",
+   "semantic": {
+    "group": "g18",
+    "group_title": "Board grp",
+    "why": {
+     "terms": [
+      "board",
+      "grp",
+      "study"
+     ],
+     "people": [
+      "priya"
+     ],
+     "similarity": 0.35494,
+     "previous_ids": [
+      "person-17-n020"
+     ],
+     "score": 0.75494,
+     "threshold": 0.7,
+     "gap_hours": 8.5
+    }
+   }
+  },
+  {
+   "id": "person-17-n042",
+   "timestamp": "2026-11-26T21:00:00-05:00",
+   "app": "Google Sheets",
+   "app_type": "work",
+   "sender": "",
+   "title": "Google Sheets",
+   "body": "Josh edited \"Wedding gifts + thank yous\"",
+   "semantic": {
+    "group": "g14",
+    "group_title": "Hakone",
+    "why": {
+     "terms": [
+      "josh"
+     ],
+     "people": [
+      "josh"
+     ],
+     "similarity": 0.331043,
+     "previous_ids": [
+      "person-17-n015",
+      "person-17-n027",
+      "person-17-n029",
+      "person-17-n035"
+     ],
+     "score": 0.731043,
+     "threshold": 0.7,
+     "gap_hours": 1.75
+    }
+   }
+  },
+  {
+   "id": "person-17-n043",
+   "timestamp": "2026-11-26T21:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "NY DMV",
+   "title": "Renewal complete",
+   "body": "Your new sticker will be mailed in 7–10 days.",
+   "semantic": {
+    "group": "g4",
+    "group_title": "Renewal",
+    "why": {
+     "terms": [
+      "renewal"
+     ],
+     "people": [
+      "dmv"
+     ],
+     "similarity": 0.510832,
+     "previous_ids": [
+      "person-17-n005"
+     ],
+     "score": 0.910832,
+     "threshold": 0.7,
+     "gap_hours": 13.5
+    }
+   }
+  },
+  {
+   "id": "person-17-n044",
+   "timestamp": "2026-11-26T21:30:00-05:00",
+   "app": "Spotify",
+   "app_type": "media",
+   "sender": "",
+   "title": "Spotify",
+   "body": "Try Premium Family free for 1 month",
+   "semantic": {
+    "group": "g32",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-17-n045",
+   "timestamp": "2026-11-26T22:15:00-05:00",
+   "app": "Todoist",
+   "app_type": "task",
+   "sender": "",
+   "title": "Boards",
+   "body": "Review renal block missed questions",
+   "semantic": {
+    "group": "g33",
+    "group_title": null,
+    "why": null
+   }
+  }
+ ]
+}

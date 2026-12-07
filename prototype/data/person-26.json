@@ -1,0 +1,726 @@
+{
+ "history_id": "person-26",
+ "date": "2026-12-05",
+ "split": "train",
+ "persona": "Jake Turner: city firefighter and volunteer youth hockey coach",
+ "items": [
+  {
+   "id": "person-26-n001",
+   "timestamp": "2026-12-05T06:00:00-05:00",
+   "app": "Kronos",
+   "app_type": "work",
+   "sender": "",
+   "title": "Kronos",
+   "body": "Shift today: 24-hr, Engine 12",
+   "semantic": {
+    "group": "g0",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-26-n002",
+   "timestamp": "2026-12-05T07:30:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "NY Post",
+   "body": "Rangers win 4–1, hockey season heats up",
+   "semantic": {
+    "group": "g1",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-26-n003",
+   "timestamp": "2026-12-05T08:00:00-05:00",
+   "app": "TeamSnap",
+   "app_type": "school",
+   "sender": "",
+   "title": "TeamSnap",
+   "body": "Game Sunday 8:00 AM vs. Ice Hawks, Rink 2",
+   "semantic": {
+    "group": "g2",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-26-n004",
+   "timestamp": "2026-12-05T08:30:00-05:00",
+   "app": "Facebook",
+   "app_type": "social",
+   "sender": "",
+   "title": "Facebook",
+   "body": "Engine 12 Toy Drive: 32 people are going",
+   "semantic": {
+    "group": "g3",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-26-n005",
+   "timestamp": "2026-12-05T09:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "State EMS Office",
+   "title": "Recertification due",
+   "body": "Your EMT-P cert expires Feb 28. 12 CE hours needed.",
+   "semantic": {
+    "group": "g4",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-26-n006",
+   "timestamp": "2026-12-05T09:14:00-05:00",
+   "app": "Target",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Target",
+   "body": "Circle Week starts now: up to 40% off home essentials",
+   "semantic": {
+    "group": "g5",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-26-n007",
+   "timestamp": "2026-12-05T09:30:00-05:00",
+   "app": "Teams",
+   "app_type": "chat",
+   "sender": "Capt. Rivera",
+   "title": "Engine 12",
+   "body": "drill at 2pm today: ladder ops on the training tower",
+   "semantic": {
+    "group": "g6",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-26-n008",
+   "timestamp": "2026-12-05T09:40:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "The Verge",
+   "body": "Apple announces new accessibility features",
+   "semantic": {
+    "group": "g7",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-26-n009",
+   "timestamp": "2026-12-05T10:00:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Nicole",
+   "title": "Nicole ❤️",
+   "body": "the tile store has the gray hexagon one in stock! want it?",
+   "semantic": {
+    "group": "g8",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-26-n010",
+   "timestamp": "2026-12-05T10:30:00-05:00",
+   "app": "TeamSnap",
+   "app_type": "school",
+   "sender": "Parent",
+   "title": "TeamSnap",
+   "body": "Liam's mom: Liam has a cold, may miss Sunday",
+   "semantic": {
+    "group": "g9",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-26-n011",
+   "timestamp": "2026-12-05T10:51:00-05:00",
+   "app": "Starbucks",
+   "app_type": "food",
+   "sender": "",
+   "title": "Starbucks",
+   "body": "Double Star Day! Earn 2x Stars until 2 PM",
+   "semantic": {
+    "group": "g10",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-26-n012",
+   "timestamp": "2026-12-05T11:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Starlight Dance",
+   "title": "Recital tickets",
+   "body": "Tickets for the Dec 20 recital are now on sale.",
+   "semantic": {
+    "group": "g11",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-26-n013",
+   "timestamp": "2026-12-05T12:00:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Coach Ben",
+   "title": "Coach Ben",
+   "body": "rink moved our practice to wed 6pm",
+   "semantic": {
+    "group": "g12",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-26-n014",
+   "timestamp": "2026-12-05T12:05:00-05:00",
+   "app": "TeamSnap",
+   "app_type": "school",
+   "sender": "",
+   "title": "TeamSnap",
+   "body": "Practice moved: Wed 6:00 PM, Rink 1",
+   "semantic": {
+    "group": "g2",
+    "group_title": "Rink",
+    "why": {
+     "terms": [
+      "rink"
+     ],
+     "people": [],
+     "similarity": 0.761454,
+     "previous_ids": [
+      "person-26-n003"
+     ],
+     "score": 0.761454,
+     "threshold": 0.7,
+     "gap_hours": 4.083333
+    }
+   }
+  },
+  {
+   "id": "person-26-n015",
+   "timestamp": "2026-12-05T13:00:00-05:00",
+   "app": "Teams",
+   "app_type": "chat",
+   "sender": "Capt. Rivera",
+   "title": "Engine 12",
+   "body": "toy drive saturday, need 3 guys on the truck 10–2",
+   "semantic": {
+    "group": "g6",
+    "group_title": "Engine",
+    "why": {
+     "terms": [
+      "engine"
+     ],
+     "people": [
+      "capt",
+      "engine 12",
+      "rivera"
+     ],
+     "similarity": 0.522869,
+     "previous_ids": [
+      "person-26-n007"
+     ],
+     "score": 0.922869,
+     "threshold": 0.7,
+     "gap_hours": 3.5
+    }
+   }
+  },
+  {
+   "id": "person-26-n016",
+   "timestamp": "2026-12-05T13:20:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Home Depot",
+   "title": "Order confirmed",
+   "body": "48 sq ft gray hexagon tile · pickup Saturday",
+   "semantic": {
+    "group": "g13",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-26-n017",
+   "timestamp": "2026-12-05T13:29:00-05:00",
+   "app": "TikTok",
+   "app_type": "social",
+   "sender": "",
+   "title": "TikTok",
+   "body": "sana.k posted a new video",
+   "semantic": {
+    "group": "g14",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-26-n018",
+   "timestamp": "2026-12-05T13:45:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Ladder drill",
+   "body": "2:00 PM · Training tower",
+   "semantic": {
+    "group": "g15",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-26-n019",
+   "timestamp": "2026-12-05T13:59:00-05:00",
+   "app": "Spotify",
+   "app_type": "media",
+   "sender": "",
+   "title": "Spotify",
+   "body": "Try Premium Family free for 1 month",
+   "semantic": {
+    "group": "g16",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-26-n020",
+   "timestamp": "2026-12-05T14:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "EMS Academy",
+   "title": "Course registered",
+   "body": "Advanced Airway CE · Dec 15, 8 AM – 4 PM.",
+   "semantic": {
+    "group": "g4",
+    "group_title": "Recertification due",
+    "why": {
+     "terms": [],
+     "people": [
+      "ems"
+     ],
+     "similarity": 0.370741,
+     "previous_ids": [
+      "person-26-n005"
+     ],
+     "score": 0.770741,
+     "threshold": 0.7,
+     "gap_hours": 5.0
+    }
+   }
+  },
+  {
+   "id": "person-26-n021",
+   "timestamp": "2026-12-05T14:05:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Airway CE",
+   "body": "Tue Dec 15 · 8:00 AM",
+   "semantic": {
+    "group": "g17",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-26-n022",
+   "timestamp": "2026-12-05T14:11:00-05:00",
+   "app": "Screen Time",
+   "app_type": "system",
+   "sender": "",
+   "title": "Screen Time",
+   "body": "Your screen time was down 21% last week, averaging 4h 12m a day.",
+   "semantic": {
+    "group": "g18",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-26-n023",
+   "timestamp": "2026-12-05T14:41:00-05:00",
+   "app": "Uber Eats",
+   "app_type": "food",
+   "sender": "",
+   "title": "Uber Eats",
+   "body": "Hungry? Get $10 off your next order",
+   "semantic": {
+    "group": "g19",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-26-n024",
+   "timestamp": "2026-12-05T15:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Lowe's",
+   "title": "Bathroom remodel ideas",
+   "body": "Tile, vanities, and more.",
+   "semantic": {
+    "group": "g20",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-26-n025",
+   "timestamp": "2026-12-05T15:00:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Mike (Engine 12)",
+   "title": "Mike",
+   "body": "can you swap my sat 24 for your tues? wife's bday",
+   "semantic": {
+    "group": "g21",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-26-n026",
+   "timestamp": "2026-12-05T15:03:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "AP News",
+   "body": "Storm system brings heavy rain to the Northeast through Friday",
+   "semantic": {
+    "group": "g22",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-26-n027",
+   "timestamp": "2026-12-05T15:07:00-05:00",
+   "app": "Chase",
+   "app_type": "finance",
+   "sender": "",
+   "title": "Chase",
+   "body": "Your one-time code is 037061. Don't share it with anyone.",
+   "semantic": {
+    "group": "g23",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-26-n028",
+   "timestamp": "2026-12-05T15:31:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "NYT",
+   "body": "Opinion: The case for a four-day school week",
+   "semantic": {
+    "group": "g24",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-26-n029",
+   "timestamp": "2026-12-05T16:17:00-05:00",
+   "app": "Weather",
+   "app_type": "system",
+   "sender": "",
+   "title": "Weather",
+   "body": "Rain starting around 4 PM",
+   "semantic": {
+    "group": "g25",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-26-n030",
+   "timestamp": "2026-12-05T16:30:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Nicole",
+   "title": "Nicole ❤️",
+   "body": "buy 4 recital tickets for us + my parents?",
+   "semantic": {
+    "group": "g8",
+    "group_title": "Nicole",
+    "why": {
+     "terms": [
+      "nicole"
+     ],
+     "people": [
+      "nicole",
+      "nicole ❤️"
+     ],
+     "similarity": 0.301998,
+     "previous_ids": [
+      "person-26-n009"
+     ],
+     "score": 0.701998,
+     "threshold": 0.7,
+     "gap_hours": 6.5
+    }
+   }
+  },
+  {
+   "id": "person-26-n031",
+   "timestamp": "2026-12-05T16:45:00-05:00",
+   "app": "Eventbrite",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Eventbrite",
+   "body": "Your 4 tickets for \"Starlight Winter Recital\" are confirmed",
+   "semantic": {
+    "group": "g11",
+    "group_title": "Recital tickets",
+    "why": {
+     "terms": [
+      "recital",
+      "ticket"
+     ],
+     "people": [
+      "starlight"
+     ],
+     "similarity": 0.637831,
+     "previous_ids": [
+      "person-26-n012"
+     ],
+     "score": 1.037831,
+     "threshold": 0.7,
+     "gap_hours": 5.75
+    }
+   }
+  },
+  {
+   "id": "person-26-n032",
+   "timestamp": "2026-12-05T17:20:00-05:00",
+   "app": "Instagram",
+   "app_type": "social",
+   "sender": "",
+   "title": "Instagram",
+   "body": "328715 is your Instagram code.",
+   "semantic": {
+    "group": "g26",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-26-n033",
+   "timestamp": "2026-12-05T17:30:00-05:00",
+   "app": "Facebook",
+   "app_type": "social",
+   "sender": "",
+   "title": "Facebook",
+   "body": "14 new comments on \"Engine 12 Toy Drive\"",
+   "semantic": {
+    "group": "g3",
+    "group_title": "Engine Toy",
+    "why": {
+     "terms": [
+      "drive",
+      "engine",
+      "toy"
+     ],
+     "people": [],
+     "similarity": 0.751695,
+     "previous_ids": [
+      "person-26-n004"
+     ],
+     "score": 0.751695,
+     "threshold": 0.7,
+     "gap_hours": 9.0
+    }
+   }
+  },
+  {
+   "id": "person-26-n034",
+   "timestamp": "2026-12-05T17:36:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "Newsday",
+   "body": "LIRR delays expected this weekend for track work",
+   "semantic": {
+    "group": "g27",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-26-n035",
+   "timestamp": "2026-12-05T18:20:00-05:00",
+   "app": "Kronos",
+   "app_type": "work",
+   "sender": "",
+   "title": "Kronos",
+   "body": "Shift swap request from Mike Daly: Sat ↔ Tue",
+   "semantic": {
+    "group": "g21",
+    "group_title": "Swap",
+    "why": {
+     "terms": [
+      "mike",
+      "swap"
+     ],
+     "people": [
+      "mike"
+     ],
+     "similarity": 0.417677,
+     "previous_ids": [
+      "person-26-n025"
+     ],
+     "score": 0.817677,
+     "threshold": 0.7,
+     "gap_hours": 3.333333
+    }
+   }
+  },
+  {
+   "id": "person-26-n036",
+   "timestamp": "2026-12-05T19:00:00-05:00",
+   "app": "TeamSnap",
+   "app_type": "school",
+   "sender": "",
+   "title": "TeamSnap",
+   "body": "9 of 14 players RSVP'd yes for Sunday",
+   "semantic": {
+    "group": "g28",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-26-n037",
+   "timestamp": "2026-12-05T19:02:00-05:00",
+   "app": "Settings",
+   "app_type": "system",
+   "sender": "",
+   "title": "Software Update",
+   "body": "iOS 27.1 is available. Install tonight?",
+   "semantic": {
+    "group": "g29",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-26-n038",
+   "timestamp": "2026-12-05T19:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Dance Depot",
+   "title": "Recital costumes 30% off",
+   "body": "Shop now.",
+   "semantic": {
+    "group": "g11",
+    "group_title": "Recital tickets",
+    "why": {
+     "terms": [
+      "recital"
+     ],
+     "people": [
+      "dance"
+     ],
+     "similarity": 0.620177,
+     "previous_ids": [
+      "person-26-n012",
+      "person-26-n031"
+     ],
+     "score": 1.020177,
+     "threshold": 0.7,
+     "gap_hours": 2.75
+    }
+   }
+  },
+  {
+   "id": "person-26-n039",
+   "timestamp": "2026-12-05T20:28:00-05:00",
+   "app": "Instagram",
+   "app_type": "social",
+   "sender": "",
+   "title": "Instagram",
+   "body": "nyc.eats liked your photo",
+   "semantic": {
+    "group": "g30",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-26-n040",
+   "timestamp": "2026-12-05T20:30:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Nicole",
+   "title": "Nicole ❤️",
+   "body": "told my dad you're doing the bathroom yourself 😂 he wants to help",
+   "semantic": {
+    "group": "g8",
+    "group_title": "Nicole",
+    "why": {
+     "terms": [
+      "nicole"
+     ],
+     "people": [
+      "nicole",
+      "nicole ❤️"
+     ],
+     "similarity": 0.446976,
+     "previous_ids": [
+      "person-26-n009",
+      "person-26-n030"
+     ],
+     "score": 0.846976,
+     "threshold": 0.7,
+     "gap_hours": 4.0
+    }
+   }
+  },
+  {
+   "id": "person-26-n041",
+   "timestamp": "2026-12-05T20:59:00-05:00",
+   "app": "Chase",
+   "app_type": "finance",
+   "sender": "",
+   "title": "Chase Fraud Alert",
+   "body": "Did you make a $20.07 purchase at SHELL OIL? Reply YES or NO.",
+   "semantic": {
+    "group": "g31",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-26-n042",
+   "timestamp": "2026-12-05T21:00:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Ella",
+   "title": "Ella 🩰",
+   "body": "daddy did you get the tickets!!!",
+   "semantic": {
+    "group": "g32",
+    "group_title": null,
+    "why": null
+   }
+  }
+ ]
+}

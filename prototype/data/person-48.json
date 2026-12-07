@@ -1,0 +1,64 @@
+{
+ "history_id": "person-48",
+ "date": "2026-12-14",
+ "split": "test",
+ "persona": "Jonah West: fictional volunteer with unrelated alerts only",
+ "items": [
+  {
+   "id": "person-48-n001",
+   "timestamp": "2026-12-14T07:00:00-05:00",
+   "app": "Battery",
+   "app_type": "system",
+   "sender": "",
+   "title": "Battery warning",
+   "body": "Charge level is 12 percent.",
+   "semantic": {
+    "group": "g0",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-48-n002",
+   "timestamp": "2026-12-14T08:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Library Desk",
+   "title": "Card expiry",
+   "body": "Your library membership expires in February.",
+   "semantic": {
+    "group": "g1",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-48-n003",
+   "timestamp": "2026-12-14T09:00:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Rowan",
+   "title": "Lost scarf",
+   "body": "I found your blue scarf at the park.",
+   "semantic": {
+    "group": "g2",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-48-n004",
+   "timestamp": "2026-12-14T10:00:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Window cleaning",
+   "body": "Window cleaner booked for Saturday afternoon.",
+   "semantic": {
+    "group": "g3",
+    "group_title": null,
+    "why": null
+   }
+  }
+ ]
+}

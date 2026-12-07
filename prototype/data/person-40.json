@@ -1,0 +1,880 @@
+{
+ "history_id": "person-40",
+ "date": "2026-12-19",
+ "split": "train",
+ "persona": "Aisha Bello: marketing manager at a sneaker brand, MBA student on weekends, organizing her best friend's bachelorette",
+ "items": [
+  {
+   "id": "person-40-n001",
+   "timestamp": "2026-12-19T06:15:00-05:00",
+   "app": "ClassPass",
+   "app_type": "health",
+   "sender": "",
+   "title": "ClassPass",
+   "body": "Reformer Pilates at 7:00 AM · Core Studio",
+   "semantic": {
+    "group": "g0",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-40-n002",
+   "timestamp": "2026-12-19T07:00:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "Footwear News",
+   "body": "Sneaker brands race to launch new runners in January",
+   "semantic": {
+    "group": "g1",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-40-n003",
+   "timestamp": "2026-12-19T07:30:00-05:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Jordan",
+   "title": "#runner-x-launch",
+   "body": "launch date confirmed: jan 15. embargo till 9am ET",
+   "semantic": {
+    "group": "g2",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-40-n004",
+   "timestamp": "2026-12-19T07:50:00-05:00",
+   "app": "ClassPass",
+   "app_type": "health",
+   "sender": "",
+   "title": "ClassPass",
+   "body": "Rate your class with Mia ⭐",
+   "semantic": {
+    "group": "g3",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-40-n005",
+   "timestamp": "2026-12-19T08:00:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Mum",
+   "title": "Bello Family",
+   "body": "daddy's 65th is sunday, lunch at 1pm at ours ❤️",
+   "semantic": {
+    "group": "g4",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-40-n006",
+   "timestamp": "2026-12-19T08:15:00-05:00",
+   "app": "Outlook",
+   "app_type": "email",
+   "sender": "Finance",
+   "title": "Q1 budget templates",
+   "body": "Submit Q1 marketing budgets by Dec 23.",
+   "semantic": {
+    "group": "g5",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-40-n007",
+   "timestamp": "2026-12-19T08:30:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Tunde",
+   "title": "Bello Family",
+   "body": "I'll get the cake. aisha can u order the jollof from Mama Put?",
+   "semantic": {
+    "group": "g4",
+    "group_title": "Bello Family",
+    "why": {
+     "terms": [
+      "bello",
+      "family"
+     ],
+     "people": [
+      "bello family"
+     ],
+     "similarity": 0.480259,
+     "previous_ids": [
+      "person-40-n005"
+     ],
+     "score": 0.880259,
+     "threshold": 0.7,
+     "gap_hours": 0.5
+    }
+   }
+  },
+  {
+   "id": "person-40-n008",
+   "timestamp": "2026-12-19T09:00:00-05:00",
+   "app": "Outlook",
+   "app_type": "email",
+   "sender": "Kelsey (agency)",
+   "title": "Runner X campaign assets",
+   "body": "First cut of the hero video is attached. Feedback by Tue?",
+   "semantic": {
+    "group": "g6",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-40-n009",
+   "timestamp": "2026-12-19T09:15:00-05:00",
+   "app": "Zara",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Zara",
+   "body": "Your return was received. Refund in 5–7 days.",
+   "semantic": {
+    "group": "g7",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-40-n010",
+   "timestamp": "2026-12-19T09:30:00-05:00",
+   "app": "Canvas",
+   "app_type": "task",
+   "sender": "MGT 620",
+   "title": "MGT 620 Strategy",
+   "body": "Final case presentation is Saturday 10 AM.",
+   "semantic": {
+    "group": "g8",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-40-n011",
+   "timestamp": "2026-12-19T09:48:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "Newsday",
+   "body": "LIRR delays expected this weekend for track work",
+   "semantic": {
+    "group": "g9",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-40-n012",
+   "timestamp": "2026-12-19T10:00:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Tola",
+   "title": "Kemi's bach 💍✨",
+   "body": "nashville or miami?? vote by tonight",
+   "semantic": {
+    "group": "g10",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-40-n013",
+   "timestamp": "2026-12-19T10:20:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Zara",
+   "title": "Kemi's bach 💍✨",
+   "body": "nashville 🤠",
+   "semantic": {
+    "group": "g10",
+    "group_title": "Kemi's bach",
+    "why": {
+     "terms": [
+      "bach",
+      "kemi",
+      "nashville"
+     ],
+     "people": [
+      "kemi's bach 💍✨"
+     ],
+     "similarity": 0.745267,
+     "previous_ids": [
+      "person-40-n012"
+     ],
+     "score": 1.145267,
+     "threshold": 0.7,
+     "gap_hours": 0.333333
+    }
+   }
+  },
+  {
+   "id": "person-40-n014",
+   "timestamp": "2026-12-19T10:45:00-05:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Jordan",
+   "title": "#runner-x-launch",
+   "body": "influencer list is final, 24 creators",
+   "semantic": {
+    "group": "g2",
+    "group_title": "Runner-x-launch",
+    "why": {
+     "terms": [
+      "runner-x-launch"
+     ],
+     "people": [
+      "#runner-x-launch",
+      "jordan"
+     ],
+     "similarity": 0.649284,
+     "previous_ids": [
+      "person-40-n003"
+     ],
+     "score": 1.049284,
+     "threshold": 0.7,
+     "gap_hours": 3.25
+    }
+   }
+  },
+  {
+   "id": "person-40-n015",
+   "timestamp": "2026-12-19T11:00:00-05:00",
+   "app": "UPS",
+   "app_type": "delivery",
+   "sender": "",
+   "title": "UPS",
+   "body": "Return label used: Zara · drop-off confirmed",
+   "semantic": {
+    "group": "g11",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-40-n016",
+   "timestamp": "2026-12-19T11:30:00-05:00",
+   "app": "Teams",
+   "app_type": "chat",
+   "sender": "Carlos (finance)",
+   "title": "Marketing x Finance",
+   "body": "your paid social line is 20% over last Q, can you justify?",
+   "semantic": {
+    "group": "g5",
+    "group_title": "Marketing",
+    "why": {
+     "terms": [
+      "marketing"
+     ],
+     "people": [
+      "finance"
+     ],
+     "similarity": 0.313273,
+     "previous_ids": [
+      "person-40-n006"
+     ],
+     "score": 0.713273,
+     "threshold": 0.7,
+     "gap_hours": 3.25
+    }
+   }
+  },
+  {
+   "id": "person-40-n017",
+   "timestamp": "2026-12-19T11:58:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "The Verge",
+   "body": "Apple announces new accessibility features",
+   "semantic": {
+    "group": "g12",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-40-n018",
+   "timestamp": "2026-12-19T12:00:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Daniel",
+   "title": "MGT 620 team",
+   "body": "we still need the competitor slide, aisha can u do it since u know sneakers?",
+   "semantic": {
+    "group": "g13",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-40-n019",
+   "timestamp": "2026-12-19T12:15:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Priya",
+   "title": "MGT 620 team",
+   "body": "I'll do financials. dry run fri 8pm zoom?",
+   "semantic": {
+    "group": "g13",
+    "group_title": "MGT 620",
+    "why": {
+     "terms": [
+      "620",
+      "mgt",
+      "team"
+     ],
+     "people": [
+      "mgt 620 team"
+     ],
+     "similarity": 0.465566,
+     "previous_ids": [
+      "person-40-n018"
+     ],
+     "score": 0.865566,
+     "threshold": 0.7,
+     "gap_hours": 0.25
+    }
+   }
+  },
+  {
+   "id": "person-40-n020",
+   "timestamp": "2026-12-19T12:30:00-05:00",
+   "app": "Frame.io",
+   "app_type": "work",
+   "sender": "",
+   "title": "Frame.io",
+   "body": "Kelsey uploaded \"RunnerX_hero_v2.mp4\"",
+   "semantic": {
+    "group": "g6",
+    "group_title": "Hero",
+    "why": {
+     "terms": [
+      "hero"
+     ],
+     "people": [
+      "kelsey"
+     ],
+     "similarity": 0.611545,
+     "previous_ids": [
+      "person-40-n008"
+     ],
+     "score": 1.011545,
+     "threshold": 0.7,
+     "gap_hours": 3.5
+    }
+   }
+  },
+  {
+   "id": "person-40-n021",
+   "timestamp": "2026-12-19T12:45:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Nike",
+   "title": "Just dropped: new running shoes",
+   "body": "Shop the collection.",
+   "semantic": {
+    "group": "g14",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-40-n022",
+   "timestamp": "2026-12-19T12:47:00-05:00",
+   "app": "Spotify",
+   "app_type": "media",
+   "sender": "",
+   "title": "Spotify",
+   "body": "Try Premium Family free for 1 month",
+   "semantic": {
+    "group": "g15",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-40-n023",
+   "timestamp": "2026-12-19T12:50:00-05:00",
+   "app": "Screen Time",
+   "app_type": "system",
+   "sender": "",
+   "title": "Screen Time",
+   "body": "Your screen time was down 11% last week, averaging 4h 12m a day.",
+   "semantic": {
+    "group": "g16",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-40-n024",
+   "timestamp": "2026-12-19T13:00:00-05:00",
+   "app": "Airbnb",
+   "app_type": "travel",
+   "sender": "",
+   "title": "Airbnb",
+   "body": "Tola shared a listing: \"Nashville loft, sleeps 8\"",
+   "semantic": {
+    "group": "g10",
+    "group_title": "Kemi's nashville",
+    "why": {
+     "terms": [
+      "nashville"
+     ],
+     "people": [
+      "tola"
+     ],
+     "similarity": 0.437743,
+     "previous_ids": [
+      "person-40-n012",
+      "person-40-n013"
+     ],
+     "score": 0.837743,
+     "threshold": 0.7,
+     "gap_hours": 2.666667
+    }
+   }
+  },
+  {
+   "id": "person-40-n025",
+   "timestamp": "2026-12-19T13:00:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "AP News",
+   "body": "Storm system brings heavy rain to the Northeast through Friday",
+   "semantic": {
+    "group": "g17",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-40-n026",
+   "timestamp": "2026-12-19T13:30:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Mama Put",
+   "title": "Mama Put Kitchen",
+   "body": "Order confirmed: party tray jollof + chicken for Sunday 12 PM.",
+   "semantic": {
+    "group": "g4",
+    "group_title": "Bello jollof",
+    "why": {
+     "terms": [
+      "jollof",
+      "mama",
+      "order",
+      "put"
+     ],
+     "people": [
+      "mama",
+      "put"
+     ],
+     "similarity": 0.650537,
+     "previous_ids": [
+      "person-40-n005",
+      "person-40-n007"
+     ],
+     "score": 1.050537,
+     "threshold": 0.7,
+     "gap_hours": 5.0
+    }
+   }
+  },
+  {
+   "id": "person-40-n027",
+   "timestamp": "2026-12-19T14:00:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Runner X launch sync",
+   "body": "3:00 – 3:45 PM · Zoom",
+   "semantic": {
+    "group": "g18",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-40-n028",
+   "timestamp": "2026-12-19T14:50:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Starting in 10 min",
+   "body": "Runner X launch sync · Zoom",
+   "semantic": {
+    "group": "g18",
+    "group_title": "Launch sync",
+    "why": {
+     "terms": [
+      "launch",
+      "runner",
+      "sync",
+      "zoom"
+     ],
+     "people": [],
+     "similarity": 0.865912,
+     "previous_ids": [
+      "person-40-n027"
+     ],
+     "score": 0.865912,
+     "threshold": 0.7,
+     "gap_hours": 0.833333
+    }
+   }
+  },
+  {
+   "id": "person-40-n029",
+   "timestamp": "2026-12-19T15:30:00-05:00",
+   "app": "Google Sheets",
+   "app_type": "work",
+   "sender": "",
+   "title": "Google Sheets",
+   "body": "Carlos commented on \"Q1 Mktg Budget\": \"need breakdown by channel\"",
+   "semantic": {
+    "group": "g5",
+    "group_title": "Budget marketing",
+    "why": {
+     "terms": [
+      "budget"
+     ],
+     "people": [
+      "carlos"
+     ],
+     "similarity": 0.561995,
+     "previous_ids": [
+      "person-40-n006",
+      "person-40-n016"
+     ],
+     "score": 0.961995,
+     "threshold": 0.7,
+     "gap_hours": 4.0
+    }
+   }
+  },
+  {
+   "id": "person-40-n030",
+   "timestamp": "2026-12-19T16:20:00-05:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Jordan",
+   "title": "#runner-x-launch",
+   "body": "legal wants a disclaimer on the speed claims, can you update copy?",
+   "semantic": {
+    "group": "g2",
+    "group_title": "Runner-x-launch",
+    "why": {
+     "terms": [
+      "runner-x-launch"
+     ],
+     "people": [
+      "#runner-x-launch",
+      "jordan"
+     ],
+     "similarity": 0.559729,
+     "previous_ids": [
+      "person-40-n003",
+      "person-40-n014"
+     ],
+     "score": 0.959729,
+     "threshold": 0.7,
+     "gap_hours": 5.583333
+    }
+   }
+  },
+  {
+   "id": "person-40-n031",
+   "timestamp": "2026-12-19T16:40:00-05:00",
+   "app": "Chase",
+   "app_type": "finance",
+   "sender": "",
+   "title": "Chase",
+   "body": "Refund of $89.90 from ZARA USA",
+   "semantic": {
+    "group": "g19",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-40-n032",
+   "timestamp": "2026-12-19T17:30:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Tola",
+   "title": "Kemi's bach 💍✨",
+   "body": "aisha u good to collect money? $320 each",
+   "semantic": {
+    "group": "g10",
+    "group_title": "Kemi's bach",
+    "why": {
+     "terms": [
+      "bach",
+      "kemi"
+     ],
+     "people": [
+      "kemi's bach 💍✨",
+      "tola"
+     ],
+     "similarity": 0.418717,
+     "previous_ids": [
+      "person-40-n012",
+      "person-40-n013",
+      "person-40-n024"
+     ],
+     "score": 0.818717,
+     "threshold": 0.7,
+     "gap_hours": 4.5
+    }
+   }
+  },
+  {
+   "id": "person-40-n033",
+   "timestamp": "2026-12-19T17:52:00-05:00",
+   "app": "Settings",
+   "app_type": "system",
+   "sender": "",
+   "title": "Software Update",
+   "body": "iOS 27.1 is available. Install tonight?",
+   "semantic": {
+    "group": "g20",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-40-n034",
+   "timestamp": "2026-12-19T18:00:00-05:00",
+   "app": "Outlook",
+   "app_type": "email",
+   "sender": "Kelsey (agency)",
+   "title": "Re: Runner X assets",
+   "body": "v3 with your notes is uploaded.",
+   "semantic": {
+    "group": "g6",
+    "group_title": "Assets hero",
+    "why": {
+     "terms": [
+      "asset",
+      "runner",
+      "uploaded"
+     ],
+     "people": [
+      "agency",
+      "kelsey"
+     ],
+     "similarity": 0.627927,
+     "previous_ids": [
+      "person-40-n008",
+      "person-40-n020"
+     ],
+     "score": 1.027927,
+     "threshold": 0.7,
+     "gap_hours": 5.5
+    }
+   }
+  },
+  {
+   "id": "person-40-n035",
+   "timestamp": "2026-12-19T18:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Booking.com",
+   "title": "Nashville weekend deals",
+   "body": "Hotels from $129.",
+   "semantic": {
+    "group": "g21",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-40-n036",
+   "timestamp": "2026-12-19T18:50:00-05:00",
+   "app": "Uber Eats",
+   "app_type": "food",
+   "sender": "",
+   "title": "Uber Eats",
+   "body": "Hungry? Get $10 off your next order",
+   "semantic": {
+    "group": "g22",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-40-n037",
+   "timestamp": "2026-12-19T19:00:00-05:00",
+   "app": "Todoist",
+   "app_type": "task",
+   "sender": "",
+   "title": "Work",
+   "body": "Q1 budget: split paid social by channel",
+   "semantic": {
+    "group": "g23",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-40-n038",
+   "timestamp": "2026-12-19T19:53:00-05:00",
+   "app": "Chase",
+   "app_type": "finance",
+   "sender": "",
+   "title": "Chase Fraud Alert",
+   "body": "Did you make a $72.32 purchase at SHELL OIL? Reply YES or NO.",
+   "semantic": {
+    "group": "g24",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-40-n039",
+   "timestamp": "2026-12-19T20:00:00-05:00",
+   "app": "Google Docs",
+   "app_type": "work",
+   "sender": "",
+   "title": "Google Docs",
+   "body": "Daniel edited \"Strategy case deck\"",
+   "semantic": {
+    "group": "g25",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-40-n040",
+   "timestamp": "2026-12-19T20:10:00-05:00",
+   "app": "Starbucks",
+   "app_type": "food",
+   "sender": "",
+   "title": "Starbucks",
+   "body": "Double Star Day! Earn 2x Stars until 2 PM",
+   "semantic": {
+    "group": "g26",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-40-n041",
+   "timestamp": "2026-12-19T20:30:00-05:00",
+   "app": "ClassPass",
+   "app_type": "health",
+   "sender": "",
+   "title": "ClassPass",
+   "body": "2 credits left this month",
+   "semantic": {
+    "group": "g27",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-40-n042",
+   "timestamp": "2026-12-19T21:00:00-05:00",
+   "app": "Venmo",
+   "app_type": "finance",
+   "sender": "Zara",
+   "title": "Venmo",
+   "body": "Zara sent you $320.00 · nashville 🤠",
+   "semantic": {
+    "group": "g7",
+    "group_title": "Zara",
+    "why": {
+     "terms": [],
+     "people": [
+      "zara"
+     ],
+     "similarity": 0.575759,
+     "previous_ids": [
+      "person-40-n009"
+     ],
+     "score": 0.975759,
+     "threshold": 0.7,
+     "gap_hours": 11.75
+    }
+   }
+  },
+  {
+   "id": "person-40-n043",
+   "timestamp": "2026-12-19T21:20:00-05:00",
+   "app": "Venmo",
+   "app_type": "finance",
+   "sender": "Tola",
+   "title": "Venmo",
+   "body": "Tola sent you $320.00 · bach",
+   "semantic": {
+    "group": "g10",
+    "group_title": "Kemi's bach",
+    "why": {
+     "terms": [
+      "320",
+      "bach",
+      "tola"
+     ],
+     "people": [
+      "tola"
+     ],
+     "similarity": 0.433798,
+     "previous_ids": [
+      "person-40-n012",
+      "person-40-n013",
+      "person-40-n024",
+      "person-40-n032"
+     ],
+     "score": 0.833798,
+     "threshold": 0.7,
+     "gap_hours": 3.833333
+    }
+   }
+  },
+  {
+   "id": "person-40-n044",
+   "timestamp": "2026-12-19T22:30:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Daniel",
+   "title": "MGT 620 team",
+   "body": "slides look 🔥, just tighten the ending",
+   "semantic": {
+    "group": "g13",
+    "group_title": "MGT 620",
+    "why": {
+     "terms": [
+      "620",
+      "mgt",
+      "slide",
+      "team"
+     ],
+     "people": [
+      "daniel",
+      "mgt 620 team"
+     ],
+     "similarity": 0.615957,
+     "previous_ids": [
+      "person-40-n018",
+      "person-40-n019"
+     ],
+     "score": 1.015957,
+     "threshold": 0.7,
+     "gap_hours": 10.25
+    }
+   }
+  }
+ ]
+}

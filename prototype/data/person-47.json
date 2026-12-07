@@ -1,0 +1,148 @@
+{
+ "history_id": "person-47",
+ "date": "2026-12-13",
+ "split": "test",
+ "persona": "Sora Ellis: fictional renter coordinating a repair and a different appointment",
+ "items": [
+  {
+   "id": "person-47-n001",
+   "timestamp": "2026-12-13T08:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Building Office",
+   "title": "Ticket L90",
+   "body": "Ceiling leak L90 assigned to plumber, visit Tuesday 09:00.",
+   "semantic": {
+    "group": "g0",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-47-n002",
+   "timestamp": "2026-12-13T08:05:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Building Office",
+   "title": "Meter visit M91",
+   "body": "Electricity meter reading M91 scheduled Tuesday 11:00.",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Visit",
+    "why": {
+     "terms": [
+      "visit"
+     ],
+     "people": [
+      "building"
+     ],
+     "similarity": 0.466579,
+     "previous_ids": [
+      "person-47-n001"
+     ],
+     "score": 0.866579,
+     "threshold": 0.7,
+     "gap_hours": 0.083333
+    }
+   }
+  },
+  {
+   "id": "person-47-n003",
+   "timestamp": "2026-12-14T08:00:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Plumber",
+   "title": "L90 appointment",
+   "body": "Tomorrow at 09:00 for leak ticket L90; please allow entry.",
+   "semantic": {
+    "group": "g1",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-47-n004",
+   "timestamp": "2026-12-14T12:00:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Weekly language lesson",
+   "body": "Wednesday 17:00, online tutoring.",
+   "semantic": {
+    "group": "g2",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-47-n005",
+   "timestamp": "2026-12-14T12:10:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Building Office",
+   "title": "Tuesday visits",
+   "body": "The leak repair and meter reading both need access; can you confirm both?",
+   "semantic": {
+    "group": "g3",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-47-n006",
+   "timestamp": "2026-12-15T08:50:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Plumber",
+   "title": "L90 arrival",
+   "body": "Arriving in ten minutes for ceiling leak L90.",
+   "semantic": {
+    "group": "g4",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-47-n007",
+   "timestamp": "2026-12-15T10:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Building Office",
+   "title": "L90 complete",
+   "body": "Ceiling leak L90 repaired; ticket closed.",
+   "semantic": {
+    "group": "g3",
+    "group_title": "Leak",
+    "why": {
+     "terms": [
+      "leak"
+     ],
+     "people": [
+      "building"
+     ],
+     "similarity": 0.431367,
+     "previous_ids": [
+      "person-47-n005"
+     ],
+     "score": 0.831367,
+     "threshold": 0.7,
+     "gap_hours": 21.833333
+    }
+   }
+  },
+  {
+   "id": "person-47-n008",
+   "timestamp": "2026-12-15T10:45:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Meter Team",
+   "title": "M91 access",
+   "body": "Meter reading M91 in fifteen minutes; access required.",
+   "semantic": {
+    "group": "g5",
+    "group_title": null,
+    "why": null
+   }
+  }
+ ]
+}

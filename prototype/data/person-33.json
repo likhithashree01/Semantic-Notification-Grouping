@@ -1,0 +1,362 @@
+{
+ "history_id": "person-33",
+ "date": "2026-12-12",
+ "split": "validation",
+ "persona": "Sam Rivera: event planner at an agency and weekend DJ",
+ "items": [
+  {
+   "id": "person-33-n001",
+   "timestamp": "2026-12-12T07:30:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "Billboard",
+   "body": "Top DJs announce holiday tour dates",
+   "semantic": {
+    "group": "g0",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-33-n002",
+   "timestamp": "2026-12-12T08:10:00-05:00",
+   "app": "Outlook",
+   "app_type": "email",
+   "sender": "Nora (client)",
+   "title": "Gala final headcount",
+   "body": "220 guests confirmed. Can you add 2 vegan tables?",
+   "semantic": {
+    "group": "g1",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-33-n003",
+   "timestamp": "2026-12-12T08:45:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Tanya Wells",
+   "title": "Florals quote",
+   "body": "The florist quoted $4,800. Is there anything cheaper?",
+   "semantic": {
+    "group": "g2",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-33-n004",
+   "timestamp": "2026-12-12T09:00:00-05:00",
+   "app": "Instagram",
+   "app_type": "social",
+   "sender": "",
+   "title": "Instagram",
+   "body": "thevaultbk sent you a message: \"set time sat 11pm–1am ok?\"",
+   "semantic": {
+    "group": "g3",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-33-n005",
+   "timestamp": "2026-12-12T09:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Honda Financial",
+   "title": "Lease ends Jan 15",
+   "body": "Schedule your inspection and turn-in.",
+   "semantic": {
+    "group": "g4",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-33-n006",
+   "timestamp": "2026-12-12T10:15:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Sis",
+   "title": "Rivera fam 🌮",
+   "body": "mateo's party sun 2pm! sam can u do music?? 🎶",
+   "semantic": {
+    "group": "g5",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-33-n007",
+   "timestamp": "2026-12-12T10:30:00-05:00",
+   "app": "Teams",
+   "app_type": "chat",
+   "sender": "Jess",
+   "title": "Events team",
+   "body": "caterer needs final count by 3pm today",
+   "semantic": {
+    "group": "g6",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-33-n008",
+   "timestamp": "2026-12-12T10:30:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Tío Juan",
+   "title": "Rivera fam 🌮",
+   "body": "I'll bring the piñata",
+   "semantic": {
+    "group": "g5",
+    "group_title": "Rivera fam",
+    "why": {
+     "terms": [
+      "fam",
+      "rivera"
+     ],
+     "people": [
+      "rivera fam 🌮"
+     ],
+     "similarity": 0.684991,
+     "previous_ids": [
+      "person-33-n006"
+     ],
+     "score": 1.084991,
+     "threshold": 0.7,
+     "gap_hours": 0.25
+    }
+   }
+  },
+  {
+   "id": "person-33-n009",
+   "timestamp": "2026-12-12T11:00:00-05:00",
+   "app": "Outlook",
+   "app_type": "email",
+   "sender": "Bella Catering",
+   "title": "Re: Gala menu",
+   "body": "Updated: 220 guests incl. 16 vegan. Confirm?",
+   "semantic": {
+    "group": "g7",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-33-n010",
+   "timestamp": "2026-12-12T12:00:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Ray (Vault)",
+   "title": "Ray (Vault)",
+   "body": "can u bring ur own controller? ours is busted",
+   "semantic": {
+    "group": "g8",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-33-n011",
+   "timestamp": "2026-12-12T12:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Eventbrite",
+   "title": "Planning a holiday party?",
+   "body": "Tips for your next event.",
+   "semantic": {
+    "group": "g9",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-33-n012",
+   "timestamp": "2026-12-12T13:00:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Tanya Wells",
+   "title": "Tanya Wells",
+   "body": "also my mom wants peonies, are they in season in june? 🌸",
+   "semantic": {
+    "group": "g10",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-33-n013",
+   "timestamp": "2026-12-12T14:00:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Andre",
+   "title": "Andre",
+   "body": "yo my cousin works at the honda dealer, want me to ask about deals?",
+   "semantic": {
+    "group": "g11",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-33-n014",
+   "timestamp": "2026-12-12T14:20:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Gala walkthru",
+   "body": "Fri 10:00 AM · Grand Ballroom",
+   "semantic": {
+    "group": "g12",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-33-n015",
+   "timestamp": "2026-12-12T15:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "The Vault BK",
+   "title": "DJ agreement",
+   "body": "Fee $400 · Sat 11 PM – 1 AM · load in 10:30.",
+   "semantic": {
+    "group": "g13",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-33-n016",
+   "timestamp": "2026-12-12T16:40:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Bloom & Co",
+   "title": "Revised quote",
+   "body": "Peonies + seasonal greens: $3,900.",
+   "semantic": {
+    "group": "g14",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-33-n017",
+   "timestamp": "2026-12-12T17:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Guitar Center",
+   "title": "DJ controllers on sale",
+   "body": "Save up to $200.",
+   "semantic": {
+    "group": "g15",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-33-n018",
+   "timestamp": "2026-12-12T17:15:00-05:00",
+   "app": "Teams",
+   "app_type": "chat",
+   "sender": "Jess",
+   "title": "Events team",
+   "body": "venue moved the walkthrough to 11 friday, ballroom has a setup at 10",
+   "semantic": {
+    "group": "g6",
+    "group_title": "Team",
+    "why": {
+     "terms": [
+      "team"
+     ],
+     "people": [
+      "events team",
+      "jess"
+     ],
+     "similarity": 0.486003,
+     "previous_ids": [
+      "person-33-n007"
+     ],
+     "score": 0.886003,
+     "threshold": 0.7,
+     "gap_hours": 6.75
+    }
+   }
+  },
+  {
+   "id": "person-33-n019",
+   "timestamp": "2026-12-12T18:30:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Honda of Brooklyn",
+   "title": "Honda of Brooklyn",
+   "body": "Hi Sam, your lease turn-in inspection is available Sat 9 AM. Reply Y to book.",
+   "semantic": {
+    "group": "g4",
+    "group_title": "Inspection turn-in",
+    "why": {
+     "terms": [
+      "inspection",
+      "lease",
+      "turn-in"
+     ],
+     "people": [
+      "honda"
+     ],
+     "similarity": 0.638544,
+     "previous_ids": [
+      "person-33-n005"
+     ],
+     "score": 1.038544,
+     "threshold": 0.7,
+     "gap_hours": 9.0
+    }
+   }
+  },
+  {
+   "id": "person-33-n020",
+   "timestamp": "2026-12-12T20:30:00-05:00",
+   "app": "Amazon",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Amazon",
+   "body": "Your order \"kids party speaker\" has shipped",
+   "semantic": {
+    "group": "g16",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-33-n021",
+   "timestamp": "2026-12-12T22:00:00-05:00",
+   "app": "SoundCloud",
+   "app_type": "media",
+   "sender": "",
+   "title": "SoundCloud",
+   "body": "18 new plays on \"Vault warmup mix\"",
+   "semantic": {
+    "group": "g17",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-33-n022",
+   "timestamp": "2026-12-12T22:30:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "gym",
+   "body": "10:30 PM",
+   "semantic": {
+    "group": "g18",
+    "group_title": null,
+    "why": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,735 @@
+{
+ "history_id": "person-03",
+ "date": "2026-11-12",
+ "split": "train",
+ "persona": "Jamie Ortiz: undergrad junior, president of the Robotics Club, works a library work-study job, lives in a dorm",
+ "items": [
+  {
+   "id": "person-03-n001",
+   "timestamp": "2026-11-12T07:40:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Riley",
+   "title": "Riley",
+   "body": "dude the ceiling is dripping again by your desk",
+   "semantic": {
+    "group": "g0",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-03-n002",
+   "timestamp": "2026-11-12T08:00:00-05:00",
+   "app": "Canvas",
+   "app_type": "task",
+   "sender": "CHE 132",
+   "title": "CHE 132 General Chemistry",
+   "body": "Lab 7 report due Friday 11:59 PM.",
+   "semantic": {
+    "group": "g1",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-03-n003",
+   "timestamp": "2026-11-12T08:15:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Dana Wu",
+   "title": "HackSBU sponsor update",
+   "body": "Nimbus confirmed $2k, still waiting on two others. Can you send them the deck today?",
+   "semantic": {
+    "group": "g2",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-03-n004",
+   "timestamp": "2026-11-12T08:20:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Campus Residences",
+   "title": "Work order #55812 received",
+   "body": "A technician will visit within 48 hours.",
+   "semantic": {
+    "group": "g3",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-03-n005",
+   "timestamp": "2026-11-12T08:45:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Campus Dining",
+   "title": "Thanksgiving dining hours",
+   "body": "Dining halls close at 2 PM on Wednesday.",
+   "semantic": {
+    "group": "g4",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-03-n006",
+   "timestamp": "2026-11-12T09:02:00-05:00",
+   "app": "Discord",
+   "app_type": "chat",
+   "sender": "ben",
+   "title": "hacksbu-org",
+   "body": "room booking for the Union ballroom went through 🙌",
+   "semantic": {
+    "group": "g5",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-03-n007",
+   "timestamp": "2026-11-12T09:10:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Melville Library",
+   "title": "Shift schedule week of 11/16",
+   "body": "Your shifts: Mon 2–6, Thu 10–2.",
+   "semantic": {
+    "group": "g6",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-03-n008",
+   "timestamp": "2026-11-12T09:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Student Activities",
+   "title": "Spring budget requests open",
+   "body": "Clubs must submit budget requests by Nov 20.",
+   "semantic": {
+    "group": "g7",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-03-n009",
+   "timestamp": "2026-11-12T10:05:00-05:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Marco",
+   "title": "#robotics-officers",
+   "body": "I can draft the budget request if you send me last year's numbers",
+   "semantic": {
+    "group": "g8",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-03-n010",
+   "timestamp": "2026-11-12T10:12:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Sofia",
+   "title": "Spring break 🌴",
+   "body": "ok so the airbnb in miami is $180 each, is that in everyone's budget?",
+   "semantic": {
+    "group": "g9",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-03-n011",
+   "timestamp": "2026-11-12T10:30:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Liam",
+   "title": "Spring break 🌴",
+   "body": "that's fine for me",
+   "semantic": {
+    "group": "g9",
+    "group_title": "Spring break",
+    "why": {
+     "terms": [
+      "break",
+      "spring"
+     ],
+     "people": [
+      "spring break 🌴"
+     ],
+     "similarity": 0.330895,
+     "previous_ids": [
+      "person-03-n010"
+     ],
+     "score": 0.730895,
+     "threshold": 0.7,
+     "gap_hours": 0.3
+    }
+   }
+  },
+  {
+   "id": "person-03-n012",
+   "timestamp": "2026-11-12T10:40:00-05:00",
+   "app": "Discord",
+   "app_type": "chat",
+   "sender": "dana",
+   "title": "hacksbu-org",
+   "body": "need a head count for pizza by Friday",
+   "semantic": {
+    "group": "g5",
+    "group_title": "Hacksbu-org",
+    "why": {
+     "terms": [
+      "hacksbu-org"
+     ],
+     "people": [
+      "hacksbu-org"
+     ],
+     "similarity": 0.567263,
+     "previous_ids": [
+      "person-03-n006"
+     ],
+     "score": 0.967263,
+     "threshold": 0.7,
+     "gap_hours": 1.633333
+    }
+   }
+  },
+  {
+   "id": "person-03-n013",
+   "timestamp": "2026-11-12T11:15:00-05:00",
+   "app": "GroupMe",
+   "app_type": "chat",
+   "sender": "Alexa",
+   "title": "Chem lab partners",
+   "body": "did anyone save the titration data??",
+   "semantic": {
+    "group": "g10",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-03-n014",
+   "timestamp": "2026-11-12T11:20:00-05:00",
+   "app": "GroupMe",
+   "app_type": "chat",
+   "sender": "Theo",
+   "title": "Chem lab partners",
+   "body": "yeah it's in the drive, sheet 2",
+   "semantic": {
+    "group": "g10",
+    "group_title": "Chem partners",
+    "why": {
+     "terms": [
+      "chem",
+      "lab",
+      "partner"
+     ],
+     "people": [
+      "chem lab partners"
+     ],
+     "similarity": 0.604148,
+     "previous_ids": [
+      "person-03-n013"
+     ],
+     "score": 1.004148,
+     "threshold": 0.7,
+     "gap_hours": 0.083333
+    }
+   }
+  },
+  {
+   "id": "person-03-n015",
+   "timestamp": "2026-11-12T11:50:00-05:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Hana",
+   "title": "#library-students",
+   "body": "can anyone cover my sat 10–2? I'll take your thursday",
+   "semantic": {
+    "group": "g11",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-03-n016",
+   "timestamp": "2026-11-12T12:10:00-05:00",
+   "app": "Google Forms",
+   "app_type": "work",
+   "sender": "",
+   "title": "Google Forms",
+   "body": "18 new responses to \"HackSBU 2026 Registration\"",
+   "semantic": {
+    "group": "g12",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-03-n017",
+   "timestamp": "2026-11-12T12:30:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Ethan",
+   "title": "Ethan",
+   "body": "you still need a ride home for thanksgiving? leaving tues 3pm",
+   "semantic": {
+    "group": "g13",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-03-n018",
+   "timestamp": "2026-11-12T12:42:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Ethan",
+   "title": "Ethan",
+   "body": "gas split 3 ways ~$25",
+   "semantic": {
+    "group": "g13",
+    "group_title": "Ethan",
+    "why": {
+     "terms": [
+      "ethan"
+     ],
+     "people": [
+      "ethan",
+      "ethan"
+     ],
+     "similarity": 0.385537,
+     "previous_ids": [
+      "person-03-n017"
+     ],
+     "score": 0.785537,
+     "threshold": 0.7,
+     "gap_hours": 0.2
+    }
+   }
+  },
+  {
+   "id": "person-03-n019",
+   "timestamp": "2026-11-12T13:00:00-05:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Marco",
+   "title": "#robotics-officers",
+   "body": "draft is in the folder, we're asking $3,400 for motors + the competition fee",
+   "semantic": {
+    "group": "g8",
+    "group_title": "Robotics-officers draft",
+    "why": {
+     "terms": [
+      "draft",
+      "robotics-officer"
+     ],
+     "people": [
+      "#robotics-officers",
+      "marco"
+     ],
+     "similarity": 0.737814,
+     "previous_ids": [
+      "person-03-n009"
+     ],
+     "score": 1.137814,
+     "threshold": 0.7,
+     "gap_hours": 2.916667
+    }
+   }
+  },
+  {
+   "id": "person-03-n020",
+   "timestamp": "2026-11-12T13:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Campus Residences",
+   "title": "Work order #55812 scheduled",
+   "body": "Technician arriving between 2 and 4 PM today.",
+   "semantic": {
+    "group": "g3",
+    "group_title": "55812 technician",
+    "why": {
+     "terms": [
+      "55812",
+      "order",
+      "technician",
+      "work"
+     ],
+     "people": [
+      "campus",
+      "residences"
+     ],
+     "similarity": 0.912918,
+     "previous_ids": [
+      "person-03-n004"
+     ],
+     "score": 1.312918,
+     "threshold": 0.7,
+     "gap_hours": 5.166667
+    }
+   }
+  },
+  {
+   "id": "person-03-n021",
+   "timestamp": "2026-11-12T14:05:00-05:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Hana",
+   "title": "#library-students",
+   "body": "@jamie ty!! swapping in the portal now",
+   "semantic": {
+    "group": "g11",
+    "group_title": "Library-students",
+    "why": {
+     "terms": [
+      "library-student"
+     ],
+     "people": [
+      "#library-students",
+      "hana"
+     ],
+     "similarity": 0.579761,
+     "previous_ids": [
+      "person-03-n015"
+     ],
+     "score": 0.979761,
+     "threshold": 0.7,
+     "gap_hours": 2.25
+    }
+   }
+  },
+  {
+   "id": "person-03-n022",
+   "timestamp": "2026-11-12T14:20:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Melville Library",
+   "title": "Shift swap approved",
+   "body": "Thu 11/19 10–2 swapped for Sat 11/21 10–2.",
+   "semantic": {
+    "group": "g6",
+    "group_title": "Shift",
+    "why": {
+     "terms": [
+      "shift"
+     ],
+     "people": [
+      "library",
+      "melville"
+     ],
+     "similarity": 0.497644,
+     "previous_ids": [
+      "person-03-n007"
+     ],
+     "score": 0.897644,
+     "threshold": 0.7,
+     "gap_hours": 5.166667
+    }
+   }
+  },
+  {
+   "id": "person-03-n023",
+   "timestamp": "2026-11-12T14:30:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "HackSBU org mtg",
+   "body": "7:00 – 8:00 PM · Union 201",
+   "semantic": {
+    "group": "g14",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-03-n024",
+   "timestamp": "2026-11-12T15:10:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Riley",
+   "title": "Riley",
+   "body": "maintenance guy came, said it's the pipe upstairs, back tmrw",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Riley",
+    "why": {
+     "terms": [
+      "riley"
+     ],
+     "people": [
+      "riley",
+      "riley"
+     ],
+     "similarity": 0.633617,
+     "previous_ids": [
+      "person-03-n001"
+     ],
+     "score": 1.033617,
+     "threshold": 0.7,
+     "gap_hours": 7.5
+    }
+   }
+  },
+  {
+   "id": "person-03-n025",
+   "timestamp": "2026-11-12T15:40:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "Statesman",
+   "body": "City council passes $1.2B budget after late vote",
+   "semantic": {
+    "group": "g15",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-03-n026",
+   "timestamp": "2026-11-12T16:45:00-05:00",
+   "app": "GroupMe",
+   "app_type": "chat",
+   "sender": "Alexa",
+   "title": "Chem lab partners",
+   "body": "I'll write intro + methods, can you do results?",
+   "semantic": {
+    "group": "g10",
+    "group_title": "Chem partners",
+    "why": {
+     "terms": [
+      "chem",
+      "lab",
+      "partner"
+     ],
+     "people": [
+      "alexa",
+      "chem lab partners"
+     ],
+     "similarity": 0.701555,
+     "previous_ids": [
+      "person-03-n013",
+      "person-03-n014"
+     ],
+     "score": 1.101555,
+     "threshold": 0.7,
+     "gap_hours": 5.416667
+    }
+   }
+  },
+  {
+   "id": "person-03-n027",
+   "timestamp": "2026-11-12T17:00:00-05:00",
+   "app": "Instagram",
+   "app_type": "social",
+   "sender": "",
+   "title": "Instagram",
+   "body": "hacks_and_snacks started following you",
+   "semantic": {
+    "group": "g16",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-03-n028",
+   "timestamp": "2026-11-12T17:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Prof. Kaur",
+   "title": "Re: Robotics budget",
+   "body": "Looks reasonable. I'll sign as advisor once it's final.",
+   "semantic": {
+    "group": "g17",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-03-n029",
+   "timestamp": "2026-11-12T18:50:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "In 10 minutes",
+   "body": "HackSBU org mtg · Union 201",
+   "semantic": {
+    "group": "g14",
+    "group_title": "Org 201",
+    "why": {
+     "terms": [
+      "201",
+      "hacksbu",
+      "org",
+      "union"
+     ],
+     "people": [],
+     "similarity": 0.902164,
+     "previous_ids": [
+      "person-03-n023"
+     ],
+     "score": 0.902164,
+     "threshold": 0.7,
+     "gap_hours": 4.333333
+    }
+   }
+  },
+  {
+   "id": "person-03-n030",
+   "timestamp": "2026-11-12T19:20:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Sofia",
+   "title": "Spring break 🌴",
+   "body": "booking tmrw unless anyone objects 👀",
+   "semantic": {
+    "group": "g9",
+    "group_title": "Spring break",
+    "why": {
+     "terms": [
+      "break",
+      "spring"
+     ],
+     "people": [
+      "sofia",
+      "spring break 🌴"
+     ],
+     "similarity": 0.626096,
+     "previous_ids": [
+      "person-03-n010",
+      "person-03-n011"
+     ],
+     "score": 1.026096,
+     "threshold": 0.7,
+     "gap_hours": 8.833333
+    }
+   }
+  },
+  {
+   "id": "person-03-n031",
+   "timestamp": "2026-11-12T19:45:00-05:00",
+   "app": "Airbnb",
+   "app_type": "travel",
+   "sender": "",
+   "title": "Airbnb",
+   "body": "Sofia invited you to a trip: Miami Beach, Mar 14 – 19",
+   "semantic": {
+    "group": "g9",
+    "group_title": "Spring break",
+    "why": {
+     "terms": [
+      "miami"
+     ],
+     "people": [
+      "sofia"
+     ],
+     "similarity": 0.327582,
+     "previous_ids": [
+      "person-03-n010",
+      "person-03-n011",
+      "person-03-n030"
+     ],
+     "score": 0.727582,
+     "threshold": 0.7,
+     "gap_hours": 0.416667
+    }
+   }
+  },
+  {
+   "id": "person-03-n032",
+   "timestamp": "2026-11-12T20:00:00-05:00",
+   "app": "Spotify",
+   "app_type": "media",
+   "sender": "",
+   "title": "Spotify",
+   "body": "Your Robotics Mix is ready 🎧",
+   "semantic": {
+    "group": "g18",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-03-n033",
+   "timestamp": "2026-11-12T20:15:00-05:00",
+   "app": "Venmo",
+   "app_type": "finance",
+   "sender": "Ethan",
+   "title": "Venmo",
+   "body": "Ethan requested $25.00 · gas to Albany 🚗",
+   "semantic": {
+    "group": "g13",
+    "group_title": "Gas",
+    "why": {
+     "terms": [
+      "ethan",
+      "gas"
+     ],
+     "people": [
+      "ethan"
+     ],
+     "similarity": 0.482332,
+     "previous_ids": [
+      "person-03-n017",
+      "person-03-n018"
+     ],
+     "score": 0.882332,
+     "threshold": 0.7,
+     "gap_hours": 7.55
+    }
+   }
+  },
+  {
+   "id": "person-03-n034",
+   "timestamp": "2026-11-12T21:05:00-05:00",
+   "app": "Discord",
+   "app_type": "chat",
+   "sender": "ben",
+   "title": "hacksbu-org",
+   "body": "@jamie can you post the volunteer signup tonight?",
+   "semantic": {
+    "group": "g5",
+    "group_title": "Hacksbu-org",
+    "why": {
+     "terms": [
+      "hacksbu-org"
+     ],
+     "people": [
+      "ben",
+      "hacksbu-org"
+     ],
+     "similarity": 0.562656,
+     "previous_ids": [
+      "person-03-n006",
+      "person-03-n012"
+     ],
+     "score": 0.962656,
+     "threshold": 0.7,
+     "gap_hours": 10.416667
+    }
+   }
+  },
+  {
+   "id": "person-03-n035",
+   "timestamp": "2026-11-12T22:10:00-05:00",
+   "app": "Todoist",
+   "app_type": "task",
+   "sender": "",
+   "title": "Today",
+   "body": "Lab 7 results + discussion",
+   "semantic": {
+    "group": "g19",
+    "group_title": null,
+    "why": null
+   }
+  }
+ ]
+}

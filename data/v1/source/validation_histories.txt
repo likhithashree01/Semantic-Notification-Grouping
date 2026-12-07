@@ -1,0 +1,313 @@
+# AI-assisted fictional notifications; labels reviewed by the assistant, not independently validated.
+# HH:MM or +N/HH:MM | app | sender | title | body | A (action requested)
+# Topic none = unrelated; ambiguous = insufficient visible evidence. @noise = target standalone share.
+
+@history person-09 2026-11-18 validation
+@persona Noor Haddad: MS data science student, part-time research assistant in a health lab, looking for a summer internship
+@noise 0.1
+
+# dataviz-project | Data viz group project
+08:12 | Teams | Ezra | INF 552 Group 4 | morning! can we meet at 2 today to go over the dashboard? |
+09:03 | Outlook | Ezra Klein-Moss | INF 552 project check-in | Booked Library 3B 2–3 PM. Bring your chart drafts. |
+09:05 | Calendar |  | 552 grp | 2:00 – 3:00 PM · Lib 3B |
+11:47 | Teams | Ezra | INF 552 Group 4 | ugh TA moved our checkpoint, can we push to 4?? same room | A
+11:52 | Teams | Fatima | INF 552 Group 4 | 4 works 👍 |
+12:30 | Outlook | Ezra Klein-Moss | Updated: INF 552 project check-in | Now 4–5 PM, Library 3B. |
+15:50 | Calendar |  | In 10 min | 552 grp · Lib 3B |
+17:20 | Teams | Fatima | INF 552 Group 4 | noor can u upload the final viz to canvas tonight? | A
+
+# ra-lab | Research assistant work
+08:40 | Slack | Dr. Mensah | #sleep-study | Noor, pls clean the actigraphy export before Friday's presentation | A
+10:15 | Slack | Kofi | #sleep-study | raw files are in /data/nov, 41 participants |
+16:45 | Slack | Dr. Mensah | #sleep-study | thx for the cleaned file 🙏 slides for fri? | A
+
+# none | Standalone notifications
+13:10 | Workday |  | Workday | Timesheet for Nov 9–15 is due today | A
+10:30 | Outlook | Career Center | Presentation skills workshop | Nail your next presentation, Thu 5 PM. |
+13:00 | News |  | AP News | Group of senators push to move vote to Friday |
+21:00 | Calendar |  | Gym | 9:00 PM |
+
+# brightwave-internship | Brightwave internship phone screen
+09:30 | Outlook | Brightwave Talent | Next steps: phone screen | Pick a 30-min slot this week via the link. | A
+10:02 | Calendly |  | Calendly | New event: Brightwave screen · Thu 11:30 AM |
+10:03 | Calendar |  | BW screen | Thu 11:30 AM · phone |
+19:15 | Messages | Sami | Sami | omg brightwave?? i interned there, ask abt the analytics team |
+
+# rent | November rent
+08:00 | Messages | Lucia | Lucia | rent's due fri; the $1,050 goes to Parkside Mgmt |
+18:00 | Zelle |  | Zelle | Payment to Parkside Mgmt for $1,050.00 was sent |
+
+# rent-utilities | Rent and utilities split
+08:05 | Splitwise | Lucia | Splitwise | Lucia added "Con Ed Nov" · you owe $46.20 | A
+14:30 | Venmo |  | Venmo | You paid Lucia $46.20 · con ed ⚡ |
+
+# shoe-return | Shoe return
+09:50 | Zappos |  | Zappos | Return label ready for Brooks Ghost 16 (size 8) |
+13:30 | USPS |  | USPS | Your return was accepted at Stony Brook PO |
+20:30 | Zappos |  | Zappos | Refund of $139.95 is on its way |
+
+# lanterns-concert | The Lanterns concert
+11:00 | Ticketmaster |  | Ticketmaster | The Lanterns presale starts in 1 hour! |
+12:04 | Messages | Hana | concert gals 🎶 | IM IN THE QUEUE |
+12:16 | Messages | Hana | concert gals 🎶 | got 3 in sec 112!!! $68 each | A
+12:30 | Venmo | Hana | Venmo | Hana requested $68.00 · lanterns 🏮 | A
+12:35 | Ticketmaster |  | Ticketmaster | Hana transferred 1 ticket to you |
+
+# ambiguous | Insufficient evidence
+16:00 | Instagram |  | Instagram | lanternsband posted a new reel |
+
+
+@history person-10 2026-11-19 validation
+@persona Omar Siddiqui: MS HCI student, TA for an intro design course, interviewing for a UX internship, planning a friend's surprise party
+@noise 0.3
+
+# poster-project | HCI research poster
+08:20 | Discord | jas | 518 poster team | yo can we meet at 1 to finalize the poster layout |
+09:00 | Outlook | Jasmine Park | Poster sync | Room booked: Javits 101, 1–2 PM. Bring printouts. |
+09:02 | Calendar |  | Poster sync | 1:00 – 2:00 PM · Javits 101 |
+11:30 | Discord | jas | 518 poster team | prof added a dry run at 1 so pushing ours to 3:30, same room | A
+11:36 | Discord | leo.v | 518 poster team | 3:30 ok |
+11:58 | Outlook | Jasmine Park | Updated: Poster sync | Now 3:30–4:30 PM, Javits 101. |
+15:20 | Calendar |  | Starting in 10 min | Poster sync · Javits 101 |
+18:05 | Discord | leo.v | 518 poster team | omar can u send the final pdf to the print shop tonight? | A
+
+# ta-grading | Intro design TA grading
+08:45 | Slack | Prof. Ruiz | #des101-staff | quiz 6 grades by thursday pls, rubric pinned | A
+10:30 | Canvas | DES 101 | DES 101 Intro to Design | 22 submissions need grading for Quiz 6 |
+14:00 | Outlook | Mateo Silva | Quiz 6 regrade? | I think Q3 was marked wrong, could you check my sketch? | A
+19:30 | Slack | Prof. Ruiz | #des101-staff | thx omar, grades look good 👍 |
+
+# fintree-interview | Fintree UX internship interview
+09:15 | Outlook | Fintree Recruiting | Design challenge received | Thanks! Your portfolio review is scheduled for Fri 10 AM. |
+09:40 | Calendar |  | Fintree PR | Fri 10:00 AM · Zoom |
+13:20 | LinkedIn | Rhea Gomez | Rhea Gomez | hi omar! I'll be on your fintree panel fri, excited to see your work |
+16:30 | Outlook | Fintree Recruiting | Reminder: confirm your Zoom link | Please reply to confirm you can join Fri 10 AM. | A
+20:10 | Todoist |  | Today | Fintree: 10-slide portfolio deck |
+
+# zara-birthday | Zara's surprise party
+08:00 | WhatsApp | Bilal | zara bday (no zara!!) | surprise party sat 8pm at bilal's, DON'T tell her |
+08:30 | WhatsApp | Aisha | zara bday (no zara!!) | omar ur on decorations ok? | A
+19:40 | WhatsApp | Aisha | zara bday (no zara!!) | got streamers + a happy 25 banner 🎉 |
+12:10 | Venmo | Bilal | Venmo | Bilal requested $25.00 · zara cake + balloons 🎈 | A
+21:00 | Amazon |  | Amazon | Your order "gold balloon arch kit" has shipped |
+
+# bike-repair | Bike tune-up
+10:00 | Messages | Spokes Bike Shop | Spokes Bike Shop | Your bike is in the queue. Est. ready Thu. |
+16:40 | Messages | Spokes Bike Shop | Spokes Bike Shop | Done! New brake cable + tune-up, $72. Pick up by 7. |
+17:15 | Apple Pay |  | Wallet | Spokes Bike Shop: $72.00 |
+
+# headphone-delivery | Headphones delivery
+08:50 | Best Buy |  | Best Buy | Your Sony WH-1000XM6 order has shipped |
+11:10 | FedEx |  | FedEx | Delivery scheduled today by 8 PM |
+17:55 | FedEx |  | FedEx | Delivered: front desk, signed by J. ORTIZ |
+
+# none | Standalone notifications
+10:45 | Outlook | Graduate School | Poster printing discounts | Print your research poster at the library for $15. |
+13:30 | News |  | AP News | Fed officials push rate decision to December meeting |
+20:00 | Calendar |  | Laundry | 8:00 PM |
+
+# ambiguous | Insufficient evidence
+15:00 | Instagram |  | Instagram | zara.k posted for the first time in a while |
+
+
+@history person-30 2026-12-09 validation
+@persona Zoe Martin: college sophomore, barista, in the theater club
+@noise 0.1
+
+# theater-show | Theater club fall show
+08:30 | GroupMe | Dev (director) | Into the Woods cast 🌲 | tech week starts mon, call time 5pm every day |
+11:15 | GroupMe | Dev (director) | Into the Woods cast 🌲 | change: tues call moved to 6, the stage crew needs the space | A
+11:20 | Outlook | Theater Club | Tech week schedule (updated) | Mon 5 PM, Tue 6 PM, Wed–Thu 5 PM. Main stage. |
+14:00 | Calendar |  | tech | Tue 6:00 PM · main stage |
+19:40 | GroupMe | Bella | Into the Woods cast 🌲 | zoe can u bring the bread loaf prop tmrw lol | A
+21:00 | Instagram |  | Instagram | uni.theater posted "opening night is FRIDAY 🎭" |
+
+# none | Standalone notifications
+06:30 | Homebase |  | Homebase | ur shift today: 7–12 |
+17:00 | Gmail | Daily Grind | Paystub | Your paystub for Nov 23 – Dec 6 is ready. |
+09:00 | News |  | AP News | Broadway ticket sales hit record this fall |
+13:00 | Gmail | Starbucks | Holiday drinks are back | Try the new peppermint latte. |
+20:00 | TikTok |  | TikTok | theatrekid posted "tech week be like" |
+22:00 | Calendar |  | laundry | 10 PM |
+
+# cafe-job | Barista job
+09:45 | Messages | Marcus (mgr) | Marcus | can u close sat instead of open? | A
+13:10 | Homebase |  | Homebase | swap approved: sat 2–8 |
+
+# psych-paper | Psych paper
+07:50 | Canvas | PSY 210 | PSY 210 | final paper due fri 11:59pm |
+12:30 | Discord | nina.p | psych girlies 🧠 | did anyone find a 3rd source for the memory paper |
+12:40 | Discord | jules | psych girlies 🧠 | google scholar "false memory eyewitness" |
+22:10 | Todoist |  | school | psych paper: intro + 2 sources |
+23:30 | Discord | nina.p | psych girlies 🧠 | zoe library tmrw at 10?? | A
+
+# roommate-fridge | Dorm room stuff
+10:00 | Messages | Kayla | Kayla (roomie) | whose milk is this 😭 it's from october |
+10:05 | Messages | Kayla | Kayla (roomie) | also RA check is thursday, we gotta clean |
+18:00 | Outlook | Residence Life | Room checks Thursday | RAs will check rooms from 6–9 PM. |
+
+# phone-screen | Cracked phone screen
+08:10 | Gmail | uBreakiFix | Repair appt | Thu 3 PM · iPhone screen · est $129 |
+15:45 | Messages | uBreakiFix | uBreakiFix | Your iPhone screen repair appointment on Thursday is complete; ready for pickup! |
+15:50 | Apple Pay |  | Wallet | uBreakiFix: $129.00 |
+
+# winter-break | Flight home for winter break
+11:30 | Messages | Mom | Mom | did u book ur flight home yet?? prices going up | A
+16:20 | Gmail | JetBlue | Booking confirmed | Dec 18 · BOS → MCO · Conf ZP4K2R |
+16:25 | Messages | Mom | Mom | 🥰 can't wait |
+
+
+@history person-31 2026-12-10 validation
+@persona Leo Rossi: personal trainer at a gym and fitness content creator
+@noise 0.3
+
+# none | Standalone notifications
+06:00 | Mindbody |  | Mindbody | today: 4 sessions, first at 6:30 w/ Karen |
+10:20 | Messages | Josh B | Josh B | knee feels weird, can we skip squats today |
+19:00 | Gmail | Equinox | Monthly payout | Your November training payout is $3,240. |
+12:15 | TikTok |  | TikTok | 214 new comments on "gym myths pt 4" |
+17:30 | CapCut |  | CapCut | export done: "leg day vlog" |
+07:00 | News |  | Men's Health | Study: strength training adds years to your life |
+14:30 | Gmail | Gymshark | New drop: winter training gear | Shop now. |
+18:30 | YouTube |  | YouTube | athleanx uploaded "best leg day ever" |
+21:30 | Calendar |  | meal prep | 9:30 PM |
+
+# client-sessions | Training clients
+07:30 | Messages | Karen | Karen | can we move fri to 7am instead of 6:30? | A
+14:00 | Mindbody |  | Mindbody | Karen rescheduled: Fri 7:00 AM |
+
+# brand-deal | Protein brand sponsorship
+09:10 | Gmail | Fuel Labs Partnerships | Collab proposal | We'd love 2 reels + 3 stories in Jan. Budget $2,500. | A
+11:45 | Instagram |  | Instagram | fuellabs sent you a message: "did u see our email? 👀" |
+15:30 | Gmail | Fuel Labs Partnerships | Contract | Contract attached. Please sign by Dec 15. | A
+15:35 | DocuSign |  | DocuSign | Please sign: Fuel Labs Creator Agreement |
+21:00 | Messages | Tara (manager) | Tara | don't sign yet, ask for usage rights limits |
+
+# content-posts | Social media content
+08:00 | Instagram |  | Instagram | your reel "3 glute moves" hit 50k views 🔥 |
+20:30 | Instagram |  | Instagram | 12 new comments on "3 glute moves" |
+
+# nasm-cert | Trainer certification
+09:30 | Gmail | NASM | CEU deadline | 0.6 CEUs needed by Feb 1 to keep your CPT. |
+13:00 | Gmail | NASM | Course enrolled | Corrective Exercise Specialist · start anytime. |
+22:00 | Todoist |  | work | NASM module 1 |
+
+# moving-gym | Gym equipment for home gym
+10:40 | Facebook |  | Marketplace | Seller replied: "rack still avail, can do $300" | A
+11:00 | Messages | Nico | Nico | i can help u pick up the rack sat w my truck |
+18:00 | Venmo |  | Venmo | You paid Steve K $300.00 · squat rack |
+
+# girlfriend-trip | Weekend trip upstate
+12:00 | Messages | Mia | Mia 💛 | cabin in the catskills for sat–sun?? 🏔️ | A
+12:30 | Airbnb |  | Airbnb | Mia invited you to a trip: Catskills cabin, Dec 19–20 |
+19:30 | Messages | Mia | Mia 💛 | booked!!! bring ur hiking boots |
+
+
+@history person-32 2026-12-11 validation
+@persona Amara Obi: remote UX designer at a health app company, just adopted a puppy
+@noise 0.5
+
+# design-review | Onboarding redesign review
+08:40 | Slack | Priyanka (PM) | #onboarding | design review thurs 2pm, pls have the new flow ready |
+09:00 | Calendar |  | onboarding review | Thu 2:00 PM · Zoom |
+11:50 | Slack | Priyanka (PM) | #onboarding | eng lead can't make 2, moving review to 4 | A
+11:55 | Calendar |  | onboarding review (updated) | Thu 4:00 PM · Zoom |
+14:30 | Figma |  | Figma | Priyanka commented on "Onboarding v3": "step 2 feels long" |
+17:40 | Slack | Marcus (eng) | #onboarding | can u export the new icons as svg before the review? | A
+
+# user-testing | Usability tests
+09:30 | Gmail | UserTesting | 5 sessions complete | Your test "Health onboarding v3" has 5 results. |
+13:15 | Slack | Dana (research) | #research | 3 of 5 ppl got stuck on the insurance step |
+16:00 | Dovetail |  | Dovetail | Dana shared "Onboarding v3 findings" |
+
+# none | Standalone notifications
+07:00 | Messages | Kofi | Kofi ❤️ | bean peed on the rug again 🙃 |
+12:10 | Chewy |  | Chewy | Order shipped: puppy pads + crate cover |
+20:00 | Gmail | Good Dog Training | Puppy class starts Monday | Bring treats + a 6-ft leash. |
+09:15 | News |  | The Verge | New design tools use AI to speed up prototyping |
+13:45 | Gmail | Barkbox | Puppy's first box 50% off | Treats + toys. |
+18:00 | Gmail | Dribbble | Onboarding flows of the week | 10 inspiring screens. |
+20:45 | Calendar |  | yoga | 8:45 PM |
+
+# puppy | New puppy Bean
+10:30 | Gmail | Happy Paws Vet | Puppy shots | Bean's 2nd round of shots is Sat 10 AM. |
+15:20 | Messages | Kofi | Kofi ❤️ | can u take bean to the vet sat? I have the thing | A
+
+# design-portfolio | Portfolio update / conference talk
+10:00 | Gmail | UX NYC | Talk accepted! | Your talk "Designing for anxious users" is on Jan 22. |
+14:00 | Gmail | UX NYC | Speaker info | Please send a headshot + bio by Dec 20. | A
+21:30 | Todoist |  | personal | write talk outline + bio |
+
+# mom-birthday | Mom's 60th birthday
+11:00 | WhatsApp | Chidi | Obi siblings | mum's 60th is jan 3!! party in houston? |
+11:20 | WhatsApp | Ngozi | Obi siblings | yes!! amara can u design the invite? 🎨 | A
+19:10 | WhatsApp | Chidi | Obi siblings | booked the hall, sending deposit details |
+
+
+@history person-33 2026-12-12 validation
+@persona Sam Rivera: event planner at an agency and weekend DJ
+@noise 0.1
+
+# corporate-gala | Corporate holiday gala
+08:10 | Outlook | Nora (client) | Gala final headcount | 220 guests confirmed. Can you add 2 vegan tables? | A
+10:30 | Teams | Jess | Events team | caterer needs final count by 3pm today |
+11:00 | Outlook | Bella Catering | Re: Gala menu | Updated: 220 guests incl. 16 vegan. Confirm? | A
+14:20 | Calendar |  | Gala walkthru | Fri 10:00 AM · Grand Ballroom |
+17:15 | Teams | Jess | Events team | venue moved the walkthrough to 11 friday, ballroom has a setup at 10 |
+
+# dj-gig | Saturday DJ gig
+09:00 | Instagram |  | Instagram | thevaultbk sent you a message: "set time sat 11pm–1am ok?" |
+12:00 | Messages | Ray (Vault) | Ray (Vault) | can u bring ur own controller? ours is busted | A
+15:30 | Gmail | The Vault BK | DJ agreement | Fee $400 · Sat 11 PM – 1 AM · load in 10:30. |
+
+# none | Standalone notifications
+22:00 | SoundCloud |  | SoundCloud | 18 new plays on "Vault warmup mix" |
+07:30 | News |  | Billboard | Top DJs announce holiday tour dates |
+12:30 | Gmail | Eventbrite | Planning a holiday party? | Tips for your next event. |
+17:00 | Gmail | Guitar Center | DJ controllers on sale | Save up to $200. |
+22:30 | Calendar |  | gym | 10:30 PM |
+
+# wedding-client | Wedding planning client
+08:45 | Gmail | Tanya Wells | Florals quote | The florist quoted $4,800. Is there anything cheaper? | A
+13:00 | Messages | Tanya Wells | Tanya Wells | also my mom wants peonies, are they in season in june? 🌸 |
+16:40 | Gmail | Bloom & Co | Revised quote | Peonies + seasonal greens: $3,900. |
+
+# car-lease | Car lease ending
+09:30 | Gmail | Honda Financial | Lease ends Jan 15 | Schedule your inspection and turn-in. | A
+14:00 | Messages | Andre | Andre | yo my cousin works at the honda dealer, want me to ask about deals? |
+18:30 | Messages | Honda of Brooklyn | Honda of Brooklyn | Hi Sam, your lease turn-in inspection is available Sat 9 AM. Reply Y to book. | A
+
+# nephew-party | Nephew's birthday
+10:15 | WhatsApp | Sis | Rivera fam 🌮 | mateo's party sun 2pm! sam can u do music?? 🎶 | A
+10:30 | WhatsApp | Tío Juan | Rivera fam 🌮 | I'll bring the piñata |
+20:30 | Amazon |  | Amazon | Your order "kids party speaker" has shipped |
+
+
+
+@history person-42 2026-12-08 validation
+@persona Felix Moreno: fictional community organizer managing two room reservations and a repair
+@noise 0.1
+
+# hall-north | North hall reservation N81
+08:00 | Gmail | Civic Center | North hall N81 | Reservation N81: volunteer briefing, north hall, 18:00 Wednesday. |
+08:10 | Calendar | | N81 briefing | Wednesday 18:00, north hall. |
++1/08:00 | Messages | Civic Center | N81 access | Collect the north hall N81 key before 17:00. | A
++1/17:00 | Messages | Civic Center | N81 access | North hall N81 key ready at reception. |
+
+# hall-south | South hall reservation S82
+08:02 | Gmail | Civic Center | South hall S82 | Reservation S82: seed exchange, south hall, 18:00 Thursday. |
+08:12 | Calendar | | S82 exchange | Thursday 18:00, south hall. |
++1/08:02 | Messages | Civic Center | S82 cancellation | South hall reservation S82 is cancelled due to repairs. |
+
+# tablet | Tablet repair T73
+10:00 | Gmail | Fix Tablet | Repair T73 | Touchscreen repair T73 accepted, estimate $95. |
+10:30 | Messages | Fix Tablet | Repair T73 | Can we proceed with the $95 touchscreen replacement? | A
++1/09:00 | Gmail | Fix Tablet | T73 complete | Touchscreen repair T73 complete; tablet ready. |
+
+# none | Similar words but different events
+11:00 | Gmail | Civic Newsletter | Hall of fame | Community sports hall of fame voting opens. |
+12:00 | Messages | Friend | Dinner | Dinner is $95 for the four of us. |
+
+# ambiguous | Content without an identifiable activity
+09:00 | Messages | Civic Center | Preview hidden | Unlock to view this message. |
+09:01 | Messages | Civic Center | | 👍 |

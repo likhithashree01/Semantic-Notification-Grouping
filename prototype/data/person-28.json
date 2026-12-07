@@ -1,0 +1,521 @@
+{
+ "history_id": "person-28",
+ "date": "2026-12-07",
+ "split": "train",
+ "persona": "Kenji Watanabe: hospital pharmacist and dad of two teens, coaches a robotics team",
+ "items": [
+  {
+   "id": "person-28-n001",
+   "timestamp": "2026-12-07T07:00:00-05:00",
+   "app": "Teams",
+   "app_type": "chat",
+   "sender": "Dr. Lewis",
+   "title": "Pharmacy & Therapeutics",
+   "body": "amoxicillin shortage is getting worse, need a sub plan today",
+   "semantic": {
+    "group": "g0",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-28-n002",
+   "timestamp": "2026-12-07T08:15:00-05:00",
+   "app": "Discord",
+   "app_type": "chat",
+   "sender": "coach_bot",
+   "title": "Eagles Robotics 🤖",
+   "body": "build session saturday 9–3, bring safety glasses",
+   "semantic": {
+    "group": "g1",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-28-n003",
+   "timestamp": "2026-12-07T08:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "State Farm",
+   "title": "Policy renewal",
+   "body": "Your home policy renews Jan 1. Premium: $1,840/yr (+9%).",
+   "semantic": {
+    "group": "g2",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-28-n004",
+   "timestamp": "2026-12-07T08:42:00-05:00",
+   "app": "Instagram",
+   "app_type": "social",
+   "sender": "",
+   "title": "Instagram",
+   "body": "sana.k liked your photo",
+   "semantic": {
+    "group": "g3",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-28-n005",
+   "timestamp": "2026-12-07T09:00:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Safe Drive School",
+   "title": "Safe Drive School",
+   "body": "Aiko's lesson is Wed 4 PM. Pickup at school.",
+   "semantic": {
+    "group": "g4",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-28-n006",
+   "timestamp": "2026-12-07T09:30:00-05:00",
+   "app": "Outlook",
+   "app_type": "email",
+   "sender": "Supply Chain",
+   "title": "Shortage update",
+   "body": "Amoxicillin suspension backordered until Jan 10.",
+   "semantic": {
+    "group": "g5",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-28-n007",
+   "timestamp": "2026-12-07T10:00:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Hiro",
+   "title": "Hiro",
+   "body": "DAD I GOT INTO PURDUE EARLY 🎉🎉",
+   "semantic": {
+    "group": "g6",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-28-n008",
+   "timestamp": "2026-12-07T10:05:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Yumi",
+   "title": "Yumi ❤️",
+   "body": "did you see Hiro's text?!!",
+   "semantic": {
+    "group": "g6",
+    "group_title": "Hiro",
+    "why": {
+     "terms": [
+      "hiro"
+     ],
+     "people": [
+      "hiro"
+     ],
+     "similarity": 0.569412,
+     "previous_ids": [
+      "person-28-n007"
+     ],
+     "score": 0.969412,
+     "threshold": 0.7,
+     "gap_hours": 0.083333
+    }
+   }
+  },
+  {
+   "id": "person-28-n009",
+   "timestamp": "2026-12-07T11:00:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "STAT News",
+   "body": "FDA warns of antibiotic shortages this winter",
+   "semantic": {
+    "group": "g7",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-28-n010",
+   "timestamp": "2026-12-07T12:30:00-05:00",
+   "app": "Discord",
+   "app_type": "chat",
+   "sender": "max_w",
+   "title": "Eagles Robotics 🤖",
+   "body": "the drive motor burned out again 😬",
+   "semantic": {
+    "group": "g1",
+    "group_title": "Eagles Robotics",
+    "why": {
+     "terms": [
+      "eagle",
+      "robotic"
+     ],
+     "people": [
+      "eagles robotics 🤖"
+     ],
+     "similarity": 0.660238,
+     "previous_ids": [
+      "person-28-n002"
+     ],
+     "score": 1.060238,
+     "threshold": 0.7,
+     "gap_hours": 4.25
+    }
+   }
+  },
+  {
+   "id": "person-28-n011",
+   "timestamp": "2026-12-07T12:45:00-05:00",
+   "app": "Discord",
+   "app_type": "chat",
+   "sender": "Kenji",
+   "title": "Eagles Robotics 🤖",
+   "body": "ordered 2 spares, arrive thursday",
+   "semantic": {
+    "group": "g1",
+    "group_title": "Eagles Robotics",
+    "why": {
+     "terms": [
+      "eagle",
+      "robotic"
+     ],
+     "people": [
+      "eagles robotics 🤖"
+     ],
+     "similarity": 0.736865,
+     "previous_ids": [
+      "person-28-n002",
+      "person-28-n010"
+     ],
+     "score": 1.136865,
+     "threshold": 0.7,
+     "gap_hours": 0.25
+    }
+   }
+  },
+  {
+   "id": "person-28-n012",
+   "timestamp": "2026-12-07T12:50:00-05:00",
+   "app": "Amazon",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Amazon",
+   "body": "Order confirmed: 2 × NEO brushless motor",
+   "semantic": {
+    "group": "g8",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-28-n013",
+   "timestamp": "2026-12-07T13:00:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "P&T shortage mtg",
+   "body": "1:30 PM · Conf B",
+   "semantic": {
+    "group": "g9",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-28-n014",
+   "timestamp": "2026-12-07T13:20:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Starting in 10 min",
+   "body": "P&T shortage mtg · Conf B",
+   "semantic": {
+    "group": "g9",
+    "group_title": "Shortage Conf",
+    "why": {
+     "terms": [
+      "conf",
+      "shortage"
+     ],
+     "people": [],
+     "similarity": 0.918352,
+     "previous_ids": [
+      "person-28-n013"
+     ],
+     "score": 0.918352,
+     "threshold": 0.7,
+     "gap_hours": 0.333333
+    }
+   }
+  },
+  {
+   "id": "person-28-n015",
+   "timestamp": "2026-12-07T14:00:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Yumi",
+   "title": "Yumi ❤️",
+   "body": "insurance went up again? should we shop around?",
+   "semantic": {
+    "group": "g6",
+    "group_title": "Hiro Yumi",
+    "why": {
+     "terms": [
+      "yumi"
+     ],
+     "people": [
+      "yumi",
+      "yumi ❤️"
+     ],
+     "similarity": 0.42432,
+     "previous_ids": [
+      "person-28-n007",
+      "person-28-n008"
+     ],
+     "score": 0.82432,
+     "threshold": 0.7,
+     "gap_hours": 3.916667
+    }
+   }
+  },
+  {
+   "id": "person-28-n016",
+   "timestamp": "2026-12-07T15:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "VEX Robotics",
+   "title": "Holiday sale on motors",
+   "body": "Save 15%.",
+   "semantic": {
+    "group": "g10",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-28-n017",
+   "timestamp": "2026-12-07T15:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Purdue Admissions",
+   "title": "Welcome to Purdue!",
+   "body": "Next steps: housing deposit due May 1.",
+   "semantic": {
+    "group": "g11",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-28-n018",
+   "timestamp": "2026-12-07T16:10:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Aiko",
+   "title": "Aiko",
+   "body": "can I drive us to the store after my lesson? 🚗",
+   "semantic": {
+    "group": "g4",
+    "group_title": "Lesson",
+    "why": {
+     "terms": [
+      "aiko",
+      "drive",
+      "lesson"
+     ],
+     "people": [
+      "aiko"
+     ],
+     "similarity": 0.724962,
+     "previous_ids": [
+      "person-28-n005"
+     ],
+     "score": 1.124962,
+     "threshold": 0.7,
+     "gap_hours": 7.166667
+    }
+   }
+  },
+  {
+   "id": "person-28-n019",
+   "timestamp": "2026-12-07T16:45:00-05:00",
+   "app": "Outlook",
+   "app_type": "email",
+   "sender": "Dr. Lewis",
+   "title": "Re: Shortage plan",
+   "body": "Approved. Please send the pediatric guidance to all units.",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Shortage plan",
+    "why": {
+     "terms": [
+      "plan",
+      "shortage"
+     ],
+     "people": [
+      "lewis"
+     ],
+     "similarity": 0.461085,
+     "previous_ids": [
+      "person-28-n001"
+     ],
+     "score": 0.861086,
+     "threshold": 0.7,
+     "gap_hours": 9.75
+    }
+   }
+  },
+  {
+   "id": "person-28-n020",
+   "timestamp": "2026-12-07T17:15:00-05:00",
+   "app": "Screen Time",
+   "app_type": "system",
+   "sender": "",
+   "title": "Screen Time",
+   "body": "Your screen time was down 49% last week, averaging 4h 12m a day.",
+   "semantic": {
+    "group": "g12",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-28-n021",
+   "timestamp": "2026-12-07T17:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Policygenius",
+   "title": "Your quotes are ready",
+   "body": "4 home insurance quotes from $1,520/yr.",
+   "semantic": {
+    "group": "g13",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-28-n022",
+   "timestamp": "2026-12-07T18:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "NY DMV",
+   "title": "Road test scheduled",
+   "body": "Aiko Watanabe · Jan 18 · 10:20 AM · Yonkers.",
+   "semantic": {
+    "group": "g4",
+    "group_title": "Lesson",
+    "why": {
+     "terms": [
+      "aiko"
+     ],
+     "people": [
+      "aiko"
+     ],
+     "similarity": 0.506968,
+     "previous_ids": [
+      "person-28-n005",
+      "person-28-n018"
+     ],
+     "score": 0.906968,
+     "threshold": 0.7,
+     "gap_hours": 1.833333
+    }
+   }
+  },
+  {
+   "id": "person-28-n023",
+   "timestamp": "2026-12-07T19:20:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "FIRST Robotics",
+   "title": "Regional registration",
+   "body": "Pay the $5,000 regional fee by Jan 5.",
+   "semantic": {
+    "group": "g10",
+    "group_title": "Holiday sale on motors",
+    "why": {
+     "terms": [],
+     "people": [
+      "robotics"
+     ],
+     "similarity": 0.341136,
+     "previous_ids": [
+      "person-28-n016"
+     ],
+     "score": 0.741136,
+     "threshold": 0.7,
+     "gap_hours": 4.333333
+    }
+   }
+  },
+  {
+   "id": "person-28-n024",
+   "timestamp": "2026-12-07T20:00:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Hiro",
+   "title": "Hiro",
+   "body": "can we celebrate with sushi tonight 🍣",
+   "semantic": {
+    "group": "g6",
+    "group_title": "Hiro Yumi",
+    "why": {
+     "terms": [
+      "hiro"
+     ],
+     "people": [
+      "hiro",
+      "hiro"
+     ],
+     "similarity": 0.542794,
+     "previous_ids": [
+      "person-28-n007",
+      "person-28-n008",
+      "person-28-n015"
+     ],
+     "score": 0.942793,
+     "threshold": 0.7,
+     "gap_hours": 6.0
+    }
+   }
+  },
+  {
+   "id": "person-28-n025",
+   "timestamp": "2026-12-07T21:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "College Board",
+   "title": "AP scores and college credit",
+   "body": "Learn how credits transfer.",
+   "semantic": {
+    "group": "g14",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-28-n026",
+   "timestamp": "2026-12-07T21:00:00-05:00",
+   "app": "Chase",
+   "app_type": "finance",
+   "sender": "",
+   "title": "Chase Fraud Alert",
+   "body": "Did you make a $53.95 purchase at SHELL OIL? Reply YES or NO.",
+   "semantic": {
+    "group": "g15",
+    "group_title": null,
+    "why": null
+   }
+  }
+ ]
+}

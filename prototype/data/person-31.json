@@ -1,0 +1,477 @@
+{
+ "history_id": "person-31",
+ "date": "2026-12-10",
+ "split": "validation",
+ "persona": "Leo Rossi: personal trainer at a gym and fitness content creator",
+ "items": [
+  {
+   "id": "person-31-n001",
+   "timestamp": "2026-12-10T06:00:00-05:00",
+   "app": "Mindbody",
+   "app_type": "health",
+   "sender": "",
+   "title": "Mindbody",
+   "body": "today: 4 sessions, first at 6:30 w/ Karen",
+   "semantic": {
+    "group": "g0",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-31-n002",
+   "timestamp": "2026-12-10T07:00:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "Men's Health",
+   "body": "Study: strength training adds years to your life",
+   "semantic": {
+    "group": "g1",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-31-n003",
+   "timestamp": "2026-12-10T07:30:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Karen",
+   "title": "Karen",
+   "body": "can we move fri to 7am instead of 6:30?",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Karen",
+    "why": {
+     "terms": [
+      "karen"
+     ],
+     "people": [
+      "karen"
+     ],
+     "similarity": 0.313723,
+     "previous_ids": [
+      "person-31-n001"
+     ],
+     "score": 0.713723,
+     "threshold": 0.7,
+     "gap_hours": 1.5
+    }
+   }
+  },
+  {
+   "id": "person-31-n004",
+   "timestamp": "2026-12-10T08:00:00-05:00",
+   "app": "Instagram",
+   "app_type": "social",
+   "sender": "",
+   "title": "Instagram",
+   "body": "your reel \"3 glute moves\" hit 50k views 🔥",
+   "semantic": {
+    "group": "g2",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-31-n005",
+   "timestamp": "2026-12-10T09:10:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Fuel Labs Partnerships",
+   "title": "Collab proposal",
+   "body": "We'd love 2 reels + 3 stories in Jan. Budget $2,500.",
+   "semantic": {
+    "group": "g3",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-31-n006",
+   "timestamp": "2026-12-10T09:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "NASM",
+   "title": "CEU deadline",
+   "body": "0.6 CEUs needed by Feb 1 to keep your CPT.",
+   "semantic": {
+    "group": "g4",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-31-n007",
+   "timestamp": "2026-12-10T10:20:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Josh B",
+   "title": "Josh B",
+   "body": "knee feels weird, can we skip squats today",
+   "semantic": {
+    "group": "g5",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-31-n008",
+   "timestamp": "2026-12-10T10:40:00-05:00",
+   "app": "Facebook",
+   "app_type": "social",
+   "sender": "",
+   "title": "Marketplace",
+   "body": "Seller replied: \"rack still avail, can do $300\"",
+   "semantic": {
+    "group": "g6",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-31-n009",
+   "timestamp": "2026-12-10T11:00:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Nico",
+   "title": "Nico",
+   "body": "i can help u pick up the rack sat w my truck",
+   "semantic": {
+    "group": "g7",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-31-n010",
+   "timestamp": "2026-12-10T11:45:00-05:00",
+   "app": "Instagram",
+   "app_type": "social",
+   "sender": "",
+   "title": "Instagram",
+   "body": "fuellabs sent you a message: \"did u see our email? 👀\"",
+   "semantic": {
+    "group": "g8",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-31-n011",
+   "timestamp": "2026-12-10T12:00:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Mia",
+   "title": "Mia 💛",
+   "body": "cabin in the catskills for sat–sun?? 🏔️",
+   "semantic": {
+    "group": "g9",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-31-n012",
+   "timestamp": "2026-12-10T12:15:00-05:00",
+   "app": "TikTok",
+   "app_type": "social",
+   "sender": "",
+   "title": "TikTok",
+   "body": "214 new comments on \"gym myths pt 4\"",
+   "semantic": {
+    "group": "g10",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-31-n013",
+   "timestamp": "2026-12-10T12:30:00-05:00",
+   "app": "Airbnb",
+   "app_type": "travel",
+   "sender": "",
+   "title": "Airbnb",
+   "body": "Mia invited you to a trip: Catskills cabin, Dec 19–20",
+   "semantic": {
+    "group": "g9",
+    "group_title": "Cabin catskills",
+    "why": {
+     "terms": [
+      "cabin",
+      "catskill",
+      "mia"
+     ],
+     "people": [
+      "mia"
+     ],
+     "similarity": 0.587778,
+     "previous_ids": [
+      "person-31-n011"
+     ],
+     "score": 0.987778,
+     "threshold": 0.7,
+     "gap_hours": 0.5
+    }
+   }
+  },
+  {
+   "id": "person-31-n014",
+   "timestamp": "2026-12-10T13:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "NASM",
+   "title": "Course enrolled",
+   "body": "Corrective Exercise Specialist · start anytime.",
+   "semantic": {
+    "group": "g11",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-31-n015",
+   "timestamp": "2026-12-10T14:00:00-05:00",
+   "app": "Mindbody",
+   "app_type": "health",
+   "sender": "",
+   "title": "Mindbody",
+   "body": "Karen rescheduled: Fri 7:00 AM",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Karen",
+    "why": {
+     "terms": [
+      "karen"
+     ],
+     "people": [
+      "karen"
+     ],
+     "similarity": 0.783176,
+     "previous_ids": [
+      "person-31-n001",
+      "person-31-n003"
+     ],
+     "score": 1.183176,
+     "threshold": 0.7,
+     "gap_hours": 6.5
+    }
+   }
+  },
+  {
+   "id": "person-31-n016",
+   "timestamp": "2026-12-10T14:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Gymshark",
+   "title": "New drop: winter training gear",
+   "body": "Shop now.",
+   "semantic": {
+    "group": "g12",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-31-n017",
+   "timestamp": "2026-12-10T15:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Fuel Labs Partnerships",
+   "title": "Contract",
+   "body": "Contract attached. Please sign by Dec 15.",
+   "semantic": {
+    "group": "g3",
+    "group_title": "Collab proposal",
+    "why": {
+     "terms": [],
+     "people": [
+      "fuel",
+      "labs",
+      "partnerships"
+     ],
+     "similarity": 0.409633,
+     "previous_ids": [
+      "person-31-n005"
+     ],
+     "score": 0.809633,
+     "threshold": 0.7,
+     "gap_hours": 6.333333
+    }
+   }
+  },
+  {
+   "id": "person-31-n018",
+   "timestamp": "2026-12-10T15:35:00-05:00",
+   "app": "DocuSign",
+   "app_type": "work",
+   "sender": "",
+   "title": "DocuSign",
+   "body": "Please sign: Fuel Labs Creator Agreement",
+   "semantic": {
+    "group": "g3",
+    "group_title": "Sign",
+    "why": {
+     "terms": [
+      "sign"
+     ],
+     "people": [
+      "fuel",
+      "labs"
+     ],
+     "similarity": 0.400785,
+     "previous_ids": [
+      "person-31-n005",
+      "person-31-n017"
+     ],
+     "score": 0.800785,
+     "threshold": 0.7,
+     "gap_hours": 0.083333
+    }
+   }
+  },
+  {
+   "id": "person-31-n019",
+   "timestamp": "2026-12-10T17:30:00-05:00",
+   "app": "CapCut",
+   "app_type": "media",
+   "sender": "",
+   "title": "CapCut",
+   "body": "export done: \"leg day vlog\"",
+   "semantic": {
+    "group": "g13",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-31-n020",
+   "timestamp": "2026-12-10T18:00:00-05:00",
+   "app": "Venmo",
+   "app_type": "finance",
+   "sender": "",
+   "title": "Venmo",
+   "body": "You paid Steve K $300.00 · squat rack",
+   "semantic": {
+    "group": "g14",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-31-n021",
+   "timestamp": "2026-12-10T18:30:00-05:00",
+   "app": "YouTube",
+   "app_type": "social",
+   "sender": "",
+   "title": "YouTube",
+   "body": "athleanx uploaded \"best leg day ever\"",
+   "semantic": {
+    "group": "g15",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-31-n022",
+   "timestamp": "2026-12-10T19:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Equinox",
+   "title": "Monthly payout",
+   "body": "Your November training payout is $3,240.",
+   "semantic": {
+    "group": "g16",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-31-n023",
+   "timestamp": "2026-12-10T19:30:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Mia",
+   "title": "Mia 💛",
+   "body": "booked!!! bring ur hiking boots",
+   "semantic": {
+    "group": "g9",
+    "group_title": "Cabin catskills",
+    "why": {
+     "terms": [
+      "mia"
+     ],
+     "people": [
+      "mia",
+      "mia 💛"
+     ],
+     "similarity": 0.543691,
+     "previous_ids": [
+      "person-31-n011",
+      "person-31-n013"
+     ],
+     "score": 0.943691,
+     "threshold": 0.7,
+     "gap_hours": 7.0
+    }
+   }
+  },
+  {
+   "id": "person-31-n024",
+   "timestamp": "2026-12-10T20:30:00-05:00",
+   "app": "Instagram",
+   "app_type": "social",
+   "sender": "",
+   "title": "Instagram",
+   "body": "12 new comments on \"3 glute moves\"",
+   "semantic": {
+    "group": "g17",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-31-n025",
+   "timestamp": "2026-12-10T21:00:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Tara (manager)",
+   "title": "Tara",
+   "body": "don't sign yet, ask for usage rights limits",
+   "semantic": {
+    "group": "g18",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-31-n026",
+   "timestamp": "2026-12-10T21:30:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "meal prep",
+   "body": "9:30 PM",
+   "semantic": {
+    "group": "g19",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-31-n027",
+   "timestamp": "2026-12-10T22:00:00-05:00",
+   "app": "Todoist",
+   "app_type": "task",
+   "sender": "",
+   "title": "work",
+   "body": "NASM module 1",
+   "semantic": {
+    "group": "g20",
+    "group_title": null,
+    "why": null
+   }
+  }
+ ]
+}

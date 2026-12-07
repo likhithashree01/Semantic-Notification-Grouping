@@ -1,0 +1,514 @@
+{
+ "history_id": "person-30",
+ "date": "2026-12-09",
+ "split": "validation",
+ "persona": "Zoe Martin: college sophomore, barista, in the theater club",
+ "items": [
+  {
+   "id": "person-30-n001",
+   "timestamp": "2026-12-09T06:30:00-05:00",
+   "app": "Homebase",
+   "app_type": "work",
+   "sender": "",
+   "title": "Homebase",
+   "body": "ur shift today: 7–12",
+   "semantic": {
+    "group": "g0",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-30-n002",
+   "timestamp": "2026-12-09T07:50:00-05:00",
+   "app": "Canvas",
+   "app_type": "task",
+   "sender": "PSY 210",
+   "title": "PSY 210",
+   "body": "final paper due fri 11:59pm",
+   "semantic": {
+    "group": "g1",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-30-n003",
+   "timestamp": "2026-12-09T08:10:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "uBreakiFix",
+   "title": "Repair appt",
+   "body": "Thu 3 PM · iPhone screen · est $129",
+   "semantic": {
+    "group": "g2",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-30-n004",
+   "timestamp": "2026-12-09T08:30:00-05:00",
+   "app": "GroupMe",
+   "app_type": "chat",
+   "sender": "Dev (director)",
+   "title": "Into the Woods cast 🌲",
+   "body": "tech week starts mon, call time 5pm every day",
+   "semantic": {
+    "group": "g3",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-30-n005",
+   "timestamp": "2026-12-09T09:00:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "AP News",
+   "body": "Broadway ticket sales hit record this fall",
+   "semantic": {
+    "group": "g4",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-30-n006",
+   "timestamp": "2026-12-09T09:45:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Marcus (mgr)",
+   "title": "Marcus",
+   "body": "can u close sat instead of open?",
+   "semantic": {
+    "group": "g5",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-30-n007",
+   "timestamp": "2026-12-09T10:00:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Kayla",
+   "title": "Kayla (roomie)",
+   "body": "whose milk is this 😭 it's from october",
+   "semantic": {
+    "group": "g6",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-30-n008",
+   "timestamp": "2026-12-09T10:05:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Kayla",
+   "title": "Kayla (roomie)",
+   "body": "also RA check is thursday, we gotta clean",
+   "semantic": {
+    "group": "g6",
+    "group_title": "Roomie",
+    "why": {
+     "terms": [
+      "kayla",
+      "roomie"
+     ],
+     "people": [
+      "kayla",
+      "kayla (roomie)"
+     ],
+     "similarity": 0.655915,
+     "previous_ids": [
+      "person-30-n007"
+     ],
+     "score": 1.055915,
+     "threshold": 0.7,
+     "gap_hours": 0.083333
+    }
+   }
+  },
+  {
+   "id": "person-30-n009",
+   "timestamp": "2026-12-09T11:15:00-05:00",
+   "app": "GroupMe",
+   "app_type": "chat",
+   "sender": "Dev (director)",
+   "title": "Into the Woods cast 🌲",
+   "body": "change: tues call moved to 6, the stage crew needs the space",
+   "semantic": {
+    "group": "g3",
+    "group_title": "Woods cast",
+    "why": {
+     "terms": [
+      "call",
+      "cast",
+      "wood"
+     ],
+     "people": [
+      "dev",
+      "director",
+      "into the woods cast 🌲"
+     ],
+     "similarity": 0.664377,
+     "previous_ids": [
+      "person-30-n004"
+     ],
+     "score": 1.064377,
+     "threshold": 0.7,
+     "gap_hours": 2.75
+    }
+   }
+  },
+  {
+   "id": "person-30-n010",
+   "timestamp": "2026-12-09T11:20:00-05:00",
+   "app": "Outlook",
+   "app_type": "email",
+   "sender": "Theater Club",
+   "title": "Tech week schedule (updated)",
+   "body": "Mon 5 PM, Tue 6 PM, Wed–Thu 5 PM. Main stage.",
+   "semantic": {
+    "group": "g7",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-30-n011",
+   "timestamp": "2026-12-09T11:30:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Mom",
+   "title": "Mom",
+   "body": "did u book ur flight home yet?? prices going up",
+   "semantic": {
+    "group": "g8",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-30-n012",
+   "timestamp": "2026-12-09T12:30:00-05:00",
+   "app": "Discord",
+   "app_type": "chat",
+   "sender": "nina.p",
+   "title": "psych girlies 🧠",
+   "body": "did anyone find a 3rd source for the memory paper",
+   "semantic": {
+    "group": "g9",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-30-n013",
+   "timestamp": "2026-12-09T12:40:00-05:00",
+   "app": "Discord",
+   "app_type": "chat",
+   "sender": "jules",
+   "title": "psych girlies 🧠",
+   "body": "google scholar \"false memory eyewitness\"",
+   "semantic": {
+    "group": "g9",
+    "group_title": "Girlies memory",
+    "why": {
+     "terms": [
+      "girlie",
+      "memory",
+      "psych"
+     ],
+     "people": [
+      "psych girlies 🧠"
+     ],
+     "similarity": 0.692965,
+     "previous_ids": [
+      "person-30-n012"
+     ],
+     "score": 1.092965,
+     "threshold": 0.7,
+     "gap_hours": 0.166667
+    }
+   }
+  },
+  {
+   "id": "person-30-n014",
+   "timestamp": "2026-12-09T13:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Starbucks",
+   "title": "Holiday drinks are back",
+   "body": "Try the new peppermint latte.",
+   "semantic": {
+    "group": "g10",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-30-n015",
+   "timestamp": "2026-12-09T13:10:00-05:00",
+   "app": "Homebase",
+   "app_type": "work",
+   "sender": "",
+   "title": "Homebase",
+   "body": "swap approved: sat 2–8",
+   "semantic": {
+    "group": "g11",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-30-n016",
+   "timestamp": "2026-12-09T14:00:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "tech",
+   "body": "Tue 6:00 PM · main stage",
+   "semantic": {
+    "group": "g12",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-30-n017",
+   "timestamp": "2026-12-09T15:45:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "uBreakiFix",
+   "title": "uBreakiFix",
+   "body": "Your iPhone screen repair appointment on Thursday is complete; ready for pickup!",
+   "semantic": {
+    "group": "g2",
+    "group_title": "IPhone screen",
+    "why": {
+     "terms": [
+      "iphone",
+      "repair",
+      "screen"
+     ],
+     "people": [
+      "ubreakifix"
+     ],
+     "similarity": 0.62308,
+     "previous_ids": [
+      "person-30-n003"
+     ],
+     "score": 1.02308,
+     "threshold": 0.7,
+     "gap_hours": 7.583333
+    }
+   }
+  },
+  {
+   "id": "person-30-n018",
+   "timestamp": "2026-12-09T15:50:00-05:00",
+   "app": "Apple Pay",
+   "app_type": "finance",
+   "sender": "",
+   "title": "Wallet",
+   "body": "uBreakiFix: $129.00",
+   "semantic": {
+    "group": "g13",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-30-n019",
+   "timestamp": "2026-12-09T16:20:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "JetBlue",
+   "title": "Booking confirmed",
+   "body": "Dec 18 · BOS → MCO · Conf ZP4K2R",
+   "semantic": {
+    "group": "g14",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-30-n020",
+   "timestamp": "2026-12-09T16:25:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Mom",
+   "title": "Mom",
+   "body": "🥰 can't wait",
+   "semantic": {
+    "group": "g8",
+    "group_title": "Mom",
+    "why": {
+     "terms": [
+      "mom"
+     ],
+     "people": [
+      "mom",
+      "mom"
+     ],
+     "similarity": 0.547996,
+     "previous_ids": [
+      "person-30-n011"
+     ],
+     "score": 0.947996,
+     "threshold": 0.7,
+     "gap_hours": 4.916667
+    }
+   }
+  },
+  {
+   "id": "person-30-n021",
+   "timestamp": "2026-12-09T17:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Daily Grind",
+   "title": "Paystub",
+   "body": "Your paystub for Nov 23 – Dec 6 is ready.",
+   "semantic": {
+    "group": "g15",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-30-n022",
+   "timestamp": "2026-12-09T18:00:00-05:00",
+   "app": "Outlook",
+   "app_type": "email",
+   "sender": "Residence Life",
+   "title": "Room checks Thursday",
+   "body": "RAs will check rooms from 6–9 PM.",
+   "semantic": {
+    "group": "g16",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-30-n023",
+   "timestamp": "2026-12-09T19:40:00-05:00",
+   "app": "GroupMe",
+   "app_type": "chat",
+   "sender": "Bella",
+   "title": "Into the Woods cast 🌲",
+   "body": "zoe can u bring the bread loaf prop tmrw lol",
+   "semantic": {
+    "group": "g3",
+    "group_title": "Woods cast",
+    "why": {
+     "terms": [
+      "cast",
+      "wood"
+     ],
+     "people": [
+      "into the woods cast 🌲"
+     ],
+     "similarity": 0.568076,
+     "previous_ids": [
+      "person-30-n004",
+      "person-30-n009"
+     ],
+     "score": 0.968076,
+     "threshold": 0.7,
+     "gap_hours": 8.416667
+    }
+   }
+  },
+  {
+   "id": "person-30-n024",
+   "timestamp": "2026-12-09T20:00:00-05:00",
+   "app": "TikTok",
+   "app_type": "social",
+   "sender": "",
+   "title": "TikTok",
+   "body": "theatrekid posted \"tech week be like\"",
+   "semantic": {
+    "group": "g17",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-30-n025",
+   "timestamp": "2026-12-09T21:00:00-05:00",
+   "app": "Instagram",
+   "app_type": "social",
+   "sender": "",
+   "title": "Instagram",
+   "body": "uni.theater posted \"opening night is FRIDAY 🎭\"",
+   "semantic": {
+    "group": "g18",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-30-n026",
+   "timestamp": "2026-12-09T22:00:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "laundry",
+   "body": "10 PM",
+   "semantic": {
+    "group": "g19",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-30-n027",
+   "timestamp": "2026-12-09T22:10:00-05:00",
+   "app": "Todoist",
+   "app_type": "task",
+   "sender": "",
+   "title": "school",
+   "body": "psych paper: intro + 2 sources",
+   "semantic": {
+    "group": "g20",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-30-n028",
+   "timestamp": "2026-12-09T23:30:00-05:00",
+   "app": "Discord",
+   "app_type": "chat",
+   "sender": "nina.p",
+   "title": "psych girlies 🧠",
+   "body": "zoe library tmrw at 10??",
+   "semantic": {
+    "group": "g9",
+    "group_title": "Psych girlies",
+    "why": {
+     "terms": [
+      "girlie",
+      "psych"
+     ],
+     "people": [
+      "nina",
+      "psych girlies 🧠"
+     ],
+     "similarity": 0.559782,
+     "previous_ids": [
+      "person-30-n012",
+      "person-30-n013"
+     ],
+     "score": 0.959782,
+     "threshold": 0.7,
+     "gap_hours": 10.833333
+    }
+   }
+  }
+ ]
+}

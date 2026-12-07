@@ -10,7 +10,7 @@ online()  = our system. Goes through notifications in time order. For each one:
 
   A group "closes" (stops accepting items) after close_h hours with nothing new.
 
-Baselines: flat (no grouping), by_app (simplified app stacks), oracle (whole-day clustering).
+Baselines: flat (no grouping), by_app (simplified app stacks), oracle (whole-history clustering).
 """
 from dataclasses import asdict, dataclass
 
@@ -39,9 +39,9 @@ class Params:
         return asdict(self)
 
 
-def online(day, p):
+def online(history, p):
     """Our system. Returns a group number for each notification."""
-    n, S, E, P, t = day.n, day.S, day.E, day.P, day.t
+    n, S, E, P, t = history.n, history.S, history.E, history.P, history.t
     member = np.zeros((n, n), bool)  # member[g, i] = notification i is in group g
     sqnorm = np.zeros(n)              # |sum of member embeddings|^2, for the group average
     last = np.zeros(n)                # time of each group's newest item
@@ -77,23 +77,23 @@ def online(day, p):
     return labels
 
 
-def flat(day):
-    return np.arange(day.n)
+def flat(history):
+    return np.arange(history.n)
 
 
-def by_app(day):
+def by_app(history):
     ids = {}
-    return np.array([ids.setdefault(a, len(ids)) for a in day.apps])
+    return np.array([ids.setdefault(a, len(ids)) for a in history.apps])
 
 
-def oracle(day, dist):
-    """Whole-day agglomerative baseline; not a theoretical upper bound."""
+def oracle(history, dist):
+    """Whole-history agglomerative baseline; not a theoretical upper bound."""
     from sklearn.cluster import AgglomerativeClustering
-    if day.n < 2:
-        return np.zeros(day.n, int)
+    if history.n < 2:
+        return np.zeros(history.n, int)
     return AgglomerativeClustering(n_clusters=None, metric="cosine", linkage="average",
-                                   distance_threshold=dist).fit_predict(day.X)
+                                   distance_threshold=dist).fit_predict(history.X)
 
 
-def gold(day):
-    return day.gold
+def gold(history):
+    return history.gold

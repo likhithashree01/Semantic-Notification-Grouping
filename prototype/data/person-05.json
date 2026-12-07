@@ -1,0 +1,728 @@
+{
+ "history_id": "person-05",
+ "date": "2026-11-14",
+ "split": "train",
+ "persona": "Wei Zhang: 4th-year NLP PhD student, paper just accepted, moving apartments, needs a visa for conference travel",
+ "items": [
+  {
+   "id": "person-05-n001",
+   "timestamp": "2026-11-14T07:50:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Lab mtg",
+   "body": "10:00 – 11:00 AM · CS 3311",
+   "semantic": {
+    "group": "g0",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-05-n002",
+   "timestamp": "2026-11-14T07:51:00-05:00",
+   "app": "Target",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Target",
+   "body": "Circle Week starts now: up to 40% off home essentials",
+   "semantic": {
+    "group": "g1",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-05-n003",
+   "timestamp": "2026-11-14T08:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Two Men and a Truck",
+   "title": "Move confirmed Sat Nov 21",
+   "body": "Crew arrives 8–9 AM at 12 Oak St.",
+   "semantic": {
+    "group": "g2",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-05-n004",
+   "timestamp": "2026-11-14T08:20:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "ACL 2027 Program Chairs",
+   "title": "Camera-ready instructions",
+   "body": "Final versions are due Nov 20, 11:59 PM AoE. Page limit is 9.",
+   "semantic": {
+    "group": "g3",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-05-n005",
+   "timestamp": "2026-11-14T08:34:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "The Verge",
+   "body": "Apple announces new accessibility features",
+   "semantic": {
+    "group": "g4",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-05-n006",
+   "timestamp": "2026-11-14T08:45:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "US Travel Docs",
+   "title": "Appointment confirmation",
+   "body": "Your visa appointment at the Toronto consulate is Dec 2 at 9:15 AM.",
+   "semantic": {
+    "group": "g5",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-05-n007",
+   "timestamp": "2026-11-14T09:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "OpenReview",
+   "title": "Review assignment",
+   "body": "You have been assigned 3 papers for the ICLR workshop. Reviews due Nov 25.",
+   "semantic": {
+    "group": "g6",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-05-n008",
+   "timestamp": "2026-11-14T09:15:00-05:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Prof. Hayes",
+   "title": "#hayes-lab",
+   "body": "Wei, let's address reviewer 2's point about the baseline in the camera-ready",
+   "semantic": {
+    "group": "g7",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-05-n009",
+   "timestamp": "2026-11-14T09:40:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Starting in 20 min",
+   "body": "Lab mtg · CS 3311",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Lab 3311",
+    "why": {
+     "terms": [
+      "3311",
+      "lab"
+     ],
+     "people": [],
+     "similarity": 0.858738,
+     "previous_ids": [
+      "person-05-n001"
+     ],
+     "score": 0.858738,
+     "threshold": 0.7,
+     "gap_hours": 1.833333
+    }
+   }
+  },
+  {
+   "id": "person-05-n010",
+   "timestamp": "2026-11-14T09:45:00-05:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Ana",
+   "title": "#hayes-lab",
+   "body": "Wei, you're presenting today, right? projector in 3311 is broken, use the TV",
+   "semantic": {
+    "group": "g7",
+    "group_title": "Hayes-lab Wei",
+    "why": {
+     "terms": [
+      "hayes-lab",
+      "wei"
+     ],
+     "people": [
+      "#hayes-lab"
+     ],
+     "similarity": 0.453873,
+     "previous_ids": [
+      "person-05-n008"
+     ],
+     "score": 0.853873,
+     "threshold": 0.7,
+     "gap_hours": 0.5
+    }
+   }
+  },
+  {
+   "id": "person-05-n011",
+   "timestamp": "2026-11-14T10:05:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Zola",
+   "title": "Kevin & Amy's wedding",
+   "body": "RSVP by Nov 20 · June 12, 2027 · Napa",
+   "semantic": {
+    "group": "g8",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-05-n012",
+   "timestamp": "2026-11-14T10:18:00-05:00",
+   "app": "Settings",
+   "app_type": "system",
+   "sender": "",
+   "title": "Software Update",
+   "body": "iOS 27.1 is available. Install tonight?",
+   "semantic": {
+    "group": "g9",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-05-n013",
+   "timestamp": "2026-11-14T10:23:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "AP News",
+   "body": "Storm system brings heavy rain to the Northeast through Friday",
+   "semantic": {
+    "group": "g10",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-05-n014",
+   "timestamp": "2026-11-14T10:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Intl Student Office",
+   "title": "Travel signature request",
+   "body": "Bring your I-20 for a travel signature before Dec 1.",
+   "semantic": {
+    "group": "g11",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-05-n015",
+   "timestamp": "2026-11-14T11:00:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "MIT Tech Review",
+   "body": "New model beats baselines on reasoning benchmarks",
+   "semantic": {
+    "group": "g12",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-05-n016",
+   "timestamp": "2026-11-14T11:10:00-05:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Prof. Hayes",
+   "title": "#hayes-lab",
+   "body": "Thanks Wei, nice talk. Send slides to the channel?",
+   "semantic": {
+    "group": "g7",
+    "group_title": "Hayes-lab Wei",
+    "why": {
+     "terms": [
+      "hayes-lab",
+      "wei"
+     ],
+     "people": [
+      "#hayes-lab",
+      "hayes"
+     ],
+     "similarity": 0.633328,
+     "previous_ids": [
+      "person-05-n008",
+      "person-05-n010"
+     ],
+     "score": 1.033328,
+     "threshold": 0.7,
+     "gap_hours": 1.416667
+    }
+   }
+  },
+  {
+   "id": "person-05-n017",
+   "timestamp": "2026-11-14T11:30:00-05:00",
+   "app": "Overleaf",
+   "app_type": "work",
+   "sender": "Jun",
+   "title": "Overleaf",
+   "body": "Jun commented on \"acl2027_final.tex\": \"fig 3 is too small at 9pt\"",
+   "semantic": {
+    "group": "g13",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-05-n018",
+   "timestamp": "2026-11-14T12:04:00-05:00",
+   "app": "Chase",
+   "app_type": "finance",
+   "sender": "",
+   "title": "Chase Fraud Alert",
+   "body": "Did you make a $19.75 purchase at SHELL OIL? Reply YES or NO.",
+   "semantic": {
+    "group": "g14",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-05-n019",
+   "timestamp": "2026-11-14T12:15:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Lin",
+   "title": "Lin",
+   "body": "I can help move sat, will bring tape and boxes",
+   "semantic": {
+    "group": "g15",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-05-n020",
+   "timestamp": "2026-11-14T13:00:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "ISO travel sig",
+   "body": "Wed 2:00 PM · Admin 210",
+   "semantic": {
+    "group": "g16",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-05-n021",
+   "timestamp": "2026-11-14T13:14:00-05:00",
+   "app": "Starbucks",
+   "app_type": "food",
+   "sender": "",
+   "title": "Starbucks",
+   "body": "Double Star Day! Earn 2x Stars until 2 PM",
+   "semantic": {
+    "group": "g17",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-05-n022",
+   "timestamp": "2026-11-14T13:45:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Kevin",
+   "title": "Kevin",
+   "body": "bro RSVP!! amy is chasing everyone 😂",
+   "semantic": {
+    "group": "g8",
+    "group_title": "Amy's RSVP",
+    "why": {
+     "terms": [
+      "amy",
+      "kevin",
+      "rsvp"
+     ],
+     "people": [
+      "kevin"
+     ],
+     "similarity": 0.498493,
+     "previous_ids": [
+      "person-05-n011"
+     ],
+     "score": 0.898493,
+     "threshold": 0.7,
+     "gap_hours": 3.666667
+    }
+   }
+  },
+  {
+   "id": "person-05-n023",
+   "timestamp": "2026-11-14T13:57:00-05:00",
+   "app": "Uber Eats",
+   "app_type": "food",
+   "sender": "",
+   "title": "Uber Eats",
+   "body": "Hungry? Get $10 off your next order",
+   "semantic": {
+    "group": "g18",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-05-n024",
+   "timestamp": "2026-11-14T14:10:00-05:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Jun",
+   "title": "DM",
+   "body": "rerun the ablation with 3 seeds? I can take seeds 2–3",
+   "semantic": {
+    "group": "g19",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-05-n025",
+   "timestamp": "2026-11-14T14:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Grammarly",
+   "title": "Your weekly writing stats",
+   "body": "You were more productive than 82% of users.",
+   "semantic": {
+    "group": "g20",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-05-n026",
+   "timestamp": "2026-11-14T15:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "PSEG",
+   "title": "Service start request",
+   "body": "Electric service at 48 Maple Ave starts Nov 21.",
+   "semantic": {
+    "group": "g21",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-05-n027",
+   "timestamp": "2026-11-14T15:43:00-05:00",
+   "app": "TikTok",
+   "app_type": "social",
+   "sender": "",
+   "title": "TikTok",
+   "body": "nyc.eats posted a new video",
+   "semantic": {
+    "group": "g22",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-05-n028",
+   "timestamp": "2026-11-14T16:05:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Landlord Gary",
+   "title": "Gary (landlord)",
+   "body": "keys ready, can you pick up friday after 5?",
+   "semantic": {
+    "group": "g23",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-05-n029",
+   "timestamp": "2026-11-14T16:20:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "NYT",
+   "body": "Opinion: The case for a four-day school week",
+   "semantic": {
+    "group": "g24",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-05-n030",
+   "timestamp": "2026-11-14T16:40:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "OpenReview",
+   "title": "Reminder: reviews due in 11 days",
+   "body": "0 of 3 reviews submitted.",
+   "semantic": {
+    "group": "g6",
+    "group_title": "Review",
+    "why": {
+     "terms": [
+      "review"
+     ],
+     "people": [
+      "openreview"
+     ],
+     "similarity": 0.4732,
+     "previous_ids": [
+      "person-05-n007"
+     ],
+     "score": 0.8732,
+     "threshold": 0.7,
+     "gap_hours": 7.666667
+    }
+   }
+  },
+  {
+   "id": "person-05-n031",
+   "timestamp": "2026-11-14T16:40:00-05:00",
+   "app": "Spotify",
+   "app_type": "media",
+   "sender": "",
+   "title": "Spotify",
+   "body": "Try Premium Family free for 1 month",
+   "semantic": {
+    "group": "g25",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-05-n032",
+   "timestamp": "2026-11-14T16:59:00-05:00",
+   "app": "Instagram",
+   "app_type": "social",
+   "sender": "",
+   "title": "Instagram",
+   "body": "543302 is your Instagram code.",
+   "semantic": {
+    "group": "g26",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-05-n033",
+   "timestamp": "2026-11-14T17:20:00-05:00",
+   "app": "Todoist",
+   "app_type": "task",
+   "sender": "",
+   "title": "Paper",
+   "body": "Camera-ready: update Table 2, fix fig 3, add ack",
+   "semantic": {
+    "group": "g27",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-05-n034",
+   "timestamp": "2026-11-14T18:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Hayes Lab Alumni",
+   "title": "Holiday party save the date",
+   "body": "Dec 18 at Prof. Hayes' house.",
+   "semantic": {
+    "group": "g0",
+    "group_title": "3311",
+    "why": {
+     "terms": [],
+     "people": [
+      "lab"
+     ],
+     "similarity": 0.423219,
+     "previous_ids": [
+      "person-05-n001",
+      "person-05-n009"
+     ],
+     "score": 0.823219,
+     "threshold": 0.7,
+     "gap_hours": 8.333333
+    }
+   }
+  },
+  {
+   "id": "person-05-n035",
+   "timestamp": "2026-11-14T18:02:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "Newsday",
+   "body": "LIRR delays expected this weekend for track work",
+   "semantic": {
+    "group": "g28",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-05-n036",
+   "timestamp": "2026-11-14T18:45:00-05:00",
+   "app": "Chase",
+   "app_type": "finance",
+   "sender": "",
+   "title": "Chase",
+   "body": "Your one-time code is 694728. Don't share it with anyone.",
+   "semantic": {
+    "group": "g29",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-05-n037",
+   "timestamp": "2026-11-14T19:03:00-05:00",
+   "app": "Instagram",
+   "app_type": "social",
+   "sender": "",
+   "title": "Instagram",
+   "body": "sana.k liked your photo",
+   "semantic": {
+    "group": "g30",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-05-n038",
+   "timestamp": "2026-11-14T19:10:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Lin",
+   "title": "Lin",
+   "body": "did you print the DS-160 page? they always ask for it",
+   "semantic": {
+    "group": "g31",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-05-n039",
+   "timestamp": "2026-11-14T20:00:00-05:00",
+   "app": "Uber Eats",
+   "app_type": "food",
+   "sender": "",
+   "title": "Uber Eats",
+   "body": "Your favorite noodle place has 20% off tonight",
+   "semantic": {
+    "group": "g32",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-05-n040",
+   "timestamp": "2026-11-14T20:33:00-05:00",
+   "app": "Screen Time",
+   "app_type": "system",
+   "sender": "",
+   "title": "Screen Time",
+   "body": "Your screen time was down 52% last week, averaging 4h 12m a day.",
+   "semantic": {
+    "group": "g33",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-05-n041",
+   "timestamp": "2026-11-14T20:45:00-05:00",
+   "app": "Todoist",
+   "app_type": "task",
+   "sender": "",
+   "title": "Move",
+   "body": "Change address on bank + USPS forwarding",
+   "semantic": {
+    "group": "g34",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-05-n042",
+   "timestamp": "2026-11-14T21:30:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Kevin",
+   "title": "Kevin",
+   "body": "also we booked a hotel block, code KANDA",
+   "semantic": {
+    "group": "g8",
+    "group_title": "Amy's RSVP",
+    "why": {
+     "terms": [
+      "kevin"
+     ],
+     "people": [
+      "kevin",
+      "kevin"
+     ],
+     "similarity": 0.56404,
+     "previous_ids": [
+      "person-05-n011",
+      "person-05-n022"
+     ],
+     "score": 0.96404,
+     "threshold": 0.7,
+     "gap_hours": 7.75
+    }
+   }
+  },
+  {
+   "id": "person-05-n043",
+   "timestamp": "2026-11-14T21:53:00-05:00",
+   "app": "Weather",
+   "app_type": "system",
+   "sender": "",
+   "title": "Weather",
+   "body": "Rain starting around 4 PM",
+   "semantic": {
+    "group": "g35",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-05-n044",
+   "timestamp": "2026-11-14T22:00:00-05:00",
+   "app": "Todoist",
+   "app_type": "task",
+   "sender": "",
+   "title": "Paper",
+   "body": "Read review paper #2 (retrieval baselines)",
+   "semantic": {
+    "group": "g36",
+    "group_title": null,
+    "why": null
+   }
+  }
+ ]
+}

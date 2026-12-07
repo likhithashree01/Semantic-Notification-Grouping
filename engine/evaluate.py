@@ -1,10 +1,10 @@
 """Run the full offline evaluation (RQ1, RQ2) and write everything to results/.
 
-  1. Tune settings on TRAIN days only (grid search)
-  2. Main table: all methods on HELD-OUT days
+  1. Fit features on TRAIN, tune settings on VALIDATION only (grid search)
+  2. Main table: all methods on TEST streams
   3. Threshold sweep: precision vs. clutter as tau changes (the key figure)
   4. Ablation: MiniLM text only, then + keywords, + people, + time
-  5. Error list: wrong merges and wrong splits on held-out days
+  5. Error list: wrong merges and wrong splits on test streams
   6. Latency: milliseconds per notification
   7. Save the chosen MiniLM settings to results/config.json (used by export.py)
 
@@ -13,10 +13,10 @@ Run:  .venv/bin/python -m engine.evaluate            (about 5 minutes; models do
 """
 import argparse
 import itertools
+import hashlib
 import json
 import time
 from collections import Counter
-from pathlib import Path
 
 import numpy as np
 
@@ -30,37 +30,41 @@ GRID = {"beta": [0, .2, .4, .6], "gamma": [0, .2, .4], "delta": [0, .1, .2], "cl
 SHOW = ["precision", "recall", "f1", "ari", "clutter", "cross_app", "noise_iso"]
 
 
-def run(days, p):
-    return M.score(days, [G.online(d, p) for d in days])
+def run(histories, p):
+    return M.score(histories, [G.online(d, p) for d in histories])
 
 
-def tune(train, min_p, fixed=None, grid=GRID):
-    """Try every combination on the train days; keep the best by metrics.pick_key."""
+def tune(validation, min_p, fixed=None, grid=GRID):
+    """Try every combination on validation streams; keep the best by metrics.pick_key."""
+    if not validation or any(d.meta["split"] != "validation" for d in validation):
+        raise ValueError("Parameter selection requires validation streams only")
     fixed = fixed or {}
     keys = [k for k in grid if k not in fixed]
     best = None
     for combo in itertools.product(*[grid[k] for k in keys]):
         for tau in TAUS:
             p = G.Params(tau=tau, **dict(zip(keys, combo)), **fixed)
-            m = run(train, p)
+            m = run(validation, p)
             k = M.pick_key(m, min_p)
             if best is None or k > best[0]:
                 best = (k, p, m)
     return best[1], best[2]
 
 
-def tune_oracle(train, p, min_p):
-    """Tune the whole-day agglomerative comparison (not an upper bound)."""
+def tune_oracle(validation, p, min_p):
+    """Tune the whole-history agglomerative comparison (not an upper bound)."""
+    if not validation or any(d.meta["split"] != "validation" for d in validation):
+        raise ValueError("Parameter selection requires validation streams only")
     best = None
     for dist in np.arange(0.1, 1.6, 0.05):
-        m = M.score(train, [oracle_day(d, p, dist) for d in train])
+        m = M.score(validation, [oracle_history(d, p, dist) for d in validation])
         k = M.pick_key(m, min_p)
         if best is None or k > best[0]:
             best = (k, dist, m)
     return best[1], best[2]
 
 
-def oracle_day(d, p, dist):
+def oracle_history(d, p, dist):
     from sklearn.cluster import AgglomerativeClustering
     if d.n < 2:
         return np.zeros(d.n, dtype=int)
@@ -76,8 +80,8 @@ def table(rows, cols=SHOW):
     return head + "".join(f"| {name} | " + " | ".join(f"{m[c]:.3f}" for c in cols) + " |\n" for name, m in rows)
 
 
-def use(days, method):
-    for d, x in zip(days, F.embed_all([d.meta for d in days], method)):
+def use(histories, method):
+    for d, x in zip(histories, F.embed_all([d.meta for d in histories], method)):
         d.set_embedding(x)
 
 
@@ -88,44 +92,57 @@ def main():
     min_p = args.min_precision
     OUT.mkdir(exist_ok=True)
 
-    days, idf = F.build()
-    train = [d for d in days if d.meta["split"] == "train"]
-    held = [d for d in days if d.meta["split"] == "heldout"]
-    print(f"{len(train)} train days ({sum(d.n for d in train)} items), "
-          f"{len(held)} held-out days ({sum(d.n for d in held)} items)")
+    histories, idf = F.build()
+    train = [d for d in histories if d.meta["split"] == "train"]
+    validation = [d for d in histories if d.meta["split"] == "validation"]
+    held = [d for d in histories if d.meta["split"] == "test"]
+    print(f"{len(train)} train histories ({sum(d.n for d in train)} items), "
+          f"{len(held)} test histories ({sum(d.n for d in held)} items)")
 
-    # ---- 1 + 2: tune each embedding on train, score on held-out ----
+    if not train or not validation or not held:
+        raise ValueError("Training, validation and test streams are all required")
+    # The search only receives validation streams. Features use training records.
     tuned, rows_held, rows_train = {}, [], []
+    for method in ["tfidf", "minilm", "mpnet"]:
+        print(f"tuning {method} on validation ...", flush=True)
+        use(histories, method)
+        p, m_validation = tune(validation, min_p)
+        tuned[method] = p
+        rows_train.append((method, m_validation))
+    use(histories, "minilm")
+    dist, _ = tune_oracle(validation, tuned["minilm"], min_p)
+    cfg = {"method": "minilm", "params": tuned["minilm"].as_dict(), "min_precision": min_p,
+           "tuned": {k: v.as_dict() for k, v in tuned.items()}, "oracle_distance": round(float(dist), 3),
+           "selection_split": "validation", "feature_fit_split": "train",
+           "dataset_sha256": hashlib.sha256((F.DATA / "notifications.jsonl").read_bytes()).hexdigest(),
+           "test_policy": "AI-authored synthetic test; no parameter selection from test scores."}
+    (OUT / "config.json").write_text(json.dumps(cfg, indent=2) + "\n")
+    # All primary settings have now been selected and saved, before test scoring.
     rows_held.append(("Flat list (no grouping)", M.score(held, [G.flat(d) for d in held])))
     rows_held.append(("By app (simplified baseline)", M.score(held, [G.by_app(d) for d in held])))
-    for method in ["tfidf", "minilm", "mpnet"]:
-        print(f"tuning {method} ...")
-        use(days, method)
-        p, m_train = tune(train, min_p)
-        tuned[method] = p
-        rows_train.append((method, m_train))
+    for method, p in tuned.items():
+        use(histories, method)
         rows_held.append((f"{method} + signals (online)", run(held, p)))
-    use(days, "minilm")
-    dist, _ = tune_oracle(train, tuned["minilm"], min_p)
-    rows_held.append(("Agglomerative: MiniLM, whole day", M.score(held, [oracle_day(d, tuned["minilm"], dist) for d in held])))
+    use(histories, "minilm")
+    rows_held.append(("Agglomerative: MiniLM, whole stream", M.score(held, [oracle_history(d, tuned["minilm"], dist) for d in held])))
     rows_held.append(("Gold (perfect grouping)", M.score(held, [d.gold for d in held])))
 
-    # ---- 3: threshold sweep on held-out ----
+    # ---- 3: diagnostic sweep on VALIDATION only ----
     sweep = []
     for method in ["tfidf", "minilm", "mpnet"]:
-        use(days, method)
+        use(histories, method)
         for tau in TAUS:
             p = G.Params(**{**tuned[method].as_dict(), "tau": tau})
-            m = run(held, p)
+            m = run(validation, p)
             sweep.append({"method": method, "tau": tau, **{k: round(m[k], 4) for k in SHOW}})
     with open(OUT / "sweep.csv", "w") as f:
         f.write(",".join(sweep[0]) + "\n")
         for r in sweep:
             f.write(",".join(str(v) for v in r.values()) + "\n")
-    plot_sweep(sweep, rows_held, min_p)
+    plot_sweep(sweep, [("By app (simplified baseline)", M.score(validation, [G.by_app(d) for d in validation])), ("Gold (perfect grouping)", M.score(validation, [d.gold for d in validation]))], min_p)
 
     # ---- 4: ablation (MiniLM) ----
-    use(days, "minilm")
+    use(histories, "minilm")
     steps = [
         ("text only", {"beta": 0, "gamma": 0, "delta": 0}),
         ("+ keywords", {"gamma": 0, "delta": 0}),
@@ -134,31 +151,28 @@ def main():
     ]
     rows_abl = []
     for name, fixed in steps:
-        p, _ = tune(train, min_p, fixed)
+        p, _ = tune(validation, min_p, fixed)
         rows_abl.append((name, run(held, p)))
-    p_max, _ = tune(train, min_p, {"link": "max"})
+    p_max, _ = tune(validation, min_p, {"link": "max"})
     rows_abl.append(("all signals, best-member link", run(held, p_max)))
 
     # ---- 5: errors ----
     write_errors(held, tuned["minilm"])
 
     # ---- 6: latency ----
-    lat = latency(days, tuned["minilm"])
+    lat = latency(histories, tuned["minilm"])
 
-    # ---- 7: save ----
-    cfg = {"method": "minilm", "params": tuned["minilm"].as_dict(), "min_precision": min_p,
-           "tuned": {k: v.as_dict() for k, v in tuned.items()}, "oracle_distance": round(float(dist), 3)}
-    (OUT / "config.json").write_text(json.dumps(cfg, indent=1))
+    # Settings were saved before test scoring.
     report = (
-        f"# Offline evaluation\n\nSettings tuned on {len(train)} train days; scores below are on "
-        f"{len(held)} held-out days ({sum(d.n for d in held)} notifications). "
-        f"Rule for picking settings: most clutter reduction with train precision >= {min_p}.\n\n"
-        f"## Main comparison (held-out)\n\n{table(rows_held)}\n"
-        f"## Train scores of the chosen settings\n\n{table(rows_train)}\n"
-        f"## Ablation, MiniLM (held-out)\n\n{table(rows_abl)}\n"
+        f"# Offline evaluation\n\nFeatures fitted on {len(train)} training streams; settings selected on {len(validation)} validation streams. Scores below are on "
+        f"{len(held)} test histories ({sum(d.n for d in held)} notifications). "
+        f"Rule for picking settings: most clutter reduction with validation precision >= {min_p}.\n\n"
+        f"## Main comparison (test)\n\n{table(rows_held)}\n"
+        f"## Validation scores of the chosen settings\n\n{table(rows_train)}\n"
+        f"## Ablation, MiniLM (test)\n\n{table(rows_abl)}\n"
         f"## Chosen settings\n\n```json\n{json.dumps(cfg['tuned'], indent=1)}\n```\n\n"
         f"## Latency (laptop CPU)\n\n{lat}\n\n"
-        f"Figure: `sweep.png`. Raw sweep: `sweep.csv`. Wrong merges and splits: `errors.md`.\n"
+        f"Labels underwent hybrid review: assisted label checking, author acceptance of the review decisions, and automated consistency checks. No independent double-annotation study was performed. Ambiguous records are excluded from labeled metrics but remain in the grouping stream. Clutter in this table uses scored records; full-stream counts are in verified.json.\n\nFigure: `sweep.png`. Raw sweep: `sweep.csv`. Wrong merges and splits: `errors.md`.\n"
     )
     (OUT / "report.md").write_text(report)
     print(report)
@@ -182,7 +196,7 @@ def plot_sweep(sweep, rows_held, min_p):
     ax.text(0.01, min_p + 0.01, f"precision target {min_p}", color="#c0392b", fontsize=8)
     ax.set_xlabel("Clutter reduction (1 − items shown / received)")
     ax.set_ylabel("Pairwise precision")
-    ax.set_title("Threshold sweep on held-out days")
+    ax.set_title("Threshold sweep on validation streams")
     ax.set_xlim(0, 0.7)
     ax.set_ylim(0, 1.03)
     ax.grid(alpha=0.25)
@@ -193,7 +207,7 @@ def plot_sweep(sweep, rows_held, min_p):
 
 def write_errors(held, p):
     """List wrong merges (mixed groups) and wrong splits (one topic in several groups)."""
-    lines = ["# Errors on held-out days (MiniLM, chosen settings)", "",
+    lines = ["# Errors on validation streams (MiniLM, chosen settings)", "",
              "Sort these into types for the report, e.g. shared generic word, terse calendar text, "
              "same person but different topic.", ""]
     merges, splits = [], []
@@ -203,12 +217,13 @@ def write_errors(held, p):
         for i, g in enumerate(pred):
             groups.setdefault(g, []).append(i)
         for mem in groups.values():
+            mem = [i for i in mem if d.records[i]["gold_group"] is not None]
             golds = Counter(d.records[i]["gold_group"] for i in mem)
             if len(mem) > 1 and (len(golds) > 1 or "none" in golds):
                 merges.append((d, mem))
         topics = {}
         for i, r in enumerate(d.records):
-            if r["gold_group"] != "none":
+            if r["gold_group"] not in ("none", None):
                 topics.setdefault(r["gold_group"], set()).add(pred[i])
         for topic, gs in topics.items():
             if len(gs) > 1:
@@ -220,7 +235,7 @@ def write_errors(held, p):
 
     lines += [f"## Wrong merges ({len(merges)} groups)", ""]
     for d, mem in merges:
-        lines += [f"### {d.meta['day']}"] + [line(d, i) for i in mem] + [""]
+        lines += [f"### {d.meta['history_id']}"] + [line(d, i) for i in mem] + [""]
     lines += [f"## Wrong splits ({len(splits)} topics)", ""]
     for d, topic, parts in splits:
         lines += [f"### {topic}"]
@@ -230,18 +245,18 @@ def write_errors(held, p):
     (OUT / "errors.md").write_text("\n".join(lines))
 
 
-def latency(days, p):
+def latency(histories, p):
     from sentence_transformers import SentenceTransformer
     model = SentenceTransformer(F.MODELS["minilm"], device="cpu")
-    recs = [r for d in days for r in d.records][:200]
+    recs = [r for d in histories for r in d.records][:200]
     model.encode([F.text_of(recs[0])])  # warm up
     t = time.perf_counter()
     for r in recs:
         model.encode([F.text_of(r)], normalize_embeddings=True)
     emb_ms = (time.perf_counter() - t) / len(recs) * 1000
-    n = sum(d.n for d in days)
+    n = sum(d.n for d in histories)
     t = time.perf_counter()
-    for d in days:
+    for d in histories:
         G.online(d, p)
     grp_ms = (time.perf_counter() - t) / n * 1000
     return (f"- Embedding (MiniLM, one notification at a time): {emb_ms:.1f} ms\n"

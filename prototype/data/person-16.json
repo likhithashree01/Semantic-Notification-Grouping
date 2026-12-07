@@ -1,0 +1,878 @@
+{
+ "history_id": "person-16",
+ "date": "2026-11-25",
+ "split": "train",
+ "persona": "Carlos Mendez: chef and owner of a small taqueria, dad of Mateo (10)",
+ "items": [
+  {
+   "id": "person-16-n001",
+   "timestamp": "2026-11-25T06:10:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Hector (Valle Produce)",
+   "title": "Hector (Valle Produce)",
+   "body": "avocados are short this week, can do 3 cases not 5",
+   "semantic": {
+    "group": "g0",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-16-n002",
+   "timestamp": "2026-11-25T06:25:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Hector (Valle Produce)",
+   "title": "Hector (Valle Produce)",
+   "body": "I can sub with 2 cases of tomatillos?",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Cases",
+    "why": {
+     "terms": [
+      "case",
+      "hector",
+      "produce",
+      "valle"
+     ],
+     "people": [
+      "hector",
+      "hector (valle produce)",
+      "produce",
+      "valle"
+     ],
+     "similarity": 0.590429,
+     "previous_ids": [
+      "person-16-n001"
+     ],
+     "score": 0.990429,
+     "threshold": 0.7,
+     "gap_hours": 0.25
+    }
+   }
+  },
+  {
+   "id": "person-16-n003",
+   "timestamp": "2026-11-25T07:05:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Valle Produce",
+   "title": "Invoice #VP-2210",
+   "body": "3 cs avocado, 4 cs tomato, 2 cs tomatillo · $386.40 due Fri",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Avocados tomatillos",
+    "why": {
+     "terms": [
+      "avocado",
+      "tomatillo"
+     ],
+     "people": [
+      "produce",
+      "valle"
+     ],
+     "similarity": 0.402796,
+     "previous_ids": [
+      "person-16-n001",
+      "person-16-n002"
+     ],
+     "score": 0.802796,
+     "threshold": 0.7,
+     "gap_hours": 0.666667
+    }
+   }
+  },
+  {
+   "id": "person-16-n004",
+   "timestamp": "2026-11-25T07:14:00-05:00",
+   "app": "Chase",
+   "app_type": "finance",
+   "sender": "",
+   "title": "Chase",
+   "body": "Your one-time code is 269322. Don't share it with anyone.",
+   "semantic": {
+    "group": "g1",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-16-n005",
+   "timestamp": "2026-11-25T07:20:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "City Licensing",
+   "title": "Food service permit expires Dec 31",
+   "body": "Renew online and upload your latest inspection report.",
+   "semantic": {
+    "group": "g2",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-16-n006",
+   "timestamp": "2026-11-25T07:45:00-05:00",
+   "app": "Homebase",
+   "app_type": "work",
+   "sender": "",
+   "title": "Homebase",
+   "body": "Luis requested time off Sat Nov 28",
+   "semantic": {
+    "group": "g3",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-16-n007",
+   "timestamp": "2026-11-25T08:05:00-05:00",
+   "app": "ClassDojo",
+   "app_type": "school",
+   "sender": "Mr. Reyes",
+   "title": "Mr. Reyes (5th grade)",
+   "body": "Science fair projects are due Monday! Mateo still needs to pick a topic",
+   "semantic": {
+    "group": "g4",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-16-n008",
+   "timestamp": "2026-11-25T08:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Linda Park (Brightline Corp)",
+   "title": "Catering for 60 on Friday",
+   "body": "Confirming taco bar for 60 at noon. Can you add a vegan option?",
+   "semantic": {
+    "group": "g5",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-16-n009",
+   "timestamp": "2026-11-25T09:10:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Brightline catering",
+   "body": "Fri 11:00 AM setup · 400 Main St",
+   "semantic": {
+    "group": "g5",
+    "group_title": "Catering",
+    "why": {
+     "terms": [
+      "catering"
+     ],
+     "people": [
+      "brightline"
+     ],
+     "similarity": 0.43091,
+     "previous_ids": [
+      "person-16-n008"
+     ],
+     "score": 0.83091,
+     "threshold": 0.7,
+     "gap_hours": 0.666667
+    }
+   }
+  },
+  {
+   "id": "person-16-n010",
+   "timestamp": "2026-11-25T09:30:00-05:00",
+   "app": "TeamSnap",
+   "app_type": "school",
+   "sender": "",
+   "title": "TeamSnap",
+   "body": "Practice moved to Thursday 5:30 PM due to field closure",
+   "semantic": {
+    "group": "g6",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-16-n011",
+   "timestamp": "2026-11-25T09:45:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Restaurant Depot",
+   "title": "Avocado prices up 18%",
+   "body": "Stock up before the holidays.",
+   "semantic": {
+    "group": "g7",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-16-n012",
+   "timestamp": "2026-11-25T10:15:00-05:00",
+   "app": "Todoist",
+   "app_type": "task",
+   "sender": "",
+   "title": "Restaurant",
+   "body": "Upload inspection PDF for permit renewal",
+   "semantic": {
+    "group": "g8",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-16-n013",
+   "timestamp": "2026-11-25T10:45:00-05:00",
+   "app": "Yelp",
+   "app_type": "social",
+   "sender": "",
+   "title": "Yelp for Business",
+   "body": "You have a new 5-star review: \"best birria in town!\"",
+   "semantic": {
+    "group": "g9",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-16-n014",
+   "timestamp": "2026-11-25T11:00:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Ana",
+   "title": "Casa Mendez Team",
+   "body": "can I swap my sunday for luis saturday?",
+   "semantic": {
+    "group": "g10",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-16-n015",
+   "timestamp": "2026-11-25T11:45:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Rosa",
+   "title": "Casa Mendez Team",
+   "body": "only 3 cases of avos?? we need to 86 the guac bowl by dinner",
+   "semantic": {
+    "group": "g10",
+    "group_title": "Casa Mendez",
+    "why": {
+     "terms": [
+      "casa",
+      "mendez",
+      "team"
+     ],
+     "people": [
+      "casa mendez team"
+     ],
+     "similarity": 0.480615,
+     "previous_ids": [
+      "person-16-n014"
+     ],
+     "score": 0.880615,
+     "threshold": 0.7,
+     "gap_hours": 0.75
+    }
+   }
+  },
+  {
+   "id": "person-16-n016",
+   "timestamp": "2026-11-25T12:00:00-05:00",
+   "app": "Toast",
+   "app_type": "work",
+   "sender": "",
+   "title": "Toast",
+   "body": "Menu item \"Guac Bowl\" marked out of stock",
+   "semantic": {
+    "group": "g11",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-16-n017",
+   "timestamp": "2026-11-25T12:20:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Coach Ortiz",
+   "title": "Coach Ortiz",
+   "body": "Mateo forgot his cleats at practice, they're in my car",
+   "semantic": {
+    "group": "g12",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-16-n018",
+   "timestamp": "2026-11-25T13:15:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Linda Park (Brightline Corp)",
+   "title": "Re: Catering for 60",
+   "body": "Great, the jackfruit option works. Deposit sent.",
+   "semantic": {
+    "group": "g5",
+    "group_title": "Catering option",
+    "why": {
+     "terms": [
+      "catering",
+      "option"
+     ],
+     "people": [
+      "brightline",
+      "corp",
+      "linda",
+      "park"
+     ],
+     "similarity": 0.531375,
+     "previous_ids": [
+      "person-16-n008",
+      "person-16-n009"
+     ],
+     "score": 0.931375,
+     "threshold": 0.7,
+     "gap_hours": 4.083333
+    }
+   }
+  },
+  {
+   "id": "person-16-n019",
+   "timestamp": "2026-11-25T13:16:00-05:00",
+   "app": "Square",
+   "app_type": "finance",
+   "sender": "",
+   "title": "Square",
+   "body": "Payment of $750.00 received from Brightline Corp",
+   "semantic": {
+    "group": "g13",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-16-n020",
+   "timestamp": "2026-11-25T13:40:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "City Licensing",
+   "title": "Payment received",
+   "body": "$410 permit renewal fee for Casa Mendez was received.",
+   "semantic": {
+    "group": "g2",
+    "group_title": "Permit",
+    "why": {
+     "terms": [
+      "permit"
+     ],
+     "people": [
+      "city",
+      "licensing"
+     ],
+     "similarity": 0.331475,
+     "previous_ids": [
+      "person-16-n005"
+     ],
+     "score": 0.731475,
+     "threshold": 0.7,
+     "gap_hours": 6.333333
+    }
+   }
+  },
+  {
+   "id": "person-16-n021",
+   "timestamp": "2026-11-25T14:00:00-05:00",
+   "app": "Screen Time",
+   "app_type": "system",
+   "sender": "",
+   "title": "Screen Time",
+   "body": "Your screen time was down 52% last week, averaging 4h 12m a day.",
+   "semantic": {
+    "group": "g14",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-16-n022",
+   "timestamp": "2026-11-25T14:10:00-05:00",
+   "app": "Yelp",
+   "app_type": "social",
+   "sender": "",
+   "title": "Yelp for Business",
+   "body": "New 2-star review: \"waited 40 minutes for takeout\"",
+   "semantic": {
+    "group": "g9",
+    "group_title": "Business review",
+    "why": {
+     "terms": [
+      "business",
+      "review"
+     ],
+     "people": [],
+     "similarity": 0.743353,
+     "previous_ids": [
+      "person-16-n013"
+     ],
+     "score": 0.743353,
+     "threshold": 0.7,
+     "gap_hours": 3.416667
+    }
+   }
+  },
+  {
+   "id": "person-16-n023",
+   "timestamp": "2026-11-25T14:30:00-05:00",
+   "app": "Homebase",
+   "app_type": "work",
+   "sender": "",
+   "title": "Homebase",
+   "body": "Schedule for Nov 30 – Dec 6 is ready to publish",
+   "semantic": {
+    "group": "g15",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-16-n024",
+   "timestamp": "2026-11-25T15:00:00-05:00",
+   "app": "Google",
+   "app_type": "system",
+   "sender": "",
+   "title": "Google Business",
+   "body": "3 new reviews for Casa Mendez",
+   "semantic": {
+    "group": "g16",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-16-n025",
+   "timestamp": "2026-11-25T15:30:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "Eater",
+   "body": "Taco trend: birria spreads to fast food chains",
+   "semantic": {
+    "group": "g17",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-16-n026",
+   "timestamp": "2026-11-25T15:40:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Mateo",
+   "title": "Mateo ⚽",
+   "body": "papa can we do the volcano one? Diego did plants already",
+   "semantic": {
+    "group": "g4",
+    "group_title": "Mateo",
+    "why": {
+     "terms": [
+      "mateo"
+     ],
+     "people": [
+      "mateo"
+     ],
+     "similarity": 0.427949,
+     "previous_ids": [
+      "person-16-n007"
+     ],
+     "score": 0.827949,
+     "threshold": 0.7,
+     "gap_hours": 7.583333
+    }
+   }
+  },
+  {
+   "id": "person-16-n027",
+   "timestamp": "2026-11-25T15:43:00-05:00",
+   "app": "Instagram",
+   "app_type": "social",
+   "sender": "",
+   "title": "Instagram",
+   "body": "nyc.eats liked your photo",
+   "semantic": {
+    "group": "g18",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-16-n028",
+   "timestamp": "2026-11-25T16:00:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Rosa (manager)",
+   "title": "Rosa (manager)",
+   "body": "did you finish the permit thing? the old one is on the wall still",
+   "semantic": {
+    "group": "g19",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-16-n029",
+   "timestamp": "2026-11-25T16:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "City Licensing",
+   "title": "Permit approved",
+   "body": "Your new permit will be mailed within 10 business days.",
+   "semantic": {
+    "group": "g2",
+    "group_title": "Permit",
+    "why": {
+     "terms": [
+      "permit"
+     ],
+     "people": [
+      "city",
+      "licensing"
+     ],
+     "similarity": 0.524342,
+     "previous_ids": [
+      "person-16-n005",
+      "person-16-n020"
+     ],
+     "score": 0.924342,
+     "threshold": 0.7,
+     "gap_hours": 2.833333
+    }
+   }
+  },
+  {
+   "id": "person-16-n030",
+   "timestamp": "2026-11-25T17:10:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "Newsday",
+   "body": "LIRR delays expected this weekend for track work",
+   "semantic": {
+    "group": "g20",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-16-n031",
+   "timestamp": "2026-11-25T17:15:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Elena",
+   "title": "Elena ❤️",
+   "body": "can you take Mateo to practice thursday? I work late",
+   "semantic": {
+    "group": "g4",
+    "group_title": "Mateo",
+    "why": {
+     "terms": [
+      "mateo"
+     ],
+     "people": [
+      "mateo"
+     ],
+     "similarity": 0.453096,
+     "previous_ids": [
+      "person-16-n007",
+      "person-16-n026"
+     ],
+     "score": 0.853096,
+     "threshold": 0.7,
+     "gap_hours": 1.583333
+    }
+   }
+  },
+  {
+   "id": "person-16-n032",
+   "timestamp": "2026-11-25T17:20:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Mateo ⚽",
+   "body": "Thu 5:30 PM · Field 2",
+   "semantic": {
+    "group": "g4",
+    "group_title": "Mateo",
+    "why": {
+     "terms": [
+      "mateo"
+     ],
+     "people": [
+      "mateo"
+     ],
+     "similarity": 0.568418,
+     "previous_ids": [
+      "person-16-n007",
+      "person-16-n026",
+      "person-16-n031"
+     ],
+     "score": 0.968418,
+     "threshold": 0.7,
+     "gap_hours": 0.083333
+    }
+   }
+  },
+  {
+   "id": "person-16-n033",
+   "timestamp": "2026-11-25T17:26:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "NYT",
+   "body": "Opinion: The case for a four-day school week",
+   "semantic": {
+    "group": "g21",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-16-n034",
+   "timestamp": "2026-11-25T17:50:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Rosa",
+   "title": "Casa Mendez Team",
+   "body": "for friday catering we need 2 extra people for setup, who can do it?",
+   "semantic": {
+    "group": "g10",
+    "group_title": "Casa Mendez",
+    "why": {
+     "terms": [
+      "casa",
+      "mendez",
+      "team"
+     ],
+     "people": [
+      "casa mendez team",
+      "rosa"
+     ],
+     "similarity": 0.68614,
+     "previous_ids": [
+      "person-16-n014",
+      "person-16-n015"
+     ],
+     "score": 1.08614,
+     "threshold": 0.7,
+     "gap_hours": 6.083333
+    }
+   }
+  },
+  {
+   "id": "person-16-n035",
+   "timestamp": "2026-11-25T17:59:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "AP News",
+   "body": "Storm system brings heavy rain to the Northeast through Friday",
+   "semantic": {
+    "group": "g22",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-16-n036",
+   "timestamp": "2026-11-25T18:20:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Luis",
+   "title": "Casa Mendez Team",
+   "body": "I can do friday",
+   "semantic": {
+    "group": "g10",
+    "group_title": "Casa Mendez",
+    "why": {
+     "terms": [
+      "casa",
+      "mendez",
+      "team"
+     ],
+     "people": [
+      "casa mendez team"
+     ],
+     "similarity": 0.817419,
+     "previous_ids": [
+      "person-16-n014",
+      "person-16-n015",
+      "person-16-n034"
+     ],
+     "score": 1.217419,
+     "threshold": 0.7,
+     "gap_hours": 0.5
+    }
+   }
+  },
+  {
+   "id": "person-16-n037",
+   "timestamp": "2026-11-25T19:00:00-05:00",
+   "app": "Amazon",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Amazon",
+   "body": "Your order \"kids volcano science kit\" has shipped",
+   "semantic": {
+    "group": "g23",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-16-n038",
+   "timestamp": "2026-11-25T20:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Science Fair Central",
+   "title": "50 easy science fair ideas",
+   "body": "Volcano, slime, and more.",
+   "semantic": {
+    "group": "g4",
+    "group_title": "Volcano",
+    "why": {
+     "terms": [
+      "fair",
+      "science",
+      "volcano"
+     ],
+     "people": [
+      "science"
+     ],
+     "similarity": 0.374758,
+     "previous_ids": [
+      "person-16-n007",
+      "person-16-n026",
+      "person-16-n031",
+      "person-16-n032"
+     ],
+     "score": 0.774758,
+     "threshold": 0.7,
+     "gap_hours": 2.666667
+    }
+   }
+  },
+  {
+   "id": "person-16-n039",
+   "timestamp": "2026-11-25T20:15:00-05:00",
+   "app": "Starbucks",
+   "app_type": "food",
+   "sender": "",
+   "title": "Starbucks",
+   "body": "Double Star Day! Earn 2x Stars until 2 PM",
+   "semantic": {
+    "group": "g24",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-16-n040",
+   "timestamp": "2026-11-25T20:45:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Elena",
+   "title": "Elena ❤️",
+   "body": "I can help Mateo with the poster sunday morning",
+   "semantic": {
+    "group": "g4",
+    "group_title": "Volcano",
+    "why": {
+     "terms": [
+      "elena",
+      "mateo"
+     ],
+     "people": [
+      "elena",
+      "elena ❤️",
+      "mateo"
+     ],
+     "similarity": 0.623553,
+     "previous_ids": [
+      "person-16-n007",
+      "person-16-n026",
+      "person-16-n031",
+      "person-16-n032",
+      "person-16-n038"
+     ],
+     "score": 1.023553,
+     "threshold": 0.7,
+     "gap_hours": 0.75
+    }
+   }
+  },
+  {
+   "id": "person-16-n041",
+   "timestamp": "2026-11-25T21:02:00-05:00",
+   "app": "TikTok",
+   "app_type": "social",
+   "sender": "",
+   "title": "TikTok",
+   "body": "jdev_22 posted a new video",
+   "semantic": {
+    "group": "g25",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-16-n042",
+   "timestamp": "2026-11-25T21:30:00-05:00",
+   "app": "Homebase",
+   "app_type": "work",
+   "sender": "",
+   "title": "Homebase",
+   "body": "6 of 8 employees confirmed next week's schedule",
+   "semantic": {
+    "group": "g26",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-16-n043",
+   "timestamp": "2026-11-25T22:00:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Rosa (manager)",
+   "title": "Rosa (manager)",
+   "body": "saw the 2 star 😩 that was the friday rush, want me to reply?",
+   "semantic": {
+    "group": "g19",
+    "group_title": "Rosa manager",
+    "why": {
+     "terms": [
+      "manager",
+      "rosa"
+     ],
+     "people": [
+      "manager",
+      "rosa",
+      "rosa (manager)"
+     ],
+     "similarity": 0.607002,
+     "previous_ids": [
+      "person-16-n028"
+     ],
+     "score": 1.007002,
+     "threshold": 0.7,
+     "gap_hours": 6.0
+    }
+   }
+  }
+ ]
+}

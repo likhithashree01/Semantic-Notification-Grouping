@@ -1,0 +1,263 @@
+{
+ "history_id": "person-44",
+ "date": "2026-12-10",
+ "split": "test",
+ "persona": "Devika Park: fictional customer returning a kettle and receiving a toaster",
+ "items": [
+  {
+   "id": "person-44-n001",
+   "timestamp": "2026-12-10T09:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Elm Appliances",
+   "title": "Return R731",
+   "body": "Return accepted for kettle R731; print the enclosed label.",
+   "semantic": {
+    "group": "g0",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-44-n002",
+   "timestamp": "2026-12-10T09:02:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Elm Appliances",
+   "title": "Purchase P732",
+   "body": "Toaster order P732 paid: $48.",
+   "semantic": {
+    "group": "g1",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-44-n003",
+   "timestamp": "2026-12-10T10:00:00-05:00",
+   "app": "UPS",
+   "app_type": "delivery",
+   "sender": "",
+   "title": "Return R731 scan",
+   "body": "Kettle R731 handed to courier.",
+   "semantic": {
+    "group": "g2",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-44-n004",
+   "timestamp": "2026-12-10T10:02:00-05:00",
+   "app": "UPS",
+   "app_type": "delivery",
+   "sender": "",
+   "title": "P732 delivery",
+   "body": "Toaster P732 scheduled for tomorrow morning.",
+   "semantic": {
+    "group": "g3",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-44-n005",
+   "timestamp": "2026-12-10T10:08:00-05:00",
+   "app": "Microsoft",
+   "app_type": "system",
+   "sender": "",
+   "title": "Microsoft",
+   "body": "Use 268814 to verify your Microsoft account.",
+   "semantic": {
+    "group": "g4",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-44-n006",
+   "timestamp": "2026-12-10T11:00:00-05:00",
+   "app": "Venmo",
+   "app_type": "finance",
+   "sender": "Robin",
+   "title": "Restaurant share",
+   "body": "Robin requested $48 for yesterday's lunch.",
+   "semantic": {
+    "group": "g5",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-44-n007",
+   "timestamp": "2026-12-10T11:05:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Elm Appliances",
+   "title": "Order change",
+   "body": "Please confirm which item you meant.",
+   "semantic": {
+    "group": "g6",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-44-n008",
+   "timestamp": "2026-12-10T16:07:00-05:00",
+   "app": "LinkedIn",
+   "app_type": "social",
+   "sender": "",
+   "title": "LinkedIn",
+   "body": "mila.paints viewed your profile",
+   "semantic": {
+    "group": "g7",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-44-n009",
+   "timestamp": "2026-12-10T18:46:00-05:00",
+   "app": "Find My",
+   "app_type": "system",
+   "sender": "",
+   "title": "Find My",
+   "body": "AirPods Pro left behind",
+   "semantic": {
+    "group": "g8",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-44-n010",
+   "timestamp": "2026-12-10T19:21:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "BBC News",
+   "body": "Scientists report record low sea ice for November",
+   "semantic": {
+    "group": "g9",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-44-n011",
+   "timestamp": "2026-12-11T07:04:00-05:00",
+   "app": "Photos",
+   "app_type": "system",
+   "sender": "",
+   "title": "Photos",
+   "body": "You have a new memory: \"Fall Weekends\"",
+   "semantic": {
+    "group": "g10",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-44-n012",
+   "timestamp": "2026-12-11T07:23:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "WSJ",
+   "body": "Stocks close mixed as investors weigh jobs data",
+   "semantic": {
+    "group": "g11",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-44-n013",
+   "timestamp": "2026-12-11T07:38:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "Reuters",
+   "body": "Oil prices dip as supply concerns ease",
+   "semantic": {
+    "group": "g12",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-44-n014",
+   "timestamp": "2026-12-11T10:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Elm Appliances",
+   "title": "R731 refund",
+   "body": "Refund of $48 for kettle return R731 has been issued.",
+   "semantic": {
+    "group": "g13",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-44-n015",
+   "timestamp": "2026-12-11T10:02:00-05:00",
+   "app": "UPS",
+   "app_type": "delivery",
+   "sender": "",
+   "title": "P732 delivered",
+   "body": "Toaster P732 left at the side door.",
+   "semantic": {
+    "group": "g3",
+    "group_title": "P732 Toaster",
+    "why": {
+     "terms": [
+      "p732",
+      "toaster"
+     ],
+     "people": [],
+     "similarity": 0.824838,
+     "previous_ids": [
+      "person-44-n004"
+     ],
+     "score": 0.824838,
+     "threshold": 0.7,
+     "gap_hours": 24.0
+    }
+   }
+  },
+  {
+   "id": "person-44-n016",
+   "timestamp": "2026-12-11T10:02:00-05:00",
+   "app": "UPS",
+   "app_type": "delivery",
+   "sender": "",
+   "title": "P732 delivered",
+   "body": "Toaster P732 left at the side door.",
+   "semantic": {
+    "group": "g3",
+    "group_title": "P732 Toaster",
+    "why": {
+     "terms": [
+      "delivered",
+      "door",
+      "left",
+      "p732",
+      "side",
+      "toaster"
+     ],
+     "people": [],
+     "similarity": 0.955206,
+     "previous_ids": [
+      "person-44-n004",
+      "person-44-n015"
+     ],
+     "score": 0.955206,
+     "threshold": 0.7,
+     "gap_hours": 0.0
+    }
+   }
+  }
+ ]
+}

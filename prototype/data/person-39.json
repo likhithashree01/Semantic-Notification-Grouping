@@ -1,0 +1,479 @@
+{
+ "history_id": "person-39",
+ "date": "2026-12-18",
+ "split": "train",
+ "persona": "Ben Torres: high school history teacher who runs the debate club and plays in a rec basketball league",
+ "items": [
+  {
+   "id": "person-39-n001",
+   "timestamp": "2026-12-18T07:00:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "AP News",
+   "body": "Historians debate new findings on WWI origins",
+   "semantic": {
+    "group": "g0",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-39-n002",
+   "timestamp": "2026-12-18T07:45:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "NY Debate League",
+   "title": "Tournament registration",
+   "body": "Your team is registered for Jan 9. Judges due Dec 20.",
+   "semantic": {
+    "group": "g1",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-39-n003",
+   "timestamp": "2026-12-18T08:00:00-05:00",
+   "app": "Google Classroom",
+   "app_type": "school",
+   "sender": "",
+   "title": "Google Classroom",
+   "body": "28 essays submitted: \"Causes of WWI\"",
+   "semantic": {
+    "group": "g2",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-39-n004",
+   "timestamp": "2026-12-18T09:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Greenpoint Rentals",
+   "title": "Lease ready to sign",
+   "body": "Your lease for 3F starts Jan 1. Please sign by Dec 21.",
+   "semantic": {
+    "group": "g3",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-39-n005",
+   "timestamp": "2026-12-18T09:35:00-05:00",
+   "app": "DocuSign",
+   "app_type": "work",
+   "sender": "",
+   "title": "DocuSign",
+   "body": "Please sign: Lease Agreement · 88 Kent St 3F",
+   "semantic": {
+    "group": "g4",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-39-n006",
+   "timestamp": "2026-12-18T10:30:00-05:00",
+   "app": "Remind",
+   "app_type": "school",
+   "sender": "",
+   "title": "Remind",
+   "body": "You sent: \"Debate practice Thursday 3:15 in Room 204.\"",
+   "semantic": {
+    "group": "g1",
+    "group_title": "Tournament registration",
+    "why": {
+     "terms": [],
+     "people": [
+      "debate"
+     ],
+     "similarity": 0.357316,
+     "previous_ids": [
+      "person-39-n002"
+     ],
+     "score": 0.757316,
+     "threshold": 0.7,
+     "gap_hours": 2.75
+    }
+   }
+  },
+  {
+   "id": "person-39-n007",
+   "timestamp": "2026-12-18T11:45:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Department Head",
+   "title": "Midterm exam draft",
+   "body": "Please send your midterm draft by Monday.",
+   "semantic": {
+    "group": "g5",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-39-n008",
+   "timestamp": "2026-12-18T12:00:00-05:00",
+   "app": "GroupMe",
+   "app_type": "chat",
+   "sender": "Mike",
+   "title": "Tuesday Hoops 🏀",
+   "body": "game moved to 8:30 tonight, gym double booked",
+   "semantic": {
+    "group": "g6",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-39-n009",
+   "timestamp": "2026-12-18T12:05:00-05:00",
+   "app": "TeamSnap",
+   "app_type": "school",
+   "sender": "",
+   "title": "TeamSnap",
+   "body": "Game time changed: Tue 8:30 PM, Court A",
+   "semantic": {
+    "group": "g7",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-39-n010",
+   "timestamp": "2026-12-18T13:00:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Priya (student)",
+   "title": "Priya (debate)",
+   "body": "Mr T can we switch our case to the climate topic?",
+   "semantic": {
+    "group": "g8",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-39-n011",
+   "timestamp": "2026-12-18T14:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Nike",
+   "title": "Basketball shoes 30% off",
+   "body": "Shop now.",
+   "semantic": {
+    "group": "g9",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-39-n012",
+   "timestamp": "2026-12-18T15:20:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Debate practice",
+   "body": "Thu 3:15 PM · Rm 204",
+   "semantic": {
+    "group": "g1",
+    "group_title": "204 practice",
+    "why": {
+     "terms": [
+      "204",
+      "debate",
+      "practice"
+     ],
+     "people": [
+      "debate"
+     ],
+     "similarity": 0.500225,
+     "previous_ids": [
+      "person-39-n002",
+      "person-39-n006"
+     ],
+     "score": 0.900225,
+     "threshold": 0.7,
+     "gap_hours": 4.833333
+    }
+   }
+  },
+  {
+   "id": "person-39-n013",
+   "timestamp": "2026-12-18T16:00:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Alex",
+   "title": "Alex",
+   "body": "did you sign the lease? I can help you move on the 31st",
+   "semantic": {
+    "group": "g10",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-39-n014",
+   "timestamp": "2026-12-18T16:05:00-05:00",
+   "app": "DocuSign",
+   "app_type": "work",
+   "sender": "",
+   "title": "DocuSign",
+   "body": "Lease Agreement · 88 Kent St 3F was completed by all parties",
+   "semantic": {
+    "group": "g4",
+    "group_title": "Agreement Kent",
+    "why": {
+     "terms": [
+      "agreement",
+      "kent",
+      "lease"
+     ],
+     "people": [],
+     "similarity": 0.907731,
+     "previous_ids": [
+      "person-39-n005"
+     ],
+     "score": 0.907731,
+     "threshold": 0.7,
+     "gap_hours": 6.5
+    }
+   }
+  },
+  {
+   "id": "person-39-n015",
+   "timestamp": "2026-12-18T17:30:00-05:00",
+   "app": "GroupMe",
+   "app_type": "chat",
+   "sender": "Mike",
+   "title": "Tuesday Hoops 🏀",
+   "body": "ben u in? we only have 5",
+   "semantic": {
+    "group": "g6",
+    "group_title": "Hoops",
+    "why": {
+     "terms": [
+      "hoop"
+     ],
+     "people": [
+      "mike",
+      "tuesday hoops 🏀"
+     ],
+     "similarity": 0.573638,
+     "previous_ids": [
+      "person-39-n008"
+     ],
+     "score": 0.973638,
+     "threshold": 0.7,
+     "gap_hours": 5.5
+    }
+   }
+  },
+  {
+   "id": "person-39-n016",
+   "timestamp": "2026-12-18T17:45:00-05:00",
+   "app": "GroupMe",
+   "app_type": "chat",
+   "sender": "Ben",
+   "title": "Tuesday Hoops 🏀",
+   "body": "in. bringing Alex too",
+   "semantic": {
+    "group": "g6",
+    "group_title": "Hoops",
+    "why": {
+     "terms": [
+      "hoop"
+     ],
+     "people": [
+      "tuesday hoops 🏀"
+     ],
+     "similarity": 0.646585,
+     "previous_ids": [
+      "person-39-n008",
+      "person-39-n015"
+     ],
+     "score": 1.046585,
+     "threshold": 0.7,
+     "gap_hours": 0.25
+    }
+   }
+  },
+  {
+   "id": "person-39-n017",
+   "timestamp": "2026-12-18T18:20:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Greenpoint Rentals",
+   "title": "Move-in details",
+   "body": "Keys available Dec 31 after 10 AM. Elevator booked 11–2.",
+   "semantic": {
+    "group": "g3",
+    "group_title": "Lease ready to sign",
+    "why": {
+     "terms": [],
+     "people": [
+      "greenpoint",
+      "rentals"
+     ],
+     "similarity": 0.424783,
+     "previous_ids": [
+      "person-39-n004"
+     ],
+     "score": 0.824783,
+     "threshold": 0.7,
+     "gap_hours": 8.833333
+    }
+   }
+  },
+  {
+   "id": "person-39-n018",
+   "timestamp": "2026-12-18T18:40:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Mrs. Lopez (parent)",
+   "title": "Debate judge",
+   "body": "I can volunteer as a judge on Jan 9!",
+   "semantic": {
+    "group": "g1",
+    "group_title": "Judges 204",
+    "why": {
+     "terms": [
+      "debate",
+      "judge"
+     ],
+     "people": [
+      "debate"
+     ],
+     "similarity": 0.608145,
+     "previous_ids": [
+      "person-39-n002",
+      "person-39-n006",
+      "person-39-n012"
+     ],
+     "score": 1.008144,
+     "threshold": 0.7,
+     "gap_hours": 3.333333
+    }
+   }
+  },
+  {
+   "id": "person-39-n019",
+   "timestamp": "2026-12-18T19:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "IKEA",
+   "title": "New apartment essentials",
+   "body": "Start your list.",
+   "semantic": {
+    "group": "g11",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-39-n020",
+   "timestamp": "2026-12-18T20:30:00-05:00",
+   "app": "Todoist",
+   "app_type": "task",
+   "sender": "",
+   "title": "School",
+   "body": "Grade WWI essays (28)",
+   "semantic": {
+    "group": "g2",
+    "group_title": "Essays WWI",
+    "why": {
+     "terms": [
+      "essay",
+      "wwi"
+     ],
+     "people": [],
+     "similarity": 0.773503,
+     "previous_ids": [
+      "person-39-n003"
+     ],
+     "score": 0.773503,
+     "threshold": 0.7,
+     "gap_hours": 12.5
+    }
+   }
+  },
+  {
+   "id": "person-39-n021",
+   "timestamp": "2026-12-18T20:45:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Alex",
+   "title": "Alex",
+   "body": "31st works, I'll bring my van 🚐",
+   "semantic": {
+    "group": "g10",
+    "group_title": "31st",
+    "why": {
+     "terms": [
+      "31st",
+      "alex"
+     ],
+     "people": [
+      "alex",
+      "alex"
+     ],
+     "similarity": 0.580378,
+     "previous_ids": [
+      "person-39-n013"
+     ],
+     "score": 0.980378,
+     "threshold": 0.7,
+     "gap_hours": 4.75
+    }
+   }
+  },
+  {
+   "id": "person-39-n022",
+   "timestamp": "2026-12-18T21:10:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Sam Patel (student)",
+   "title": "WWI essay extension",
+   "body": "My grandma was in the hospital, can I turn it in Monday?",
+   "semantic": {
+    "group": "g12",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-39-n023",
+   "timestamp": "2026-12-18T22:15:00-05:00",
+   "app": "GroupMe",
+   "app_type": "chat",
+   "sender": "Mike",
+   "title": "Tuesday Hoops 🏀",
+   "body": "W 🏆 we're 6–1 now",
+   "semantic": {
+    "group": "g6",
+    "group_title": "Hoops",
+    "why": {
+     "terms": [
+      "hoop"
+     ],
+     "people": [
+      "mike",
+      "tuesday hoops 🏀"
+     ],
+     "similarity": 0.788465,
+     "previous_ids": [
+      "person-39-n008",
+      "person-39-n015",
+      "person-39-n016"
+     ],
+     "score": 1.188465,
+     "threshold": 0.7,
+     "gap_hours": 4.5
+    }
+   }
+  }
+ ]
+}

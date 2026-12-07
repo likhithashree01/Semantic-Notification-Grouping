@@ -1,13 +1,13 @@
 /* Notification grouping prototype.
-   Plays back one day of notifications on a fast clock and shows them grouped
+   Plays back one history of notifications on a fast clock and shows them grouped
    by app (a simplified baseline) and by topic (groups precomputed by engine/export.py).
 
    URL options
-     ?day=d9                    which day to load (default d9 = study Day A)
+     ?history=person-09                    which history to load (default person-09 = study Day A)
      ?mode=study&cond=topic     study mode: one phone, one condition (topic | app), every tap logged
      &pid=P01                   participant id saved in the log
      &speed=10                  real seconds per simulated hour
-     &show=all                  start with the whole day already shown
+     &show=all                  start with the whole history already shown
    In study mode on a phone, tap the clock in the status bar 3 times to show the facilitator bar.
 */
 const Q = new URLSearchParams(location.search);
@@ -21,7 +21,7 @@ const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "
 const reEsc = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
 const st = {
-  index: null, day: null, items: [], shown: 0, sim: 0, timer: null,
+  index: null, history: null, items: [], shown: 0, sim: 0, timer: null,
   speed: Math.min(60, Math.max(1, Number(Q.get("speed")) || 10)),
   open: new Set(), why: new Set(), moved: new Set(), dismissed: new Set(), flagged: new Set(), overrides: {},
   flash: null, toast: null, task: 0, taskStarted: null, log: [], t0: Date.now(), session: null, loading: false,
@@ -29,7 +29,7 @@ const st = {
 
 /* ---------- small helpers ---------- */
 const hhmm = min => `${String(Math.floor(min / 60)).padStart(2, "0")}:${String(Math.floor(min % 60)).padStart(2, "0")}`;
-const ampm = min => { const h = Math.floor(min / 60), m = Math.floor(min % 60); return `${((h + 11) % 12) + 1}:${String(m).padStart(2, "0")} ${h < 12 ? "AM" : "PM"}`; };
+const ampm = min => { const dayOffset = Math.floor(min / 1440), h = Math.floor(min / 60) % 24, m = Math.floor(min % 60); return `${dayOffset ? "Day " + (dayOffset + 1) + " · " : ""}${((h + 11) % 12) + 1}:${String(m).padStart(2, "0")} ${h < 12 ? "AM" : "PM"}`; };
 function appColor(app) {  // stable color per app name (no brand logos)
   let h = 0; for (const c of app) h = (h * 31 + c.charCodeAt(0)) % 360;
   return `hsl(${h} 45% 42%)`;
@@ -41,9 +41,9 @@ const meta = (app, who, min) => `<span class="meta"><b>${esc(app)}</b>${who ? " 
 
 /* ---------- logging ---------- */
 const paneKey = (cond, id) => `${cond}|${id}`;
-const storageKey = () => `ng-session-v2:${PID}:${STUDY ? COND : "demo"}:${st.day?.day}`;
+const storageKey = () => `ng-session-v2:${st.index?.dataset_sha256 || "original"}:${PID}:${STUDY ? COND : "demo"}:${st.history?.history_id}`;
 function persist() {
-  if (!st.day) return;
+  if (!st.history) return;
   try {
     localStorage.setItem(storageKey(), JSON.stringify({
       version: 2, session: st.session, events: st.log, t0: st.t0, task: st.task,
@@ -56,7 +56,7 @@ function persist() {
 }
 function log(act, extra = {}) {
   st.log.push({ ms: Date.now() - st.t0, wall: new Date().toISOString(), session: st.session,
-    pid: PID, condition: STUDY ? COND : "demo", day: st.day?.day,
+    pid: PID, condition: STUDY ? COND : "demo", history_id: st.history?.history_id,
     task: st.task, sim: hhmm(st.sim), act, ...extra });
   persist();
   if (STUDY) $("logcount").textContent = `${st.log.length} events`;
@@ -64,11 +64,11 @@ function log(act, extra = {}) {
 function download() {
   log("download");
   const blob = new Blob([JSON.stringify({ schema_version: 2, session: st.session,
-    pid: PID, cond: STUDY ? COND : "demo", day: st.day?.day,
+    pid: PID, cond: STUDY ? COND : "demo", history_id: st.history?.history_id,
     exported: new Date().toISOString(), events: st.log }, null, 2)], { type: "application/json" });
   const a = document.createElement("a"), url = URL.createObjectURL(blob);
   a.href = url;
-  a.download = `log-${PID.replace(/[^a-z0-9_-]/gi, "_")}-${st.day?.day}-${STUDY ? COND : "demo"}.json`;
+  a.download = `log-${PID.replace(/[^a-z0-9_-]/gi, "_")}-${st.history?.history_id}-${STUDY ? COND : "demo"}.json`;
   a.click();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
@@ -174,7 +174,7 @@ function cardHTML(cond, c) {
 }
 
 function screenHTML(cond) {
-  const date = new Date(st.day.date + "T12:00:00").toLocaleDateString("en-US", { weekday: "long", month: "short", day: "numeric" });
+  const date = new Date(st.history.date + "T12:00:00").toLocaleDateString("en-US", { weekday: "long", month: "short", day: "numeric" });
   return `<div class="status"><button class="stime" data-act="clocktap" aria-label="Clock. Activate three times for facilitator controls">--:--</button><span class="cam" aria-hidden="true"></span>
       <span class="sys" aria-label="5G, battery 87%">5G <svg width="22" height="12" viewBox="0 0 22 12" aria-hidden="true"><rect x="0.5" y="0.5" width="18" height="11" rx="3" fill="none" stroke="currentColor"/><rect x="2" y="2" width="14" height="8" rx="1.5" fill="currentColor"/><rect x="19.5" y="4" width="2" height="4" rx="1" fill="currentColor"/></svg></span></div>
     <div class="shadehead"><span class="date">${date}</span></div>
@@ -184,7 +184,7 @@ function screenHTML(cond) {
 }
 
 function render() {
-  if (!st.day) return;
+  if (!st.history) return;
   const active = document.activeElement;
   const focus = active?.dataset?.act ? {...active.dataset} : null;
   const t = ampm(st.sim);
@@ -194,7 +194,7 @@ function render() {
     const cs = cards(cond);
     $(`${cond}-cards`).textContent = cs.length;
     $(`${cond}-cross`).textContent = cs.filter(c => new Set(c.list.map(n => n.app)).size > 1).length;
-    $(`list-${cond}`).innerHTML = cs.length ? cs.map(c => cardHTML(cond, c)).join("") : `<div class="empty"><b>${st.shown ? "All caught up" : "A quieter place to start"}</b><p>${st.shown ? "Restart to restore this day’s notifications." : "Play the day or choose Show all to explore."}</p></div>`;
+    $(`list-${cond}`).innerHTML = cs.length ? cs.map(c => cardHTML(cond, c)).join("") : `<div class="empty"><b>${st.shown ? "All caught up" : "A quieter place to start"}</b><p>${st.shown ? "Restart to restore this history’s notifications." : "Play the history or choose Show all to explore."}</p></div>`;
     const tt = st.toast && st.toast.pane === cond ? st.toast : null;
     $(`toast-${cond}`).innerHTML = tt ? `<div class="toast" role="status"><span>${esc(tt.msg)}</span>${tt.undo ? `<button data-act="undo" data-pane="${cond}">Undo</button>` : ""}</div>` : "";
   }
@@ -267,7 +267,7 @@ document.addEventListener("click", e => {
 });
 
 /* ---------- replay clock ---------- */
-function stop() { clearInterval(st.timer); st.timer = null; $("play").textContent = "Replay day"; }
+function stop() { clearInterval(st.timer); st.timer = null; $("play").textContent = "Replay history"; }
 function tick() {
   st.sim += 6 / st.speed;  // tick = 100 ms; speed = real seconds per simulated hour
   let arrived = null;
@@ -287,7 +287,7 @@ $("play").onclick = () => {
 $("showall").onclick = () => { stop(); st.shown = st.items.length; st.sim = st.items.at(-1)?.min ?? 0; st.flash = null; log("show_all"); render(); };
 $("restart").onclick = () => { stop(); reset(); log("restart"); render(); };
 $("speed").onchange = e => { st.speed = +e.target.value; log("speed", { speed: st.speed }); };
-$("day").onchange = e => { stop(); loadDay(e.target.value); };
+$("history").onchange = e => { stop(); loadHistory(e.target.value); };
 $("taskStart").onclick = () => {
   if (st.taskStarted !== null) return;
   stop(); st.task++; st.taskStarted = Date.now();
@@ -313,20 +313,22 @@ function reset() {
 
 /* ---------- loading ---------- */
 let loadVersion = 0;
-async function loadDay(dayId) {
+async function loadHistory(historyId) {
   const version = ++loadVersion;
   stop(); persist(); st.loading = true;
   $("comparison").inert = true;
   for (const id of ["play", "showall", "restart", "taskStart", "taskEnd", "download", "example"]) $(id).disabled = true;
   $("load-status").textContent = "Loading notifications…";
   try {
-    const res = await fetch(`data/${encodeURIComponent(dayId)}.json`);
+    const res = await fetch(`data/${encodeURIComponent(historyId)}.json`);
     if (!res.ok) throw new Error(`Data unavailable (${res.status})`);
-    const day = await res.json();
-    if (!Array.isArray(day.items) || !day.items.length) throw new Error("This day has no notification records.");
+    const history = await res.json();
+    if (!Array.isArray(history.items) || !history.items.length) throw new Error("This history has no notification records.");
     if (version !== loadVersion) return;
-    reset(); st.day = day;
-    st.items = day.items.map((n, idx) => ({ ...n, idx, min: +n.timestamp.slice(11, 13) * 60 + +n.timestamp.slice(14, 16) }));
+    reset(); st.history = history;
+    const first = history.items[0].timestamp;
+    const origin = Date.parse(first.slice(0, 10) + "T00:00:00" + (first.slice(19) || ""));
+    st.items = history.items.map((n, idx) => ({ ...n, idx, min: (Date.parse(n.timestamp) - origin) / 60000 }));
     st.sim = st.items[0].min - 2;
     st.log = []; st.task = 0; st.t0 = Date.now(); st.session = [...crypto.getRandomValues(new Uint8Array(16))].map(n => n.toString(16).padStart(2, "0")).join("");
     let restored = false;
@@ -343,20 +345,20 @@ async function loadDay(dayId) {
         }
       } catch (e) { $("storage-status").textContent = "Saved session could not be restored. A new session was started."; }
     }
-    $("persona").textContent = `${st.day.persona} · ${st.items.length} fictional notifications`;
+    $("persona").textContent = `${st.history.persona} · ${st.items.length} fictional notifications`;
     for (const cond of PANES) $(`screen-${cond}`).innerHTML = screenHTML(cond);
     if (!restored && (!STUDY || Q.get("show") === "all")) { st.shown = st.items.length; st.sim = st.items.at(-1).min; }
-    log(restored ? "session_resume" : "load_day", {speed: st.speed});
+    log(restored ? "session_resume" : "load_history", {speed: st.speed});
     $("load-status").textContent = restored ? "Study session restored. Replay is paused." : "";
   } catch (e) {
     if (version !== loadVersion) return;
-    $("load-status").textContent = `${e.message}. Choose another day or reload the page.`;
-    if (st.day) $("day").value = st.day.day;
+    $("load-status").textContent = `${e.message}. Choose another history or reload the page.`;
+    if (st.history) $("history").value = st.history.history_id;
   } finally {
     if (version === loadVersion) {
       st.loading = false;
       $("comparison").inert = false;
-      for (const id of ["play", "showall", "restart", "download"]) $(id).disabled = !st.day;
+      for (const id of ["play", "showall", "restart", "download"]) $(id).disabled = !st.history;
       render();
     }
   }
@@ -372,11 +374,11 @@ async function init() {
     const res = await fetch("data/index.json");
     if (!res.ok) throw new Error("Dataset index unavailable");
     st.index = await res.json();
-    for (const d of st.index.days) $("day").add(new Option(`${d.day} · ${d.persona}${d.split === "heldout" ? " · held out" : ""}`, d.day));
-    const requested = Q.get("day") || "d9";
-    const start = st.index.days.some(d => d.day === requested) ? requested : "d9";
-    $("day").value = start;
-    await loadDay(start);
+    for (const d of st.index.histories) $("history").add(new Option(`${d.history_id} · ${d.persona}${" · " + d.split}`, d.history_id));
+    const requested = Q.get("history") || "person-09";
+    const start = st.index.histories.some(d => d.history_id === requested) ? requested : "person-09";
+    $("history").value = start;
+    await loadHistory(start);
   } catch (e) {
     $("load-status").textContent = "Could not load the dataset. Run python3 -m http.server 8000 from the project folder and open http://localhost:8000/prototype/.";
   }

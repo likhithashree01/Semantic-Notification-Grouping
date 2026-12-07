@@ -1,0 +1,579 @@
+{
+ "history_id": "person-15",
+ "date": "2026-11-24",
+ "split": "train",
+ "persona": "Elena Vargas: morning news anchor at a local TV station and dancer in a contemporary dance company",
+ "items": [
+  {
+   "id": "person-15-n001",
+   "timestamp": "2026-11-24T04:15:00-05:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Ben (producer)",
+   "title": "#morning-news",
+   "body": "rundown v1 is up. lead is the water main break on 5th Ave",
+   "semantic": {
+    "group": "g0",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-15-n002",
+   "timestamp": "2026-11-24T05:20:00-05:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Ben (producer)",
+   "title": "#morning-news",
+   "body": "rehearsal in studio B at 5:30",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Morning-news",
+    "why": {
+     "terms": [
+      "morning-new"
+     ],
+     "people": [
+      "#morning-news",
+      "ben",
+      "producer"
+     ],
+     "similarity": 0.49117,
+     "previous_ids": [
+      "person-15-n001"
+     ],
+     "score": 0.89117,
+     "threshold": 0.7,
+     "gap_hours": 1.083333
+    }
+   }
+  },
+  {
+   "id": "person-15-n003",
+   "timestamp": "2026-11-24T06:00:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "Local 4 News",
+   "body": "Mayor announces new transit plan",
+   "semantic": {
+    "group": "g1",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-15-n004",
+   "timestamp": "2026-11-24T07:50:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Mayor's Press Office",
+   "title": "Interview confirmed",
+   "body": "Mayor Hughes will join live at 7:40 AM Friday, 6 minutes.",
+   "semantic": {
+    "group": "g1",
+    "group_title": "Mayor",
+    "why": {
+     "terms": [
+      "mayor"
+     ],
+     "people": [
+      "mayor"
+     ],
+     "similarity": 0.37608,
+     "previous_ids": [
+      "person-15-n003"
+     ],
+     "score": 0.77608,
+     "threshold": 0.7,
+     "gap_hours": 1.833333
+    }
+   }
+  },
+  {
+   "id": "person-15-n005",
+   "timestamp": "2026-11-24T08:00:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Peak Physio",
+   "title": "Peak Physio",
+   "body": "Reminder: ankle PT session today at 2:00 PM.",
+   "semantic": {
+    "group": "g2",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-15-n006",
+   "timestamp": "2026-11-24T08:30:00-05:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Ben (producer)",
+   "title": "#morning-news",
+   "body": "Elena can you draft 5 questions for the mayor? budget + transit",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Morning-news",
+    "why": {
+     "terms": [
+      "morning-new"
+     ],
+     "people": [
+      "#morning-news",
+      "ben",
+      "producer"
+     ],
+     "similarity": 0.461848,
+     "previous_ids": [
+      "person-15-n001",
+      "person-15-n002"
+     ],
+     "score": 0.861848,
+     "threshold": 0.7,
+     "gap_hours": 3.166667
+    }
+   }
+  },
+  {
+   "id": "person-15-n007",
+   "timestamp": "2026-11-24T09:10:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "News Director",
+   "title": "Ratings",
+   "body": "We beat Channel 7 in the 6 AM slot this week 🎉",
+   "semantic": {
+    "group": "g3",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-15-n008",
+   "timestamp": "2026-11-24T10:45:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Marisa",
+   "title": "Pulse Dance Co.",
+   "body": "rehearsal tonight moved to 7, studio 3 💃",
+   "semantic": {
+    "group": "g4",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-15-n009",
+   "timestamp": "2026-11-24T11:00:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Pulse rehearsal",
+   "body": "7:00 – 9:30 PM · Studio 3",
+   "semantic": {
+    "group": "g5",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-15-n010",
+   "timestamp": "2026-11-24T11:15:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Lucia",
+   "title": "Las Vargas 💕",
+   "body": "shower is Dec 13 at mom's!!",
+   "semantic": {
+    "group": "g6",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-15-n011",
+   "timestamp": "2026-11-24T12:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Pulse Dance Co.",
+   "title": "Costume fitting",
+   "body": "Your fitting is Sat 11 AM at the studio.",
+   "semantic": {
+    "group": "g5",
+    "group_title": "Studio",
+    "why": {
+     "terms": [
+      "studio"
+     ],
+     "people": [
+      "pulse"
+     ],
+     "similarity": 0.407355,
+     "previous_ids": [
+      "person-15-n009"
+     ],
+     "score": 0.807355,
+     "threshold": 0.7,
+     "gap_hours": 1.0
+    }
+   }
+  },
+  {
+   "id": "person-15-n012",
+   "timestamp": "2026-11-24T12:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Broadway Dance Center",
+   "title": "Open class schedule",
+   "body": "New contemporary classes added this month.",
+   "semantic": {
+    "group": "g5",
+    "group_title": "Studio",
+    "why": {
+     "terms": [],
+     "people": [
+      "dance"
+     ],
+     "similarity": 0.419611,
+     "previous_ids": [
+      "person-15-n009",
+      "person-15-n011"
+     ],
+     "score": 0.819611,
+     "threshold": 0.7,
+     "gap_hours": 0.5
+    }
+   }
+  },
+  {
+   "id": "person-15-n013",
+   "timestamp": "2026-11-24T13:15:00-05:00",
+   "app": "Google Docs",
+   "app_type": "work",
+   "sender": "",
+   "title": "Google Docs",
+   "body": "Ben commented on \"Mayor Q's\": \"lead with the transit cuts\"",
+   "semantic": {
+    "group": "g1",
+    "group_title": "Transit",
+    "why": {
+     "terms": [
+      "mayor",
+      "transit"
+     ],
+     "people": [
+      "mayor"
+     ],
+     "similarity": 0.476993,
+     "previous_ids": [
+      "person-15-n003",
+      "person-15-n004"
+     ],
+     "score": 0.876993,
+     "threshold": 0.7,
+     "gap_hours": 5.416667
+    }
+   }
+  },
+  {
+   "id": "person-15-n014",
+   "timestamp": "2026-11-24T13:20:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Mayor live",
+   "body": "Fri 7:40 AM · Studio A",
+   "semantic": {
+    "group": "g1",
+    "group_title": "Transit live",
+    "why": {
+     "terms": [
+      "live",
+      "mayor"
+     ],
+     "people": [
+      "mayor"
+     ],
+     "similarity": 0.609838,
+     "previous_ids": [
+      "person-15-n003",
+      "person-15-n004",
+      "person-15-n013"
+     ],
+     "score": 1.009838,
+     "threshold": 0.7,
+     "gap_hours": 0.083333
+    }
+   }
+  },
+  {
+   "id": "person-15-n015",
+   "timestamp": "2026-11-24T13:40:00-05:00",
+   "app": "Amazon",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Amazon",
+   "body": "Lucia Vargas's baby registry: 4 new items added",
+   "semantic": {
+    "group": "g6",
+    "group_title": "Vargas",
+    "why": {
+     "terms": [
+      "varga"
+     ],
+     "people": [
+      "lucia"
+     ],
+     "similarity": 0.363298,
+     "previous_ids": [
+      "person-15-n010"
+     ],
+     "score": 0.763298,
+     "threshold": 0.7,
+     "gap_hours": 2.416667
+    }
+   }
+  },
+  {
+   "id": "person-15-n016",
+   "timestamp": "2026-11-24T14:30:00-05:00",
+   "app": "Eventbrite",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Eventbrite",
+   "body": "120 tickets sold for \"Pulse Winter Showcase\"",
+   "semantic": {
+    "group": "g5",
+    "group_title": "Studio",
+    "why": {
+     "terms": [
+      "pulse"
+     ],
+     "people": [
+      "pulse"
+     ],
+     "similarity": 0.391088,
+     "previous_ids": [
+      "person-15-n009",
+      "person-15-n011",
+      "person-15-n012"
+     ],
+     "score": 0.791088,
+     "threshold": 0.7,
+     "gap_hours": 2.0
+    }
+   }
+  },
+  {
+   "id": "person-15-n017",
+   "timestamp": "2026-11-24T14:55:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Peak Physio",
+   "title": "Your home exercises",
+   "body": "3 sets of band exercises daily. No jumps until next week.",
+   "semantic": {
+    "group": "g2",
+    "group_title": "Peak Physio",
+    "why": {
+     "terms": [],
+     "people": [
+      "peak",
+      "physio"
+     ],
+     "similarity": 0.328871,
+     "previous_ids": [
+      "person-15-n005"
+     ],
+     "score": 0.728871,
+     "threshold": 0.7,
+     "gap_hours": 6.916667
+    }
+   }
+  },
+  {
+   "id": "person-15-n018",
+   "timestamp": "2026-11-24T15:00:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Marisa",
+   "title": "Marisa",
+   "body": "how's the ankle? ok to do the lift in section B?",
+   "semantic": {
+    "group": "g7",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-15-n019",
+   "timestamp": "2026-11-24T16:00:00-05:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Ben (producer)",
+   "title": "#morning-news",
+   "body": "tomorrow's rundown draft is up, pls review your intro scripts",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Morning-news rundown",
+    "why": {
+     "terms": [
+      "draft",
+      "morning-new",
+      "rundown"
+     ],
+     "people": [
+      "#morning-news",
+      "ben",
+      "producer"
+     ],
+     "similarity": 0.693599,
+     "previous_ids": [
+      "person-15-n001",
+      "person-15-n002",
+      "person-15-n006"
+     ],
+     "score": 1.093599,
+     "threshold": 0.7,
+     "gap_hours": 7.5
+    }
+   }
+  },
+  {
+   "id": "person-15-n020",
+   "timestamp": "2026-11-24T17:00:00-05:00",
+   "app": "Instagram",
+   "app_type": "social",
+   "sender": "",
+   "title": "Instagram",
+   "body": "pulsedanceco tagged you in a post",
+   "semantic": {
+    "group": "g8",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-15-n021",
+   "timestamp": "2026-11-24T17:15:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Jo",
+   "title": "Jo",
+   "body": "saw the showcase poster!! I'm getting tickets for the whole crew 🎟️",
+   "semantic": {
+    "group": "g9",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-15-n022",
+   "timestamp": "2026-11-24T18:50:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "In 10 min",
+   "body": "Pulse rehearsal · Studio 3",
+   "semantic": {
+    "group": "g5",
+    "group_title": "Rehearsal Studio",
+    "why": {
+     "terms": [
+      "pulse",
+      "rehearsal",
+      "studio"
+     ],
+     "people": [
+      "pulse"
+     ],
+     "similarity": 0.754695,
+     "previous_ids": [
+      "person-15-n009",
+      "person-15-n011",
+      "person-15-n012",
+      "person-15-n016"
+     ],
+     "score": 1.154695,
+     "threshold": 0.7,
+     "gap_hours": 4.333333
+    }
+   }
+  },
+  {
+   "id": "person-15-n023",
+   "timestamp": "2026-11-24T19:30:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Carla",
+   "title": "Las Vargas 💕",
+   "body": "Elena you're in charge of games 🎲 ok?",
+   "semantic": {
+    "group": "g6",
+    "group_title": "Las Vargas",
+    "why": {
+     "terms": [
+      "las",
+      "varga"
+     ],
+     "people": [
+      "las vargas 💕"
+     ],
+     "similarity": 0.484009,
+     "previous_ids": [
+      "person-15-n010",
+      "person-15-n015"
+     ],
+     "score": 0.884009,
+     "threshold": 0.7,
+     "gap_hours": 5.833333
+    }
+   }
+  },
+  {
+   "id": "person-15-n024",
+   "timestamp": "2026-11-24T20:00:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Mom",
+   "title": "Mom",
+   "body": "which night is your dance show? I'll buy tickets",
+   "semantic": {
+    "group": "g10",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-15-n025",
+   "timestamp": "2026-11-24T21:40:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Marisa",
+   "title": "Pulse Dance Co.",
+   "body": "great run tonight. please review the video for section B",
+   "semantic": {
+    "group": "g4",
+    "group_title": "Pulse Dance",
+    "why": {
+     "terms": [
+      "dance",
+      "pulse"
+     ],
+     "people": [
+      "marisa",
+      "pulse dance co."
+     ],
+     "similarity": 0.568036,
+     "previous_ids": [
+      "person-15-n008"
+     ],
+     "score": 0.968036,
+     "threshold": 0.7,
+     "gap_hours": 10.916667
+    }
+   }
+  }
+ ]
+}

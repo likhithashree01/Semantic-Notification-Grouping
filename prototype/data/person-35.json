@@ -1,0 +1,564 @@
+{
+ "history_id": "person-35",
+ "date": "2026-12-14",
+ "split": "train",
+ "persona": "Victor Silva: city bus driver, union rep, and church choir member",
+ "items": [
+  {
+   "id": "person-35-n001",
+   "timestamp": "2026-12-14T05:10:00-05:00",
+   "app": "Transit Ops",
+   "app_type": "work",
+   "sender": "",
+   "title": "Transit Ops",
+   "body": "Route B44 detour today: Nostrand Ave closed at Fulton",
+   "semantic": {
+    "group": "g0",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-35-n002",
+   "timestamp": "2026-12-14T06:30:00-05:00",
+   "app": "Teams",
+   "app_type": "chat",
+   "sender": "Dispatch",
+   "title": "Depot 4 Drivers",
+   "body": "B44 drivers: use Rogers Ave detour until 2 PM",
+   "semantic": {
+    "group": "g1",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-35-n003",
+   "timestamp": "2026-12-14T07:00:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "NY1",
+   "body": "Transit union and city reach tentative deal on overtime",
+   "semantic": {
+    "group": "g2",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-35-n004",
+   "timestamp": "2026-12-14T08:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Local 100",
+   "title": "Contract vote",
+   "body": "Members vote on the new contract Dec 17. Info session Tue 6 PM.",
+   "semantic": {
+    "group": "g3",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-35-n005",
+   "timestamp": "2026-12-14T09:30:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Sister Grace",
+   "title": "Choir 🎶",
+   "body": "Christmas concert Dec 20! rehearsal thursdays 7pm",
+   "semantic": {
+    "group": "g4",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-35-n006",
+   "timestamp": "2026-12-14T10:30:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Lucia",
+   "title": "Lucia (daughter)",
+   "body": "can you watch Gabriel sat morning? 🙏",
+   "semantic": {
+    "group": "g5",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-35-n007",
+   "timestamp": "2026-12-14T11:05:00-05:00",
+   "app": "Instagram",
+   "app_type": "social",
+   "sender": "",
+   "title": "Instagram",
+   "body": "277808 is your Instagram code.",
+   "semantic": {
+    "group": "g6",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-35-n008",
+   "timestamp": "2026-12-14T11:37:00-05:00",
+   "app": "Starbucks",
+   "app_type": "food",
+   "sender": "",
+   "title": "Starbucks",
+   "body": "Double Star Day! Earn 2x Stars until 2 PM",
+   "semantic": {
+    "group": "g7",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-35-n009",
+   "timestamp": "2026-12-14T12:00:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Andre",
+   "title": "Local 100 reps",
+   "body": "Victor can you run the depot 4 info table tue?",
+   "semantic": {
+    "group": "g3",
+    "group_title": "Info",
+    "why": {
+     "terms": [
+      "info"
+     ],
+     "people": [
+      "local"
+     ],
+     "similarity": 0.344607,
+     "previous_ids": [
+      "person-35-n004"
+     ],
+     "score": 0.744607,
+     "threshold": 0.7,
+     "gap_hours": 4.0
+    }
+   }
+  },
+  {
+   "id": "person-35-n010",
+   "timestamp": "2026-12-14T12:20:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Rosa",
+   "title": "Local 100 reps",
+   "body": "I printed 200 flyers for the vote",
+   "semantic": {
+    "group": "g3",
+    "group_title": "Info reps",
+    "why": {
+     "terms": [
+      "100",
+      "local",
+      "reps",
+      "vote"
+     ],
+     "people": [
+      "local",
+      "local 100 reps"
+     ],
+     "similarity": 0.438846,
+     "previous_ids": [
+      "person-35-n004",
+      "person-35-n009"
+     ],
+     "score": 0.838846,
+     "threshold": 0.7,
+     "gap_hours": 0.333333
+    }
+   }
+  },
+  {
+   "id": "person-35-n011",
+   "timestamp": "2026-12-14T12:25:00-05:00",
+   "app": "Chase",
+   "app_type": "finance",
+   "sender": "",
+   "title": "Chase Fraud Alert",
+   "body": "Did you make a $39.07 purchase at SHELL OIL? Reply YES or NO.",
+   "semantic": {
+    "group": "g8",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-35-n012",
+   "timestamp": "2026-12-14T12:31:00-05:00",
+   "app": "Instagram",
+   "app_type": "social",
+   "sender": "",
+   "title": "Instagram",
+   "body": "jdev_22 liked your photo",
+   "semantic": {
+    "group": "g9",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-35-n013",
+   "timestamp": "2026-12-14T12:50:00-05:00",
+   "app": "Screen Time",
+   "app_type": "system",
+   "sender": "",
+   "title": "Screen Time",
+   "body": "Your screen time was down 3% last week, averaging 4h 12m a day.",
+   "semantic": {
+    "group": "g10",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-35-n014",
+   "timestamp": "2026-12-14T13:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Amazon",
+   "title": "Choir robes and hymnals",
+   "body": "Recommended for you.",
+   "semantic": {
+    "group": "g11",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-35-n015",
+   "timestamp": "2026-12-14T13:01:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "The Verge",
+   "body": "Apple announces new accessibility features",
+   "semantic": {
+    "group": "g12",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-35-n016",
+   "timestamp": "2026-12-14T13:50:00-05:00",
+   "app": "Transit Ops",
+   "app_type": "work",
+   "sender": "",
+   "title": "Transit Ops",
+   "body": "Nostrand Ave reopened. Normal B44 route resumes.",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Route Nostrand",
+    "why": {
+     "terms": [
+      "ave",
+      "b44",
+      "nostrand",
+      "route"
+     ],
+     "people": [],
+     "similarity": 0.78081,
+     "previous_ids": [
+      "person-35-n001"
+     ],
+     "score": 0.78081,
+     "threshold": 0.7,
+     "gap_hours": 8.666667
+    }
+   }
+  },
+  {
+   "id": "person-35-n017",
+   "timestamp": "2026-12-14T14:15:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Sister Grace",
+   "title": "Choir 🎶",
+   "body": "Victor can you sing the solo in \"O Holy Night\"?",
+   "semantic": {
+    "group": "g4",
+    "group_title": "Choir",
+    "why": {
+     "terms": [
+      "choir"
+     ],
+     "people": [
+      "choir 🎶",
+      "grace",
+      "sister"
+     ],
+     "similarity": 0.541268,
+     "previous_ids": [
+      "person-35-n005"
+     ],
+     "score": 0.941268,
+     "threshold": 0.7,
+     "gap_hours": 4.75
+    }
+   }
+  },
+  {
+   "id": "person-35-n018",
+   "timestamp": "2026-12-14T15:10:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Depot 4",
+   "title": "Pick results",
+   "body": "Your new pick starts Jan 4: B44, 6 AM – 2:30 PM.",
+   "semantic": {
+    "group": "g13",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-35-n019",
+   "timestamp": "2026-12-14T16:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "MTA",
+   "title": "Weekend service changes",
+   "body": "Check your route.",
+   "semantic": {
+    "group": "g14",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-35-n020",
+   "timestamp": "2026-12-14T16:38:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "AP News",
+   "body": "Storm system brings heavy rain to the Northeast through Friday",
+   "semantic": {
+    "group": "g15",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-35-n021",
+   "timestamp": "2026-12-14T16:53:00-05:00",
+   "app": "Target",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Target",
+   "body": "Circle Week starts now: up to 40% off home essentials",
+   "semantic": {
+    "group": "g16",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-35-n022",
+   "timestamp": "2026-12-14T17:22:00-05:00",
+   "app": "Settings",
+   "app_type": "system",
+   "sender": "",
+   "title": "Software Update",
+   "body": "iOS 27.1 is available. Install tonight?",
+   "semantic": {
+    "group": "g17",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-35-n023",
+   "timestamp": "2026-12-14T17:30:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Union info session",
+   "body": "Tue 6:00 PM · Local 100 hall",
+   "semantic": {
+    "group": "g3",
+    "group_title": "Info 100",
+    "why": {
+     "terms": [
+      "100",
+      "info",
+      "local",
+      "session"
+     ],
+     "people": [
+      "local"
+     ],
+     "similarity": 0.436982,
+     "previous_ids": [
+      "person-35-n004",
+      "person-35-n009",
+      "person-35-n010"
+     ],
+     "score": 0.836982,
+     "threshold": 0.7,
+     "gap_hours": 5.166667
+    }
+   }
+  },
+  {
+   "id": "person-35-n024",
+   "timestamp": "2026-12-14T17:34:00-05:00",
+   "app": "Weather",
+   "app_type": "system",
+   "sender": "",
+   "title": "Weather",
+   "body": "Rain starting around 4 PM",
+   "semantic": {
+    "group": "g18",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-35-n025",
+   "timestamp": "2026-12-14T17:43:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "NYT",
+   "body": "Opinion: The case for a four-day school week",
+   "semantic": {
+    "group": "g19",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-35-n026",
+   "timestamp": "2026-12-14T18:45:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Lucia",
+   "title": "Lucia (daughter)",
+   "body": "he wants to ride your bus lol",
+   "semantic": {
+    "group": "g5",
+    "group_title": "Daughter",
+    "why": {
+     "terms": [
+      "daughter",
+      "lucia"
+     ],
+     "people": [
+      "lucia",
+      "lucia (daughter)"
+     ],
+     "similarity": 0.66576,
+     "previous_ids": [
+      "person-35-n006"
+     ],
+     "score": 1.06576,
+     "threshold": 0.7,
+     "gap_hours": 8.25
+    }
+   }
+  },
+  {
+   "id": "person-35-n027",
+   "timestamp": "2026-12-14T19:00:00-05:00",
+   "app": "YouTube",
+   "app_type": "social",
+   "sender": "",
+   "title": "YouTube",
+   "body": "Shared with you: \"O Holy Night - tenor practice track\"",
+   "semantic": {
+    "group": "g20",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-35-n028",
+   "timestamp": "2026-12-14T19:00:00-05:00",
+   "app": "FaceTime",
+   "app_type": "sms",
+   "sender": "",
+   "title": "FaceTime",
+   "body": "Missed FaceTime from Gabriel",
+   "semantic": {
+    "group": "g21",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-35-n029",
+   "timestamp": "2026-12-14T21:00:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Andre",
+   "title": "Local 100 reps",
+   "body": "members are asking about overtime rules, can you answer?",
+   "semantic": {
+    "group": "g3",
+    "group_title": "100 reps",
+    "why": {
+     "terms": [
+      "100",
+      "local",
+      "member",
+      "reps"
+     ],
+     "people": [
+      "andre",
+      "local",
+      "local 100 reps"
+     ],
+     "similarity": 0.48071,
+     "previous_ids": [
+      "person-35-n004",
+      "person-35-n009",
+      "person-35-n010",
+      "person-35-n023"
+     ],
+     "score": 0.88071,
+     "threshold": 0.7,
+     "gap_hours": 3.5
+    }
+   }
+  },
+  {
+   "id": "person-35-n030",
+   "timestamp": "2026-12-14T21:30:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Marcus",
+   "title": "Choir 🎶",
+   "body": "robes are at the cleaners, pick up fri",
+   "semantic": {
+    "group": "g4",
+    "group_title": "Choir",
+    "why": {
+     "terms": [
+      "choir"
+     ],
+     "people": [
+      "choir 🎶"
+     ],
+     "similarity": 0.567144,
+     "previous_ids": [
+      "person-35-n005",
+      "person-35-n017"
+     ],
+     "score": 0.967144,
+     "threshold": 0.7,
+     "gap_hours": 7.25
+    }
+   }
+  }
+ ]
+}

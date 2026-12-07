@@ -6,7 +6,7 @@ For each notification we build:
   - keywords    important words (common/filler words removed)
   - people      sender names + chat name, and names mentioned in the text
 
-Then, for every pair of notifications in a day, we precompute:
+Then, for every pair of notifications in a history, we precompute:
   S = text similarity, E = keyword overlap, P = shared person (0/1)
 """
 import hashlib
@@ -20,7 +20,7 @@ from pathlib import Path
 import numpy as np
 
 ROOT = Path(__file__).resolve().parent.parent
-DATA = ROOT / "data"
+DATA = ROOT / "data" / "v1"
 CACHE = Path(__file__).resolve().parent / ".cache"
 
 MODELS = {"minilm": "all-MiniLM-L6-v2", "mpnet": "all-mpnet-base-v2"}  # plus "tfidf"
@@ -43,14 +43,10 @@ SENDER_DROP = set("""the of and team staff office recruiting prof dr mr ms mrs s
 center dept department program chairs services service""".split())
 
 
-def load_days(data_dir=None):
-    """Load every day (persona, split, records) from the data folder."""
-    directory = Path(data_dir) if data_dir is not None else DATA / "v1"
-    if (directory / "CURRENT").exists():
-        from data.pipeline.build import current_release
-        directory = current_release(directory)
-    meta = json.loads((directory / "days.json").read_text())
-    return [{**m, "records": json.loads((directory / "days" / f"{m['day']}.json").read_text())} for m in meta]
+def load_histories():
+    """Load every history (persona, split, records) from the data folder."""
+    meta = json.loads((DATA / "histories.json").read_text())
+    return [{**m, "records": json.loads((DATA / "histories" / f"{m['history_id']}.json").read_text())} for m in meta]
 
 
 # ---- text ----
@@ -111,15 +107,15 @@ class Idf:
 
 
 # ---- embeddings ----
-def embed_all(days, method):
-    """Return one embedding matrix per day (rows are unit length). Cached on disk."""
+def embed_all(histories, method):
+    """Return one embedding matrix per history (rows are unit length). Cached on disk."""
     if method not in {"tfidf", *MODELS}:
         raise ValueError(f"Unknown embedding method: {method}")
-    texts = [text_of(r) for d in days for r in d["records"]]
+    texts = [text_of(r) for d in histories for r in d["records"]]
     # TF-IDF depends on which records are training data, not just their text.
     identity = method + "\n".join(texts)
     if method == "tfidf":
-        identity += json.dumps([(d["day"], d["split"], len(d["records"])) for d in days])
+        identity += json.dumps([(d["history_id"], d["split"], len(d["records"])) for d in histories])
     key = hashlib.md5(identity.encode()).hexdigest()[:12]
     f = CACHE / f"{method}-{key}.npy"
     if f.exists():
@@ -129,7 +125,7 @@ def embed_all(days, method):
     else:
         if method == "tfidf":
             from sklearn.feature_extraction.text import TfidfVectorizer
-            train = [text_of(r) for d in days if d["split"] == "train" for r in d["records"]]
+            train = [text_of(r) for d in histories if d["split"] == "train" for r in d["records"]]
             vec = TfidfVectorizer(sublinear_tf=True, stop_words="english").fit(train)  # fit on train only
             X = vec.transform(texts).toarray().astype(np.float32)
         else:
@@ -139,15 +135,15 @@ def embed_all(days, method):
         CACHE.mkdir(exist_ok=True)
         np.save(f, X)
     out, i = [], 0
-    for d in days:
+    for d in histories:
         out.append(X[i:i + len(d["records"])])
         i += len(d["records"])
     return out
 
 
-# ---- per-day features ----
-class Day:
-    """One day, with everything the grouper needs precomputed."""
+# ---- per-history features ----
+class History:
+    """One history, with everything the grouper needs precomputed."""
 
     def __init__(self, d, idf):
         self.meta = d
@@ -186,8 +182,8 @@ class Day:
         self.S = (X @ X.T).astype(np.float32)
 
 
-def build(days=None):
-    """Load data and return (list of Day, Idf)."""
-    days = load_days() if days is None else days
-    idf = Idf([keywords(r) for d in days if d["split"] == "train" for r in d["records"]])
-    return [Day(d, idf) for d in days], idf
+def build(histories=None):
+    """Load data and return (list of History, Idf)."""
+    histories = load_histories() if histories is None else histories
+    idf = Idf([keywords(r) for d in histories if d["split"] == "train" for r in d["records"]])
+    return [History(d, idf) for d in histories], idf

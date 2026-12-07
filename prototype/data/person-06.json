@@ -1,0 +1,567 @@
+{
+ "history_id": "person-06",
+ "date": "2026-11-15",
+ "split": "train",
+ "persona": "Talia Brooks: freelance brand designer with two clients, plays bass in a band, has a dog named Biscuit",
+ "items": [
+  {
+   "id": "person-06-n001",
+   "timestamp": "2026-11-15T07:45:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Common Desk",
+   "title": "Booking confirmed",
+   "body": "Hot desk · Mon Nov 16 · 9 AM – 5 PM.",
+   "semantic": {
+    "group": "g0",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-06-n002",
+   "timestamp": "2026-11-15T08:00:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Pawsome Vet",
+   "title": "Pawsome Vet",
+   "body": "Biscuit is due for his rabies booster. Book online or call us.",
+   "semantic": {
+    "group": "g1",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-06-n003",
+   "timestamp": "2026-11-15T08:40:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Priya (Vela Yoga)",
+   "title": "Website copy",
+   "body": "Copy for the about + classes pages is in the doc. Launch is Dec 1!",
+   "semantic": {
+    "group": "g2",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-06-n004",
+   "timestamp": "2026-11-15T08:55:00-05:00",
+   "app": "Common Desk",
+   "app_type": "utility",
+   "sender": "",
+   "title": "Common Desk",
+   "body": "Your guest pass for Mon is ready to share",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Booking confirmed",
+    "why": {
+     "terms": [],
+     "people": [
+      "common",
+      "desk"
+     ],
+     "similarity": 0.360687,
+     "previous_ids": [
+      "person-06-n001"
+     ],
+     "score": 0.760687,
+     "threshold": 0.7,
+     "gap_hours": 1.166667
+    }
+   }
+  },
+  {
+   "id": "person-06-n005",
+   "timestamp": "2026-11-15T09:05:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Sam (Northwind Coffee)",
+   "title": "Logo round 2 feedback",
+   "body": "We love option B, can the mark be a bit bolder? Need it by Wed.",
+   "semantic": {
+    "group": "g3",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-06-n006",
+   "timestamp": "2026-11-15T09:30:00-05:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Sam",
+   "title": "Northwind ↔ Talia",
+   "body": "also the cup sleeve mockup, can it be green not brown?",
+   "semantic": {
+    "group": "g3",
+    "group_title": "Logo round 2 feedback",
+    "why": {
+     "terms": [],
+     "people": [
+      "northwind",
+      "sam"
+     ],
+     "similarity": 0.313236,
+     "previous_ids": [
+      "person-06-n005"
+     ],
+     "score": 0.713236,
+     "threshold": 0.7,
+     "gap_hours": 0.416667
+    }
+   }
+  },
+  {
+   "id": "person-06-n007",
+   "timestamp": "2026-11-15T10:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Rachel Kim CPA",
+   "title": "Q4 estimated payment",
+   "body": "Your Q4 federal estimate is $2,150, due Jan 15. Want me to file it?",
+   "semantic": {
+    "group": "g4",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-06-n008",
+   "timestamp": "2026-11-15T10:20:00-05:00",
+   "app": "Todoist",
+   "app_type": "task",
+   "sender": "",
+   "title": "Admin",
+   "body": "Pull 2026 expense receipts for Rachel",
+   "semantic": {
+    "group": "g4",
+    "group_title": "Q4 estimated payment",
+    "why": {
+     "terms": [],
+     "people": [
+      "rachel"
+     ],
+     "similarity": 0.353126,
+     "previous_ids": [
+      "person-06-n007"
+     ],
+     "score": 0.753126,
+     "threshold": 0.7,
+     "gap_hours": 0.333333
+    }
+   }
+  },
+  {
+   "id": "person-06-n009",
+   "timestamp": "2026-11-15T10:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Dribbble",
+   "title": "Weekly design inspiration",
+   "body": "Bold logos are trending: 12 shots we love.",
+   "semantic": {
+    "group": "g5",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-06-n010",
+   "timestamp": "2026-11-15T11:10:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Priya Vela",
+   "title": "Priya Vela",
+   "body": "can the class schedule be a widget instead of a pdf?",
+   "semantic": {
+    "group": "g2",
+    "group_title": "Website copy",
+    "why": {
+     "terms": [],
+     "people": [
+      "priya",
+      "vela"
+     ],
+     "similarity": 0.364356,
+     "previous_ids": [
+      "person-06-n003"
+     ],
+     "score": 0.764356,
+     "threshold": 0.7,
+     "gap_hours": 2.5
+    }
+   }
+  },
+  {
+   "id": "person-06-n011",
+   "timestamp": "2026-11-15T11:30:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Jonah",
+   "title": "Low Tide 🎸",
+   "body": "gig at velvet room is confirmed for dec 5!!",
+   "semantic": {
+    "group": "g6",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-06-n012",
+   "timestamp": "2026-11-15T11:45:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Nia",
+   "title": "Low Tide 🎸",
+   "body": "practice thurs 8pm at my place?",
+   "semantic": {
+    "group": "g6",
+    "group_title": "Low Tide",
+    "why": {
+     "terms": [
+      "low",
+      "tide"
+     ],
+     "people": [
+      "low tide 🎸"
+     ],
+     "similarity": 0.494108,
+     "previous_ids": [
+      "person-06-n011"
+     ],
+     "score": 0.894108,
+     "threshold": 0.7,
+     "gap_hours": 0.25
+    }
+   }
+  },
+  {
+   "id": "person-06-n013",
+   "timestamp": "2026-11-15T12:40:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Pawsome Vet",
+   "title": "Appointment booked",
+   "body": "Biscuit · Thu Nov 19 at 4:30 PM with Dr. Ng.",
+   "semantic": {
+    "group": "g1",
+    "group_title": "Biscuit",
+    "why": {
+     "terms": [
+      "biscuit"
+     ],
+     "people": [
+      "pawsome",
+      "vet"
+     ],
+     "similarity": 0.510122,
+     "previous_ids": [
+      "person-06-n002"
+     ],
+     "score": 0.910122,
+     "threshold": 0.7,
+     "gap_hours": 4.666667
+    }
+   }
+  },
+  {
+   "id": "person-06-n014",
+   "timestamp": "2026-11-15T12:41:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Biscuit vet",
+   "body": "Thu 4:30 PM",
+   "semantic": {
+    "group": "g7",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-06-n015",
+   "timestamp": "2026-11-15T13:00:00-05:00",
+   "app": "Instagram",
+   "app_type": "social",
+   "sender": "",
+   "title": "Instagram",
+   "body": "coffee_culture_nyc liked your photo",
+   "semantic": {
+    "group": "g8",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-06-n016",
+   "timestamp": "2026-11-15T13:20:00-05:00",
+   "app": "Figma",
+   "app_type": "work",
+   "sender": "",
+   "title": "Figma",
+   "body": "Sam commented on \"Northwind Logo v2\": \"bolder like this\"",
+   "semantic": {
+    "group": "g3",
+    "group_title": "Logo bolder",
+    "why": {
+     "terms": [
+      "bolder",
+      "logo",
+      "northwind"
+     ],
+     "people": [
+      "northwind",
+      "sam"
+     ],
+     "similarity": 0.606747,
+     "previous_ids": [
+      "person-06-n005",
+      "person-06-n006"
+     ],
+     "score": 1.006747,
+     "threshold": 0.7,
+     "gap_hours": 3.833333
+    }
+   }
+  },
+  {
+   "id": "person-06-n017",
+   "timestamp": "2026-11-15T14:25:00-05:00",
+   "app": "Figma",
+   "app_type": "work",
+   "sender": "",
+   "title": "Figma",
+   "body": "Priya commented on \"Vela Site\": \"love the hero photo\"",
+   "semantic": {
+    "group": "g9",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-06-n018",
+   "timestamp": "2026-11-15T15:15:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Jonah",
+   "title": "Low Tide 🎸",
+   "body": "talia can you make the flyer? you're the designer 😇",
+   "semantic": {
+    "group": "g6",
+    "group_title": "Low Tide",
+    "why": {
+     "terms": [
+      "low",
+      "tide"
+     ],
+     "people": [
+      "jonah",
+      "low tide 🎸"
+     ],
+     "similarity": 0.460453,
+     "previous_ids": [
+      "person-06-n011",
+      "person-06-n012"
+     ],
+     "score": 0.860453,
+     "threshold": 0.7,
+     "gap_hours": 3.5
+    }
+   }
+  },
+  {
+   "id": "person-06-n019",
+   "timestamp": "2026-11-15T16:00:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Northwind review call",
+   "body": "Wed 11:00 – 11:30 AM · Zoom",
+   "semantic": {
+    "group": "g3",
+    "group_title": "Logo bolder",
+    "why": {
+     "terms": [
+      "northwind"
+     ],
+     "people": [
+      "northwind"
+     ],
+     "similarity": 0.398146,
+     "previous_ids": [
+      "person-06-n005",
+      "person-06-n006",
+      "person-06-n016"
+     ],
+     "score": 0.798146,
+     "threshold": 0.7,
+     "gap_hours": 2.666667
+    }
+   }
+  },
+  {
+   "id": "person-06-n020",
+   "timestamp": "2026-11-15T16:30:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "NYT",
+   "body": "Small businesses brace for holiday season",
+   "semantic": {
+    "group": "g10",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-06-n021",
+   "timestamp": "2026-11-15T17:10:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Ari",
+   "title": "Ari",
+   "body": "still cool if I use your guest pass monday?",
+   "semantic": {
+    "group": "g11",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-06-n022",
+   "timestamp": "2026-11-15T17:30:00-05:00",
+   "app": "QuickBooks",
+   "app_type": "work",
+   "sender": "",
+   "title": "QuickBooks",
+   "body": "12 transactions need categorizing",
+   "semantic": {
+    "group": "g12",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-06-n023",
+   "timestamp": "2026-11-15T18:10:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Stripe",
+   "title": "Payment received",
+   "body": "Invoice #1042 (Northwind Coffee) for $1,800 was paid.",
+   "semantic": {
+    "group": "g3",
+    "group_title": "Logo bolder",
+    "why": {
+     "terms": [
+      "northwind"
+     ],
+     "people": [
+      "coffee",
+      "northwind"
+     ],
+     "similarity": 0.380985,
+     "previous_ids": [
+      "person-06-n005",
+      "person-06-n006",
+      "person-06-n016",
+      "person-06-n019"
+     ],
+     "score": 0.780985,
+     "threshold": 0.7,
+     "gap_hours": 2.166667
+    }
+   }
+  },
+  {
+   "id": "person-06-n024",
+   "timestamp": "2026-11-15T19:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Squarespace",
+   "title": "Your trial ends in 3 days",
+   "body": "Upgrade \"vela-yoga\" to keep your site live.",
+   "semantic": {
+    "group": "g13",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-06-n025",
+   "timestamp": "2026-11-15T19:30:00-05:00",
+   "app": "Todoist",
+   "app_type": "task",
+   "sender": "",
+   "title": "Clients",
+   "body": "Vela: build schedule widget",
+   "semantic": {
+    "group": "g2",
+    "group_title": "Widget schedule",
+    "why": {
+     "terms": [
+      "schedule",
+      "vela",
+      "widget"
+     ],
+     "people": [
+      "vela"
+     ],
+     "similarity": 0.440951,
+     "previous_ids": [
+      "person-06-n003",
+      "person-06-n010"
+     ],
+     "score": 0.840951,
+     "threshold": 0.7,
+     "gap_hours": 8.333333
+    }
+   }
+  },
+  {
+   "id": "person-06-n026",
+   "timestamp": "2026-11-15T20:15:00-05:00",
+   "app": "Chewy",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Chewy",
+   "body": "Biscuit's food autoship arrives Tuesday",
+   "semantic": {
+    "group": "g14",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-06-n027",
+   "timestamp": "2026-11-15T21:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Guitar Center",
+   "title": "Bass strings BOGO",
+   "body": "This weekend only.",
+   "semantic": {
+    "group": "g15",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-06-n028",
+   "timestamp": "2026-11-15T21:40:00-05:00",
+   "app": "Instagram",
+   "app_type": "social",
+   "sender": "",
+   "title": "Instagram",
+   "body": "thevelvetroom mentioned you in their story",
+   "semantic": {
+    "group": "g16",
+    "group_title": null,
+    "why": null
+   }
+  }
+ ]
+}

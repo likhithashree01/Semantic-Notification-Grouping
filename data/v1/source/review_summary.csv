@@ -1,0 +1,50 @@
+history_id,reviewer,status,changes,scope
+person-01,AI assistant,Initial assisted review completed,2,Visible topic boundaries reviewed; contextual project tasks may remain grouped. No real user or clinical validation.
+person-02,AI assistant,Initial assisted review completed,0,Visible topic boundaries reviewed; contextual project tasks may remain grouped. No real user or clinical validation.
+person-03,AI assistant,Initial assisted review completed,0,Visible topic boundaries reviewed; contextual project tasks may remain grouped. No real user or clinical validation.
+person-04,AI assistant,Initial assisted review completed,1,Visible topic boundaries reviewed; contextual project tasks may remain grouped. No real user or clinical validation.
+person-05,AI assistant,Initial assisted review completed,2,Visible topic boundaries reviewed; contextual project tasks may remain grouped. No real user or clinical validation.
+person-06,AI assistant,Initial assisted review completed,3,Visible topic boundaries reviewed; contextual project tasks may remain grouped. No real user or clinical validation.
+person-07,AI assistant,Initial assisted review completed,3,Visible topic boundaries reviewed; contextual project tasks may remain grouped. No real user or clinical validation.
+person-08,AI assistant,Initial assisted review completed,0,Visible topic boundaries reviewed; contextual project tasks may remain grouped. No real user or clinical validation.
+person-11,AI assistant,Initial assisted review completed,2,Visible topic boundaries reviewed; contextual project tasks may remain grouped. No real user or clinical validation.
+person-12,AI assistant,Initial assisted review completed,1,Visible topic boundaries reviewed; contextual project tasks may remain grouped. No real user or clinical validation.
+person-13,AI assistant,Initial assisted review completed,0,Visible topic boundaries reviewed; contextual project tasks may remain grouped. No real user or clinical validation.
+person-14,AI assistant,Initial assisted review completed,1,Visible topic boundaries reviewed; contextual project tasks may remain grouped. No real user or clinical validation.
+person-15,AI assistant,Initial assisted review completed,4,Visible topic boundaries reviewed; contextual project tasks may remain grouped. No real user or clinical validation.
+person-16,AI assistant,Initial assisted review completed,4,Visible topic boundaries reviewed; contextual project tasks may remain grouped. No real user or clinical validation.
+person-17,AI assistant,Initial assisted review completed,6,Visible topic boundaries reviewed; contextual project tasks may remain grouped. No real user or clinical validation.
+person-18,AI assistant,Initial assisted review completed,5,Visible topic boundaries reviewed; contextual project tasks may remain grouped. No real user or clinical validation.
+person-19,AI assistant,Initial assisted review completed,2,Visible topic boundaries reviewed; contextual project tasks may remain grouped. No real user or clinical validation.
+person-20,AI assistant,Initial assisted review completed,4,Visible topic boundaries reviewed; contextual project tasks may remain grouped. No real user or clinical validation.
+person-21,AI assistant,Initial assisted review completed,4,Visible topic boundaries reviewed; contextual project tasks may remain grouped. No real user or clinical validation.
+person-22,AI assistant,Initial assisted review completed,0,Visible topic boundaries reviewed; contextual project tasks may remain grouped. No real user or clinical validation.
+person-23,AI assistant,Initial assisted review completed,3,Visible topic boundaries reviewed; contextual project tasks may remain grouped. No real user or clinical validation.
+person-24,AI assistant,Initial assisted review completed,2,Visible topic boundaries reviewed; contextual project tasks may remain grouped. No real user or clinical validation.
+person-25,AI assistant,Initial assisted review completed,2,Visible topic boundaries reviewed; contextual project tasks may remain grouped. No real user or clinical validation.
+person-26,AI assistant,Initial assisted review completed,5,Visible topic boundaries reviewed; contextual project tasks may remain grouped. No real user or clinical validation.
+person-27,AI assistant,Initial assisted review completed,5,Visible topic boundaries reviewed; contextual project tasks may remain grouped. No real user or clinical validation.
+person-28,AI assistant,Initial assisted review completed,2,Visible topic boundaries reviewed; contextual project tasks may remain grouped. No real user or clinical validation.
+person-29,AI assistant,Initial assisted review completed,2,Visible topic boundaries reviewed; contextual project tasks may remain grouped. No real user or clinical validation.
+person-34,AI assistant,Initial assisted review completed,1,Visible topic boundaries reviewed; contextual project tasks may remain grouped. No real user or clinical validation.
+person-35,AI assistant,Initial assisted review completed,2,Visible topic boundaries reviewed; contextual project tasks may remain grouped. No real user or clinical validation.
+person-36,AI assistant,Initial assisted review completed,0,Visible topic boundaries reviewed; contextual project tasks may remain grouped. No real user or clinical validation.
+person-37,AI assistant,Initial assisted review completed,3,Visible topic boundaries reviewed; contextual project tasks may remain grouped. No real user or clinical validation.
+person-38,AI assistant,Initial assisted review completed,3,Visible topic boundaries reviewed; contextual project tasks may remain grouped. No real user or clinical validation.
+person-39,AI assistant,Initial assisted review completed,1,Visible topic boundaries reviewed; contextual project tasks may remain grouped. No real user or clinical validation.
+person-40,AI assistant,Initial assisted review completed,1,Visible topic boundaries reviewed; contextual project tasks may remain grouped. No real user or clinical validation.
+person-09,AI assistant,Initial assisted review completed,5,Visible topic boundaries reviewed; contextual project tasks may remain grouped. No real user or clinical validation.
+person-10,AI assistant,Initial assisted review completed,1,Visible topic boundaries reviewed; contextual project tasks may remain grouped. No real user or clinical validation.
+person-30,AI assistant,Initial assisted review completed,3,Visible topic boundaries reviewed; contextual project tasks may remain grouped. No real user or clinical validation.
+person-31,AI assistant,Initial assisted review completed,5,Visible topic boundaries reviewed; contextual project tasks may remain grouped. No real user or clinical validation.
+person-32,AI assistant,Initial assisted review completed,3,Visible topic boundaries reviewed; contextual project tasks may remain grouped. No real user or clinical validation.
+person-33,AI assistant,Initial assisted review completed,1,Visible topic boundaries reviewed; contextual project tasks may remain grouped. No real user or clinical validation.
+person-41,AI assistant,Initial authored-example review completed,0,"New challenge example. Topic identity, chronology and split reviewed before parameter search."
+person-42,AI assistant,Initial authored-example review completed,0,"New challenge example. Topic identity, chronology and split reviewed before parameter search."
+person-43,AI assistant,Initial authored-example review completed,0,"New challenge example. Topic identity, chronology and split reviewed before parameter search."
+person-44,AI assistant,Initial authored-example review completed,0,"New challenge example. Topic identity, chronology and split reviewed before parameter search."
+person-45,AI assistant,Initial authored-example review completed,0,"New challenge example. Topic identity, chronology and split reviewed before parameter search."
+person-46,AI assistant,Initial authored-example review completed,0,"New challenge example. Topic identity, chronology and split reviewed before parameter search."
+person-47,AI assistant,Initial authored-example review completed,0,"New challenge example. Topic identity, chronology and split reviewed before parameter search."
+person-48,AI assistant,Initial authored-example review completed,0,"New challenge example. Topic identity, chronology and split reviewed before parameter search."
+dataset,Project author,Hybrid review accepted on 2026-12-06,0,"Author confirmed: ""i checked and your review seemed right"". Overall acceptance of review decisions; no separate per-record annotation or agreement measurement claimed."

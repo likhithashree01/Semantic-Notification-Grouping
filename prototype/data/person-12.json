@@ -1,0 +1,523 @@
+{
+ "history_id": "person-12",
+ "date": "2026-11-21",
+ "split": "train",
+ "persona": "Michael Grant: CEO of Routewise (40-person logistics startup), dad of Sophie (15)",
+ "items": [
+  {
+   "id": "person-12-n001",
+   "timestamp": "2026-11-21T07:00:00-05:00",
+   "app": "TeamSnap",
+   "app_type": "school",
+   "sender": "",
+   "title": "TeamSnap",
+   "body": "Tournament Saturday: 8 AM check-in at Rec Center. Bring 2 jerseys.",
+   "semantic": {
+    "group": "g0",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-12-n002",
+   "timestamp": "2026-11-21T07:15:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Karen Liu (CFO)",
+   "title": "Board deck v3",
+   "body": "Updated burn and runway slides. Need your narrative for slide 4 by Tuesday.",
+   "semantic": {
+    "group": "g1",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-12-n003",
+   "timestamp": "2026-11-21T08:05:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Paul Becker (FreshMart)",
+   "title": "Missed deliveries this week",
+   "body": "3 stores got late trucks. We need a fix or we'll review the contract.",
+   "semantic": {
+    "group": "g2",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-12-n004",
+   "timestamp": "2026-11-21T08:20:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Anika Rao (Northgate VC)",
+   "title": "Follow-up from Thursday",
+   "body": "Partners want to see cohort data. Can you share the data room?",
+   "semantic": {
+    "group": "g3",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-12-n005",
+   "timestamp": "2026-11-21T08:30:00-05:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Tina",
+   "title": "#cust-freshmart",
+   "body": "routing bug on the Newark depot, eng is on it",
+   "semantic": {
+    "group": "g4",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-12-n006",
+   "timestamp": "2026-11-21T09:00:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Anniversary 💍",
+   "body": "Sat Nov 28",
+   "semantic": {
+    "group": "g5",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-12-n007",
+   "timestamp": "2026-11-21T09:30:00-05:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Karen",
+   "title": "#exec",
+   "body": "board meeting moved to Dec 2, 10 AM. investors asked for it",
+   "semantic": {
+    "group": "g1",
+    "group_title": "Board",
+    "why": {
+     "terms": [
+      "board"
+     ],
+     "people": [
+      "karen"
+     ],
+     "similarity": 0.307686,
+     "previous_ids": [
+      "person-12-n002"
+     ],
+     "score": 0.707686,
+     "threshold": 0.7,
+     "gap_hours": 2.25
+    }
+   }
+  },
+  {
+   "id": "person-12-n008",
+   "timestamp": "2026-11-21T09:35:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Q4 Board Mtg",
+   "body": "Wed Dec 2 · 10:00 AM – 1:00 PM · HQ",
+   "semantic": {
+    "group": "g6",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-12-n009",
+   "timestamp": "2026-11-21T10:15:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Ace Contractors",
+   "title": "Deck repair quote",
+   "body": "Replacing 12 boards + stain: $3,200. Can start Dec 7.",
+   "semantic": {
+    "group": "g7",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-12-n010",
+   "timestamp": "2026-11-21T11:00:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Northgate partner mtg",
+   "body": "Tue 2:00 PM · Zoom",
+   "semantic": {
+    "group": "g3",
+    "group_title": "Partners",
+    "why": {
+     "terms": [
+      "partner"
+     ],
+     "people": [
+      "northgate"
+     ],
+     "similarity": 0.327806,
+     "previous_ids": [
+      "person-12-n004"
+     ],
+     "score": 0.727806,
+     "threshold": 0.7,
+     "gap_hours": 2.666667
+    }
+   }
+  },
+  {
+   "id": "person-12-n011",
+   "timestamp": "2026-11-21T12:00:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "TechCrunch",
+   "body": "Logistics startups raise record funding in Q3",
+   "semantic": {
+    "group": "g8",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-12-n012",
+   "timestamp": "2026-11-21T12:10:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Sophie",
+   "title": "Sophie 🏐",
+   "body": "dad can you drive me + Ava sat? coach says 7:30",
+   "semantic": {
+    "group": "g9",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-12-n013",
+   "timestamp": "2026-11-21T12:45:00-05:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Tina",
+   "title": "#cust-freshmart",
+   "body": "fix deployed, all trucks on time since 11 AM",
+   "semantic": {
+    "group": "g4",
+    "group_title": "Cust-freshmart",
+    "why": {
+     "terms": [
+      "cust-freshmart"
+     ],
+     "people": [
+      "#cust-freshmart",
+      "tina"
+     ],
+     "similarity": 0.568807,
+     "previous_ids": [
+      "person-12-n005"
+     ],
+     "score": 0.968807,
+     "threshold": 0.7,
+     "gap_hours": 4.25
+    }
+   }
+  },
+  {
+   "id": "person-12-n014",
+   "timestamp": "2026-11-21T13:15:00-05:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Karen",
+   "title": "#exec",
+   "body": "data room is updated with cohorts, sent Anika the link",
+   "semantic": {
+    "group": "g1",
+    "group_title": "Board exec",
+    "why": {
+     "terms": [
+      "exec"
+     ],
+     "people": [
+      "#exec",
+      "karen"
+     ],
+     "similarity": 0.47028,
+     "previous_ids": [
+      "person-12-n002",
+      "person-12-n007"
+     ],
+     "score": 0.87028,
+     "threshold": 0.7,
+     "gap_hours": 3.75
+    }
+   }
+  },
+  {
+   "id": "person-12-n015",
+   "timestamp": "2026-11-21T13:30:00-05:00",
+   "app": "OpenTable",
+   "app_type": "food",
+   "sender": "",
+   "title": "OpenTable",
+   "body": "Your reservation at Lumière for 2 on Sat 7:30 PM is confirmed",
+   "semantic": {
+    "group": "g10",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-12-n016",
+   "timestamp": "2026-11-21T14:00:00-05:00",
+   "app": "Zoom",
+   "app_type": "work",
+   "sender": "",
+   "title": "Zoom",
+   "body": "Paul Becker is waiting in your meeting room",
+   "semantic": {
+    "group": "g11",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-12-n017",
+   "timestamp": "2026-11-21T15:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Canva",
+   "title": "10 pitch deck templates for founders",
+   "body": "Make your next deck in minutes.",
+   "semantic": {
+    "group": "g12",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-12-n018",
+   "timestamp": "2026-11-21T15:20:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "David Shore",
+   "title": "Re: Q4 board",
+   "body": "Can we add 20 min on the Series B timeline?",
+   "semantic": {
+    "group": "g13",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-12-n019",
+   "timestamp": "2026-11-21T16:00:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Ace Contractors",
+   "title": "Ace Contractors",
+   "body": "Hi Michael, just checking you got our quote for the deck",
+   "semantic": {
+    "group": "g7",
+    "group_title": "Deck quote",
+    "why": {
+     "terms": [
+      "deck",
+      "quote"
+     ],
+     "people": [
+      "ace",
+      "contractors"
+     ],
+     "similarity": 0.41514,
+     "previous_ids": [
+      "person-12-n009"
+     ],
+     "score": 0.81514,
+     "threshold": 0.7,
+     "gap_hours": 5.75
+    }
+   }
+  },
+  {
+   "id": "person-12-n020",
+   "timestamp": "2026-11-21T16:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Paul Becker (FreshMart)",
+   "title": "Re: Missed deliveries",
+   "body": "Thanks for the call. Let's check in Friday.",
+   "semantic": {
+    "group": "g2",
+    "group_title": "Missed deliveries",
+    "why": {
+     "terms": [
+      "deliverie",
+      "missed"
+     ],
+     "people": [
+      "becker",
+      "freshmart",
+      "paul"
+     ],
+     "similarity": 0.734785,
+     "previous_ids": [
+      "person-12-n003"
+     ],
+     "score": 1.134785,
+     "threshold": 0.7,
+     "gap_hours": 8.416667
+    }
+   }
+  },
+  {
+   "id": "person-12-n021",
+   "timestamp": "2026-11-21T17:30:00-05:00",
+   "app": "Venmo",
+   "app_type": "finance",
+   "sender": "Coach Lee",
+   "title": "Venmo",
+   "body": "Coach Lee requested $45.00 · tournament fee",
+   "semantic": {
+    "group": "g14",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-12-n022",
+   "timestamp": "2026-11-21T17:40:00-05:00",
+   "app": "DocuSign",
+   "app_type": "work",
+   "sender": "",
+   "title": "DocuSign",
+   "body": "Please sign: Board consent for option grants",
+   "semantic": {
+    "group": "g15",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-12-n023",
+   "timestamp": "2026-11-21T18:00:00-05:00",
+   "app": "LinkedIn",
+   "app_type": "social",
+   "sender": "",
+   "title": "LinkedIn",
+   "body": "You have 4 new connection requests",
+   "semantic": {
+    "group": "g16",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-12-n024",
+   "timestamp": "2026-11-21T18:50:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Claire",
+   "title": "Claire ❤️",
+   "body": "is it this saturday or next? I need to find a sitter 😅",
+   "semantic": {
+    "group": "g17",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-12-n025",
+   "timestamp": "2026-11-21T19:05:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Raj (advisor)",
+   "title": "Raj (advisor)",
+   "body": "heard Northgate is serious. don't take the first term sheet 😉",
+   "semantic": {
+    "group": "g3",
+    "group_title": "Partners",
+    "why": {
+     "terms": [
+      "northgate"
+     ],
+     "people": [
+      "northgate"
+     ],
+     "similarity": 0.338381,
+     "previous_ids": [
+      "person-12-n004",
+      "person-12-n010"
+     ],
+     "score": 0.738381,
+     "threshold": 0.7,
+     "gap_hours": 8.083333
+    }
+   }
+  },
+  {
+   "id": "person-12-n026",
+   "timestamp": "2026-11-21T20:30:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Claire",
+   "title": "Claire ❤️",
+   "body": "did the deck guys send a price?",
+   "semantic": {
+    "group": "g17",
+    "group_title": "Claire",
+    "why": {
+     "terms": [
+      "claire"
+     ],
+     "people": [
+      "claire",
+      "claire ❤️"
+     ],
+     "similarity": 0.444926,
+     "previous_ids": [
+      "person-12-n024"
+     ],
+     "score": 0.844926,
+     "threshold": 0.7,
+     "gap_hours": 1.666667
+    }
+   }
+  },
+  {
+   "id": "person-12-n027",
+   "timestamp": "2026-11-21T21:15:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Sophie",
+   "title": "Sophie 🏐",
+   "body": "also I need knee pads 😬",
+   "semantic": {
+    "group": "g9",
+    "group_title": "Sophie",
+    "why": {
+     "terms": [
+      "sophie"
+     ],
+     "people": [
+      "sophie",
+      "sophie 🏐"
+     ],
+     "similarity": 0.501989,
+     "previous_ids": [
+      "person-12-n012"
+     ],
+     "score": 0.901989,
+     "threshold": 0.7,
+     "gap_hours": 9.083333
+    }
+   }
+  }
+ ]
+}

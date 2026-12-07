@@ -1,0 +1,645 @@
+{
+ "history_id": "person-23",
+ "date": "2026-12-02",
+ "split": "train",
+ "persona": "Patricia Wells: retired teacher and grandmother, library volunteer, runs a book club",
+ "items": [
+  {
+   "id": "person-23-n001",
+   "timestamp": "2026-12-02T07:45:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Emily",
+   "title": "Emily (daughter)",
+   "body": "can the kids sleep over fri? we have the work party",
+   "semantic": {
+    "group": "g0",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-23-n002",
+   "timestamp": "2026-12-02T08:00:00-05:00",
+   "app": "MyChart",
+   "app_type": "health",
+   "sender": "",
+   "title": "MyChart",
+   "body": "Appointment reminder: Dr. Singh, Cardiology, Mon 9:30 AM",
+   "semantic": {
+    "group": "g1",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-23-n003",
+   "timestamp": "2026-12-02T08:25:00-05:00",
+   "app": "Spotify",
+   "app_type": "media",
+   "sender": "",
+   "title": "Spotify",
+   "body": "Try Premium Family free for 1 month",
+   "semantic": {
+    "group": "g2",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-23-n004",
+   "timestamp": "2026-12-02T08:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Patricia's Book Club",
+   "title": "Next meeting",
+   "body": "We meet Thursday at 7 PM at Doris's house. Book: \"The Covenant of Water\".",
+   "semantic": {
+    "group": "g3",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-23-n005",
+   "timestamp": "2026-12-02T09:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Maple Grove Library",
+   "title": "Volunteer schedule",
+   "body": "You're scheduled for story time Tue 10 AM and Fri 2 PM.",
+   "semantic": {
+    "group": "g4",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-23-n006",
+   "timestamp": "2026-12-02T09:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Medicare",
+   "title": "Open enrollment ends Dec 7",
+   "body": "Review your Part D plan for 2027.",
+   "semantic": {
+    "group": "g5",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-23-n007",
+   "timestamp": "2026-12-02T10:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "St. Luke's Church",
+   "title": "Holiday bazaar",
+   "body": "The bazaar is Dec 12. We need bakers and table volunteers.",
+   "semantic": {
+    "group": "g6",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-23-n008",
+   "timestamp": "2026-12-02T10:15:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Doris",
+   "title": "Doris",
+   "body": "can you bring the lemon bars? 🍋",
+   "semantic": {
+    "group": "g3",
+    "group_title": "Doris's",
+    "why": {
+     "terms": [
+      "dori"
+     ],
+     "people": [
+      "doris"
+     ],
+     "similarity": 0.339399,
+     "previous_ids": [
+      "person-23-n004"
+     ],
+     "score": 0.739399,
+     "threshold": 0.7,
+     "gap_hours": 1.75
+    }
+   }
+  },
+  {
+   "id": "person-23-n009",
+   "timestamp": "2026-12-02T10:59:00-05:00",
+   "app": "Starbucks",
+   "app_type": "food",
+   "sender": "",
+   "title": "Starbucks",
+   "body": "Double Star Day! Earn 2x Stars until 2 PM",
+   "semantic": {
+    "group": "g7",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-23-n010",
+   "timestamp": "2026-12-02T10:59:00-05:00",
+   "app": "Instagram",
+   "app_type": "social",
+   "sender": "",
+   "title": "Instagram",
+   "body": "jdev_22 liked your photo",
+   "semantic": {
+    "group": "g8",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-23-n011",
+   "timestamp": "2026-12-02T11:00:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "AP News",
+   "body": "New bestseller list: novels about family",
+   "semantic": {
+    "group": "g9",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-23-n012",
+   "timestamp": "2026-12-02T11:00:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Emily",
+   "title": "Emily (daughter)",
+   "body": "Lily is allergic to peanuts now remember 🥜",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Daughter",
+    "why": {
+     "terms": [
+      "daughter",
+      "emily"
+     ],
+     "people": [
+      "emily",
+      "emily (daughter)"
+     ],
+     "similarity": 0.387174,
+     "previous_ids": [
+      "person-23-n001"
+     ],
+     "score": 0.787174,
+     "threshold": 0.7,
+     "gap_hours": 3.25
+    }
+   }
+  },
+  {
+   "id": "person-23-n013",
+   "timestamp": "2026-12-02T11:19:00-05:00",
+   "app": "Chase",
+   "app_type": "finance",
+   "sender": "",
+   "title": "Chase Fraud Alert",
+   "body": "Did you make a $54.54 purchase at SHELL OIL? Reply YES or NO.",
+   "semantic": {
+    "group": "g10",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-23-n014",
+   "timestamp": "2026-12-02T11:24:00-05:00",
+   "app": "TikTok",
+   "app_type": "social",
+   "sender": "",
+   "title": "TikTok",
+   "body": "kev_runs posted a new video",
+   "semantic": {
+    "group": "g11",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-23-n015",
+   "timestamp": "2026-12-02T11:51:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "NYT",
+   "body": "Opinion: The case for a four-day school week",
+   "semantic": {
+    "group": "g12",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-23-n016",
+   "timestamp": "2026-12-02T11:55:00-05:00",
+   "app": "Target",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Target",
+   "body": "Circle Week starts now: up to 40% off home essentials",
+   "semantic": {
+    "group": "g13",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-23-n017",
+   "timestamp": "2026-12-02T12:04:00-05:00",
+   "app": "Instagram",
+   "app_type": "social",
+   "sender": "",
+   "title": "Instagram",
+   "body": "851094 is your Instagram code.",
+   "semantic": {
+    "group": "g14",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-23-n018",
+   "timestamp": "2026-12-02T12:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Maple Grove Library",
+   "title": "Holiday book sale",
+   "body": "Can you help sort donations Saturday morning?",
+   "semantic": {
+    "group": "g4",
+    "group_title": "Volunteer schedule",
+    "why": {
+     "terms": [],
+     "people": [
+      "grove",
+      "library",
+      "maple"
+     ],
+     "similarity": 0.402141,
+     "previous_ids": [
+      "person-23-n005"
+     ],
+     "score": 0.802141,
+     "threshold": 0.7,
+     "gap_hours": 3.5
+    }
+   }
+  },
+  {
+   "id": "person-23-n019",
+   "timestamp": "2026-12-02T13:00:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Margaret",
+   "title": "Margaret",
+   "body": "Pat, will you run the quilt raffle again this year?",
+   "semantic": {
+    "group": "g15",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-23-n020",
+   "timestamp": "2026-12-02T13:17:00-05:00",
+   "app": "Screen Time",
+   "app_type": "system",
+   "sender": "",
+   "title": "Screen Time",
+   "body": "Your screen time was down 19% last week, averaging 4h 12m a day.",
+   "semantic": {
+    "group": "g16",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-23-n021",
+   "timestamp": "2026-12-02T13:20:00-05:00",
+   "app": "MyChart",
+   "app_type": "health",
+   "sender": "",
+   "title": "MyChart",
+   "body": "Please complete your pre-visit questionnaire",
+   "semantic": {
+    "group": "g17",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-23-n022",
+   "timestamp": "2026-12-02T14:00:00-05:00",
+   "app": "Facebook",
+   "app_type": "social",
+   "sender": "",
+   "title": "Facebook",
+   "body": "4 new posts in \"Maple Grove Book Club\"",
+   "semantic": {
+    "group": "g18",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-23-n023",
+   "timestamp": "2026-12-02T14:30:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "George",
+   "title": "George ❤️",
+   "body": "did you call about the drug plan? the letter says Dec 7",
+   "semantic": {
+    "group": "g19",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-23-n024",
+   "timestamp": "2026-12-02T14:44:00-05:00",
+   "app": "Settings",
+   "app_type": "system",
+   "sender": "",
+   "title": "Software Update",
+   "body": "iOS 27.1 is available. Install tonight?",
+   "semantic": {
+    "group": "g20",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-23-n025",
+   "timestamp": "2026-12-02T15:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Amazon",
+   "title": "Recommended for you: book club picks",
+   "body": "Popular this month.",
+   "semantic": {
+    "group": "g21",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-23-n026",
+   "timestamp": "2026-12-02T15:18:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "The Verge",
+   "body": "Apple announces new accessibility features",
+   "semantic": {
+    "group": "g22",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-23-n027",
+   "timestamp": "2026-12-02T15:20:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Ruth (librarian)",
+   "title": "Ruth",
+   "body": "thank you for story time!! the kids loved the reindeer book",
+   "semantic": {
+    "group": "g23",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-23-n028",
+   "timestamp": "2026-12-02T16:00:00-05:00",
+   "app": "CVS",
+   "app_type": "health",
+   "sender": "",
+   "title": "CVS Pharmacy",
+   "body": "Your prescription (atorvastatin) is ready for pickup",
+   "semantic": {
+    "group": "g24",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-23-n029",
+   "timestamp": "2026-12-02T16:14:00-05:00",
+   "app": "Chase",
+   "app_type": "finance",
+   "sender": "",
+   "title": "Chase",
+   "body": "Your one-time code is 803722. Don't share it with anyone.",
+   "semantic": {
+    "group": "g25",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-23-n030",
+   "timestamp": "2026-12-02T16:45:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "AARP Medicare",
+   "title": "Plan comparison",
+   "body": "Your current plan premium will rise $14/month.",
+   "semantic": {
+    "group": "g5",
+    "group_title": "Plan",
+    "why": {
+     "terms": [
+      "plan"
+     ],
+     "people": [
+      "medicare"
+     ],
+     "similarity": 0.412433,
+     "previous_ids": [
+      "person-23-n006"
+     ],
+     "score": 0.812433,
+     "threshold": 0.7,
+     "gap_hours": 7.25
+    }
+   }
+  },
+  {
+   "id": "person-23-n031",
+   "timestamp": "2026-12-02T17:22:00-05:00",
+   "app": "Weather",
+   "app_type": "system",
+   "sender": "",
+   "title": "Weather",
+   "body": "Rain starting around 4 PM",
+   "semantic": {
+    "group": "g26",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-23-n032",
+   "timestamp": "2026-12-02T17:30:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Joan",
+   "title": "Joan",
+   "body": "I'm only halfway through the book 😅 don't spoil it",
+   "semantic": {
+    "group": "g27",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-23-n033",
+   "timestamp": "2026-12-02T18:15:00-05:00",
+   "app": "FaceTime",
+   "app_type": "sms",
+   "sender": "",
+   "title": "FaceTime",
+   "body": "Missed FaceTime call from Lily",
+   "semantic": {
+    "group": "g28",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-23-n034",
+   "timestamp": "2026-12-02T18:40:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Lily",
+   "title": "Lily",
+   "body": "grandma can we make cookies on friday!!! 🍪",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Daughter",
+    "why": {
+     "terms": [
+      "lily"
+     ],
+     "people": [
+      "lily"
+     ],
+     "similarity": 0.592748,
+     "previous_ids": [
+      "person-23-n001",
+      "person-23-n012"
+     ],
+     "score": 0.992748,
+     "threshold": 0.7,
+     "gap_hours": 7.666667
+    }
+   }
+  },
+  {
+   "id": "person-23-n035",
+   "timestamp": "2026-12-02T19:00:00-05:00",
+   "app": "Netflix",
+   "app_type": "media",
+   "sender": "",
+   "title": "Netflix",
+   "body": "Book adaptations you might like",
+   "semantic": {
+    "group": "g29",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-23-n036",
+   "timestamp": "2026-12-02T19:45:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Book club",
+   "body": "Thu 7:00 PM · Doris's",
+   "semantic": {
+    "group": "g3",
+    "group_title": "Doris's",
+    "why": {
+     "terms": [
+      "book",
+      "dori"
+     ],
+     "people": [
+      "book",
+      "doris"
+     ],
+     "similarity": 0.578846,
+     "previous_ids": [
+      "person-23-n004",
+      "person-23-n008"
+     ],
+     "score": 0.978846,
+     "threshold": 0.7,
+     "gap_hours": 9.5
+    }
+   }
+  },
+  {
+   "id": "person-23-n037",
+   "timestamp": "2026-12-02T19:52:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "AP News",
+   "body": "Storm system brings heavy rain to the Northeast through Friday",
+   "semantic": {
+    "group": "g30",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-23-n038",
+   "timestamp": "2026-12-02T20:00:00-05:00",
+   "app": "Facebook",
+   "app_type": "social",
+   "sender": "",
+   "title": "Facebook",
+   "body": "Margaret invited you to \"St. Luke's Holiday Bazaar\"",
+   "semantic": {
+    "group": "g6",
+    "group_title": "Holiday bazaar",
+    "why": {
+     "terms": [
+      "bazaar",
+      "holiday"
+     ],
+     "people": [
+      "luke"
+     ],
+     "similarity": 0.447453,
+     "previous_ids": [
+      "person-23-n007"
+     ],
+     "score": 0.847453,
+     "threshold": 0.7,
+     "gap_hours": 10.0
+    }
+   }
+  }
+ ]
+}

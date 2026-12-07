@@ -1,0 +1,311 @@
+{
+ "history_id": "person-46",
+ "date": "2026-12-12",
+ "split": "test",
+ "persona": "Amelie Costa: fictional engineer handling two incidents on the same service",
+ "items": [
+  {
+   "id": "person-46-n001",
+   "timestamp": "2026-12-12T10:19:00-05:00",
+   "app": "Photos",
+   "app_type": "system",
+   "sender": "",
+   "title": "Photos",
+   "body": "You have a new memory: \"Fall Weekends\"",
+   "semantic": {
+    "group": "g0",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-46-n002",
+   "timestamp": "2026-12-12T10:25:00-05:00",
+   "app": "DoorDash",
+   "app_type": "food",
+   "sender": "",
+   "title": "DoorDash",
+   "body": "Your DoorDash verification code is 645239",
+   "semantic": {
+    "group": "g1",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-46-n003",
+   "timestamp": "2026-12-12T17:25:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "Reuters",
+   "body": "Oil prices dip as supply concerns ease",
+   "semantic": {
+    "group": "g2",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-46-n004",
+   "timestamp": "2026-12-12T20:29:00-05:00",
+   "app": "LinkedIn",
+   "app_type": "social",
+   "sender": "",
+   "title": "LinkedIn",
+   "body": "sana.k viewed your profile",
+   "semantic": {
+    "group": "g3",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-46-n005",
+   "timestamp": "2026-12-12T23:40:00-05:00",
+   "app": "PagerDuty",
+   "app_type": "work",
+   "sender": "",
+   "title": "INC-601 opened",
+   "body": "Checkout timeout incident INC-601 opened.",
+   "semantic": {
+    "group": "g4",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-46-n006",
+   "timestamp": "2026-12-12T23:45:00-05:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Ops Bot",
+   "title": "#checkout",
+   "body": "INC-601: investigating database saturation.",
+   "semantic": {
+    "group": "g5",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-46-n007",
+   "timestamp": "2026-12-12T23:45:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "Bloomberg",
+   "body": "Chipmaker shares jump on strong earnings forecast",
+   "semantic": {
+    "group": "g6",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-46-n008",
+   "timestamp": "2026-12-12T23:49:00-05:00",
+   "app": "Uber",
+   "app_type": "travel",
+   "sender": "",
+   "title": "Uber",
+   "body": "Save 20% on your next 3 rides this weekend",
+   "semantic": {
+    "group": "g7",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-46-n009",
+   "timestamp": "2026-12-13T00:15:00-05:00",
+   "app": "PagerDuty",
+   "app_type": "work",
+   "sender": "",
+   "title": "INC-601 resolved",
+   "body": "Checkout timeout incident INC-601 resolved.",
+   "semantic": {
+    "group": "g4",
+    "group_title": "INC-601 timeout",
+    "why": {
+     "terms": [
+      "checkout",
+      "inc-601",
+      "incident",
+      "timeout"
+     ],
+     "people": [],
+     "similarity": 0.846099,
+     "previous_ids": [
+      "person-46-n005"
+     ],
+     "score": 0.846099,
+     "threshold": 0.7,
+     "gap_hours": 0.583333
+    }
+   }
+  },
+  {
+   "id": "person-46-n010",
+   "timestamp": "2026-12-13T00:20:00-05:00",
+   "app": "PagerDuty",
+   "app_type": "work",
+   "sender": "",
+   "title": "INC-602 opened",
+   "body": "New checkout incident INC-602: certificate expired.",
+   "semantic": {
+    "group": "g4",
+    "group_title": "Checkout incident",
+    "why": {
+     "terms": [
+      "checkout",
+      "incident",
+      "opened"
+     ],
+     "people": [],
+     "similarity": 0.747602,
+     "previous_ids": [
+      "person-46-n005",
+      "person-46-n009"
+     ],
+     "score": 0.747602,
+     "threshold": 0.7,
+     "gap_hours": 0.083333
+    }
+   }
+  },
+  {
+   "id": "person-46-n011",
+   "timestamp": "2026-12-13T00:25:00-05:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Ops Bot",
+   "title": "#checkout",
+   "body": "INC-602 is a certificate issue, not the earlier database timeout.",
+   "semantic": {
+    "group": "g5",
+    "group_title": "Checkout database",
+    "why": {
+     "terms": [
+      "checkout",
+      "database"
+     ],
+     "people": [
+      "#checkout",
+      "ops"
+     ],
+     "similarity": 0.536457,
+     "previous_ids": [
+      "person-46-n006"
+     ],
+     "score": 0.936457,
+     "threshold": 0.7,
+     "gap_hours": 0.666667
+    }
+   }
+  },
+  {
+   "id": "person-46-n012",
+   "timestamp": "2026-12-13T00:26:00-05:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Ops Bot",
+   "title": "#checkout",
+   "body": "Update for INC-60…",
+   "semantic": {
+    "group": "g5",
+    "group_title": "Checkout database",
+    "why": {
+     "terms": [
+      "checkout"
+     ],
+     "people": [
+      "#checkout",
+      "ops"
+     ],
+     "similarity": 0.724266,
+     "previous_ids": [
+      "person-46-n006",
+      "person-46-n011"
+     ],
+     "score": 1.124266,
+     "threshold": 0.7,
+     "gap_hours": 0.016667
+    }
+   }
+  },
+  {
+   "id": "person-46-n013",
+   "timestamp": "2026-12-13T00:45:00-05:00",
+   "app": "PagerDuty",
+   "app_type": "work",
+   "sender": "",
+   "title": "INC-602 resolved",
+   "body": "Replacement certificate restored checkout for INC-602.",
+   "semantic": {
+    "group": "g4",
+    "group_title": "Checkout incident",
+    "why": {
+     "terms": [
+      "certificate",
+      "checkout",
+      "inc-602",
+      "resolved"
+     ],
+     "people": [],
+     "similarity": 0.732204,
+     "previous_ids": [
+      "person-46-n005",
+      "person-46-n009",
+      "person-46-n010"
+     ],
+     "score": 0.732204,
+     "threshold": 0.7,
+     "gap_hours": 0.416667
+    }
+   }
+  },
+  {
+   "id": "person-46-n014",
+   "timestamp": "2026-12-13T02:08:00-05:00",
+   "app": "DoorDash",
+   "app_type": "food",
+   "sender": "",
+   "title": "DoorDash",
+   "body": "$0 delivery fee on orders over $15 tonight",
+   "semantic": {
+    "group": "g8",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-46-n015",
+   "timestamp": "2026-12-13T08:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Operations",
+   "title": "INC-601 summary",
+   "body": "Postmortem for INC-601 is ready for comments.",
+   "semantic": {
+    "group": "g9",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-46-n016",
+   "timestamp": "2026-12-13T09:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Training Team",
+   "title": "Incident writing class",
+   "body": "Learn to write incident reports at next month's workshop.",
+   "semantic": {
+    "group": "g10",
+    "group_title": null,
+    "why": null
+   }
+  }
+ ]
+}

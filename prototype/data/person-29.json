@@ -1,0 +1,682 @@
+{
+ "history_id": "person-29",
+ "date": "2026-12-08",
+ "split": "train",
+ "persona": "Sofia Rossi: hotel front desk manager and evening art student",
+ "items": [
+  {
+   "id": "person-29-n001",
+   "timestamp": "2026-12-08T06:15:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Jada",
+   "title": "Jada",
+   "body": "car won't start, gonna be 30 min late 😩",
+   "semantic": {
+    "group": "g0",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-29-n002",
+   "timestamp": "2026-12-08T06:30:00-05:00",
+   "app": "Teams",
+   "app_type": "chat",
+   "sender": "Marco",
+   "title": "Front Desk",
+   "body": "I'll cover until Jada gets in",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Jada",
+    "why": {
+     "terms": [
+      "jada"
+     ],
+     "people": [
+      "jada"
+     ],
+     "similarity": 0.487301,
+     "previous_ids": [
+      "person-29-n001"
+     ],
+     "score": 0.887301,
+     "threshold": 0.7,
+     "gap_hours": 0.25
+    }
+   }
+  },
+  {
+   "id": "person-29-n003",
+   "timestamp": "2026-12-08T07:16:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "The Verge",
+   "body": "Apple announces new accessibility features",
+   "semantic": {
+    "group": "g1",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-29-n004",
+   "timestamp": "2026-12-08T07:32:00-05:00",
+   "app": "Instagram",
+   "app_type": "social",
+   "sender": "",
+   "title": "Instagram",
+   "body": "nyc.eats liked your photo",
+   "semantic": {
+    "group": "g2",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-29-n005",
+   "timestamp": "2026-12-08T07:36:00-05:00",
+   "app": "Instagram",
+   "app_type": "social",
+   "sender": "",
+   "title": "Instagram",
+   "body": "411688 is your Instagram code.",
+   "semantic": {
+    "group": "g3",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-29-n006",
+   "timestamp": "2026-12-08T07:45:00-05:00",
+   "app": "Outlook",
+   "app_type": "email",
+   "sender": "Sales Team",
+   "title": "Group block: Bell Wedding",
+   "body": "40 rooms Dec 18–20. Need a rooming list by Friday.",
+   "semantic": {
+    "group": "g4",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-29-n007",
+   "timestamp": "2026-12-08T07:59:00-05:00",
+   "app": "Uber Eats",
+   "app_type": "food",
+   "sender": "",
+   "title": "Uber Eats",
+   "body": "Hungry? Get $10 off your next order",
+   "semantic": {
+    "group": "g5",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-29-n008",
+   "timestamp": "2026-12-08T08:00:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "Skift",
+   "body": "Hotel bookings surge for the holiday season",
+   "semantic": {
+    "group": "g6",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-29-n009",
+   "timestamp": "2026-12-08T08:31:00-05:00",
+   "app": "Target",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Target",
+   "body": "Circle Week starts now: up to 40% off home essentials",
+   "semantic": {
+    "group": "g7",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-29-n010",
+   "timestamp": "2026-12-08T09:00:00-05:00",
+   "app": "Canvas",
+   "app_type": "task",
+   "sender": "ART 140",
+   "title": "ART 140 Painting I",
+   "body": "Final critique Thursday 6 PM. Bring 3 finished pieces.",
+   "semantic": {
+    "group": "g8",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-29-n011",
+   "timestamp": "2026-12-08T09:55:00-05:00",
+   "app": "Starbucks",
+   "app_type": "food",
+   "sender": "",
+   "title": "Starbucks",
+   "body": "Double Star Day! Earn 2x Stars until 2 PM",
+   "semantic": {
+    "group": "g9",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-29-n012",
+   "timestamp": "2026-12-08T10:15:00-05:00",
+   "app": "Blick",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Blick Art",
+   "body": "Order shipped: 3 canvases + 5 oil paints",
+   "semantic": {
+    "group": "g8",
+    "group_title": "ART",
+    "why": {
+     "terms": [
+      "art"
+     ],
+     "people": [
+      "art"
+     ],
+     "similarity": 0.44862,
+     "previous_ids": [
+      "person-29-n010"
+     ],
+     "score": 0.84862,
+     "threshold": 0.7,
+     "gap_hours": 1.25
+    }
+   }
+  },
+  {
+   "id": "person-29-n013",
+   "timestamp": "2026-12-08T10:30:00-05:00",
+   "app": "Outlook",
+   "app_type": "email",
+   "sender": "Laura Bell",
+   "title": "Re: Group block",
+   "body": "Rooming list attached. Can 2 rooms be accessible?",
+   "semantic": {
+    "group": "g4",
+    "group_title": "Block rooming",
+    "why": {
+     "terms": [
+      "block",
+      "group",
+      "list",
+      "room",
+      "rooming"
+     ],
+     "people": [
+      "bell"
+     ],
+     "similarity": 0.524102,
+     "previous_ids": [
+      "person-29-n006"
+     ],
+     "score": 0.924102,
+     "threshold": 0.7,
+     "gap_hours": 2.75
+    }
+   }
+  },
+  {
+   "id": "person-29-n014",
+   "timestamp": "2026-12-08T11:00:00-05:00",
+   "app": "Homebase",
+   "app_type": "work",
+   "sender": "",
+   "title": "Homebase",
+   "body": "3 shifts uncovered next week",
+   "semantic": {
+    "group": "g10",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-29-n015",
+   "timestamp": "2026-12-08T11:44:00-05:00",
+   "app": "Chase",
+   "app_type": "finance",
+   "sender": "",
+   "title": "Chase",
+   "body": "Your one-time code is 627641. Don't share it with anyone.",
+   "semantic": {
+    "group": "g11",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-29-n016",
+   "timestamp": "2026-12-08T12:00:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Luca",
+   "title": "Luca",
+   "body": "landing friday 6pm, can I crash with you for a week? 🙏",
+   "semantic": {
+    "group": "g12",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-29-n017",
+   "timestamp": "2026-12-08T12:10:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Mamma",
+   "title": "Famiglia Rossi",
+   "body": "Sofia aiuta Luca, è la prima volta a New York ❤️",
+   "semantic": {
+    "group": "g12",
+    "group_title": "Luca",
+    "why": {
+     "terms": [
+      "luca"
+     ],
+     "people": [
+      "luca"
+     ],
+     "similarity": 0.413338,
+     "previous_ids": [
+      "person-29-n016"
+     ],
+     "score": 0.813338,
+     "threshold": 0.7,
+     "gap_hours": 0.166667
+    }
+   }
+  },
+  {
+   "id": "person-29-n018",
+   "timestamp": "2026-12-08T12:55:00-05:00",
+   "app": "Spotify",
+   "app_type": "media",
+   "sender": "",
+   "title": "Spotify",
+   "body": "Try Premium Family free for 1 month",
+   "semantic": {
+    "group": "g13",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-29-n019",
+   "timestamp": "2026-12-08T13:00:00-05:00",
+   "app": "Teams",
+   "app_type": "chat",
+   "sender": "Marco",
+   "title": "Front Desk",
+   "body": "flagged 2 ADA rooms for the Bell wedding, 204 and 206",
+   "semantic": {
+    "group": "g4",
+    "group_title": "Rooms rooming",
+    "why": {
+     "terms": [
+      "bell",
+      "room",
+      "wedding"
+     ],
+     "people": [
+      "bell"
+     ],
+     "similarity": 0.594687,
+     "previous_ids": [
+      "person-29-n006",
+      "person-29-n013"
+     ],
+     "score": 0.994687,
+     "threshold": 0.7,
+     "gap_hours": 2.5
+    }
+   }
+  },
+  {
+   "id": "person-29-n020",
+   "timestamp": "2026-12-08T13:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Expedia Partner Central",
+   "title": "Boost your hotel rankings",
+   "body": "Tips for the holidays.",
+   "semantic": {
+    "group": "g14",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-29-n021",
+   "timestamp": "2026-12-08T13:34:00-05:00",
+   "app": "Weather",
+   "app_type": "system",
+   "sender": "",
+   "title": "Weather",
+   "body": "Rain starting around 4 PM",
+   "semantic": {
+    "group": "g15",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-29-n022",
+   "timestamp": "2026-12-08T14:30:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Leah",
+   "title": "ART 140 crew 🎨",
+   "body": "anyone have extra cadmium red? I'm out",
+   "semantic": {
+    "group": "g16",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-29-n023",
+   "timestamp": "2026-12-08T14:40:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Tom",
+   "title": "ART 140 crew 🎨",
+   "body": "I'll bring mine thursday",
+   "semantic": {
+    "group": "g16",
+    "group_title": "ART 140",
+    "why": {
+     "terms": [
+      "140",
+      "art",
+      "crew"
+     ],
+     "people": [
+      "art 140 crew 🎨"
+     ],
+     "similarity": 0.603155,
+     "previous_ids": [
+      "person-29-n022"
+     ],
+     "score": 1.003155,
+     "threshold": 0.7,
+     "gap_hours": 0.166667
+    }
+   }
+  },
+  {
+   "id": "person-29-n024",
+   "timestamp": "2026-12-08T14:48:00-05:00",
+   "app": "Screen Time",
+   "app_type": "system",
+   "sender": "",
+   "title": "Screen Time",
+   "body": "Your screen time was down 26% last week, averaging 4h 12m a day.",
+   "semantic": {
+    "group": "g17",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-29-n025",
+   "timestamp": "2026-12-08T15:30:00-05:00",
+   "app": "UPS",
+   "app_type": "delivery",
+   "sender": "",
+   "title": "UPS",
+   "body": "Out for delivery: Blick Art Materials",
+   "semantic": {
+    "group": "g8",
+    "group_title": "ART",
+    "why": {
+     "terms": [
+      "art"
+     ],
+     "people": [
+      "art"
+     ],
+     "similarity": 0.5189,
+     "previous_ids": [
+      "person-29-n010",
+      "person-29-n012"
+     ],
+     "score": 0.9189,
+     "threshold": 0.7,
+     "gap_hours": 5.25
+    }
+   }
+  },
+  {
+   "id": "person-29-n026",
+   "timestamp": "2026-12-08T16:20:00-05:00",
+   "app": "Opera PMS",
+   "app_type": "work",
+   "sender": "",
+   "title": "Opera PMS",
+   "body": "Group \"BELL1218\" updated: 40 rooms, 2 ADA",
+   "semantic": {
+    "group": "g18",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-29-n027",
+   "timestamp": "2026-12-08T17:26:00-05:00",
+   "app": "Chase",
+   "app_type": "finance",
+   "sender": "",
+   "title": "Chase Fraud Alert",
+   "body": "Did you make a $61.62 purchase at SHELL OIL? Reply YES or NO.",
+   "semantic": {
+    "group": "g19",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-29-n028",
+   "timestamp": "2026-12-08T17:30:00-05:00",
+   "app": "Homebase",
+   "app_type": "work",
+   "sender": "",
+   "title": "Homebase",
+   "body": "Ellie picked up Thu 3–11 PM",
+   "semantic": {
+    "group": "g20",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-29-n029",
+   "timestamp": "2026-12-08T17:44:00-05:00",
+   "app": "Settings",
+   "app_type": "system",
+   "sender": "",
+   "title": "Software Update",
+   "body": "iOS 27.1 is available. Install tonight?",
+   "semantic": {
+    "group": "g21",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-29-n030",
+   "timestamp": "2026-12-08T18:02:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "NYT",
+   "body": "Opinion: The case for a four-day school week",
+   "semantic": {
+    "group": "g22",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-29-n031",
+   "timestamp": "2026-12-08T18:40:00-05:00",
+   "app": "UPS",
+   "app_type": "delivery",
+   "sender": "",
+   "title": "UPS",
+   "body": "Delivered to front desk",
+   "semantic": {
+    "group": "g23",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-29-n032",
+   "timestamp": "2026-12-08T19:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "MoMA",
+   "title": "New painting exhibit opens Friday",
+   "body": "Members preview.",
+   "semantic": {
+    "group": "g24",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-29-n033",
+   "timestamp": "2026-12-08T19:04:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "Newsday",
+   "body": "LIRR delays expected this weekend for track work",
+   "semantic": {
+    "group": "g25",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-29-n034",
+   "timestamp": "2026-12-08T19:26:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "AP News",
+   "body": "Storm system brings heavy rain to the Northeast through Friday",
+   "semantic": {
+    "group": "g26",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-29-n035",
+   "timestamp": "2026-12-08T19:30:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Luca",
+   "title": "Luca",
+   "body": "found an apartment viewing for monday in bushwick!",
+   "semantic": {
+    "group": "g12",
+    "group_title": "Luca",
+    "why": {
+     "terms": [
+      "luca"
+     ],
+     "people": [
+      "luca",
+      "luca"
+     ],
+     "similarity": 0.595163,
+     "previous_ids": [
+      "person-29-n016",
+      "person-29-n017"
+     ],
+     "score": 0.995163,
+     "threshold": 0.7,
+     "gap_hours": 7.333333
+    }
+   }
+  },
+  {
+   "id": "person-29-n036",
+   "timestamp": "2026-12-08T20:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Prof. Alvarez",
+   "title": "Your still life",
+   "body": "Great improvement. Try a darker background before critique.",
+   "semantic": {
+    "group": "g27",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-29-n037",
+   "timestamp": "2026-12-08T21:44:00-05:00",
+   "app": "TikTok",
+   "app_type": "social",
+   "sender": "",
+   "title": "TikTok",
+   "body": "kev_runs posted a new video",
+   "semantic": {
+    "group": "g28",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-29-n038",
+   "timestamp": "2026-12-08T21:45:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Leah",
+   "title": "ART 140 crew 🎨",
+   "body": "sofia u want to paint at the studio wed night?",
+   "semantic": {
+    "group": "g16",
+    "group_title": "ART 140",
+    "why": {
+     "terms": [
+      "140",
+      "art",
+      "crew"
+     ],
+     "people": [
+      "art 140 crew 🎨",
+      "leah"
+     ],
+     "similarity": 0.643417,
+     "previous_ids": [
+      "person-29-n022",
+      "person-29-n023"
+     ],
+     "score": 1.043417,
+     "threshold": 0.7,
+     "gap_hours": 7.083333
+    }
+   }
+  }
+ ]
+}

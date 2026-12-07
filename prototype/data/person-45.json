@@ -1,0 +1,163 @@
+{
+ "history_id": "person-45",
+ "date": "2026-12-11",
+ "split": "test",
+ "persona": "Tomas Reed: fictional translator coordinating a museum visit and a parcel",
+ "items": [
+  {
+   "id": "person-45-n001",
+   "timestamp": "2026-12-11T18:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Museo Central",
+   "title": "Visita M55",
+   "body": "Tu visita accesible M55 es mañana a las 10:00.",
+   "semantic": {
+    "group": "g0",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-45-n002",
+   "timestamp": "2026-12-11T18:15:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Museo Central",
+   "title": "M55 access",
+   "body": "Your accessible museum tour M55 uses the east entrance.",
+   "semantic": {
+    "group": "g0",
+    "group_title": "M55",
+    "why": {
+     "terms": [
+      "m55"
+     ],
+     "people": [
+      "central",
+      "museo"
+     ],
+     "similarity": 0.407585,
+     "previous_ids": [
+      "person-45-n001"
+     ],
+     "score": 0.807585,
+     "threshold": 0.7,
+     "gap_hours": 0.25
+    }
+   }
+  },
+  {
+   "id": "person-45-n003",
+   "timestamp": "2026-12-11T19:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Book Dispatch",
+   "title": "D56 shipped",
+   "body": "Your bilingual dictionary parcel D56 has shipped.",
+   "semantic": {
+    "group": "g1",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-45-n004",
+   "timestamp": "2026-12-11T19:20:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Demo sandbox",
+   "title": "HTML sample",
+   "body": "<script>alert('sample')</script> is text in this notification.",
+   "semantic": {
+    "group": "g2",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-45-n005",
+   "timestamp": "2026-12-11T20:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Museum Friends",
+   "title": "Donation drive",
+   "body": "Annual fund donations close next month.",
+   "semantic": {
+    "group": "g3",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-45-n006",
+   "timestamp": "2026-12-12T08:46:00-05:00",
+   "app": "DoorDash",
+   "app_type": "food",
+   "sender": "",
+   "title": "DoorDash",
+   "body": "$0 delivery fee on orders over $15 tonight",
+   "semantic": {
+    "group": "g4",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-45-n007",
+   "timestamp": "2026-12-12T09:00:00-05:00",
+   "app": "USPS",
+   "app_type": "delivery",
+   "sender": "",
+   "title": "D56 delivered",
+   "body": "Dictionary parcel D56 delivered to locker 8.",
+   "semantic": {
+    "group": "g5",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-45-n008",
+   "timestamp": "2026-12-12T09:30:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "M55 museum tour",
+   "body": "Starts at 10:00; enter from the east.",
+   "semantic": {
+    "group": "g6",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-45-n009",
+   "timestamp": "2026-12-12T09:35:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Ana",
+   "title": "Museum M55",
+   "body": "Nos vemos en la entrada este para M55.",
+   "semantic": {
+    "group": "g0",
+    "group_title": "M55 museum",
+    "why": {
+     "terms": [
+      "m55",
+      "museum"
+     ],
+     "people": [],
+     "similarity": 0.717224,
+     "previous_ids": [
+      "person-45-n001",
+      "person-45-n002"
+     ],
+     "score": 0.717224,
+     "threshold": 0.7,
+     "gap_hours": 15.333333
+    }
+   }
+  }
+ ]
+}

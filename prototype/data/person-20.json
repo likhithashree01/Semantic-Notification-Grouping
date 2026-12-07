@@ -1,0 +1,859 @@
+{
+ "history_id": "person-20",
+ "date": "2026-11-29",
+ "split": "train",
+ "persona": "Ibrahim Yusuf: rideshare driver who studies nursing at night school, dad of a toddler",
+ "items": [
+  {
+   "id": "person-20-n001",
+   "timestamp": "2026-11-29T06:00:00-05:00",
+   "app": "Uber",
+   "app_type": "travel",
+   "sender": "",
+   "title": "Uber Driver",
+   "body": "Surge pricing near JFK: 1.8x until 8 AM",
+   "semantic": {
+    "group": "g0",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-20-n002",
+   "timestamp": "2026-11-29T07:10:00-05:00",
+   "app": "Brightwheel",
+   "app_type": "school",
+   "sender": "",
+   "title": "Brightwheel",
+   "body": "Amina was checked in at 7:08 AM by Ibrahim",
+   "semantic": {
+    "group": "g1",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-20-n003",
+   "timestamp": "2026-11-29T07:30:00-05:00",
+   "app": "Canvas",
+   "app_type": "task",
+   "sender": "NUR 210",
+   "title": "NUR 210 Pharmacology",
+   "body": "Exam 4 (cardiac drugs) is Tuesday 6 PM.",
+   "semantic": {
+    "group": "g2",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-20-n004",
+   "timestamp": "2026-11-29T07:38:00-05:00",
+   "app": "Spotify",
+   "app_type": "media",
+   "sender": "",
+   "title": "Spotify",
+   "body": "Try Premium Family free for 1 month",
+   "semantic": {
+    "group": "g3",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-20-n005",
+   "timestamp": "2026-11-29T08:10:00-05:00",
+   "app": "Weather",
+   "app_type": "system",
+   "sender": "",
+   "title": "Weather",
+   "body": "Rain starting around 4 PM",
+   "semantic": {
+    "group": "g4",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-20-n006",
+   "timestamp": "2026-11-29T08:15:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Ali (cousin)",
+   "title": "Ali",
+   "body": "that check engine light is prob the O2 sensor, my guy can look",
+   "semantic": {
+    "group": "g5",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-20-n007",
+   "timestamp": "2026-11-29T08:40:00-05:00",
+   "app": "Uber",
+   "app_type": "travel",
+   "sender": "",
+   "title": "Uber Driver",
+   "body": "You completed 6 trips this morning · $112.40",
+   "semantic": {
+    "group": "g6",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-20-n008",
+   "timestamp": "2026-11-29T09:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Clinical Coordinator",
+   "title": "Rotation schedule",
+   "body": "Your clinical at St. Mary's starts Dec 7, Mon/Wed 7 AM – 3 PM.",
+   "semantic": {
+    "group": "g7",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-20-n009",
+   "timestamp": "2026-11-29T09:16:00-05:00",
+   "app": "Chase",
+   "app_type": "finance",
+   "sender": "",
+   "title": "Chase",
+   "body": "Your one-time code is 395049. Don't share it with anyone.",
+   "semantic": {
+    "group": "g8",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-20-n010",
+   "timestamp": "2026-11-29T09:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Bronx Realty",
+   "title": "Rent due Dec 1",
+   "body": "Your December rent of $1,650 is due.",
+   "semantic": {
+    "group": "g9",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-20-n011",
+   "timestamp": "2026-11-29T10:00:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Imam Khalid",
+   "title": "Masjid Volunteers",
+   "body": "community dinner saturday, need drivers for the seniors 🙏",
+   "semantic": {
+    "group": "g10",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-20-n012",
+   "timestamp": "2026-11-29T10:20:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Yusuf",
+   "title": "Masjid Volunteers",
+   "body": "I can drive 3 people",
+   "semantic": {
+    "group": "g10",
+    "group_title": "Masjid Volunteers",
+    "why": {
+     "terms": [
+      "masjid",
+      "volunteer"
+     ],
+     "people": [
+      "masjid volunteers"
+     ],
+     "similarity": 0.723841,
+     "previous_ids": [
+      "person-20-n011"
+     ],
+     "score": 1.123841,
+     "threshold": 0.7,
+     "gap_hours": 0.333333
+    }
+   }
+  },
+  {
+   "id": "person-20-n013",
+   "timestamp": "2026-11-29T10:40:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Fast Lane Auto",
+   "title": "Fast Lane Auto",
+   "body": "We can see your Camry Monday 9 AM. Reply Y to confirm.",
+   "semantic": {
+    "group": "g11",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-20-n014",
+   "timestamp": "2026-11-29T10:57:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "Newsday",
+   "body": "LIRR delays expected this weekend for track work",
+   "semantic": {
+    "group": "g12",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-20-n015",
+   "timestamp": "2026-11-29T11:00:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "NY1",
+   "body": "Ride share drivers rally for higher pay",
+   "semantic": {
+    "group": "g13",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-20-n016",
+   "timestamp": "2026-11-29T11:08:00-05:00",
+   "app": "Starbucks",
+   "app_type": "food",
+   "sender": "",
+   "title": "Starbucks",
+   "body": "Double Star Day! Earn 2x Stars until 2 PM",
+   "semantic": {
+    "group": "g14",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-20-n017",
+   "timestamp": "2026-11-29T11:20:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "St. Mary's HR",
+   "title": "Badge photo + TB test",
+   "body": "Please upload your TB results before Dec 3.",
+   "semantic": {
+    "group": "g7",
+    "group_title": "Rotation schedule",
+    "why": {
+     "terms": [],
+     "people": [
+      "mary"
+     ],
+     "similarity": 0.307013,
+     "previous_ids": [
+      "person-20-n008"
+     ],
+     "score": 0.707013,
+     "threshold": 0.7,
+     "gap_hours": 2.333333
+    }
+   }
+  },
+  {
+   "id": "person-20-n018",
+   "timestamp": "2026-11-29T12:00:00-05:00",
+   "app": "Uber",
+   "app_type": "travel",
+   "sender": "",
+   "title": "Uber Driver",
+   "body": "Your vehicle inspection expires in 10 days",
+   "semantic": {
+    "group": "g15",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-20-n019",
+   "timestamp": "2026-11-29T12:30:00-05:00",
+   "app": "Brightwheel",
+   "app_type": "school",
+   "sender": "",
+   "title": "Brightwheel",
+   "body": "Amina ate all her lunch and napped 1h 40m 😴",
+   "semantic": {
+    "group": "g16",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-20-n020",
+   "timestamp": "2026-11-29T12:52:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "NYT",
+   "body": "Opinion: The case for a four-day school week",
+   "semantic": {
+    "group": "g17",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-20-n021",
+   "timestamp": "2026-11-29T13:15:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Gloria",
+   "title": "NUR 210 study 💉",
+   "body": "can someone explain digoxin toxicity again 😩",
+   "semantic": {
+    "group": "g18",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-20-n022",
+   "timestamp": "2026-11-29T13:30:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Tunde",
+   "title": "NUR 210 study 💉",
+   "body": "low K makes it worse, that's the main thing",
+   "semantic": {
+    "group": "g18",
+    "group_title": "NUR 210",
+    "why": {
+     "terms": [
+      "210",
+      "nur",
+      "study"
+     ],
+     "people": [
+      "nur 210 study 💉"
+     ],
+     "similarity": 0.38936,
+     "previous_ids": [
+      "person-20-n021"
+     ],
+     "score": 0.78936,
+     "threshold": 0.7,
+     "gap_hours": 0.25
+    }
+   }
+  },
+  {
+   "id": "person-20-n023",
+   "timestamp": "2026-11-29T13:46:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "AP News",
+   "body": "Storm system brings heavy rain to the Northeast through Friday",
+   "semantic": {
+    "group": "g19",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-20-n024",
+   "timestamp": "2026-11-29T13:59:00-05:00",
+   "app": "Instagram",
+   "app_type": "social",
+   "sender": "",
+   "title": "Instagram",
+   "body": "723912 is your Instagram code.",
+   "semantic": {
+    "group": "g20",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-20-n025",
+   "timestamp": "2026-11-29T14:10:00-05:00",
+   "app": "MyChart",
+   "app_type": "health",
+   "sender": "",
+   "title": "MyChart",
+   "body": "Your TB test results are available",
+   "semantic": {
+    "group": "g21",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-20-n026",
+   "timestamp": "2026-11-29T14:15:00-05:00",
+   "app": "Todoist",
+   "app_type": "task",
+   "sender": "",
+   "title": "School",
+   "body": "Upload TB results to St. Mary's portal",
+   "semantic": {
+    "group": "g7",
+    "group_title": "Upload results",
+    "why": {
+     "terms": [
+      "mary",
+      "result",
+      "upload"
+     ],
+     "people": [
+      "mary"
+     ],
+     "similarity": 0.555921,
+     "previous_ids": [
+      "person-20-n008",
+      "person-20-n017"
+     ],
+     "score": 0.955921,
+     "threshold": 0.7,
+     "gap_hours": 2.916667
+    }
+   }
+  },
+  {
+   "id": "person-20-n027",
+   "timestamp": "2026-11-29T14:36:00-05:00",
+   "app": "Uber Eats",
+   "app_type": "food",
+   "sender": "",
+   "title": "Uber Eats",
+   "body": "Hungry? Get $10 off your next order",
+   "semantic": {
+    "group": "g22",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-20-n028",
+   "timestamp": "2026-11-29T15:45:00-05:00",
+   "app": "Brightwheel",
+   "app_type": "school",
+   "sender": "Ms. Lopez",
+   "title": "Brightwheel",
+   "body": "Amina has a slight fever (100.1). Please pick up within the hour.",
+   "semantic": {
+    "group": "g23",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-20-n029",
+   "timestamp": "2026-11-29T15:50:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Hawa",
+   "title": "Hawa ❤️",
+   "body": "daycare called me too. can you get her? I'm at work till 6",
+   "semantic": {
+    "group": "g24",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-20-n030",
+   "timestamp": "2026-11-29T16:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Kaplan Nursing",
+   "title": "NCLEX prep sale",
+   "body": "Save 25% this week.",
+   "semantic": {
+    "group": "g25",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-20-n031",
+   "timestamp": "2026-11-29T16:00:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "The Verge",
+   "body": "Apple announces new accessibility features",
+   "semantic": {
+    "group": "g26",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-20-n032",
+   "timestamp": "2026-11-29T16:30:00-05:00",
+   "app": "Brightwheel",
+   "app_type": "school",
+   "sender": "",
+   "title": "Brightwheel",
+   "body": "Amina was checked out at 4:28 PM by Ibrahim",
+   "semantic": {
+    "group": "g1",
+    "group_title": "Amina Ibrahim",
+    "why": {
+     "terms": [
+      "amina",
+      "checked",
+      "ibrahim"
+     ],
+     "people": [],
+     "similarity": 0.970729,
+     "previous_ids": [
+      "person-20-n002"
+     ],
+     "score": 0.970729,
+     "threshold": 0.7,
+     "gap_hours": 9.333333
+    }
+   }
+  },
+  {
+   "id": "person-20-n033",
+   "timestamp": "2026-11-29T17:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Uber",
+   "title": "Weekly earnings summary",
+   "body": "You earned $864.20 this week across 41 trips.",
+   "semantic": {
+    "group": "g6",
+    "group_title": "Trips",
+    "why": {
+     "terms": [
+      "trip"
+     ],
+     "people": [
+      "uber"
+     ],
+     "similarity": 0.625846,
+     "previous_ids": [
+      "person-20-n007"
+     ],
+     "score": 1.025846,
+     "threshold": 0.7,
+     "gap_hours": 8.833333
+    }
+   }
+  },
+  {
+   "id": "person-20-n034",
+   "timestamp": "2026-11-29T18:05:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Ali (cousin)",
+   "title": "Ali",
+   "body": "yo the inspection place on 5th is open sunday, $40",
+   "semantic": {
+    "group": "g5",
+    "group_title": "Ali",
+    "why": {
+     "terms": [
+      "ali"
+     ],
+     "people": [
+      "ali",
+      "ali",
+      "cousin"
+     ],
+     "similarity": 0.336273,
+     "previous_ids": [
+      "person-20-n006"
+     ],
+     "score": 0.736273,
+     "threshold": 0.7,
+     "gap_hours": 9.833333
+    }
+   }
+  },
+  {
+   "id": "person-20-n035",
+   "timestamp": "2026-11-29T19:00:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Fast Lane Auto",
+   "title": "Fast Lane Auto",
+   "body": "Reminder: Camry appointment Monday 9 AM",
+   "semantic": {
+    "group": "g11",
+    "group_title": "Camry",
+    "why": {
+     "terms": [
+      "auto",
+      "camry",
+      "fast",
+      "lane"
+     ],
+     "people": [
+      "auto",
+      "fast",
+      "fast lane auto",
+      "lane"
+     ],
+     "similarity": 0.867336,
+     "previous_ids": [
+      "person-20-n013"
+     ],
+     "score": 1.267336,
+     "threshold": 0.7,
+     "gap_hours": 8.333333
+    }
+   }
+  },
+  {
+   "id": "person-20-n036",
+   "timestamp": "2026-11-29T19:24:00-05:00",
+   "app": "Screen Time",
+   "app_type": "system",
+   "sender": "",
+   "title": "Screen Time",
+   "body": "Your screen time was down 43% last week, averaging 4h 12m a day.",
+   "semantic": {
+    "group": "g27",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-20-n037",
+   "timestamp": "2026-11-29T19:30:00-05:00",
+   "app": "Zelle",
+   "app_type": "finance",
+   "sender": "",
+   "title": "Zelle",
+   "body": "Payment of $1,650.00 to Bronx Realty sent",
+   "semantic": {
+    "group": "g9",
+    "group_title": "650",
+    "why": {
+     "terms": [
+      "650"
+     ],
+     "people": [
+      "bronx",
+      "realty"
+     ],
+     "similarity": 0.337174,
+     "previous_ids": [
+      "person-20-n010"
+     ],
+     "score": 0.737174,
+     "threshold": 0.7,
+     "gap_hours": 10.0
+    }
+   }
+  },
+  {
+   "id": "person-20-n038",
+   "timestamp": "2026-11-29T19:31:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Bronx Realty",
+   "title": "Payment received",
+   "body": "Thank you, your December rent was received.",
+   "semantic": {
+    "group": "g9",
+    "group_title": "December 650",
+    "why": {
+     "terms": [
+      "december",
+      "payment",
+      "rent"
+     ],
+     "people": [
+      "bronx",
+      "realty"
+     ],
+     "similarity": 0.673871,
+     "previous_ids": [
+      "person-20-n010",
+      "person-20-n037"
+     ],
+     "score": 1.073871,
+     "threshold": 0.7,
+     "gap_hours": 0.016667
+    }
+   }
+  },
+  {
+   "id": "person-20-n039",
+   "timestamp": "2026-11-29T19:57:00-05:00",
+   "app": "TikTok",
+   "app_type": "social",
+   "sender": "",
+   "title": "TikTok",
+   "body": "jdev_22 posted a new video",
+   "semantic": {
+    "group": "g28",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-20-n040",
+   "timestamp": "2026-11-29T20:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Jiffy Lube",
+   "title": "Check engine light on?",
+   "body": "Free diagnostic this week.",
+   "semantic": {
+    "group": "g29",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-20-n041",
+   "timestamp": "2026-11-29T20:25:00-05:00",
+   "app": "Target",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Target",
+   "body": "Circle Week starts now: up to 40% off home essentials",
+   "semantic": {
+    "group": "g30",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-20-n042",
+   "timestamp": "2026-11-29T20:39:00-05:00",
+   "app": "Instagram",
+   "app_type": "social",
+   "sender": "",
+   "title": "Instagram",
+   "body": "mila.paints liked your photo",
+   "semantic": {
+    "group": "g31",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-20-n043",
+   "timestamp": "2026-11-29T20:40:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Gloria",
+   "title": "NUR 210 study 💉",
+   "body": "zoom review sunday 8pm? @ibrahim",
+   "semantic": {
+    "group": "g18",
+    "group_title": "NUR 210",
+    "why": {
+     "terms": [
+      "210",
+      "nur",
+      "study"
+     ],
+     "people": [
+      "gloria",
+      "nur 210 study 💉"
+     ],
+     "similarity": 0.513166,
+     "previous_ids": [
+      "person-20-n021",
+      "person-20-n022"
+     ],
+     "score": 0.913166,
+     "threshold": 0.7,
+     "gap_hours": 7.166667
+    }
+   }
+  },
+  {
+   "id": "person-20-n044",
+   "timestamp": "2026-11-29T20:48:00-05:00",
+   "app": "Chase",
+   "app_type": "finance",
+   "sender": "",
+   "title": "Chase Fraud Alert",
+   "body": "Did you make a $28.39 purchase at SHELL OIL? Reply YES or NO.",
+   "semantic": {
+    "group": "g32",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-20-n045",
+   "timestamp": "2026-11-29T21:30:00-05:00",
+   "app": "Quizlet",
+   "app_type": "school",
+   "sender": "",
+   "title": "Quizlet",
+   "body": "You studied 40 cards in \"Cardiac meds\". Keep going!",
+   "semantic": {
+    "group": "g33",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-20-n046",
+   "timestamp": "2026-11-29T21:31:00-05:00",
+   "app": "Settings",
+   "app_type": "system",
+   "sender": "",
+   "title": "Software Update",
+   "body": "iOS 27.1 is available. Install tonight?",
+   "semantic": {
+    "group": "g34",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-20-n047",
+   "timestamp": "2026-11-29T22:00:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Imam Khalid",
+   "title": "Masjid Volunteers",
+   "body": "Ibrahim can you pick up the Ahmeds at 5?",
+   "semantic": {
+    "group": "g10",
+    "group_title": "Masjid Volunteers",
+    "why": {
+     "terms": [
+      "masjid",
+      "volunteer"
+     ],
+     "people": [
+      "imam",
+      "khalid",
+      "masjid volunteers"
+     ],
+     "similarity": 0.576892,
+     "previous_ids": [
+      "person-20-n011",
+      "person-20-n012"
+     ],
+     "score": 0.976892,
+     "threshold": 0.7,
+     "gap_hours": 11.666667
+    }
+   }
+  }
+ ]
+}

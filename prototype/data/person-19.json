@@ -1,0 +1,518 @@
+{
+ "history_id": "person-19",
+ "date": "2026-11-28",
+ "split": "train",
+ "persona": "Grace Kim: real estate agent and part-time yoga instructor",
+ "items": [
+  {
+   "id": "person-19-n001",
+   "timestamp": "2026-11-28T06:30:00-05:00",
+   "app": "Mindbody",
+   "app_type": "health",
+   "sender": "",
+   "title": "Flow Studio",
+   "body": "You're teaching Vinyasa 7:00 PM today, 18 booked",
+   "semantic": {
+    "group": "g0",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-19-n002",
+   "timestamp": "2026-11-28T07:30:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Mom",
+   "title": "Mom",
+   "body": "surgery is at 8 tomorrow, can you drive me?",
+   "semantic": {
+    "group": "g1",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-19-n003",
+   "timestamp": "2026-11-28T07:50:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Sarah Lin (seller)",
+   "title": "Photos for the listing",
+   "body": "Photographer can come Tuesday 10 AM, does that work?",
+   "semantic": {
+    "group": "g2",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-19-n004",
+   "timestamp": "2026-11-28T08:20:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "David Chen",
+   "title": "David Chen",
+   "body": "can we see the colonial on Elm before someone grabs it?",
+   "semantic": {
+    "group": "g3",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-19-n005",
+   "timestamp": "2026-11-28T09:00:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "CNBC",
+   "body": "Mortgage rates fall to lowest level since spring",
+   "semantic": {
+    "group": "g4",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-19-n006",
+   "timestamp": "2026-11-28T09:15:00-05:00",
+   "app": "DocuSign",
+   "app_type": "work",
+   "sender": "",
+   "title": "DocuSign",
+   "body": "Please sign: Addendum B, 8 Oak Rd",
+   "semantic": {
+    "group": "g5",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-19-n007",
+   "timestamp": "2026-11-28T09:30:00-05:00",
+   "app": "Zillow",
+   "app_type": "work",
+   "sender": "",
+   "title": "Zillow",
+   "body": "Your listing 14 Maple Ct got 230 views today",
+   "semantic": {
+    "group": "g6",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-19-n008",
+   "timestamp": "2026-11-28T10:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "David Chen",
+   "title": "Pre-approval letter",
+   "body": "Attached is our pre-approval from Chase, up to $650k.",
+   "semantic": {
+    "group": "g7",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-19-n009",
+   "timestamp": "2026-11-28T10:30:00-05:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Nicole",
+   "title": "#kw-team",
+   "body": "retreat dates: Jan 8–9 in Montauk, put it on your cal!",
+   "semantic": {
+    "group": "g8",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-19-n010",
+   "timestamp": "2026-11-28T11:15:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Sarah Lin",
+   "title": "Sarah Lin",
+   "body": "any showing requests yet? 🤞",
+   "semantic": {
+    "group": "g9",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-19-n011",
+   "timestamp": "2026-11-28T11:18:00-05:00",
+   "app": "Weather",
+   "app_type": "system",
+   "sender": "",
+   "title": "Weather",
+   "body": "Rain starting around 4 PM",
+   "semantic": {
+    "group": "g10",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-19-n012",
+   "timestamp": "2026-11-28T11:40:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "First Title Co.",
+   "title": "Closing date confirmed",
+   "body": "8 Oak Rd closes Dec 4 at 10 AM, Suite 300.",
+   "semantic": {
+    "group": "g11",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-19-n013",
+   "timestamp": "2026-11-28T11:43:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "The Verge",
+   "body": "Apple announces new accessibility features",
+   "semantic": {
+    "group": "g12",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-19-n014",
+   "timestamp": "2026-11-28T11:45:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "8 Oak closing",
+   "body": "Fri Dec 4 · 10:00 AM",
+   "semantic": {
+    "group": "g11",
+    "group_title": "Closing Oak",
+    "why": {
+     "terms": [
+      "closing",
+      "oak"
+     ],
+     "people": [],
+     "similarity": 0.761236,
+     "previous_ids": [
+      "person-19-n012"
+     ],
+     "score": 0.761236,
+     "threshold": 0.7,
+     "gap_hours": 0.083333
+    }
+   }
+  },
+  {
+   "id": "person-19-n015",
+   "timestamp": "2026-11-28T12:00:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Jess (Flow Studio)",
+   "title": "Jess (Flow Studio)",
+   "body": "can you sub sunday 9am? Kim is out",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Flow Studio",
+    "why": {
+     "terms": [
+      "flow",
+      "studio"
+     ],
+     "people": [
+      "flow",
+      "studio"
+     ],
+     "similarity": 0.3937,
+     "previous_ids": [
+      "person-19-n001"
+     ],
+     "score": 0.7937,
+     "threshold": 0.7,
+     "gap_hours": 5.5
+    }
+   }
+  },
+  {
+   "id": "person-19-n016",
+   "timestamp": "2026-11-28T12:30:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Chens: Elm St tour",
+   "body": "Sun 10:00 AM",
+   "semantic": {
+    "group": "g13",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-19-n017",
+   "timestamp": "2026-11-28T13:00:00-05:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Nicole",
+   "title": "#kw-team",
+   "body": "fill the dinner survey please 🙏",
+   "semantic": {
+    "group": "g8",
+    "group_title": "Kw-team",
+    "why": {
+     "terms": [
+      "kw-team"
+     ],
+     "people": [
+      "#kw-team",
+      "nicole"
+     ],
+     "similarity": 0.481479,
+     "previous_ids": [
+      "person-19-n009"
+     ],
+     "score": 0.88148,
+     "threshold": 0.7,
+     "gap_hours": 2.5
+    }
+   }
+  },
+  {
+   "id": "person-19-n018",
+   "timestamp": "2026-11-28T13:05:00-05:00",
+   "app": "Google Forms",
+   "app_type": "work",
+   "sender": "",
+   "title": "Google Forms",
+   "body": "Reminder: \"Team Retreat Dinner\" closes Friday",
+   "semantic": {
+    "group": "g14",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-19-n019",
+   "timestamp": "2026-11-28T13:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Lululemon",
+   "title": "New yoga mats are here",
+   "body": "Shop the collection.",
+   "semantic": {
+    "group": "g15",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-19-n020",
+   "timestamp": "2026-11-28T14:00:00-05:00",
+   "app": "ShowingTime",
+   "app_type": "work",
+   "sender": "",
+   "title": "ShowingTime",
+   "body": "New showing request: 14 Maple Ct, Sat 11:00 AM",
+   "semantic": {
+    "group": "g16",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-19-n021",
+   "timestamp": "2026-11-28T14:30:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Showing 14 Maple",
+   "body": "Sat 11:00 AM",
+   "semantic": {
+    "group": "g17",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-19-n022",
+   "timestamp": "2026-11-28T15:00:00-05:00",
+   "app": "MyChart",
+   "app_type": "health",
+   "sender": "",
+   "title": "MyChart",
+   "body": "Pre-op instructions for Jinhee Kim are available",
+   "semantic": {
+    "group": "g18",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-19-n023",
+   "timestamp": "2026-11-28T15:52:00-05:00",
+   "app": "Chase",
+   "app_type": "finance",
+   "sender": "",
+   "title": "Chase Fraud Alert",
+   "body": "Did you make a $15.07 purchase at SHELL OIL? Reply YES or NO.",
+   "semantic": {
+    "group": "g19",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-19-n024",
+   "timestamp": "2026-11-28T16:20:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Tom (lender)",
+   "title": "Tom (lender)",
+   "body": "appraisal came in at value, we're clear to close 🎉",
+   "semantic": {
+    "group": "g20",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-19-n025",
+   "timestamp": "2026-11-28T17:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Realtor.com",
+   "title": "12 new homes in your area",
+   "body": "See listings near Maple Ct.",
+   "semantic": {
+    "group": "g21",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-19-n026",
+   "timestamp": "2026-11-28T17:39:00-05:00",
+   "app": "Chase",
+   "app_type": "finance",
+   "sender": "",
+   "title": "Chase",
+   "body": "Your one-time code is 124677. Don't share it with anyone.",
+   "semantic": {
+    "group": "g22",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-19-n027",
+   "timestamp": "2026-11-28T18:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Sarah Lin (seller)",
+   "title": "Open house",
+   "body": "Can we also do an open house Sunday 1–3?",
+   "semantic": {
+    "group": "g2",
+    "group_title": "Photos for the listing",
+    "why": {
+     "terms": [],
+     "people": [
+      "lin",
+      "sarah",
+      "seller"
+     ],
+     "similarity": 0.480714,
+     "previous_ids": [
+      "person-19-n003"
+     ],
+     "score": 0.880714,
+     "threshold": 0.7,
+     "gap_hours": 10.166667
+    }
+   }
+  },
+  {
+   "id": "person-19-n028",
+   "timestamp": "2026-11-28T18:50:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Teach vinyasa",
+   "body": "7:00 PM · Flow Studio",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Vinyasa",
+    "why": {
+     "terms": [
+      "flow",
+      "studio",
+      "vinyasa"
+     ],
+     "people": [
+      "flow",
+      "studio"
+     ],
+     "similarity": 0.71965,
+     "previous_ids": [
+      "person-19-n001",
+      "person-19-n015"
+     ],
+     "score": 1.11965,
+     "threshold": 0.7,
+     "gap_hours": 6.833333
+    }
+   }
+  },
+  {
+   "id": "person-19-n029",
+   "timestamp": "2026-11-28T19:10:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Amy Chen",
+   "title": "Amy Chen",
+   "body": "we LOVED the kitchen. what would you offer?",
+   "semantic": {
+    "group": "g23",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-19-n030",
+   "timestamp": "2026-11-28T20:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Flow Studio",
+   "title": "Payroll",
+   "body": "Your November teaching pay of $640 is processing.",
+   "semantic": {
+    "group": "g24",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-19-n031",
+   "timestamp": "2026-11-28T21:00:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Daniel (brother)",
+   "title": "Daniel",
+   "body": "I'll pick mom up after, you drop her off ok?",
+   "semantic": {
+    "group": "g25",
+    "group_title": null,
+    "why": null
+   }
+  }
+ ]
+}

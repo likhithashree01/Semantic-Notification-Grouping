@@ -5,6 +5,5 @@ sentence-transformers==6.2.0
 torch==2.15.0
 matplotlib==3.11.2
 
-# Browser integration tests and Python linting
+# Browser integration tests
 playwright==1.65.3
-ruff==0.17.6

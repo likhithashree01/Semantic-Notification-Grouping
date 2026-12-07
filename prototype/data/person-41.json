@@ -1,0 +1,629 @@
+{
+ "history_id": "person-41",
+ "date": "2026-12-07",
+ "split": "train",
+ "persona": "Mira Das: fictional student tracking two assignments and two deliveries over two days",
+ "items": [
+  {
+   "id": "person-41-n001",
+   "timestamp": "2026-12-07T09:00:00-05:00",
+   "app": "Canvas",
+   "app_type": "task",
+   "sender": "MAT 220",
+   "title": "Worksheet A",
+   "body": "Worksheet A, integration, closes Tuesday at noon.",
+   "semantic": {
+    "group": "g0",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-41-n002",
+   "timestamp": "2026-12-07T09:00:00-05:00",
+   "app": "Canvas",
+   "app_type": "task",
+   "sender": "MAT 220",
+   "title": "Worksheet B",
+   "body": "Worksheet B, series, closes Friday at noon.",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Worksheet noon",
+    "why": {
+     "terms": [
+      "close",
+      "noon",
+      "worksheet"
+     ],
+     "people": [
+      "mat"
+     ],
+     "similarity": 0.862081,
+     "previous_ids": [
+      "person-41-n001"
+     ],
+     "score": 1.262081,
+     "threshold": 0.7,
+     "gap_hours": 0.0
+    }
+   }
+  },
+  {
+   "id": "person-41-n003",
+   "timestamp": "2026-12-07T09:05:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "NYT",
+   "body": "Opinion: The case for a four-day school week",
+   "semantic": {
+    "group": "g1",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-41-n004",
+   "timestamp": "2026-12-07T09:08:00-05:00",
+   "app": "Discord",
+   "app_type": "chat",
+   "sender": "Evan",
+   "title": "MAT study",
+   "body": "For worksheet A use integration by parts on question 4.",
+   "semantic": {
+    "group": "g2",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-41-n005",
+   "timestamp": "2026-12-07T09:12:00-05:00",
+   "app": "Discord",
+   "app_type": "chat",
+   "sender": "Evan",
+   "title": "MAT study",
+   "body": "Worksheet B question 4 needs the ratio test, not integration.",
+   "semantic": {
+    "group": "g2",
+    "group_title": "MAT integration",
+    "why": {
+     "terms": [
+      "integration",
+      "mat",
+      "question",
+      "study",
+      "worksheet"
+     ],
+     "people": [
+      "evan",
+      "mat study"
+     ],
+     "similarity": 0.673491,
+     "previous_ids": [
+      "person-41-n004"
+     ],
+     "score": 1.073491,
+     "threshold": 0.7,
+     "gap_hours": 0.066667
+    }
+   }
+  },
+  {
+   "id": "person-41-n006",
+   "timestamp": "2026-12-07T09:37:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "AP News",
+   "body": "Storm system brings heavy rain to the Northeast through Friday",
+   "semantic": {
+    "group": "g3",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-41-n007",
+   "timestamp": "2026-12-07T10:00:00-05:00",
+   "app": "Amazon",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Order 42101",
+   "body": "Desk lamp order 42101 dispatched.",
+   "semantic": {
+    "group": "g4",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-41-n008",
+   "timestamp": "2026-12-07T10:02:00-05:00",
+   "app": "Amazon",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Order 42102",
+   "body": "HDMI cable order 42102 dispatched.",
+   "semantic": {
+    "group": "g5",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-41-n009",
+   "timestamp": "2026-12-07T10:10:00-05:00",
+   "app": "UPS",
+   "app_type": "delivery",
+   "sender": "",
+   "title": "Parcel 42101",
+   "body": "Tracking 42101: lamp delivery attempted; address clarification needed.",
+   "semantic": {
+    "group": "g6",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-41-n010",
+   "timestamp": "2026-12-07T10:10:00-05:00",
+   "app": "UPS",
+   "app_type": "delivery",
+   "sender": "",
+   "title": "Parcel 42101",
+   "body": "Tracking 42101: lamp delivery attempted; address clarification needed.",
+   "semantic": {
+    "group": "g6",
+    "group_title": "Attempted clarification",
+    "why": {
+     "terms": [
+      "42101",
+      "address",
+      "attempted",
+      "clarification",
+      "delivery",
+      "lamp",
+      "needed",
+      "parcel",
+      "tracking"
+     ],
+     "people": [],
+     "similarity": 1.0,
+     "previous_ids": [
+      "person-41-n009"
+     ],
+     "score": 1.0,
+     "threshold": 0.7,
+     "gap_hours": 0.0
+    }
+   }
+  },
+  {
+   "id": "person-41-n011",
+   "timestamp": "2026-12-07T10:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Campus Store",
+   "title": "Lamp workshop",
+   "body": "Build a paper lamp at the craft workshop.",
+   "semantic": {
+    "group": "g7",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-41-n012",
+   "timestamp": "2026-12-07T11:00:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Evan",
+   "title": "",
+   "body": "",
+   "semantic": {
+    "group": "g8",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-41-n013",
+   "timestamp": "2026-12-07T11:01:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Evan",
+   "title": "Update",
+   "body": "Which one should I cancel?",
+   "semantic": {
+    "group": "g8",
+    "group_title": "",
+    "why": {
+     "terms": [],
+     "people": [
+      "evan"
+     ],
+     "similarity": 0.507156,
+     "previous_ids": [
+      "person-41-n012"
+     ],
+     "score": 0.907156,
+     "threshold": 0.7,
+     "gap_hours": 0.016667
+    }
+   }
+  },
+  {
+   "id": "person-41-n014",
+   "timestamp": "2026-12-07T13:34:00-05:00",
+   "app": "Uber Eats",
+   "app_type": "food",
+   "sender": "",
+   "title": "Uber Eats",
+   "body": "Hungry? Get $10 off your next order",
+   "semantic": {
+    "group": "g9",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-41-n015",
+   "timestamp": "2026-12-07T14:34:00-05:00",
+   "app": "Instagram",
+   "app_type": "social",
+   "sender": "",
+   "title": "Instagram",
+   "body": "jdev_22 liked your photo",
+   "semantic": {
+    "group": "g10",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-41-n016",
+   "timestamp": "2026-12-07T16:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Club Office",
+   "title": "Chess newsletter",
+   "body": "History of chess clocks: this month's article.",
+   "semantic": {
+    "group": "g11",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-41-n017",
+   "timestamp": "2026-12-07T18:15:00-05:00",
+   "app": "TikTok",
+   "app_type": "social",
+   "sender": "",
+   "title": "TikTok",
+   "body": "jdev_22 posted a new video",
+   "semantic": {
+    "group": "g12",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-41-n018",
+   "timestamp": "2026-12-07T18:34:00-05:00",
+   "app": "Starbucks",
+   "app_type": "food",
+   "sender": "",
+   "title": "Starbucks",
+   "body": "Double Star Day! Earn 2x Stars until 2 PM",
+   "semantic": {
+    "group": "g13",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-41-n019",
+   "timestamp": "2026-12-07T21:44:00-05:00",
+   "app": "Spotify",
+   "app_type": "media",
+   "sender": "",
+   "title": "Spotify",
+   "body": "Try Premium Family free for 1 month",
+   "semantic": {
+    "group": "g14",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-41-n020",
+   "timestamp": "2026-12-07T21:55:00-05:00",
+   "app": "Instagram",
+   "app_type": "social",
+   "sender": "",
+   "title": "Instagram",
+   "body": "858979 is your Instagram code.",
+   "semantic": {
+    "group": "g15",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-41-n021",
+   "timestamp": "2026-12-07T22:54:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "Newsday",
+   "body": "LIRR delays expected this weekend for track work",
+   "semantic": {
+    "group": "g16",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-41-n022",
+   "timestamp": "2026-12-07T23:40:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Evie",
+   "title": "Chess group",
+   "body": "Tomorrow chess at the student lounge, 6 PM.",
+   "semantic": {
+    "group": "g17",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-41-n023",
+   "timestamp": "2026-12-08T00:05:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Chess meetup",
+   "body": "Student lounge unavailable; chess moved to cafeteria at 7 PM.",
+   "semantic": {
+    "group": "g17",
+    "group_title": "Chess lounge",
+    "why": {
+     "terms": [
+      "chess",
+      "lounge",
+      "student"
+     ],
+     "people": [],
+     "similarity": 0.703119,
+     "previous_ids": [
+      "person-41-n022"
+     ],
+     "score": 0.703119,
+     "threshold": 0.7,
+     "gap_hours": 0.416667
+    }
+   }
+  },
+  {
+   "id": "person-41-n024",
+   "timestamp": "2026-12-08T03:24:00-05:00",
+   "app": "Weather",
+   "app_type": "system",
+   "sender": "",
+   "title": "Weather",
+   "body": "Rain starting around 4 PM",
+   "semantic": {
+    "group": "g18",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-41-n025",
+   "timestamp": "2026-12-08T06:56:00-05:00",
+   "app": "Target",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Target",
+   "body": "Circle Week starts now: up to 40% off home essentials",
+   "semantic": {
+    "group": "g19",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-41-n026",
+   "timestamp": "2026-12-08T07:00:00-05:00",
+   "app": "Screen Time",
+   "app_type": "system",
+   "sender": "",
+   "title": "Screen Time",
+   "body": "Your screen time was down 50% last week, averaging 4h 12m a day.",
+   "semantic": {
+    "group": "g20",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-41-n027",
+   "timestamp": "2026-12-08T07:39:00-05:00",
+   "app": "Settings",
+   "app_type": "system",
+   "sender": "",
+   "title": "Software Update",
+   "body": "iOS 27.1 is available. Install tonight?",
+   "semantic": {
+    "group": "g21",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-41-n028",
+   "timestamp": "2026-12-08T08:00:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Evie",
+   "title": "Chess group",
+   "body": "Correction confirmed: cafeteria at 7, not lounge at 6.",
+   "semantic": {
+    "group": "g17",
+    "group_title": "Chess lounge",
+    "why": {
+     "terms": [
+      "cafeteria",
+      "chess",
+      "group",
+      "lounge"
+     ],
+     "people": [
+      "chess group",
+      "evie"
+     ],
+     "similarity": 0.741956,
+     "previous_ids": [
+      "person-41-n022",
+      "person-41-n023"
+     ],
+     "score": 1.141956,
+     "threshold": 0.7,
+     "gap_hours": 7.916667
+    }
+   }
+  },
+  {
+   "id": "person-41-n029",
+   "timestamp": "2026-12-08T08:00:00-05:00",
+   "app": "Chase",
+   "app_type": "finance",
+   "sender": "",
+   "title": "Chase Fraud Alert",
+   "body": "Did you make a $32.79 purchase at SHELL OIL? Reply YES or NO.",
+   "semantic": {
+    "group": "g22",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-41-n030",
+   "timestamp": "2026-12-08T09:00:00-05:00",
+   "app": "Todoist",
+   "app_type": "task",
+   "sender": "",
+   "title": "Worksheet A",
+   "body": "Submit integration worksheet A before noon.",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Worksheet noon",
+    "why": {
+     "terms": [
+      "integration",
+      "noon",
+      "worksheet"
+     ],
+     "people": [],
+     "similarity": 0.800307,
+     "previous_ids": [
+      "person-41-n001",
+      "person-41-n002"
+     ],
+     "score": 0.800307,
+     "threshold": 0.7,
+     "gap_hours": 24.0
+    }
+   }
+  },
+  {
+   "id": "person-41-n031",
+   "timestamp": "2026-12-08T09:05:00-05:00",
+   "app": "Todoist",
+   "app_type": "task",
+   "sender": "",
+   "title": "Worksheet B",
+   "body": "Start the series problems for Friday.",
+   "semantic": {
+    "group": "g23",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-41-n032",
+   "timestamp": "2026-12-08T09:52:00-05:00",
+   "app": "Chase",
+   "app_type": "finance",
+   "sender": "",
+   "title": "Chase",
+   "body": "Your one-time code is 976712. Don't share it with anyone.",
+   "semantic": {
+    "group": "g24",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-41-n033",
+   "timestamp": "2026-12-08T10:00:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Delivery desk",
+   "title": "Parcel 42101",
+   "body": "Your desk lamp 42101 is at reception.",
+   "semantic": {
+    "group": "g4",
+    "group_title": "42101 lamp",
+    "why": {
+     "terms": [
+      "42101",
+      "desk",
+      "lamp"
+     ],
+     "people": [
+      "desk"
+     ],
+     "similarity": 0.722181,
+     "previous_ids": [
+      "person-41-n007"
+     ],
+     "score": 1.122182,
+     "threshold": 0.7,
+     "gap_hours": 24.0
+    }
+   }
+  },
+  {
+   "id": "person-41-n034",
+   "timestamp": "2026-12-08T10:02:00-05:00",
+   "app": "UPS",
+   "app_type": "delivery",
+   "sender": "",
+   "title": "Parcel 42102",
+   "body": "Cable order 42102 delivered to your mailbox.",
+   "semantic": {
+    "group": "g5",
+    "group_title": "42102 cable",
+    "why": {
+     "terms": [
+      "42102",
+      "cable",
+      "order"
+     ],
+     "people": [],
+     "similarity": 0.728234,
+     "previous_ids": [
+      "person-41-n008"
+     ],
+     "score": 0.728234,
+     "threshold": 0.7,
+     "gap_hours": 24.0
+    }
+   }
+  }
+ ]
+}

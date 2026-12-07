@@ -1,0 +1,697 @@
+{
+ "history_id": "person-22",
+ "date": "2026-12-01",
+ "split": "train",
+ "persona": "Arjun Mehta: international student finishing a CS master's, interning at a fintech, applying for OPT",
+ "items": [
+  {
+   "id": "person-22-n001",
+   "timestamp": "2026-12-01T07:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Air India",
+   "title": "Fare alert: JFK → DEL",
+   "body": "Fares for Dec 20 dropped to $980.",
+   "semantic": {
+    "group": "g0",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-22-n002",
+   "timestamp": "2026-12-01T08:10:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "International Office",
+   "title": "OPT recommendation issued",
+   "body": "Your OPT I-20 is ready. File your I-765 within 30 days.",
+   "semantic": {
+    "group": "g1",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-22-n003",
+   "timestamp": "2026-12-01T08:13:00-05:00",
+   "app": "Screen Time",
+   "app_type": "system",
+   "sender": "",
+   "title": "Screen Time",
+   "body": "Your screen time was down 60% last week, averaging 4h 12m a day.",
+   "semantic": {
+    "group": "g2",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-22-n004",
+   "timestamp": "2026-12-01T08:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Prof. Ward",
+   "title": "Thesis draft",
+   "body": "Ch. 3 looks good. Please send the full draft by Dec 8.",
+   "semantic": {
+    "group": "g3",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-22-n005",
+   "timestamp": "2026-12-01T09:00:00-05:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Emma",
+   "title": "#payments-eng",
+   "body": "Arjun, your PR for the refund retries is approved 🎉",
+   "semantic": {
+    "group": "g4",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-22-n006",
+   "timestamp": "2026-12-01T09:20:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Karan",
+   "title": "Flat 2B 🏠",
+   "body": "grocery run tonight? we're out of rice and onions",
+   "semantic": {
+    "group": "g5",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-22-n007",
+   "timestamp": "2026-12-01T09:46:00-05:00",
+   "app": "Uber Eats",
+   "app_type": "food",
+   "sender": "",
+   "title": "Uber Eats",
+   "body": "Hungry? Get $10 off your next order",
+   "semantic": {
+    "group": "g6",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-22-n008",
+   "timestamp": "2026-12-01T10:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Ledgerly Recruiting",
+   "title": "Return offer",
+   "body": "We're excited to offer you a full-time Software Engineer role!",
+   "semantic": {
+    "group": "g7",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-22-n009",
+   "timestamp": "2026-12-01T10:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "USCIS",
+   "title": "Case received",
+   "body": "Receipt number IOE0912345678. Form I-765.",
+   "semantic": {
+    "group": "g8",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-22-n010",
+   "timestamp": "2026-12-01T10:31:00-05:00",
+   "app": "Todoist",
+   "app_type": "task",
+   "sender": "",
+   "title": "Admin",
+   "body": "Save USCIS receipt + photo copies",
+   "semantic": {
+    "group": "g9",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-22-n011",
+   "timestamp": "2026-12-01T10:34:00-05:00",
+   "app": "Starbucks",
+   "app_type": "food",
+   "sender": "",
+   "title": "Starbucks",
+   "body": "Double Star Day! Earn 2x Stars until 2 PM",
+   "semantic": {
+    "group": "g10",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-22-n012",
+   "timestamp": "2026-12-01T10:45:00-05:00",
+   "app": "LinkedIn",
+   "app_type": "social",
+   "sender": "",
+   "title": "LinkedIn",
+   "body": "8 new jobs for \"Software Engineer, Fintech\"",
+   "semantic": {
+    "group": "g11",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-22-n013",
+   "timestamp": "2026-12-01T11:00:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Mom",
+   "title": "Mehta Family",
+   "body": "Sunday 9am your time call ok? Dadi wants to see you",
+   "semantic": {
+    "group": "g12",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-22-n014",
+   "timestamp": "2026-12-01T11:05:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Priya (sister)",
+   "title": "Mehta Family",
+   "body": "I'll join from Bangalore 🙌",
+   "semantic": {
+    "group": "g12",
+    "group_title": "Mehta Family",
+    "why": {
+     "terms": [
+      "family",
+      "mehta"
+     ],
+     "people": [
+      "mehta family"
+     ],
+     "similarity": 0.581574,
+     "previous_ids": [
+      "person-22-n013"
+     ],
+     "score": 0.981574,
+     "threshold": 0.7,
+     "gap_hours": 0.083333
+    }
+   }
+  },
+  {
+   "id": "person-22-n015",
+   "timestamp": "2026-12-01T11:30:00-05:00",
+   "app": "Jira",
+   "app_type": "task",
+   "sender": "",
+   "title": "Jira",
+   "body": "LED-882 \"Retry failed refunds\" moved to Done",
+   "semantic": {
+    "group": "g13",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-22-n016",
+   "timestamp": "2026-12-01T12:15:00-05:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Emma",
+   "title": "Emma",
+   "body": "congrats on the offer!! 🎉",
+   "semantic": {
+    "group": "g4",
+    "group_title": "#payments-eng",
+    "why": {
+     "terms": [],
+     "people": [
+      "emma"
+     ],
+     "similarity": 0.335975,
+     "previous_ids": [
+      "person-22-n005"
+     ],
+     "score": 0.735975,
+     "threshold": 0.7,
+     "gap_hours": 3.25
+    }
+   }
+  },
+  {
+   "id": "person-22-n017",
+   "timestamp": "2026-12-01T13:00:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "Reuters",
+   "body": "US to review H-1B visa rules next year",
+   "semantic": {
+    "group": "g14",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-22-n018",
+   "timestamp": "2026-12-01T13:45:00-05:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Emma",
+   "title": "#payments-eng",
+   "body": "can you demo the refund retries at Friday's demo day?",
+   "semantic": {
+    "group": "g4",
+    "group_title": "Payments-eng retries",
+    "why": {
+     "terms": [
+      "payments-eng",
+      "refund",
+      "retrie"
+     ],
+     "people": [
+      "#payments-eng",
+      "emma"
+     ],
+     "similarity": 0.546762,
+     "previous_ids": [
+      "person-22-n005",
+      "person-22-n016"
+     ],
+     "score": 0.946762,
+     "threshold": 0.7,
+     "gap_hours": 1.5
+    }
+   }
+  },
+  {
+   "id": "person-22-n019",
+   "timestamp": "2026-12-01T14:00:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "Demo day",
+   "body": "Fri 3:00 – 4:00 PM · Main room",
+   "semantic": {
+    "group": "g15",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-22-n020",
+   "timestamp": "2026-12-01T14:30:00-05:00",
+   "app": "Overleaf",
+   "app_type": "work",
+   "sender": "Prof. Ward",
+   "title": "Overleaf",
+   "body": "Prof. Ward commented on \"thesis.tex\": \"explain the baseline choice\"",
+   "semantic": {
+    "group": "g3",
+    "group_title": "Thesis",
+    "why": {
+     "terms": [
+      "thesi"
+     ],
+     "people": [
+      "ward"
+     ],
+     "similarity": 0.444839,
+     "previous_ids": [
+      "person-22-n004"
+     ],
+     "score": 0.844839,
+     "threshold": 0.7,
+     "gap_hours": 6.0
+    }
+   }
+  },
+  {
+   "id": "person-22-n021",
+   "timestamp": "2026-12-01T15:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Air India",
+   "title": "Booking confirmed",
+   "body": "PNR 8XK2LQ · Dec 20 JFK → DEL",
+   "semantic": {
+    "group": "g0",
+    "group_title": "JFK DEL",
+    "why": {
+     "terms": [
+      "del",
+      "jfk"
+     ],
+     "people": [
+      "air",
+      "india"
+     ],
+     "similarity": 0.614907,
+     "previous_ids": [
+      "person-22-n001"
+     ],
+     "score": 1.014907,
+     "threshold": 0.7,
+     "gap_hours": 7.5
+    }
+   }
+  },
+  {
+   "id": "person-22-n022",
+   "timestamp": "2026-12-01T15:10:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Mom",
+   "title": "Mehta Family",
+   "body": "ticket done?? 😍",
+   "semantic": {
+    "group": "g12",
+    "group_title": "Mehta Family",
+    "why": {
+     "terms": [
+      "family",
+      "mehta"
+     ],
+     "people": [
+      "mehta family",
+      "mom"
+     ],
+     "similarity": 0.744051,
+     "previous_ids": [
+      "person-22-n013",
+      "person-22-n014"
+     ],
+     "score": 1.14405,
+     "threshold": 0.7,
+     "gap_hours": 4.083333
+    }
+   }
+  },
+  {
+   "id": "person-22-n023",
+   "timestamp": "2026-12-01T15:21:00-05:00",
+   "app": "TikTok",
+   "app_type": "social",
+   "sender": "",
+   "title": "TikTok",
+   "body": "jdev_22 posted a new video",
+   "semantic": {
+    "group": "g16",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-22-n024",
+   "timestamp": "2026-12-01T16:00:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Dad",
+   "title": "Papa",
+   "body": "Very proud beta. Does the offer support H-1B?",
+   "semantic": {
+    "group": "g17",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-22-n025",
+   "timestamp": "2026-12-01T16:06:00-05:00",
+   "app": "Spotify",
+   "app_type": "media",
+   "sender": "",
+   "title": "Spotify",
+   "body": "Try Premium Family free for 1 month",
+   "semantic": {
+    "group": "g18",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-22-n026",
+   "timestamp": "2026-12-01T16:18:00-05:00",
+   "app": "Target",
+   "app_type": "shopping",
+   "sender": "",
+   "title": "Target",
+   "body": "Circle Week starts now: up to 40% off home essentials",
+   "semantic": {
+    "group": "g19",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-22-n027",
+   "timestamp": "2026-12-01T16:40:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Rahul",
+   "title": "Rahul",
+   "body": "bro did your OPT receipt come? mine took 3 weeks",
+   "semantic": {
+    "group": "g20",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-22-n028",
+   "timestamp": "2026-12-01T17:50:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Karan",
+   "title": "Flat 2B 🏠",
+   "body": "going to patel brothers at 7, who's coming",
+   "semantic": {
+    "group": "g5",
+    "group_title": "Flat",
+    "why": {
+     "terms": [
+      "flat"
+     ],
+     "people": [
+      "flat 2b 🏠",
+      "karan"
+     ],
+     "similarity": 0.384945,
+     "previous_ids": [
+      "person-22-n006"
+     ],
+     "score": 0.784945,
+     "threshold": 0.7,
+     "gap_hours": 8.5
+    }
+   }
+  },
+  {
+   "id": "person-22-n029",
+   "timestamp": "2026-12-01T18:20:00-05:00",
+   "app": "Slack",
+   "app_type": "chat",
+   "sender": "Raj",
+   "title": "#interns",
+   "body": "demo slides due thurs noon in the shared folder",
+   "semantic": {
+    "group": "g21",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-22-n030",
+   "timestamp": "2026-12-01T19:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Ledgerly Recruiting",
+   "title": "Offer details call",
+   "body": "Can we chat Thursday about start date and visa support?",
+   "semantic": {
+    "group": "g7",
+    "group_title": "Offer",
+    "why": {
+     "terms": [
+      "offer"
+     ],
+     "people": [
+      "ledgerly"
+     ],
+     "similarity": 0.387715,
+     "previous_ids": [
+      "person-22-n008"
+     ],
+     "score": 0.787715,
+     "threshold": 0.7,
+     "gap_hours": 9.5
+    }
+   }
+  },
+  {
+   "id": "person-22-n031",
+   "timestamp": "2026-12-01T20:10:00-05:00",
+   "app": "Splitwise",
+   "app_type": "finance",
+   "sender": "Karan",
+   "title": "Splitwise",
+   "body": "Karan added \"Patel Bros groceries\" · you owe $23.40",
+   "semantic": {
+    "group": "g5",
+    "group_title": "Flat patel",
+    "why": {
+     "terms": [
+      "patel"
+     ],
+     "people": [
+      "karan"
+     ],
+     "similarity": 0.35495,
+     "previous_ids": [
+      "person-22-n006",
+      "person-22-n028"
+     ],
+     "score": 0.75495,
+     "threshold": 0.7,
+     "gap_hours": 2.333333
+    }
+   }
+  },
+  {
+   "id": "person-22-n032",
+   "timestamp": "2026-12-01T20:12:00-05:00",
+   "app": "Settings",
+   "app_type": "system",
+   "sender": "",
+   "title": "Software Update",
+   "body": "iOS 27.1 is available. Install tonight?",
+   "semantic": {
+    "group": "g22",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-22-n033",
+   "timestamp": "2026-12-01T20:30:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Lufthansa",
+   "title": "Fly to Europe from $499",
+   "body": "Winter deals.",
+   "semantic": {
+    "group": "g23",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-22-n034",
+   "timestamp": "2026-12-01T21:15:00-05:00",
+   "app": "WhatsApp",
+   "app_type": "chat",
+   "sender": "Mom",
+   "title": "Mehta Family",
+   "body": "Arjun confirm na?",
+   "semantic": {
+    "group": "g12",
+    "group_title": "Mehta Family",
+    "why": {
+     "terms": [
+      "family",
+      "mehta"
+     ],
+     "people": [
+      "mehta family",
+      "mom"
+     ],
+     "similarity": 0.690883,
+     "previous_ids": [
+      "person-22-n013",
+      "person-22-n014",
+      "person-22-n022"
+     ],
+     "score": 1.090883,
+     "threshold": 0.7,
+     "gap_hours": 6.083333
+    }
+   }
+  },
+  {
+   "id": "person-22-n035",
+   "timestamp": "2026-12-01T21:30:00-05:00",
+   "app": "Todoist",
+   "app_type": "task",
+   "sender": "",
+   "title": "Thesis",
+   "body": "Fix ch. 3 baselines + send full draft",
+   "semantic": {
+    "group": "g3",
+    "group_title": "Thesis full",
+    "why": {
+     "terms": [
+      "baseline",
+      "draft",
+      "full",
+      "send",
+      "thesi"
+     ],
+     "people": [],
+     "similarity": 0.713028,
+     "previous_ids": [
+      "person-22-n004",
+      "person-22-n020"
+     ],
+     "score": 0.713028,
+     "threshold": 0.7,
+     "gap_hours": 7.0
+    }
+   }
+  },
+  {
+   "id": "person-22-n036",
+   "timestamp": "2026-12-01T21:40:00-05:00",
+   "app": "News",
+   "app_type": "news",
+   "sender": "",
+   "title": "NYT",
+   "body": "Opinion: The case for a four-day school week",
+   "semantic": {
+    "group": "g24",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-22-n037",
+   "timestamp": "2026-12-01T22:00:00-05:00",
+   "app": "USCIS",
+   "app_type": "system",
+   "sender": "",
+   "title": "USCIS",
+   "body": "Case status: biometrics notice was mailed",
+   "semantic": {
+    "group": "g25",
+    "group_title": null,
+    "why": null
+   }
+  }
+ ]
+}

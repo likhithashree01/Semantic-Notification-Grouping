@@ -1,0 +1,342 @@
+{
+ "history_id": "person-42",
+ "date": "2026-12-08",
+ "split": "validation",
+ "persona": "Felix Moreno: fictional community organizer managing two room reservations and a repair",
+ "items": [
+  {
+   "id": "person-42-n001",
+   "timestamp": "2026-12-08T08:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Civic Center",
+   "title": "North hall N81",
+   "body": "Reservation N81: volunteer briefing, north hall, 18:00 Wednesday.",
+   "semantic": {
+    "group": "g0",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-42-n002",
+   "timestamp": "2026-12-08T08:02:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Civic Center",
+   "title": "South hall S82",
+   "body": "Reservation S82: seed exchange, south hall, 18:00 Thursday.",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Hall Reservation",
+    "why": {
+     "terms": [
+      "hall",
+      "reservation"
+     ],
+     "people": [
+      "civic"
+     ],
+     "similarity": 0.692575,
+     "previous_ids": [
+      "person-42-n001"
+     ],
+     "score": 1.092575,
+     "threshold": 0.7,
+     "gap_hours": 0.033333
+    }
+   }
+  },
+  {
+   "id": "person-42-n003",
+   "timestamp": "2026-12-08T08:10:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "N81 briefing",
+   "body": "Wednesday 18:00, north hall.",
+   "semantic": {
+    "group": "g1",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-42-n004",
+   "timestamp": "2026-12-08T08:12:00-05:00",
+   "app": "Calendar",
+   "app_type": "calendar",
+   "sender": "",
+   "title": "S82 exchange",
+   "body": "Thursday 18:00, south hall.",
+   "semantic": {
+    "group": "g2",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-42-n005",
+   "timestamp": "2026-12-08T09:00:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Civic Center",
+   "title": "Preview hidden",
+   "body": "Unlock to view this message.",
+   "semantic": {
+    "group": "g3",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-42-n006",
+   "timestamp": "2026-12-08T09:01:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Civic Center",
+   "title": "",
+   "body": "👍",
+   "semantic": {
+    "group": "g3",
+    "group_title": "Preview hidden",
+    "why": {
+     "terms": [],
+     "people": [
+      "civic"
+     ],
+     "similarity": 0.579212,
+     "previous_ids": [
+      "person-42-n005"
+     ],
+     "score": 0.979212,
+     "threshold": 0.7,
+     "gap_hours": 0.016667
+    }
+   }
+  },
+  {
+   "id": "person-42-n007",
+   "timestamp": "2026-12-08T10:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Fix Tablet",
+   "title": "Repair T73",
+   "body": "Touchscreen repair T73 accepted, estimate $95.",
+   "semantic": {
+    "group": "g4",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-42-n008",
+   "timestamp": "2026-12-08T10:30:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Fix Tablet",
+   "title": "Repair T73",
+   "body": "Can we proceed with the $95 touchscreen replacement?",
+   "semantic": {
+    "group": "g4",
+    "group_title": "T73 Touchscreen",
+    "why": {
+     "terms": [
+      "repair",
+      "t73",
+      "touchscreen"
+     ],
+     "people": [
+      "fix",
+      "tablet"
+     ],
+     "similarity": 0.798581,
+     "previous_ids": [
+      "person-42-n007"
+     ],
+     "score": 1.198581,
+     "threshold": 0.7,
+     "gap_hours": 0.5
+    }
+   }
+  },
+  {
+   "id": "person-42-n009",
+   "timestamp": "2026-12-08T11:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Civic Newsletter",
+   "title": "Hall of fame",
+   "body": "Community sports hall of fame voting opens.",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Hall Reservation",
+    "why": {
+     "terms": [
+      "hall"
+     ],
+     "people": [
+      "civic"
+     ],
+     "similarity": 0.430932,
+     "previous_ids": [
+      "person-42-n001",
+      "person-42-n002"
+     ],
+     "score": 0.830932,
+     "threshold": 0.7,
+     "gap_hours": 2.966667
+    }
+   }
+  },
+  {
+   "id": "person-42-n010",
+   "timestamp": "2026-12-08T12:00:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Friend",
+   "title": "Dinner",
+   "body": "Dinner is $95 for the four of us.",
+   "semantic": {
+    "group": "g5",
+    "group_title": null,
+    "why": null
+   }
+  },
+  {
+   "id": "person-42-n011",
+   "timestamp": "2026-12-09T08:00:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Civic Center",
+   "title": "N81 access",
+   "body": "Collect the north hall N81 key before 17:00.",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Hall N81",
+    "why": {
+     "terms": [
+      "hall",
+      "n81",
+      "north"
+     ],
+     "people": [
+      "civic"
+     ],
+     "similarity": 0.527162,
+     "previous_ids": [
+      "person-42-n001",
+      "person-42-n002",
+      "person-42-n009"
+     ],
+     "score": 0.927162,
+     "threshold": 0.7,
+     "gap_hours": 21.0
+    }
+   }
+  },
+  {
+   "id": "person-42-n012",
+   "timestamp": "2026-12-09T08:02:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Civic Center",
+   "title": "S82 cancellation",
+   "body": "South hall reservation S82 is cancelled due to repairs.",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Hall Reservation",
+    "why": {
+     "terms": [
+      "hall",
+      "reservation",
+      "s82",
+      "south"
+     ],
+     "people": [
+      "civic"
+     ],
+     "similarity": 0.502518,
+     "previous_ids": [
+      "person-42-n001",
+      "person-42-n002",
+      "person-42-n009",
+      "person-42-n011"
+     ],
+     "score": 0.902518,
+     "threshold": 0.7,
+     "gap_hours": 0.033333
+    }
+   }
+  },
+  {
+   "id": "person-42-n013",
+   "timestamp": "2026-12-09T09:00:00-05:00",
+   "app": "Gmail",
+   "app_type": "email",
+   "sender": "Fix Tablet",
+   "title": "T73 complete",
+   "body": "Touchscreen repair T73 complete; tablet ready.",
+   "semantic": {
+    "group": "g4",
+    "group_title": "T73 Touchscreen",
+    "why": {
+     "terms": [
+      "repair",
+      "t73",
+      "touchscreen"
+     ],
+     "people": [
+      "fix",
+      "tablet"
+     ],
+     "similarity": 0.789775,
+     "previous_ids": [
+      "person-42-n007",
+      "person-42-n008"
+     ],
+     "score": 1.189775,
+     "threshold": 0.7,
+     "gap_hours": 22.5
+    }
+   }
+  },
+  {
+   "id": "person-42-n014",
+   "timestamp": "2026-12-09T17:00:00-05:00",
+   "app": "Messages",
+   "app_type": "sms",
+   "sender": "Civic Center",
+   "title": "N81 access",
+   "body": "North hall N81 key ready at reception.",
+   "semantic": {
+    "group": "g0",
+    "group_title": "Hall N81",
+    "why": {
+     "terms": [
+      "access",
+      "hall",
+      "key",
+      "n81",
+      "north"
+     ],
+     "people": [
+      "civic",
+      "n81 access"
+     ],
+     "similarity": 0.684017,
+     "previous_ids": [
+      "person-42-n001",
+      "person-42-n002",
+      "person-42-n009",
+      "person-42-n011",
+      "person-42-n012"
+     ],
+     "score": 1.084017,
+     "threshold": 0.7,
+     "gap_hours": 8.966667
+    }
+   }
+  }
+ ]
+}

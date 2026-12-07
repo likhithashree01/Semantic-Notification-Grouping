@@ -1,0 +1,95 @@
+history_id,time,old_group,new_group,reason
+person-01,12:50,person-01-cse214-grading,none,Routine office hours and HW2 grades are not midterm grading or HW3.
+person-01,22:45,person-01-cse512-hw3,none,Routine office hours and HW2 grades are not midterm grading or HW3.
+person-04,17:40,person-04-pharmacy,none,Ear-infection follow-up is not evidence about the prescription pickup.
+person-05,10:30,person-05-visa-appointment,person-05-travel-signature,Travel-signature appointment is distinct from the visa interview.
+person-05,13:00,person-05-visa-appointment,person-05-travel-signature,Travel-signature appointment is distinct from the visa interview.
+person-06,20:15,person-06-biscuit-vet,none,Dog food autoship is not the booster appointment.
+person-06,17:30,person-06-quarterly-taxes,none,Generic transaction categorization is not explicitly Q4 estimated taxes.
+person-06,21:40,person-06-band-gig,ambiguous,A story mention has no visible content tying it to the gig.
+person-07,06:00,person-07-half-marathon,person-07-tempo-run,A completed tempo run differs from race logistics and another scheduled run.
+person-07,06:55,person-07-half-marathon,person-07-tempo-run,A completed tempo run differs from race logistics and another scheduled run.
+person-07,19:40,person-07-half-marathon,none,Saturday group run differs from bib pickup and today tempo run.
+person-09,13:10,person-09-ra-lab,none,Timesheet submission is not actigraphy cleaning.
+person-09,08:00,person-09-rent-utilities,person-09-rent,Rent and the electricity payment are separate bills.
+person-09,18:00,person-09-rent-utilities,person-09-rent,Rent and the electricity payment are separate bills.
+person-09,08:00,person-09-rent,person-09-rent,"Separate the two-bill message into an unambiguous rent message. Text clarified from: rent's due fri, also con ed bill came 😩"
+person-09,16:00,none,ambiguous,Band account identity alone does not identify the concert in the hidden reel.
+person-10,15:00,none,ambiguous,A hidden personal post cannot be linked to or excluded from a birthday activity.
+person-11,10:20,person-11-class-conferences,none,Whole-week schedule and another child conference are not Sofia conference.
+person-11,13:05,person-11-class-conferences,none,Whole-week schedule and another child conference are not Sofia conference.
+person-12,17:40,person-12-board-meeting,none,Option-grant consent does not explicitly refer to the Q4 meeting.
+person-14,16:00,person-14-store-shifts,person-14-store-shifts,Closing coverage is the same absence already discussed.
+person-15,04:15,person-15-morning-show,person-15-today-broadcast,Today broadcast differs from tomorrow script preparation.
+person-15,05:20,person-15-morning-show,person-15-today-broadcast,Today broadcast differs from tomorrow script preparation.
+person-15,09:10,person-15-morning-show,none,Weekly ratings are not a specific newscast.
+person-15,17:00,none,ambiguous,Hidden dance-company post could concern multiple dance activities.
+person-16,14:30,person-16-kitchen-staff,person-16-next-week-roster,Next-week schedule is separate from this weekend swap.
+person-16,21:30,person-16-kitchen-staff,person-16-next-week-roster,Next-week schedule is separate from this weekend swap.
+person-16,10:45,person-16-yelp-reviews,none,Different customer reviews and an aggregate digest are not the same review.
+person-16,15:00,person-16-yelp-reviews,none,Different customer reviews and an aggregate digest are not the same review.
+person-17,18:10,person-17-icu-rotation,person-17-january-roster,January rotation differs from today ICU duties.
+person-17,18:30,person-17-icu-rotation,person-17-january-roster,January rotation differs from today ICU duties.
+person-17,05:40,person-17-icu-rotation,none,Whole-shift schedule and another patient presentation differ from bed 4 meeting.
+person-17,11:30,person-17-icu-rotation,none,Whole-shift schedule and another patient presentation differ from bed 4 meeting.
+person-17,06:15,person-17-icu-rotation,person-17-icu-rotation,"Remove multiple unrelated activities from one proposed topic. Text clarified from: rounds start at 7, bed 4 family meeting at 2"
+person-17,19:40,person-17-friend-baby,ambiguous,A hidden photo cannot be assumed to show the new baby.
+person-18,07:00,person-18-basketball,person-18-today-practice,Today practice is separate from Saturday game and jersey order.
+person-18,15:20,person-18-basketball,person-18-today-practice,Today practice is separate from Saturday game and jersey order.
+person-18,18:10,person-18-basketball,person-18-today-practice,Today practice is separate from Saturday game and jersey order.
+person-18,18:10,person-18-today-practice,person-18-today-practice,Keep the follow-up about this practice rather than a new event. Text clarified from: good practice. film session tmrw 7am
+person-18,18:00,person-18-basketball,none,Jersey order is a separate task.
+person-19,12:00,person-19-yoga-classes,none,Sunday substitute request and monthly pay are not today yoga class.
+person-19,20:30,person-19-yoga-classes,none,Sunday substitute request and monthly pay are not today yoga class.
+person-20,12:00,person-20-driver-earnings,person-20-vehicle-inspection,Vehicle inspection is not earnings.
+person-20,18:05,person-20-driver-earnings,person-20-vehicle-inspection,Vehicle inspection is not earnings.
+person-20,06:00,person-20-driver-earnings,none,Surge offer and weekly earnings are not a single morning trip batch.
+person-20,17:30,person-20-driver-earnings,none,Surge offer and weekly earnings are not a single morning trip batch.
+person-21,07:20,person-21-bakery-staff,none,"Clock-in, recruitment, early departure and next-week roster are distinct tasks."
+person-21,11:00,person-21-bakery-staff,none,"Clock-in, recruitment, early departure and next-week roster are distinct tasks."
+person-21,13:30,person-21-bakery-staff,none,"Clock-in, recruitment, early departure and next-week roster are distinct tasks."
+person-21,20:00,person-21-bakery-staff,none,"Clock-in, recruitment, early departure and next-week roster are distinct tasks."
+person-23,12:30,person-23-library-volunteer,none,Book-sale volunteering differs from story time.
+person-23,18:15,person-23-grandkids,ambiguous,A missed call provides no visible reason.
+person-23,16:00,person-23-doctor-appt,none,Prescription pickup has no explicit connection to the upcoming cardiology visit.
+person-24,12:20,person-24-photo-exhibit,ambiguous,Gallery story mention has no visible exhibit identity.
+person-25,07:15,person-25-lab-experiment,none,General freezer alarm has no explicit connection to this experiment.
+person-25,11:10,person-25-ta-section,none,Lab makeup request differs from grading existing submissions.
+person-26,15:00,person-26-fire-shifts,person-26-shift-swap,Shift swap is separate from ladder drill.
+person-26,18:20,person-26-fire-shifts,person-26-shift-swap,Shift swap is separate from ladder drill.
+person-26,06:00,person-26-fire-shifts,none,Whole-shift schedule is broader than the ladder drill.
+person-26,12:00,person-26-hockey-team,person-26-hockey-practice,Practice differs from Sunday match.
+person-26,12:05,person-26-hockey-team,person-26-hockey-practice,Practice differs from Sunday match.
+person-27,08:00,person-27-pe-classes,none,"Grades deadline, medical excuse and fitness testing are distinct activities."
+person-27,10:45,person-27-pe-classes,none,"Grades deadline, medical excuse and fitness testing are distinct activities."
+person-27,13:15,person-27-pe-classes,none,"Grades deadline, medical excuse and fitness testing are distinct activities."
+person-27,12:30,person-27-triathlon,none,Race registration differs from today swim training.
+person-27,16:00,person-27-vet-cat,none,Food shipment is not the dental cleaning appointment.
+person-28,19:20,person-28-robotics-team,none,Competition registration differs from repairing a motor.
+person-28,18:00,person-28-daughter-driving,none,Road test is a different dated appointment from a driving lesson.
+person-29,11:00,person-29-front-desk-staff,person-29-next-week-cover,Future rota coverage differs from this morning late arrival.
+person-29,17:30,person-29-front-desk-staff,person-29-next-week-cover,Future rota coverage differs from this morning late arrival.
+person-30,06:30,person-30-cafe-job,none,Today shift and paystub are not Saturday shift swap.
+person-30,17:00,person-30-cafe-job,none,Today shift and paystub are not Saturday shift swap.
+person-31,06:00,person-31-client-sessions,none,"Aggregate schedule, Josh session and monthly pay are not Karen reschedule."
+person-31,10:20,person-31-client-sessions,none,"Aggregate schedule, Josh session and monthly pay are not Karen reschedule."
+person-31,19:00,person-31-client-sessions,none,"Aggregate schedule, Josh session and monthly pay are not Karen reschedule."
+person-31,12:15,person-31-content-posts,none,Different videos must not be merged with the glute-moves reel.
+person-31,17:30,person-31-content-posts,none,Different videos must not be merged with the glute-moves reel.
+person-32,07:00,person-32-puppy,none,"Pet accident, supply order and class are distinct from vaccination appointment."
+person-32,12:10,person-32-puppy,none,"Pet accident, supply order and class are distinct from vaccination appointment."
+person-32,20:00,person-32-puppy,none,"Pet accident, supply order and class are distinct from vaccination appointment."
+person-33,22:00,person-33-dj-gig,none,Mix play-count does not establish it belongs to this Saturday booking.
+person-34,08:00,person-34-baby-supplies,none,Amazon diaper order differs from Target pickup.
+person-35,15:10,person-35-bus-route,none,January shift assignment differs from today route detour.
+person-35,19:00,person-35-grandson-visit,ambiguous,Missed call does not reveal whether it concerns the visit.
+person-37,12:45,person-37-kids-school,person-37-liam-show,Different children and performance dates are different events.
+person-37,19:00,person-37-kids-school,person-37-liam-show,Different children and performance dates are different events.
+person-37,16:00,person-37-site-delay,none,Rebar RFI has no explicit link to concrete delivery delay.
+person-38,08:00,person-38-patient-messages,none,Different aggregate patient queues do not identify one patient activity.
+person-38,12:30,person-38-patient-messages,none,Different aggregate patient queues do not identify one patient activity.
+person-38,17:00,person-38-patient-messages,none,Different aggregate patient queues do not identify one patient activity.
+person-39,11:45,person-39-history-unit,none,Midterm draft is not WWI essay grading.
+person-40,20:30,person-40-gym-class,none,Monthly credit balance is not one Pilates class.
+person-30,15:45,person-30-phone-screen,person-30-phone-screen,Make repair identity visible. Text clarified from: ur phone is ready for pickup!
+person-24,10:50,person-24-pro-bono,person-24-pro-bono,Describe the attachment notification context explicitly. Text clarified from: [photo]
