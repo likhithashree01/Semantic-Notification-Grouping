@@ -97,9 +97,22 @@
    "title": "Uber Driver",
    "body": "You completed 6 trips this morning · $112.40",
    "semantic": {
-    "group": "g6",
-    "group_title": null,
-    "why": null
+    "group": "g0",
+    "group_title": "Driver",
+    "why": {
+     "terms": [
+      "driver"
+     ],
+     "people": [],
+     "similarity": 0.595721,
+     "previous_ids": [
+      "person-20-n001"
+     ],
+     "score": 0.649997,
+     "threshold": 0.6,
+     "gap_hours": 2.666667,
+     "references": []
+    }
    }
   },
   {
@@ -111,7 +124,7 @@
    "title": "Rotation schedule",
    "body": "Your clinical at St. Mary's starts Dec 7, Mon/Wed 7 AM – 3 PM.",
    "semantic": {
-    "group": "g7",
+    "group": "g6",
     "group_title": null,
     "why": null
    }
@@ -125,7 +138,7 @@
    "title": "Chase",
    "body": "Your one-time code is 395049. Don't share it with anyone.",
    "semantic": {
-    "group": "g8",
+    "group": "g7",
     "group_title": null,
     "why": null
    }
@@ -139,7 +152,7 @@
    "title": "Rent due Dec 1",
    "body": "Your December rent of $1,650 is due.",
    "semantic": {
-    "group": "g9",
+    "group": "g8",
     "group_title": null,
     "why": null
    }
@@ -153,7 +166,7 @@
    "title": "Masjid Volunteers",
    "body": "community dinner saturday, need drivers for the seniors 🙏",
    "semantic": {
-    "group": "g10",
+    "group": "g9",
     "group_title": null,
     "why": null
    }
@@ -167,7 +180,7 @@
    "title": "Masjid Volunteers",
    "body": "I can drive 3 people",
    "semantic": {
-    "group": "g10",
+    "group": "g9",
     "group_title": "Masjid Volunteers",
     "why": {
      "terms": [
@@ -181,9 +194,10 @@
      "previous_ids": [
       "person-20-n011"
      ],
-     "score": 1.123841,
-     "threshold": 0.7,
-     "gap_hours": 0.333333
+     "score": 1.318286,
+     "threshold": 0.6,
+     "gap_hours": 0.333333,
+     "references": []
     }
    }
   },
@@ -196,7 +210,7 @@
    "title": "Fast Lane Auto",
    "body": "We can see your Camry Monday 9 AM. Reply Y to confirm.",
    "semantic": {
-    "group": "g11",
+    "group": "g10",
     "group_title": null,
     "why": null
    }
@@ -210,7 +224,7 @@
    "title": "Newsday",
    "body": "LIRR delays expected this weekend for track work",
    "semantic": {
-    "group": "g12",
+    "group": "g11",
     "group_title": null,
     "why": null
    }
@@ -224,7 +238,7 @@
    "title": "NY1",
    "body": "Ride share drivers rally for higher pay",
    "semantic": {
-    "group": "g13",
+    "group": "g12",
     "group_title": null,
     "why": null
    }
@@ -238,7 +252,7 @@
    "title": "Starbucks",
    "body": "Double Star Day! Earn 2x Stars until 2 PM",
    "semantic": {
-    "group": "g14",
+    "group": "g13",
     "group_title": null,
     "why": null
    }
@@ -252,7 +266,7 @@
    "title": "Badge photo + TB test",
    "body": "Please upload your TB results before Dec 3.",
    "semantic": {
-    "group": "g7",
+    "group": "g6",
     "group_title": "Rotation schedule",
     "why": {
      "terms": [],
@@ -263,9 +277,10 @@
      "previous_ids": [
       "person-20-n008"
      ],
-     "score": 0.707013,
-     "threshold": 0.7,
-     "gap_hours": 2.333333
+     "score": 0.668124,
+     "threshold": 0.6,
+     "gap_hours": 2.333333,
+     "references": []
     }
    }
   },
@@ -278,7 +293,7 @@
    "title": "Uber Driver",
    "body": "Your vehicle inspection expires in 10 days",
    "semantic": {
-    "group": "g15",
+    "group": "g14",
     "group_title": null,
     "why": null
    }
@@ -292,9 +307,22 @@
    "title": "Brightwheel",
    "body": "Amina ate all her lunch and napped 1h 40m 😴",
    "semantic": {
-    "group": "g16",
-    "group_title": null,
-    "why": null
+    "group": "g1",
+    "group_title": "Amina",
+    "why": {
+     "terms": [
+      "amina"
+     ],
+     "people": [],
+     "similarity": 0.629525,
+     "previous_ids": [
+      "person-20-n002"
+     ],
+     "score": 0.649153,
+     "threshold": 0.6,
+     "gap_hours": 5.333333,
+     "references": []
+    }
    }
   },
   {
@@ -306,7 +334,7 @@
    "title": "NYT",
    "body": "Opinion: The case for a four-day school week",
    "semantic": {
-    "group": "g17",
+    "group": "g15",
     "group_title": null,
     "why": null
    }
@@ -320,7 +348,7 @@
    "title": "NUR 210 study 💉",
    "body": "can someone explain digoxin toxicity again 😩",
    "semantic": {
-    "group": "g18",
+    "group": "g16",
     "group_title": null,
     "why": null
    }
@@ -334,7 +362,7 @@
    "title": "NUR 210 study 💉",
    "body": "low K makes it worse, that's the main thing",
    "semantic": {
-    "group": "g18",
+    "group": "g16",
     "group_title": "NUR 210",
     "why": {
      "terms": [
@@ -349,9 +377,10 @@
      "previous_ids": [
       "person-20-n021"
      ],
-     "score": 0.78936,
-     "threshold": 0.7,
-     "gap_hours": 0.25
+     "score": 0.985193,
+     "threshold": 0.6,
+     "gap_hours": 0.25,
+     "references": []
     }
    }
   },
@@ -364,7 +393,7 @@
    "title": "AP News",
    "body": "Storm system brings heavy rain to the Northeast through Friday",
    "semantic": {
-    "group": "g19",
+    "group": "g17",
     "group_title": null,
     "why": null
    }
@@ -378,7 +407,7 @@
    "title": "Instagram",
    "body": "723912 is your Instagram code.",
    "semantic": {
-    "group": "g20",
+    "group": "g18",
     "group_title": null,
     "why": null
    }
@@ -392,9 +421,24 @@
    "title": "MyChart",
    "body": "Your TB test results are available",
    "semantic": {
-    "group": "g21",
-    "group_title": null,
-    "why": null
+    "group": "g6",
+    "group_title": "Results test",
+    "why": {
+     "terms": [
+      "result",
+      "test"
+     ],
+     "people": [],
+     "similarity": 0.562515,
+     "previous_ids": [
+      "person-20-n008",
+      "person-20-n017"
+     ],
+     "score": 0.727259,
+     "threshold": 0.6,
+     "gap_hours": 2.833333,
+     "references": []
+    }
    }
   },
   {
@@ -406,8 +450,8 @@
    "title": "School",
    "body": "Upload TB results to St. Mary's portal",
    "semantic": {
-    "group": "g7",
-    "group_title": "Upload results",
+    "group": "g6",
+    "group_title": "Results upload",
     "why": {
      "terms": [
       "mary",
@@ -417,14 +461,16 @@
      "people": [
       "mary"
      ],
-     "similarity": 0.555921,
+     "similarity": 0.609259,
      "previous_ids": [
       "person-20-n008",
-      "person-20-n017"
+      "person-20-n017",
+      "person-20-n025"
      ],
-     "score": 0.955921,
-     "threshold": 0.7,
-     "gap_hours": 2.916667
+     "score": 1.134235,
+     "threshold": 0.6,
+     "gap_hours": 0.083333,
+     "references": []
     }
    }
   },
@@ -437,7 +483,7 @@
    "title": "Uber Eats",
    "body": "Hungry? Get $10 off your next order",
    "semantic": {
-    "group": "g22",
+    "group": "g19",
     "group_title": null,
     "why": null
    }
@@ -451,9 +497,23 @@
    "title": "Brightwheel",
    "body": "Amina has a slight fever (100.1). Please pick up within the hour.",
    "semantic": {
-    "group": "g23",
-    "group_title": null,
-    "why": null
+    "group": "g1",
+    "group_title": "Amina",
+    "why": {
+     "terms": [
+      "amina"
+     ],
+     "people": [],
+     "similarity": 0.687678,
+     "previous_ids": [
+      "person-20-n002",
+      "person-20-n019"
+     ],
+     "score": 0.676396,
+     "threshold": 0.6,
+     "gap_hours": 3.25,
+     "references": []
+    }
    }
   },
   {
@@ -465,7 +525,7 @@
    "title": "Hawa ❤️",
    "body": "daycare called me too. can you get her? I'm at work till 6",
    "semantic": {
-    "group": "g24",
+    "group": "g20",
     "group_title": null,
     "why": null
    }
@@ -479,7 +539,7 @@
    "title": "NCLEX prep sale",
    "body": "Save 25% this week.",
    "semantic": {
-    "group": "g25",
+    "group": "g21",
     "group_title": null,
     "why": null
    }
@@ -493,7 +553,7 @@
    "title": "The Verge",
    "body": "Apple announces new accessibility features",
    "semantic": {
-    "group": "g26",
+    "group": "g22",
     "group_title": null,
     "why": null
    }
@@ -516,13 +576,16 @@
       "ibrahim"
      ],
      "people": [],
-     "similarity": 0.970729,
+     "similarity": 0.873742,
      "previous_ids": [
-      "person-20-n002"
+      "person-20-n002",
+      "person-20-n019",
+      "person-20-n028"
      ],
-     "score": 0.970729,
-     "threshold": 0.7,
-     "gap_hours": 9.333333
+     "score": 1.158229,
+     "threshold": 0.6,
+     "gap_hours": 0.75,
+     "references": []
     }
    }
   },
@@ -535,8 +598,8 @@
    "title": "Weekly earnings summary",
    "body": "You earned $864.20 this week across 41 trips.",
    "semantic": {
-    "group": "g6",
-    "group_title": "Trips",
+    "group": "g0",
+    "group_title": "Driver trips",
     "why": {
      "terms": [
       "trip"
@@ -544,13 +607,15 @@
      "people": [
       "uber"
      ],
-     "similarity": 0.625846,
+     "similarity": 0.578029,
      "previous_ids": [
+      "person-20-n001",
       "person-20-n007"
      ],
-     "score": 1.025846,
-     "threshold": 0.7,
-     "gap_hours": 8.833333
+     "score": 1.019772,
+     "threshold": 0.6,
+     "gap_hours": 8.833333,
+     "references": []
     }
    }
   },
@@ -578,9 +643,10 @@
      "previous_ids": [
       "person-20-n006"
      ],
-     "score": 0.736273,
-     "threshold": 0.7,
-     "gap_hours": 9.833333
+     "score": 0.753303,
+     "threshold": 0.6,
+     "gap_hours": 9.833333,
+     "references": []
     }
    }
   },
@@ -593,7 +659,7 @@
    "title": "Fast Lane Auto",
    "body": "Reminder: Camry appointment Monday 9 AM",
    "semantic": {
-    "group": "g11",
+    "group": "g10",
     "group_title": "Camry",
     "why": {
      "terms": [
@@ -612,9 +678,10 @@
      "previous_ids": [
       "person-20-n013"
      ],
-     "score": 1.267336,
-     "threshold": 0.7,
-     "gap_hours": 8.333333
+     "score": 1.367336,
+     "threshold": 0.6,
+     "gap_hours": 8.333333,
+     "references": []
     }
    }
   },
@@ -627,7 +694,7 @@
    "title": "Screen Time",
    "body": "Your screen time was down 43% last week, averaging 4h 12m a day.",
    "semantic": {
-    "group": "g27",
+    "group": "g23",
     "group_title": null,
     "why": null
    }
@@ -641,7 +708,7 @@
    "title": "Zelle",
    "body": "Payment of $1,650.00 to Bronx Realty sent",
    "semantic": {
-    "group": "g9",
+    "group": "g8",
     "group_title": "650",
     "why": {
      "terms": [
@@ -655,9 +722,10 @@
      "previous_ids": [
       "person-20-n010"
      ],
-     "score": 0.737174,
-     "threshold": 0.7,
-     "gap_hours": 10.0
+     "score": 0.754204,
+     "threshold": 0.6,
+     "gap_hours": 10.0,
+     "references": []
     }
    }
   },
@@ -670,7 +738,7 @@
    "title": "Payment received",
    "body": "Thank you, your December rent was received.",
    "semantic": {
-    "group": "g9",
+    "group": "g8",
     "group_title": "December 650",
     "why": {
      "terms": [
@@ -687,9 +755,10 @@
       "person-20-n010",
       "person-20-n037"
      ],
-     "score": 1.073871,
-     "threshold": 0.7,
-     "gap_hours": 0.016667
+     "score": 1.340417,
+     "threshold": 0.6,
+     "gap_hours": 0.016667,
+     "references": []
     }
    }
   },
@@ -702,7 +771,7 @@
    "title": "TikTok",
    "body": "jdev_22 posted a new video",
    "semantic": {
-    "group": "g28",
+    "group": "g24",
     "group_title": null,
     "why": null
    }
@@ -716,9 +785,25 @@
    "title": "Check engine light on?",
    "body": "Free diagnostic this week.",
    "semantic": {
-    "group": "g29",
-    "group_title": null,
-    "why": null
+    "group": "g5",
+    "group_title": "Check light",
+    "why": {
+     "terms": [
+      "check",
+      "engine",
+      "light"
+     ],
+     "people": [],
+     "similarity": 0.474442,
+     "previous_ids": [
+      "person-20-n006",
+      "person-20-n034"
+     ],
+     "score": 0.693347,
+     "threshold": 0.6,
+     "gap_hours": 1.916667,
+     "references": []
+    }
    }
   },
   {
@@ -730,7 +815,7 @@
    "title": "Target",
    "body": "Circle Week starts now: up to 40% off home essentials",
    "semantic": {
-    "group": "g30",
+    "group": "g25",
     "group_title": null,
     "why": null
    }
@@ -744,7 +829,7 @@
    "title": "Instagram",
    "body": "mila.paints liked your photo",
    "semantic": {
-    "group": "g31",
+    "group": "g26",
     "group_title": null,
     "why": null
    }
@@ -758,7 +843,7 @@
    "title": "NUR 210 study 💉",
    "body": "zoom review sunday 8pm? @ibrahim",
    "semantic": {
-    "group": "g18",
+    "group": "g16",
     "group_title": "NUR 210",
     "why": {
      "terms": [
@@ -775,9 +860,10 @@
       "person-20-n021",
       "person-20-n022"
      ],
-     "score": 0.913166,
-     "threshold": 0.7,
-     "gap_hours": 7.166667
+     "score": 1.02708,
+     "threshold": 0.6,
+     "gap_hours": 7.166667,
+     "references": []
     }
    }
   },
@@ -790,7 +876,7 @@
    "title": "Chase Fraud Alert",
    "body": "Did you make a $28.39 purchase at SHELL OIL? Reply YES or NO.",
    "semantic": {
-    "group": "g32",
+    "group": "g27",
     "group_title": null,
     "why": null
    }
@@ -804,7 +890,7 @@
    "title": "Quizlet",
    "body": "You studied 40 cards in \"Cardiac meds\". Keep going!",
    "semantic": {
-    "group": "g33",
+    "group": "g28",
     "group_title": null,
     "why": null
    }
@@ -818,7 +904,7 @@
    "title": "Software Update",
    "body": "iOS 27.1 is available. Install tonight?",
    "semantic": {
-    "group": "g34",
+    "group": "g29",
     "group_title": null,
     "why": null
    }
@@ -832,7 +918,7 @@
    "title": "Masjid Volunteers",
    "body": "Ibrahim can you pick up the Ahmeds at 5?",
    "semantic": {
-    "group": "g10",
+    "group": "g9",
     "group_title": "Masjid Volunteers",
     "why": {
      "terms": [
@@ -849,9 +935,10 @@
       "person-20-n011",
       "person-20-n012"
      ],
-     "score": 0.976892,
-     "threshold": 0.7,
-     "gap_hours": 11.666667
+     "score": 1.094301,
+     "threshold": 0.6,
+     "gap_hours": 11.666667,
+     "references": []
     }
    }
   }

@@ -64,14 +64,12 @@ def why(history, i, members, params=None):
                    "previous_ids": [history.records[j]["id"] for j in members]}
     if params:
         gap = float(history.t[i] - history.t[members[-1]])
-        if params.link == "avg":
-            raw = (params.alpha * sim + params.beta * history.E[i, members].max()
-                   + params.gamma * history.P[i, members].max())
-        else:
-            raw = (params.alpha * history.S[i, members] + params.beta * history.E[i, members]
-                   + params.gamma * history.P[i, members]).max()
-        explanation.update(score=round(float(raw - params.delta * min(gap / 6, 1)), 6),
-                           threshold=params.tau, gap_hours=round(gap, 6))
+        shared_refs = sorted({value for j in members
+                              for kind in history.references[i].keys() & history.references[j].keys()
+                              for value in history.references[i][kind] & history.references[j][kind]})
+        explanation.update(score=round(G.score_members(history, i, members, params), 6),
+                           threshold=params.tau, gap_hours=round(gap, 6),
+                           references=shared_refs if params.safeguards else [])
     return explanation
 
 
@@ -109,7 +107,7 @@ def main():
         index.append({"history_id": d.meta["history_id"], "date": d.meta["date"], "split": d.meta["split"],
                       "persona": d.meta["persona"].split(":")[0], "n": d.n,
                       "groups": len({r["semantic"]["group"] for r in exported["items"]})})
-    (OUT / "index.json").write_text(json.dumps({"schema_version": 2, "dataset_sha256": cfg["dataset_sha256"], "method": cfg["method"], "params": cfg["params"], "histories": index}, indent=1) + "\n")
+    (OUT / "index.json").write_text(json.dumps({"schema_version": 2, "dataset_sha256": cfg["dataset_sha256"], "configuration_sha256": hashlib.sha256((F.ROOT / "results/config.json").read_bytes()).hexdigest(), "method": cfg["method"], "params": cfg["params"], "histories": index}, indent=1) + "\n")
     print(f"wrote {len(histories)} histories to {OUT}")
 
 

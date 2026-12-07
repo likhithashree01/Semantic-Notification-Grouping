@@ -41,9 +41,12 @@
      "previous_ids": [
       "person-45-n001"
      ],
-     "score": 0.807585,
-     "threshold": 0.7,
-     "gap_hours": 0.25
+     "score": 1.43876,
+     "threshold": 0.6,
+     "gap_hours": 0.25,
+     "references": [
+      "m55"
+     ]
     }
    }
   },
@@ -112,9 +115,26 @@
    "title": "D56 delivered",
    "body": "Dictionary parcel D56 delivered to locker 8.",
    "semantic": {
-    "group": "g5",
-    "group_title": null,
-    "why": null
+    "group": "g1",
+    "group_title": "D56 dictionary",
+    "why": {
+     "terms": [
+      "d56",
+      "dictionary",
+      "parcel"
+     ],
+     "people": [],
+     "similarity": 0.667739,
+     "previous_ids": [
+      "person-45-n003"
+     ],
+     "score": 1.267739,
+     "threshold": 0.6,
+     "gap_hours": 14.0,
+     "references": [
+      "d56"
+     ]
+    }
    }
   },
   {
@@ -126,9 +146,28 @@
    "title": "M55 museum tour",
    "body": "Starts at 10:00; enter from the east.",
    "semantic": {
-    "group": "g6",
-    "group_title": null,
-    "why": null
+    "group": "g0",
+    "group_title": "M55 east",
+    "why": {
+     "terms": [
+      "east",
+      "m55",
+      "museum",
+      "tour"
+     ],
+     "people": [],
+     "similarity": 0.637075,
+     "previous_ids": [
+      "person-45-n001",
+      "person-45-n002"
+     ],
+     "score": 1.281979,
+     "threshold": 0.6,
+     "gap_hours": 15.25,
+     "references": [
+      "m55"
+     ]
+    }
    }
   },
   {
@@ -148,14 +187,18 @@
       "museum"
      ],
      "people": [],
-     "similarity": 0.717224,
+     "similarity": 0.657701,
      "previous_ids": [
       "person-45-n001",
-      "person-45-n002"
+      "person-45-n002",
+      "person-45-n008"
      ],
-     "score": 0.717224,
-     "threshold": 0.7,
-     "gap_hours": 15.333333
+     "score": 1.299421,
+     "threshold": 0.6,
+     "gap_hours": 0.083333,
+     "references": [
+      "m55"
+     ]
     }
    }
   }

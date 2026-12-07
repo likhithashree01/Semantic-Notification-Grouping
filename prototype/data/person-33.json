@@ -125,9 +125,10 @@
      "previous_ids": [
       "person-33-n006"
      ],
-     "score": 1.084991,
-     "threshold": 0.7,
-     "gap_hours": 0.25
+     "score": 1.280824,
+     "threshold": 0.6,
+     "gap_hours": 0.25,
+     "references": []
     }
    }
   },
@@ -140,9 +141,25 @@
    "title": "Re: Gala menu",
    "body": "Updated: 220 guests incl. 16 vegan. Confirm?",
    "semantic": {
-    "group": "g7",
-    "group_title": null,
-    "why": null
+    "group": "g1",
+    "group_title": "Gala vegan",
+    "why": {
+     "terms": [
+      "220",
+      "gala",
+      "guest",
+      "vegan"
+     ],
+     "people": [],
+     "similarity": 0.697798,
+     "previous_ids": [
+      "person-33-n002"
+     ],
+     "score": 0.850576,
+     "threshold": 0.6,
+     "gap_hours": 2.833333,
+     "references": []
+    }
    }
   },
   {
@@ -154,7 +171,7 @@
    "title": "Ray (Vault)",
    "body": "can u bring ur own controller? ours is busted",
    "semantic": {
-    "group": "g8",
+    "group": "g7",
     "group_title": null,
     "why": null
    }
@@ -168,7 +185,7 @@
    "title": "Planning a holiday party?",
    "body": "Tips for your next event.",
    "semantic": {
-    "group": "g9",
+    "group": "g8",
     "group_title": null,
     "why": null
    }
@@ -182,7 +199,7 @@
    "title": "Tanya Wells",
    "body": "also my mom wants peonies, are they in season in june? 🌸",
    "semantic": {
-    "group": "g10",
+    "group": "g9",
     "group_title": null,
     "why": null
    }
@@ -196,7 +213,7 @@
    "title": "Andre",
    "body": "yo my cousin works at the honda dealer, want me to ask about deals?",
    "semantic": {
-    "group": "g11",
+    "group": "g10",
     "group_title": null,
     "why": null
    }
@@ -210,7 +227,7 @@
    "title": "Gala walkthru",
    "body": "Fri 10:00 AM · Grand Ballroom",
    "semantic": {
-    "group": "g12",
+    "group": "g11",
     "group_title": null,
     "why": null
    }
@@ -224,7 +241,7 @@
    "title": "DJ agreement",
    "body": "Fee $400 · Sat 11 PM – 1 AM · load in 10:30.",
    "semantic": {
-    "group": "g13",
+    "group": "g12",
     "group_title": null,
     "why": null
    }
@@ -238,7 +255,7 @@
    "title": "Revised quote",
    "body": "Peonies + seasonal greens: $3,900.",
    "semantic": {
-    "group": "g14",
+    "group": "g13",
     "group_title": null,
     "why": null
    }
@@ -252,9 +269,20 @@
    "title": "DJ controllers on sale",
    "body": "Save up to $200.",
    "semantic": {
-    "group": "g15",
-    "group_title": null,
-    "why": null
+    "group": "g12",
+    "group_title": "DJ agreement",
+    "why": {
+     "terms": [],
+     "people": [],
+     "similarity": 0.654811,
+     "previous_ids": [
+      "person-33-n015"
+     ],
+     "score": 0.629811,
+     "threshold": 0.6,
+     "gap_hours": 1.5,
+     "references": []
+    }
    }
   },
   {
@@ -280,9 +308,10 @@
      "previous_ids": [
       "person-33-n007"
      ],
-     "score": 0.886003,
-     "threshold": 0.7,
-     "gap_hours": 6.75
+     "score": 0.87227,
+     "threshold": 0.6,
+     "gap_hours": 6.75,
+     "references": []
     }
    }
   },
@@ -310,9 +339,10 @@
      "previous_ids": [
       "person-33-n005"
      ],
-     "score": 1.038544,
-     "threshold": 0.7,
-     "gap_hours": 9.0
+     "score": 1.138544,
+     "threshold": 0.6,
+     "gap_hours": 9.0,
+     "references": []
     }
    }
   },
@@ -325,7 +355,7 @@
    "title": "Amazon",
    "body": "Your order \"kids party speaker\" has shipped",
    "semantic": {
-    "group": "g16",
+    "group": "g14",
     "group_title": null,
     "why": null
    }
@@ -339,7 +369,7 @@
    "title": "SoundCloud",
    "body": "18 new plays on \"Vault warmup mix\"",
    "semantic": {
-    "group": "g17",
+    "group": "g15",
     "group_title": null,
     "why": null
    }
@@ -353,7 +383,7 @@
    "title": "gym",
    "body": "10:30 PM",
    "semantic": {
-    "group": "g18",
+    "group": "g16",
     "group_title": null,
     "why": null
    }

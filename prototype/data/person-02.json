@@ -27,9 +27,23 @@
    "title": "#incidents",
    "body": "INC-2291 opened: elevated latency on payments-api",
    "semantic": {
-    "group": "g1",
-    "group_title": null,
-    "why": null
+    "group": "g0",
+    "group_title": "Payments-api latency",
+    "why": {
+     "terms": [
+      "latency",
+      "payments-api"
+     ],
+     "people": [],
+     "similarity": 0.494563,
+     "previous_ids": [
+      "person-02-n001"
+     ],
+     "score": 0.694007,
+     "threshold": 0.6,
+     "gap_hours": 0.033333,
+     "references": []
+    }
    }
   },
   {
@@ -41,8 +55,8 @@
    "title": "#incidents",
    "body": "db connection pool is exhausted, restarting pods",
    "semantic": {
-    "group": "g1",
-    "group_title": "Incidents",
+    "group": "g0",
+    "group_title": "Payments-api latency",
     "why": {
      "terms": [
       "incident"
@@ -50,13 +64,15 @@
      "people": [
       "#incidents"
      ],
-     "similarity": 0.381015,
+     "similarity": 0.291595,
      "previous_ids": [
+      "person-02-n001",
       "person-02-n002"
      ],
-     "score": 0.781015,
-     "threshold": 0.7,
-     "gap_hours": 0.25
+     "score": 0.889084,
+     "threshold": 0.6,
+     "gap_hours": 0.25,
+     "references": []
     }
    }
   },
@@ -70,7 +86,7 @@
    "body": "[Resolved] payments-api p99 latency > 2s",
    "semantic": {
     "group": "g0",
-    "group_title": "P99 latency",
+    "group_title": "Payments-api latency",
     "why": {
      "terms": [
       "latency",
@@ -78,13 +94,16 @@
       "payments-api"
      ],
      "people": [],
-     "similarity": 0.890869,
+     "similarity": 0.676024,
      "previous_ids": [
-      "person-02-n001"
+      "person-02-n001",
+      "person-02-n002",
+      "person-02-n003"
      ],
-     "score": 0.890869,
-     "threshold": 0.7,
-     "gap_hours": 0.733333
+     "score": 1.083369,
+     "threshold": 0.6,
+     "gap_hours": 0.45,
+     "references": []
     }
    }
   },
@@ -97,7 +116,7 @@
    "title": "CorePower Cycle",
    "body": "Reminder: Spin 45 at 6:30 PM today with Alexis",
    "semantic": {
-    "group": "g2",
+    "group": "g1",
     "group_title": null,
     "why": null
    }
@@ -111,7 +130,7 @@
    "title": "Uber Eats",
    "body": "Hungry? Get $10 off your next order",
    "semantic": {
-    "group": "g3",
+    "group": "g2",
     "group_title": null,
     "why": null
    }
@@ -125,7 +144,7 @@
    "title": "Trip approved",
    "body": "Your trip \"DevCon Denver Dec 3–5\" was approved.",
    "semantic": {
-    "group": "g4",
+    "group": "g3",
     "group_title": null,
     "why": null
    }
@@ -139,9 +158,22 @@
    "title": "United",
    "body": "Upgrade your seat on your Dec 3 flight to Denver",
    "semantic": {
-    "group": "g5",
-    "group_title": null,
-    "why": null
+    "group": "g3",
+    "group_title": "Denver",
+    "why": {
+     "terms": [
+      "denver"
+     ],
+     "people": [],
+     "similarity": 0.509066,
+     "previous_ids": [
+      "person-02-n007"
+     ],
+     "score": 0.614985,
+     "threshold": 0.6,
+     "gap_hours": 0.666667,
+     "references": []
+    }
    }
   },
   {
@@ -153,7 +185,7 @@
    "title": "Screen Time",
    "body": "Your screen time was down 44% last week, averaging 4h 12m a day.",
    "semantic": {
-    "group": "g6",
+    "group": "g4",
     "group_title": null,
     "why": null
    }
@@ -167,7 +199,7 @@
    "title": "#launch-v2",
    "body": "code freeze moved to 3pm today, not 5",
    "semantic": {
-    "group": "g7",
+    "group": "g5",
     "group_title": null,
     "why": null
    }
@@ -181,7 +213,7 @@
    "title": "Lease renewal offer",
    "body": "Your lease ends Dec 31. Renewal at $2,340/mo, please sign by Nov 20.",
    "semantic": {
-    "group": "g8",
+    "group": "g6",
     "group_title": null,
     "why": null
    }
@@ -195,7 +227,7 @@
    "title": "Software Update",
    "body": "iOS 27.1 is available. Install tonight?",
    "semantic": {
-    "group": "g9",
+    "group": "g7",
     "group_title": null,
     "why": null
    }
@@ -209,9 +241,29 @@
    "title": "Postmortem for INC-2291",
    "body": "Draft is up. Can you fill in the timeline from your pages?",
    "semantic": {
-    "group": "g10",
-    "group_title": null,
-    "why": null
+    "group": "g0",
+    "group_title": "Payments-api latency",
+    "why": {
+     "terms": [
+      "inc-2291"
+     ],
+     "people": [
+      "lena"
+     ],
+     "similarity": 0.23433,
+     "previous_ids": [
+      "person-02-n001",
+      "person-02-n002",
+      "person-02-n003",
+      "person-02-n004"
+     ],
+     "score": 0.926244,
+     "threshold": 0.6,
+     "gap_hours": 6.533333,
+     "references": [
+      "inc-2291"
+     ]
+    }
    }
   },
   {
@@ -223,7 +275,7 @@
    "title": "AP News",
    "body": "Storm system brings heavy rain to the Northeast through Friday",
    "semantic": {
-    "group": "g11",
+    "group": "g8",
     "group_title": null,
     "why": null
    }
@@ -237,9 +289,29 @@
    "title": "INC-2291 postmortem",
    "body": "4:00 – 4:30 PM · Zoom",
    "semantic": {
-    "group": "g12",
-    "group_title": null,
-    "why": null
+    "group": "g0",
+    "group_title": "Payments-api latency",
+    "why": {
+     "terms": [
+      "inc-2291",
+      "postmortem"
+     ],
+     "people": [],
+     "similarity": 0.369127,
+     "previous_ids": [
+      "person-02-n001",
+      "person-02-n002",
+      "person-02-n003",
+      "person-02-n004",
+      "person-02-n013"
+     ],
+     "score": 1.308714,
+     "threshold": 0.6,
+     "gap_hours": 0.166667,
+     "references": [
+      "inc-2291"
+     ]
+    }
    }
   },
   {
@@ -251,7 +323,7 @@
    "title": "Focus time",
    "body": "10:00 AM – 12:00 PM",
    "semantic": {
-    "group": "g13",
+    "group": "g9",
     "group_title": null,
     "why": null
    }
@@ -265,7 +337,7 @@
    "title": "Instagram",
    "body": "042685 is your Instagram code.",
    "semantic": {
-    "group": "g14",
+    "group": "g10",
     "group_title": null,
     "why": null
    }
@@ -279,7 +351,7 @@
    "title": "TikTok",
    "body": "sana.k posted a new video",
    "semantic": {
-    "group": "g15",
+    "group": "g11",
     "group_title": null,
     "why": null
    }
@@ -293,7 +365,7 @@
    "title": "Jira",
    "body": "FERN-412 \"CSV export times out\" was assigned to you",
    "semantic": {
-    "group": "g16",
+    "group": "g12",
     "group_title": null,
     "why": null
    }
@@ -307,9 +379,28 @@
    "title": "DevCon hotel",
    "body": "Booked us both at the Hyatt, conf number below",
    "semantic": {
-    "group": "g17",
-    "group_title": null,
-    "why": null
+    "group": "g0",
+    "group_title": "Payments-api latency",
+    "why": {
+     "terms": [],
+     "people": [
+      "lena",
+      "park"
+     ],
+     "similarity": 0.305253,
+     "previous_ids": [
+      "person-02-n001",
+      "person-02-n002",
+      "person-02-n003",
+      "person-02-n004",
+      "person-02-n013",
+      "person-02-n015"
+     ],
+     "score": 0.620422,
+     "threshold": 0.6,
+     "gap_hours": 1.166667,
+     "references": []
+    }
    }
   },
   {
@@ -321,7 +412,7 @@
    "title": "#launch-v2",
    "body": "QA hit the CSV export bug again on staging",
    "semantic": {
-    "group": "g7",
+    "group": "g5",
     "group_title": "Launch-v2",
     "why": {
      "terms": [
@@ -334,9 +425,10 @@
      "previous_ids": [
       "person-02-n010"
      ],
-     "score": 0.863321,
-     "threshold": 0.7,
-     "gap_hours": 2.166667
+     "score": 0.939445,
+     "threshold": 0.6,
+     "gap_hours": 2.166667,
+     "references": []
     }
    }
   },
@@ -349,7 +441,7 @@
    "title": "Bell Family",
    "body": "Nina's bday is Saturday!! who's getting the cake",
    "semantic": {
-    "group": "g18",
+    "group": "g13",
     "group_title": null,
     "why": null
    }
@@ -363,7 +455,7 @@
    "title": "Bell Family",
    "body": "I'll get the cake. Marcus can you do the gift?",
    "semantic": {
-    "group": "g18",
+    "group": "g13",
     "group_title": "Bell cake",
     "why": {
      "terms": [
@@ -378,9 +470,10 @@
      "previous_ids": [
       "person-02-n022"
      ],
-     "score": 0.974713,
-     "threshold": 0.7,
-     "gap_hours": 0.066667
+     "score": 1.173602,
+     "threshold": 0.6,
+     "gap_hours": 0.066667,
+     "references": []
     }
    }
   },
@@ -393,9 +486,22 @@
    "title": "Weather",
    "body": "Rain starting around 4 PM",
    "semantic": {
-    "group": "g19",
-    "group_title": null,
-    "why": null
+    "group": "g8",
+    "group_title": "Rain",
+    "why": {
+     "terms": [
+      "rain"
+     ],
+     "people": [],
+     "similarity": 0.573869,
+     "previous_ids": [
+      "person-02-n014"
+     ],
+     "score": 0.605694,
+     "threshold": 0.6,
+     "gap_hours": 2.6,
+     "references": []
+    }
    }
   },
   {
@@ -407,7 +513,7 @@
    "title": "Jess",
    "body": "did the landlord email about renewal? they want +$140??",
    "semantic": {
-    "group": "g20",
+    "group": "g14",
     "group_title": null,
     "why": null
    }
@@ -421,7 +527,7 @@
    "title": "Chase Fraud Alert",
    "body": "Did you make a $43.83 purchase at SHELL OIL? Reply YES or NO.",
    "semantic": {
-    "group": "g21",
+    "group": "g15",
     "group_title": null,
     "why": null
    }
@@ -435,7 +541,7 @@
    "title": "Jess",
    "body": "we should push back, 3C went for less",
    "semantic": {
-    "group": "g20",
+    "group": "g14",
     "group_title": "Jess",
     "why": {
      "terms": [
@@ -449,9 +555,10 @@
      "previous_ids": [
       "person-02-n025"
      ],
-     "score": 0.752408,
-     "threshold": 0.7,
-     "gap_hours": 0.083333
+     "score": 0.863255,
+     "threshold": 0.6,
+     "gap_hours": 0.083333,
+     "references": []
     }
    }
   },
@@ -464,7 +571,7 @@
    "title": "GitHub",
    "body": "CI failed on fix/csv-export-pagination",
    "semantic": {
-    "group": "g22",
+    "group": "g16",
     "group_title": null,
     "why": null
    }
@@ -478,7 +585,7 @@
    "title": "Etsy",
    "body": "Order confirmed: custom star map print",
    "semantic": {
-    "group": "g23",
+    "group": "g17",
     "group_title": null,
     "why": null
    }
@@ -492,7 +599,7 @@
    "title": "Open enrollment ends Friday",
    "body": "Choose your 2027 benefits in the portal.",
    "semantic": {
-    "group": "g24",
+    "group": "g18",
     "group_title": null,
     "why": null
    }
@@ -506,7 +613,7 @@
    "title": "The Verge",
    "body": "Apple announces new accessibility features",
    "semantic": {
-    "group": "g25",
+    "group": "g19",
     "group_title": null,
     "why": null
    }
@@ -520,7 +627,7 @@
    "title": "Newsday",
    "body": "LIRR delays expected this weekend for track work",
    "semantic": {
-    "group": "g26",
+    "group": "g20",
     "group_title": null,
     "why": null
    }
@@ -534,9 +641,28 @@
    "title": "GitHub",
    "body": "Lena approved your pull request #1873",
    "semantic": {
-    "group": "g27",
-    "group_title": null,
-    "why": null
+    "group": "g0",
+    "group_title": "Payments-api latency",
+    "why": {
+     "terms": [],
+     "people": [
+      "lena"
+     ],
+     "similarity": 0.3274,
+     "previous_ids": [
+      "person-02-n001",
+      "person-02-n002",
+      "person-02-n003",
+      "person-02-n004",
+      "person-02-n013",
+      "person-02-n015",
+      "person-02-n020"
+     ],
+     "score": 0.628373,
+     "threshold": 0.6,
+     "gap_hours": 3.25,
+     "references": []
+    }
    }
   },
   {
@@ -548,7 +674,7 @@
    "title": "#launch-v2",
    "body": "merged?? freeze in 2 min 😬",
    "semantic": {
-    "group": "g7",
+    "group": "g5",
     "group_title": "Launch-v2 freeze",
     "why": {
      "terms": [
@@ -564,9 +690,10 @@
       "person-02-n010",
       "person-02-n021"
      ],
-     "score": 1.128322,
-     "threshold": 0.7,
-     "gap_hours": 3.883333
+     "score": 1.276041,
+     "threshold": 0.6,
+     "gap_hours": 3.883333,
+     "references": []
     }
    }
   },
@@ -579,7 +706,7 @@
    "title": "Bloomberg",
    "body": "Payments stocks rally after Fed holds rates",
    "semantic": {
-    "group": "g28",
+    "group": "g21",
     "group_title": null,
     "why": null
    }
@@ -593,8 +720,8 @@
    "title": "Starting in 10 min",
    "body": "INC-2291 postmortem · Zoom",
    "semantic": {
-    "group": "g12",
-    "group_title": "INC-2291 postmortem",
+    "group": "g0",
+    "group_title": "Latency INC-2291",
     "why": {
      "terms": [
       "inc-2291",
@@ -602,13 +729,23 @@
       "zoom"
      ],
      "people": [],
-     "similarity": 0.910822,
+     "similarity": 0.538875,
      "previous_ids": [
-      "person-02-n015"
+      "person-02-n001",
+      "person-02-n002",
+      "person-02-n003",
+      "person-02-n004",
+      "person-02-n013",
+      "person-02-n015",
+      "person-02-n020",
+      "person-02-n033"
      ],
-     "score": 0.910822,
-     "threshold": 0.7,
-     "gap_hours": 6.166667
+     "score": 1.581655,
+     "threshold": 0.6,
+     "gap_hours": 1.75,
+     "references": [
+      "inc-2291"
+     ]
     }
    }
   },
@@ -621,7 +758,7 @@
    "title": "Andre",
    "body": "still on for spin at 6:30?",
    "semantic": {
-    "group": "g29",
+    "group": "g22",
     "group_title": null,
     "why": null
    }
@@ -635,7 +772,7 @@
    "title": "Starbucks",
    "body": "Double Star Day! Earn 2x Stars until 2 PM",
    "semantic": {
-    "group": "g30",
+    "group": "g23",
     "group_title": null,
     "why": null
    }
@@ -649,8 +786,8 @@
    "title": "#incidents",
    "body": "action items assigned, you own the pool sizing one",
    "semantic": {
-    "group": "g1",
-    "group_title": "Pool",
+    "group": "g0",
+    "group_title": "Latency INC-2291",
     "why": {
      "terms": [
       "incident",
@@ -660,14 +797,22 @@
       "#incidents",
       "lena"
      ],
-     "similarity": 0.42649,
+     "similarity": 0.254167,
      "previous_ids": [
+      "person-02-n001",
       "person-02-n002",
-      "person-02-n003"
+      "person-02-n003",
+      "person-02-n004",
+      "person-02-n013",
+      "person-02-n015",
+      "person-02-n020",
+      "person-02-n033",
+      "person-02-n036"
      ],
-     "score": 0.82649,
-     "threshold": 0.7,
-     "gap_hours": 14.166667
+     "score": 0.994869,
+     "threshold": 0.6,
+     "gap_hours": 0.85,
+     "references": []
     }
    }
   },
@@ -680,7 +825,7 @@
    "title": "Dashboard v2 is live 🎉",
    "body": "Thanks everyone who shipped this one.",
    "semantic": {
-    "group": "g31",
+    "group": "g24",
     "group_title": null,
     "why": null
    }
@@ -694,7 +839,7 @@
    "title": "NYT",
    "body": "Opinion: The case for a four-day school week",
    "semantic": {
-    "group": "g32",
+    "group": "g25",
     "group_title": null,
     "why": null
    }
@@ -708,7 +853,7 @@
    "title": "Spotify",
    "body": "Try Premium Family free for 1 month",
    "semantic": {
-    "group": "g33",
+    "group": "g26",
     "group_title": null,
     "why": null
    }
@@ -722,9 +867,23 @@
    "title": "CorePower Cycle",
    "body": "You're checked in. Class starts in 35 min",
    "semantic": {
-    "group": "g34",
-    "group_title": null,
-    "why": null
+    "group": "g1",
+    "group_title": "CorePower Cycle",
+    "why": {
+     "terms": [
+      "corepower",
+      "cycle"
+     ],
+     "people": [],
+     "similarity": 0.658541,
+     "previous_ids": [
+      "person-02-n005"
+     ],
+     "score": 0.758541,
+     "threshold": 0.6,
+     "gap_hours": 11.416667,
+     "references": []
+    }
    }
   },
   {
@@ -736,7 +895,7 @@
    "title": "Re: Lease renewal offer",
    "body": "We can offer $2,290 for a 13-month term.",
    "semantic": {
-    "group": "g8",
+    "group": "g6",
     "group_title": "Lease renewal",
     "why": {
      "terms": [
@@ -753,9 +912,10 @@
      "previous_ids": [
       "person-02-n011"
      ],
-     "score": 1.232777,
-     "threshold": 0.7,
-     "gap_hours": 8.833333
+     "score": 1.332776,
+     "threshold": 0.6,
+     "gap_hours": 8.833333,
+     "references": []
     }
    }
   },
@@ -768,7 +928,7 @@
    "title": "Inbox",
    "body": "Reply to Harbor View by Fri",
    "semantic": {
-    "group": "g35",
+    "group": "g27",
     "group_title": null,
     "why": null
    }
@@ -782,7 +942,7 @@
    "title": "Bell Family",
    "body": "what did you get her? don't tell Nina lol",
    "semantic": {
-    "group": "g18",
+    "group": "g13",
     "group_title": "Bell Nina's",
     "why": {
      "terms": [
@@ -799,9 +959,10 @@
       "person-02-n022",
       "person-02-n023"
      ],
-     "score": 1.114649,
-     "threshold": 0.7,
-     "gap_hours": 7.516667
+     "score": 1.23389,
+     "threshold": 0.6,
+     "gap_hours": 7.516667,
+     "references": []
     }
    }
   },
@@ -814,7 +975,7 @@
    "title": "Strava",
    "body": "Nice work! 45 min indoor ride, 412 cal",
    "semantic": {
-    "group": "g36",
+    "group": "g28",
     "group_title": null,
     "why": null
    }
@@ -828,7 +989,7 @@
    "title": "Instagram",
    "body": "jdev_22 liked your photo",
    "semantic": {
-    "group": "g37",
+    "group": "g29",
     "group_title": null,
     "why": null
    }
@@ -842,7 +1003,7 @@
    "title": "Etsy",
    "body": "Your star map print shipped! Arrives Friday.",
    "semantic": {
-    "group": "g23",
+    "group": "g17",
     "group_title": "Map print",
     "why": {
      "terms": [
@@ -855,9 +1016,10 @@
      "previous_ids": [
       "person-02-n029"
      ],
-     "score": 0.83324,
-     "threshold": 0.7,
-     "gap_hours": 7.133333
+     "score": 0.93324,
+     "threshold": 0.6,
+     "gap_hours": 7.133333,
+     "references": []
     }
    }
   },
@@ -870,7 +1032,7 @@
    "title": "Target",
    "body": "Circle Week starts now: up to 40% off home essentials",
    "semantic": {
-    "group": "g38",
+    "group": "g30",
     "group_title": null,
     "why": null
    }
@@ -884,9 +1046,24 @@
    "title": "Lease a new EV for $299/mo",
    "body": "Limited time offer. Test drive this weekend.",
    "semantic": {
-    "group": "g39",
-    "group_title": null,
-    "why": null
+    "group": "g6",
+    "group_title": "Lease offer",
+    "why": {
+     "terms": [
+      "lease",
+      "offer"
+     ],
+     "people": [],
+     "similarity": 0.600199,
+     "previous_ids": [
+      "person-02-n011",
+      "person-02-n044"
+     ],
+     "score": 0.744738,
+     "threshold": 0.6,
+     "gap_hours": 2.716667,
+     "references": []
+    }
    }
   },
   {
@@ -898,7 +1075,7 @@
    "title": "Chase",
    "body": "Your one-time code is 581222. Don't share it with anyone.",
    "semantic": {
-    "group": "g40",
+    "group": "g31",
     "group_title": null,
     "why": null
    }
@@ -912,22 +1089,34 @@
    "title": "Lena Park",
    "body": "did you send your talk slides to devcon yet? due fri",
    "semantic": {
-    "group": "g27",
-    "group_title": "Lena",
+    "group": "g0",
+    "group_title": "Latency INC-2291",
     "why": {
      "terms": [
+      "devcon",
       "lena"
      ],
      "people": [
-      "lena"
+      "lena",
+      "park"
      ],
-     "similarity": 0.423851,
+     "similarity": 0.473352,
      "previous_ids": [
-      "person-02-n033"
+      "person-02-n001",
+      "person-02-n002",
+      "person-02-n003",
+      "person-02-n004",
+      "person-02-n013",
+      "person-02-n015",
+      "person-02-n020",
+      "person-02-n033",
+      "person-02-n036",
+      "person-02-n039"
      ],
-     "score": 0.823851,
-     "threshold": 0.7,
-     "gap_hours": 6.916667
+     "score": 0.864143,
+     "threshold": 0.6,
+     "gap_hours": 4.316667,
+     "references": []
     }
    }
   }

@@ -139,9 +139,23 @@
    "title": "Sarah Lin",
    "body": "any showing requests yet? 🤞",
    "semantic": {
-    "group": "g9",
-    "group_title": null,
-    "why": null
+    "group": "g2",
+    "group_title": "Photos for the listing",
+    "why": {
+     "terms": [],
+     "people": [
+      "lin",
+      "sarah"
+     ],
+     "similarity": 0.279425,
+     "previous_ids": [
+      "person-19-n003"
+     ],
+     "score": 0.62248,
+     "threshold": 0.6,
+     "gap_hours": 3.416667,
+     "references": []
+    }
    }
   },
   {
@@ -153,7 +167,7 @@
    "title": "Weather",
    "body": "Rain starting around 4 PM",
    "semantic": {
-    "group": "g10",
+    "group": "g9",
     "group_title": null,
     "why": null
    }
@@ -167,7 +181,7 @@
    "title": "Closing date confirmed",
    "body": "8 Oak Rd closes Dec 4 at 10 AM, Suite 300.",
    "semantic": {
-    "group": "g11",
+    "group": "g10",
     "group_title": null,
     "why": null
    }
@@ -181,7 +195,7 @@
    "title": "The Verge",
    "body": "Apple announces new accessibility features",
    "semantic": {
-    "group": "g12",
+    "group": "g11",
     "group_title": null,
     "why": null
    }
@@ -195,7 +209,7 @@
    "title": "8 Oak closing",
    "body": "Fri Dec 4 · 10:00 AM",
    "semantic": {
-    "group": "g11",
+    "group": "g10",
     "group_title": "Closing Oak",
     "why": {
      "terms": [
@@ -207,9 +221,10 @@
      "previous_ids": [
       "person-19-n012"
      ],
-     "score": 0.761236,
-     "threshold": 0.7,
-     "gap_hours": 0.083333
+     "score": 0.959847,
+     "threshold": 0.6,
+     "gap_hours": 0.083333,
+     "references": []
     }
    }
   },
@@ -237,9 +252,10 @@
      "previous_ids": [
       "person-19-n001"
      ],
-     "score": 0.7937,
-     "threshold": 0.7,
-     "gap_hours": 5.5
+     "score": 0.902033,
+     "threshold": 0.6,
+     "gap_hours": 5.5,
+     "references": []
     }
    }
   },
@@ -252,9 +268,21 @@
    "title": "Chens: Elm St tour",
    "body": "Sun 10:00 AM",
    "semantic": {
-    "group": "g13",
-    "group_title": null,
-    "why": null
+    "group": "g10",
+    "group_title": "Closing Oak",
+    "why": {
+     "terms": [],
+     "people": [],
+     "similarity": 0.559027,
+     "previous_ids": [
+      "person-19-n012",
+      "person-19-n014"
+     ],
+     "score": 0.613368,
+     "threshold": 0.6,
+     "gap_hours": 0.75,
+     "references": []
+    }
    }
   },
   {
@@ -280,9 +308,10 @@
      "previous_ids": [
       "person-19-n009"
      ],
-     "score": 0.88148,
-     "threshold": 0.7,
-     "gap_hours": 2.5
+     "score": 0.956843,
+     "threshold": 0.6,
+     "gap_hours": 2.5,
+     "references": []
     }
    }
   },
@@ -295,9 +324,24 @@
    "title": "Google Forms",
    "body": "Reminder: \"Team Retreat Dinner\" closes Friday",
    "semantic": {
-    "group": "g14",
-    "group_title": null,
-    "why": null
+    "group": "g8",
+    "group_title": "Kw-team retreat",
+    "why": {
+     "terms": [
+      "dinner",
+      "retreat"
+     ],
+     "people": [],
+     "similarity": 0.509987,
+     "previous_ids": [
+      "person-19-n009",
+      "person-19-n017"
+     ],
+     "score": 0.633696,
+     "threshold": 0.6,
+     "gap_hours": 0.083333,
+     "references": []
+    }
    }
   },
   {
@@ -309,7 +353,7 @@
    "title": "New yoga mats are here",
    "body": "Shop the collection.",
    "semantic": {
-    "group": "g15",
+    "group": "g12",
     "group_title": null,
     "why": null
    }
@@ -323,7 +367,7 @@
    "title": "ShowingTime",
    "body": "New showing request: 14 Maple Ct, Sat 11:00 AM",
    "semantic": {
-    "group": "g16",
+    "group": "g13",
     "group_title": null,
     "why": null
    }
@@ -337,9 +381,23 @@
    "title": "Showing 14 Maple",
    "body": "Sat 11:00 AM",
    "semantic": {
-    "group": "g17",
-    "group_title": null,
-    "why": null
+    "group": "g13",
+    "group_title": "Showing Maple",
+    "why": {
+     "terms": [
+      "maple",
+      "showing"
+     ],
+     "people": [],
+     "similarity": 0.673532,
+     "previous_ids": [
+      "person-19-n020"
+     ],
+     "score": 0.865199,
+     "threshold": 0.6,
+     "gap_hours": 0.5,
+     "references": []
+    }
    }
   },
   {
@@ -351,7 +409,7 @@
    "title": "MyChart",
    "body": "Pre-op instructions for Jinhee Kim are available",
    "semantic": {
-    "group": "g18",
+    "group": "g14",
     "group_title": null,
     "why": null
    }
@@ -365,7 +423,7 @@
    "title": "Chase Fraud Alert",
    "body": "Did you make a $15.07 purchase at SHELL OIL? Reply YES or NO.",
    "semantic": {
-    "group": "g19",
+    "group": "g15",
     "group_title": null,
     "why": null
    }
@@ -379,7 +437,7 @@
    "title": "Tom (lender)",
    "body": "appraisal came in at value, we're clear to close 🎉",
    "semantic": {
-    "group": "g20",
+    "group": "g16",
     "group_title": null,
     "why": null
    }
@@ -393,9 +451,23 @@
    "title": "12 new homes in your area",
    "body": "See listings near Maple Ct.",
    "semantic": {
-    "group": "g21",
-    "group_title": null,
-    "why": null
+    "group": "g6",
+    "group_title": "Listing Maple",
+    "why": {
+     "terms": [
+      "listing",
+      "maple"
+     ],
+     "people": [],
+     "similarity": 0.576256,
+     "previous_ids": [
+      "person-19-n007"
+     ],
+     "score": 0.676256,
+     "threshold": 0.6,
+     "gap_hours": 7.5,
+     "references": []
+    }
    }
   },
   {
@@ -407,7 +479,7 @@
    "title": "Chase",
    "body": "Your one-time code is 124677. Don't share it with anyone.",
    "semantic": {
-    "group": "g22",
+    "group": "g17",
     "group_title": null,
     "why": null
    }
@@ -430,13 +502,15 @@
       "sarah",
       "seller"
      ],
-     "similarity": 0.480714,
+     "similarity": 0.423326,
      "previous_ids": [
-      "person-19-n003"
+      "person-19-n003",
+      "person-19-n010"
      ],
-     "score": 0.880714,
-     "threshold": 0.7,
-     "gap_hours": 10.166667
+     "score": 0.780714,
+     "threshold": 0.6,
+     "gap_hours": 6.75,
+     "references": []
     }
    }
   },
@@ -466,9 +540,10 @@
       "person-19-n001",
       "person-19-n015"
      ],
-     "score": 1.11965,
-     "threshold": 0.7,
-     "gap_hours": 6.833333
+     "score": 0.905392,
+     "threshold": 0.6,
+     "gap_hours": 6.833333,
+     "references": []
     }
    }
   },
@@ -481,9 +556,24 @@
    "title": "Amy Chen",
    "body": "we LOVED the kitchen. what would you offer?",
    "semantic": {
-    "group": "g23",
-    "group_title": null,
-    "why": null
+    "group": "g3",
+    "group_title": "Chen",
+    "why": {
+     "terms": [
+      "chen"
+     ],
+     "people": [
+      "chen"
+     ],
+     "similarity": 0.267915,
+     "previous_ids": [
+      "person-19-n004"
+     ],
+     "score": 0.670824,
+     "threshold": 0.6,
+     "gap_hours": 10.833333,
+     "references": []
+    }
    }
   },
   {
@@ -495,9 +585,27 @@
    "title": "Payroll",
    "body": "Your November teaching pay of $640 is processing.",
    "semantic": {
-    "group": "g24",
-    "group_title": null,
-    "why": null
+    "group": "g0",
+    "group_title": "Teaching Vinyasa",
+    "why": {
+     "terms": [
+      "teaching"
+     ],
+     "people": [
+      "flow",
+      "studio"
+     ],
+     "similarity": 0.27134,
+     "previous_ids": [
+      "person-19-n001",
+      "person-19-n015",
+      "person-19-n028"
+     ],
+     "score": 0.796694,
+     "threshold": 0.6,
+     "gap_hours": 1.666667,
+     "references": []
+    }
    }
   },
   {
@@ -509,7 +617,7 @@
    "title": "Daniel",
    "body": "I'll pick mom up after, you drop her off ok?",
    "semantic": {
-    "group": "g25",
+    "group": "g18",
     "group_title": null,
     "why": null
    }

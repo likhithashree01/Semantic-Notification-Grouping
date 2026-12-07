@@ -41,9 +41,26 @@
    "title": "Return R731 scan",
    "body": "Kettle R731 handed to courier.",
    "semantic": {
-    "group": "g2",
-    "group_title": null,
-    "why": null
+    "group": "g0",
+    "group_title": "R731 kettle",
+    "why": {
+     "terms": [
+      "kettle",
+      "r731",
+      "return"
+     ],
+     "people": [],
+     "similarity": 0.615135,
+     "previous_ids": [
+      "person-44-n001"
+     ],
+     "score": 1.298468,
+     "threshold": 0.6,
+     "gap_hours": 1.0,
+     "references": [
+      "r731"
+     ]
+    }
    }
   },
   {
@@ -55,9 +72,25 @@
    "title": "P732 delivery",
    "body": "Toaster P732 scheduled for tomorrow morning.",
    "semantic": {
-    "group": "g3",
-    "group_title": null,
-    "why": null
+    "group": "g1",
+    "group_title": "P732 Toaster",
+    "why": {
+     "terms": [
+      "p732",
+      "toaster"
+     ],
+     "people": [],
+     "similarity": 0.689731,
+     "previous_ids": [
+      "person-44-n002"
+     ],
+     "score": 1.373064,
+     "threshold": 0.6,
+     "gap_hours": 1.0,
+     "references": [
+      "p732"
+     ]
+    }
    }
   },
   {
@@ -69,7 +102,7 @@
    "title": "Microsoft",
    "body": "Use 268814 to verify your Microsoft account.",
    "semantic": {
-    "group": "g4",
+    "group": "g2",
     "group_title": null,
     "why": null
    }
@@ -83,7 +116,7 @@
    "title": "Restaurant share",
    "body": "Robin requested $48 for yesterday's lunch.",
    "semantic": {
-    "group": "g5",
+    "group": "g3",
     "group_title": null,
     "why": null
    }
@@ -97,9 +130,26 @@
    "title": "Order change",
    "body": "Please confirm which item you meant.",
    "semantic": {
-    "group": "g6",
-    "group_title": null,
-    "why": null
+    "group": "g1",
+    "group_title": "P732 Toaster",
+    "why": {
+     "terms": [
+      "order"
+     ],
+     "people": [
+      "appliances",
+      "elm"
+     ],
+     "similarity": 0.302338,
+     "previous_ids": [
+      "person-44-n002",
+      "person-44-n004"
+     ],
+     "score": 0.737675,
+     "threshold": 0.6,
+     "gap_hours": 1.05,
+     "references": []
+    }
    }
   },
   {
@@ -111,7 +161,7 @@
    "title": "LinkedIn",
    "body": "mila.paints viewed your profile",
    "semantic": {
-    "group": "g7",
+    "group": "g4",
     "group_title": null,
     "why": null
    }
@@ -125,7 +175,7 @@
    "title": "Find My",
    "body": "AirPods Pro left behind",
    "semantic": {
-    "group": "g8",
+    "group": "g5",
     "group_title": null,
     "why": null
    }
@@ -139,7 +189,7 @@
    "title": "BBC News",
    "body": "Scientists report record low sea ice for November",
    "semantic": {
-    "group": "g9",
+    "group": "g6",
     "group_title": null,
     "why": null
    }
@@ -153,7 +203,7 @@
    "title": "Photos",
    "body": "You have a new memory: \"Fall Weekends\"",
    "semantic": {
-    "group": "g10",
+    "group": "g7",
     "group_title": null,
     "why": null
    }
@@ -167,7 +217,7 @@
    "title": "WSJ",
    "body": "Stocks close mixed as investors weigh jobs data",
    "semantic": {
-    "group": "g11",
+    "group": "g8",
     "group_title": null,
     "why": null
    }
@@ -181,7 +231,7 @@
    "title": "Reuters",
    "body": "Oil prices dip as supply concerns ease",
    "semantic": {
-    "group": "g12",
+    "group": "g9",
     "group_title": null,
     "why": null
    }
@@ -195,9 +245,30 @@
    "title": "R731 refund",
    "body": "Refund of $48 for kettle return R731 has been issued.",
    "semantic": {
-    "group": "g13",
-    "group_title": null,
-    "why": null
+    "group": "g0",
+    "group_title": "R731 kettle",
+    "why": {
+     "terms": [
+      "kettle",
+      "r731",
+      "return"
+     ],
+     "people": [
+      "appliances",
+      "elm"
+     ],
+     "similarity": 0.726144,
+     "previous_ids": [
+      "person-44-n001",
+      "person-44-n003"
+     ],
+     "score": 1.6614,
+     "threshold": 0.6,
+     "gap_hours": 24.0,
+     "references": [
+      "r731"
+     ]
+    }
    }
   },
   {
@@ -209,7 +280,7 @@
    "title": "P732 delivered",
    "body": "Toaster P732 left at the side door.",
    "semantic": {
-    "group": "g3",
+    "group": "g1",
     "group_title": "P732 Toaster",
     "why": {
      "terms": [
@@ -217,13 +288,18 @@
       "toaster"
      ],
      "people": [],
-     "similarity": 0.824838,
+     "similarity": 0.768901,
      "previous_ids": [
-      "person-44-n004"
+      "person-44-n002",
+      "person-44-n004",
+      "person-44-n007"
      ],
-     "score": 0.824838,
-     "threshold": 0.7,
-     "gap_hours": 24.0
+     "score": 1.424838,
+     "threshold": 0.6,
+     "gap_hours": 22.95,
+     "references": [
+      "p732"
+     ]
     }
    }
   },
@@ -236,7 +312,7 @@
    "title": "P732 delivered",
    "body": "Toaster P732 left at the side door.",
    "semantic": {
-    "group": "g3",
+    "group": "g1",
     "group_title": "P732 Toaster",
     "why": {
      "terms": [
@@ -248,14 +324,19 @@
       "toaster"
      ],
      "people": [],
-     "similarity": 0.955206,
+     "similarity": 0.881836,
      "previous_ids": [
+      "person-44-n002",
       "person-44-n004",
+      "person-44-n007",
       "person-44-n015"
      ],
-     "score": 0.955206,
-     "threshold": 0.7,
-     "gap_hours": 0.0
+     "score": 1.7,
+     "threshold": 0.6,
+     "gap_hours": 0.0,
+     "references": [
+      "p732"
+     ]
     }
    }
   }

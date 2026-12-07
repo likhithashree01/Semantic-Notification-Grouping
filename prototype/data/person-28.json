@@ -83,9 +83,23 @@
    "title": "Shortage update",
    "body": "Amoxicillin suspension backordered until Jan 10.",
    "semantic": {
-    "group": "g5",
-    "group_title": null,
-    "why": null
+    "group": "g0",
+    "group_title": "Amoxicillin shortage",
+    "why": {
+     "terms": [
+      "amoxicillin",
+      "shortage"
+     ],
+     "people": [],
+     "similarity": 0.645129,
+     "previous_ids": [
+      "person-28-n001"
+     ],
+     "score": 0.803462,
+     "threshold": 0.6,
+     "gap_hours": 2.5,
+     "references": []
+    }
    }
   },
   {
@@ -97,7 +111,7 @@
    "title": "Hiro",
    "body": "DAD I GOT INTO PURDUE EARLY 🎉🎉",
    "semantic": {
-    "group": "g6",
+    "group": "g5",
     "group_title": null,
     "why": null
    }
@@ -111,7 +125,7 @@
    "title": "Yumi ❤️",
    "body": "did you see Hiro's text?!!",
    "semantic": {
-    "group": "g6",
+    "group": "g5",
     "group_title": "Hiro",
     "why": {
      "terms": [
@@ -124,9 +138,10 @@
      "previous_ids": [
       "person-28-n007"
      ],
-     "score": 0.969412,
-     "threshold": 0.7,
-     "gap_hours": 0.083333
+     "score": 1.07654,
+     "threshold": 0.6,
+     "gap_hours": 0.083333,
+     "references": []
     }
    }
   },
@@ -139,9 +154,23 @@
    "title": "STAT News",
    "body": "FDA warns of antibiotic shortages this winter",
    "semantic": {
-    "group": "g7",
-    "group_title": null,
-    "why": null
+    "group": "g0",
+    "group_title": "Amoxicillin shortage",
+    "why": {
+     "terms": [
+      "shortage"
+     ],
+     "people": [],
+     "similarity": 0.625604,
+     "previous_ids": [
+      "person-28-n001",
+      "person-28-n006"
+     ],
+     "score": 0.652201,
+     "threshold": 0.6,
+     "gap_hours": 1.5,
+     "references": []
+    }
    }
   },
   {
@@ -167,9 +196,10 @@
      "previous_ids": [
       "person-28-n002"
      ],
-     "score": 1.060238,
-     "threshold": 0.7,
-     "gap_hours": 4.25
+     "score": 1.189404,
+     "threshold": 0.6,
+     "gap_hours": 4.25,
+     "references": []
     }
    }
   },
@@ -197,9 +227,10 @@
       "person-28-n002",
       "person-28-n010"
      ],
-     "score": 1.136865,
-     "threshold": 0.7,
-     "gap_hours": 0.25
+     "score": 1.28177,
+     "threshold": 0.6,
+     "gap_hours": 0.25,
+     "references": []
     }
    }
   },
@@ -212,7 +243,7 @@
    "title": "Amazon",
    "body": "Order confirmed: 2 × NEO brushless motor",
    "semantic": {
-    "group": "g8",
+    "group": "g6",
     "group_title": null,
     "why": null
    }
@@ -226,7 +257,7 @@
    "title": "P&T shortage mtg",
    "body": "1:30 PM · Conf B",
    "semantic": {
-    "group": "g9",
+    "group": "g7",
     "group_title": null,
     "why": null
    }
@@ -240,7 +271,7 @@
    "title": "Starting in 10 min",
    "body": "P&T shortage mtg · Conf B",
    "semantic": {
-    "group": "g9",
+    "group": "g7",
     "group_title": "Shortage Conf",
     "why": {
      "terms": [
@@ -252,9 +283,10 @@
      "previous_ids": [
       "person-28-n013"
      ],
-     "score": 0.918352,
-     "threshold": 0.7,
-     "gap_hours": 0.333333
+     "score": 1.112797,
+     "threshold": 0.6,
+     "gap_hours": 0.333333,
+     "references": []
     }
    }
   },
@@ -267,7 +299,7 @@
    "title": "Yumi ❤️",
    "body": "insurance went up again? should we shop around?",
    "semantic": {
-    "group": "g6",
+    "group": "g5",
     "group_title": "Hiro Yumi",
     "why": {
      "terms": [
@@ -282,9 +314,10 @@
       "person-28-n007",
       "person-28-n008"
      ],
-     "score": 0.82432,
-     "threshold": 0.7,
-     "gap_hours": 3.916667
+     "score": 0.918272,
+     "threshold": 0.6,
+     "gap_hours": 3.916667,
+     "references": []
     }
    }
   },
@@ -297,9 +330,26 @@
    "title": "Holiday sale on motors",
    "body": "Save 15%.",
    "semantic": {
-    "group": "g10",
-    "group_title": null,
-    "why": null
+    "group": "g1",
+    "group_title": "Eagles Robotics",
+    "why": {
+     "terms": [
+      "motor"
+     ],
+     "people": [
+      "robotics"
+     ],
+     "similarity": 0.278091,
+     "previous_ids": [
+      "person-28-n002",
+      "person-28-n010",
+      "person-28-n011"
+     ],
+     "score": 0.771137,
+     "threshold": 0.6,
+     "gap_hours": 2.25,
+     "references": []
+    }
    }
   },
   {
@@ -311,7 +361,7 @@
    "title": "Welcome to Purdue!",
    "body": "Next steps: housing deposit due May 1.",
    "semantic": {
-    "group": "g11",
+    "group": "g8",
     "group_title": null,
     "why": null
    }
@@ -340,9 +390,10 @@
      "previous_ids": [
       "person-28-n005"
      ],
-     "score": 1.124962,
-     "threshold": 0.7,
-     "gap_hours": 7.166667
+     "score": 1.224962,
+     "threshold": 0.6,
+     "gap_hours": 7.166667,
+     "references": []
     }
    }
   },
@@ -356,7 +407,7 @@
    "body": "Approved. Please send the pediatric guidance to all units.",
    "semantic": {
     "group": "g0",
-    "group_title": "Shortage plan",
+    "group_title": "Amoxicillin shortage",
     "why": {
      "terms": [
       "plan",
@@ -365,13 +416,16 @@
      "people": [
       "lewis"
      ],
-     "similarity": 0.461085,
+     "similarity": 0.535526,
      "previous_ids": [
-      "person-28-n001"
+      "person-28-n001",
+      "person-28-n006",
+      "person-28-n009"
      ],
-     "score": 0.861086,
-     "threshold": 0.7,
-     "gap_hours": 9.75
+     "score": 0.956142,
+     "threshold": 0.6,
+     "gap_hours": 5.75,
+     "references": []
     }
    }
   },
@@ -384,7 +438,7 @@
    "title": "Screen Time",
    "body": "Your screen time was down 49% last week, averaging 4h 12m a day.",
    "semantic": {
-    "group": "g12",
+    "group": "g9",
     "group_title": null,
     "why": null
    }
@@ -398,7 +452,7 @@
    "title": "Your quotes are ready",
    "body": "4 home insurance quotes from $1,520/yr.",
    "semantic": {
-    "group": "g13",
+    "group": "g10",
     "group_title": null,
     "why": null
    }
@@ -426,9 +480,10 @@
       "person-28-n005",
       "person-28-n018"
      ],
-     "score": 0.906968,
-     "threshold": 0.7,
-     "gap_hours": 1.833333
+     "score": 0.869834,
+     "threshold": 0.6,
+     "gap_hours": 1.833333,
+     "references": []
     }
    }
   },
@@ -441,20 +496,24 @@
    "title": "Regional registration",
    "body": "Pay the $5,000 regional fee by Jan 5.",
    "semantic": {
-    "group": "g10",
-    "group_title": "Holiday sale on motors",
+    "group": "g1",
+    "group_title": "Eagles Robotics",
     "why": {
      "terms": [],
      "people": [
       "robotics"
      ],
-     "similarity": 0.341136,
+     "similarity": 0.167546,
      "previous_ids": [
+      "person-28-n002",
+      "person-28-n010",
+      "person-28-n011",
       "person-28-n016"
      ],
-     "score": 0.741136,
-     "threshold": 0.7,
-     "gap_hours": 4.333333
+     "score": 0.668914,
+     "threshold": 0.6,
+     "gap_hours": 4.333333,
+     "references": []
     }
    }
   },
@@ -467,7 +526,7 @@
    "title": "Hiro",
    "body": "can we celebrate with sushi tonight 🍣",
    "semantic": {
-    "group": "g6",
+    "group": "g5",
     "group_title": "Hiro Yumi",
     "why": {
      "terms": [
@@ -483,9 +542,10 @@
       "person-28-n008",
       "person-28-n015"
      ],
-     "score": 0.942793,
-     "threshold": 0.7,
-     "gap_hours": 6.0
+     "score": 0.984174,
+     "threshold": 0.6,
+     "gap_hours": 6.0,
+     "references": []
     }
    }
   },
@@ -498,7 +558,7 @@
    "title": "AP scores and college credit",
    "body": "Learn how credits transfer.",
    "semantic": {
-    "group": "g14",
+    "group": "g11",
     "group_title": null,
     "why": null
    }
@@ -512,7 +572,7 @@
    "title": "Chase Fraud Alert",
    "body": "Did you make a $53.95 purchase at SHELL OIL? Reply YES or NO.",
    "semantic": {
-    "group": "g15",
+    "group": "g12",
     "group_title": null,
     "why": null
    }

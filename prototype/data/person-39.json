@@ -41,9 +41,22 @@
    "title": "Google Classroom",
    "body": "28 essays submitted: \"Causes of WWI\"",
    "semantic": {
-    "group": "g2",
-    "group_title": null,
-    "why": null
+    "group": "g0",
+    "group_title": "WWI",
+    "why": {
+     "terms": [
+      "wwi"
+     ],
+     "people": [],
+     "similarity": 0.628235,
+     "previous_ids": [
+      "person-39-n001"
+     ],
+     "score": 0.720085,
+     "threshold": 0.6,
+     "gap_hours": 1.0,
+     "references": []
+    }
    }
   },
   {
@@ -55,7 +68,7 @@
    "title": "Lease ready to sign",
    "body": "Your lease for 3F starts Jan 1. Please sign by Dec 21.",
    "semantic": {
-    "group": "g3",
+    "group": "g2",
     "group_title": null,
     "why": null
    }
@@ -69,9 +82,23 @@
    "title": "DocuSign",
    "body": "Please sign: Lease Agreement · 88 Kent St 3F",
    "semantic": {
-    "group": "g4",
-    "group_title": null,
-    "why": null
+    "group": "g2",
+    "group_title": "Lease sign",
+    "why": {
+     "terms": [
+      "lease",
+      "sign"
+     ],
+     "people": [],
+     "similarity": 0.647809,
+     "previous_ids": [
+      "person-39-n004"
+     ],
+     "score": 0.839695,
+     "threshold": 0.6,
+     "gap_hours": 0.083333,
+     "references": []
+    }
    }
   },
   {
@@ -94,9 +121,10 @@
      "previous_ids": [
       "person-39-n002"
      ],
-     "score": 0.757316,
-     "threshold": 0.7,
-     "gap_hours": 2.75
+     "score": 0.711483,
+     "threshold": 0.6,
+     "gap_hours": 2.75,
+     "references": []
     }
    }
   },
@@ -109,7 +137,7 @@
    "title": "Midterm exam draft",
    "body": "Please send your midterm draft by Monday.",
    "semantic": {
-    "group": "g5",
+    "group": "g3",
     "group_title": null,
     "why": null
    }
@@ -123,7 +151,7 @@
    "title": "Tuesday Hoops 🏀",
    "body": "game moved to 8:30 tonight, gym double booked",
    "semantic": {
-    "group": "g6",
+    "group": "g4",
     "group_title": null,
     "why": null
    }
@@ -137,9 +165,22 @@
    "title": "TeamSnap",
    "body": "Game time changed: Tue 8:30 PM, Court A",
    "semantic": {
-    "group": "g7",
-    "group_title": null,
-    "why": null
+    "group": "g4",
+    "group_title": "Game",
+    "why": {
+     "terms": [
+      "game"
+     ],
+     "people": [],
+     "similarity": 0.563921,
+     "previous_ids": [
+      "person-39-n008"
+     ],
+     "score": 0.659497,
+     "threshold": 0.6,
+     "gap_hours": 0.083333,
+     "references": []
+    }
    }
   },
   {
@@ -151,7 +192,7 @@
    "title": "Priya (debate)",
    "body": "Mr T can we switch our case to the climate topic?",
    "semantic": {
-    "group": "g8",
+    "group": "g5",
     "group_title": null,
     "why": null
    }
@@ -165,7 +206,7 @@
    "title": "Basketball shoes 30% off",
    "body": "Shop now.",
    "semantic": {
-    "group": "g9",
+    "group": "g6",
     "group_title": null,
     "why": null
    }
@@ -195,9 +236,10 @@
       "person-39-n002",
       "person-39-n006"
      ],
-     "score": 0.900225,
-     "threshold": 0.7,
-     "gap_hours": 4.833333
+     "score": 0.66059,
+     "threshold": 0.6,
+     "gap_hours": 4.833333,
+     "references": []
     }
    }
   },
@@ -210,9 +252,24 @@
    "title": "Alex",
    "body": "did you sign the lease? I can help you move on the 31st",
    "semantic": {
-    "group": "g10",
-    "group_title": null,
-    "why": null
+    "group": "g2",
+    "group_title": "Lease sign",
+    "why": {
+     "terms": [
+      "lease",
+      "sign"
+     ],
+     "people": [],
+     "similarity": 0.656206,
+     "previous_ids": [
+      "person-39-n004",
+      "person-39-n005"
+     ],
+     "score": 0.718336,
+     "threshold": 0.6,
+     "gap_hours": 6.416667,
+     "references": []
+    }
    }
   },
   {
@@ -224,8 +281,8 @@
    "title": "DocuSign",
    "body": "Lease Agreement · 88 Kent St 3F was completed by all parties",
    "semantic": {
-    "group": "g4",
-    "group_title": "Agreement Kent",
+    "group": "g2",
+    "group_title": "Lease sign",
     "why": {
      "terms": [
       "agreement",
@@ -233,13 +290,16 @@
       "lease"
      ],
      "people": [],
-     "similarity": 0.907731,
+     "similarity": 0.740988,
      "previous_ids": [
-      "person-39-n005"
+      "person-39-n004",
+      "person-39-n005",
+      "person-39-n013"
      ],
-     "score": 0.907731,
-     "threshold": 0.7,
-     "gap_hours": 6.5
+     "score": 1.106342,
+     "threshold": 0.6,
+     "gap_hours": 0.083333,
+     "references": []
     }
    }
   },
@@ -252,8 +312,8 @@
    "title": "Tuesday Hoops 🏀",
    "body": "ben u in? we only have 5",
    "semantic": {
-    "group": "g6",
-    "group_title": "Hoops",
+    "group": "g4",
+    "group_title": "Hoops game",
     "why": {
      "terms": [
       "hoop"
@@ -262,13 +322,15 @@
       "mike",
       "tuesday hoops 🏀"
      ],
-     "similarity": 0.573638,
+     "similarity": 0.479494,
      "previous_ids": [
-      "person-39-n008"
+      "person-39-n008",
+      "person-39-n009"
      ],
-     "score": 0.973638,
-     "threshold": 0.7,
-     "gap_hours": 5.5
+     "score": 0.984044,
+     "threshold": 0.6,
+     "gap_hours": 5.416667,
+     "references": []
     }
    }
   },
@@ -281,8 +343,8 @@
    "title": "Tuesday Hoops 🏀",
    "body": "in. bringing Alex too",
    "semantic": {
-    "group": "g6",
-    "group_title": "Hoops",
+    "group": "g4",
+    "group_title": "Hoops game",
     "why": {
      "terms": [
       "hoop"
@@ -290,14 +352,16 @@
      "people": [
       "tuesday hoops 🏀"
      ],
-     "similarity": 0.646585,
+     "similarity": 0.549659,
      "previous_ids": [
       "person-39-n008",
+      "person-39-n009",
       "person-39-n015"
      ],
-     "score": 1.046585,
-     "threshold": 0.7,
-     "gap_hours": 0.25
+     "score": 1.086201,
+     "threshold": 0.6,
+     "gap_hours": 0.25,
+     "references": []
     }
    }
   },
@@ -310,21 +374,25 @@
    "title": "Move-in details",
    "body": "Keys available Dec 31 after 10 AM. Elevator booked 11–2.",
    "semantic": {
-    "group": "g3",
-    "group_title": "Lease ready to sign",
+    "group": "g2",
+    "group_title": "Lease sign",
     "why": {
      "terms": [],
      "people": [
       "greenpoint",
       "rentals"
      ],
-     "similarity": 0.424783,
+     "similarity": 0.432725,
      "previous_ids": [
-      "person-39-n004"
+      "person-39-n004",
+      "person-39-n005",
+      "person-39-n013",
+      "person-39-n014"
      ],
-     "score": 0.824783,
-     "threshold": 0.7,
-     "gap_hours": 8.833333
+     "score": 0.787283,
+     "threshold": 0.6,
+     "gap_hours": 2.25,
+     "references": []
     }
    }
   },
@@ -353,9 +421,10 @@
       "person-39-n006",
       "person-39-n012"
      ],
-     "score": 1.008144,
-     "threshold": 0.7,
-     "gap_hours": 3.333333
+     "score": 1.018551,
+     "threshold": 0.6,
+     "gap_hours": 3.333333,
+     "references": []
     }
    }
   },
@@ -368,7 +437,7 @@
    "title": "New apartment essentials",
    "body": "Start your list.",
    "semantic": {
-    "group": "g11",
+    "group": "g7",
     "group_title": null,
     "why": null
    }
@@ -382,21 +451,23 @@
    "title": "School",
    "body": "Grade WWI essays (28)",
    "semantic": {
-    "group": "g2",
-    "group_title": "Essays WWI",
+    "group": "g0",
+    "group_title": "WWI essays",
     "why": {
      "terms": [
       "essay",
       "wwi"
      ],
      "people": [],
-     "similarity": 0.773503,
+     "similarity": 0.741919,
      "previous_ids": [
+      "person-39-n001",
       "person-39-n003"
      ],
-     "score": 0.773503,
-     "threshold": 0.7,
-     "gap_hours": 12.5
+     "score": 0.873503,
+     "threshold": 0.6,
+     "gap_hours": 12.5,
+     "references": []
     }
    }
   },
@@ -409,8 +480,8 @@
    "title": "Alex",
    "body": "31st works, I'll bring my van 🚐",
    "semantic": {
-    "group": "g10",
-    "group_title": "31st",
+    "group": "g2",
+    "group_title": "Lease sign",
     "why": {
      "terms": [
       "31st",
@@ -420,13 +491,18 @@
       "alex",
       "alex"
      ],
-     "similarity": 0.580378,
+     "similarity": 0.439484,
      "previous_ids": [
-      "person-39-n013"
+      "person-39-n004",
+      "person-39-n005",
+      "person-39-n013",
+      "person-39-n014",
+      "person-39-n017"
      ],
-     "score": 0.980378,
-     "threshold": 0.7,
-     "gap_hours": 4.75
+     "score": 1.1401,
+     "threshold": 0.6,
+     "gap_hours": 2.416667,
+     "references": []
     }
    }
   },
@@ -439,9 +515,25 @@
    "title": "WWI essay extension",
    "body": "My grandma was in the hospital, can I turn it in Monday?",
    "semantic": {
-    "group": "g12",
-    "group_title": null,
-    "why": null
+    "group": "g0",
+    "group_title": "WWI essays",
+    "why": {
+     "terms": [
+      "essay",
+      "wwi"
+     ],
+     "people": [],
+     "similarity": 0.437381,
+     "previous_ids": [
+      "person-39-n001",
+      "person-39-n003",
+      "person-39-n020"
+     ],
+     "score": 0.616845,
+     "threshold": 0.6,
+     "gap_hours": 0.666667,
+     "references": []
+    }
    }
   },
   {
@@ -453,8 +545,8 @@
    "title": "Tuesday Hoops 🏀",
    "body": "W 🏆 we're 6–1 now",
    "semantic": {
-    "group": "g6",
-    "group_title": "Hoops",
+    "group": "g4",
+    "group_title": "Hoops game",
     "why": {
      "terms": [
       "hoop"
@@ -463,15 +555,17 @@
       "mike",
       "tuesday hoops 🏀"
      ],
-     "similarity": 0.788465,
+     "similarity": 0.756959,
      "previous_ids": [
       "person-39-n008",
+      "person-39-n009",
       "person-39-n015",
       "person-39-n016"
      ],
-     "score": 1.188465,
-     "threshold": 0.7,
-     "gap_hours": 4.5
+     "score": 1.152584,
+     "threshold": 0.6,
+     "gap_hours": 4.5,
+     "references": []
     }
    }
   }

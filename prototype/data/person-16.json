@@ -46,9 +46,10 @@
      "previous_ids": [
       "person-16-n001"
      ],
-     "score": 0.990429,
-     "threshold": 0.7,
-     "gap_hours": 0.25
+     "score": 1.186263,
+     "threshold": 0.6,
+     "gap_hours": 0.25,
+     "references": []
     }
    }
   },
@@ -77,9 +78,10 @@
       "person-16-n001",
       "person-16-n002"
      ],
-     "score": 0.802796,
-     "threshold": 0.7,
-     "gap_hours": 0.666667
+     "score": 0.948509,
+     "threshold": 0.6,
+     "gap_hours": 0.666667,
+     "references": []
     }
    }
   },
@@ -175,9 +177,10 @@
      "previous_ids": [
       "person-16-n008"
      ],
-     "score": 0.83091,
-     "threshold": 0.7,
-     "gap_hours": 0.666667
+     "score": 0.928316,
+     "threshold": 0.6,
+     "gap_hours": 0.666667,
+     "references": []
     }
    }
   },
@@ -204,9 +207,24 @@
    "title": "Avocado prices up 18%",
    "body": "Stock up before the holidays.",
    "semantic": {
-    "group": "g7",
-    "group_title": null,
-    "why": null
+    "group": "g0",
+    "group_title": "Avocados tomatillos",
+    "why": {
+     "terms": [
+      "avocado"
+     ],
+     "people": [],
+     "similarity": 0.488833,
+     "previous_ids": [
+      "person-16-n001",
+      "person-16-n002",
+      "person-16-n003"
+     ],
+     "score": 0.625568,
+     "threshold": 0.6,
+     "gap_hours": 2.666667,
+     "references": []
+    }
    }
   },
   {
@@ -218,9 +236,24 @@
    "title": "Restaurant",
    "body": "Upload inspection PDF for permit renewal",
    "semantic": {
-    "group": "g8",
-    "group_title": null,
-    "why": null
+    "group": "g2",
+    "group_title": "Permit upload",
+    "why": {
+     "terms": [
+      "inspection",
+      "permit",
+      "upload"
+     ],
+     "people": [],
+     "similarity": 0.613364,
+     "previous_ids": [
+      "person-16-n005"
+     ],
+     "score": 0.764753,
+     "threshold": 0.6,
+     "gap_hours": 2.916667,
+     "references": []
+    }
    }
   },
   {
@@ -232,7 +265,7 @@
    "title": "Yelp for Business",
    "body": "You have a new 5-star review: \"best birria in town!\"",
    "semantic": {
-    "group": "g9",
+    "group": "g7",
     "group_title": null,
     "why": null
    }
@@ -246,7 +279,7 @@
    "title": "Casa Mendez Team",
    "body": "can I swap my sunday for luis saturday?",
    "semantic": {
-    "group": "g10",
+    "group": "g8",
     "group_title": null,
     "why": null
    }
@@ -260,7 +293,7 @@
    "title": "Casa Mendez Team",
    "body": "only 3 cases of avos?? we need to 86 the guac bowl by dinner",
    "semantic": {
-    "group": "g10",
+    "group": "g8",
     "group_title": "Casa Mendez",
     "why": {
      "terms": [
@@ -275,9 +308,10 @@
      "previous_ids": [
       "person-16-n014"
      ],
-     "score": 0.880615,
-     "threshold": 0.7,
-     "gap_hours": 0.75
+     "score": 1.068115,
+     "threshold": 0.6,
+     "gap_hours": 0.75,
+     "references": []
     }
    }
   },
@@ -290,7 +324,7 @@
    "title": "Toast",
    "body": "Menu item \"Guac Bowl\" marked out of stock",
    "semantic": {
-    "group": "g11",
+    "group": "g9",
     "group_title": null,
     "why": null
    }
@@ -304,7 +338,7 @@
    "title": "Coach Ortiz",
    "body": "Mateo forgot his cleats at practice, they're in my car",
    "semantic": {
-    "group": "g12",
+    "group": "g10",
     "group_title": null,
     "why": null
    }
@@ -336,9 +370,10 @@
       "person-16-n008",
       "person-16-n009"
      ],
-     "score": 0.931375,
-     "threshold": 0.7,
-     "gap_hours": 4.083333
+     "score": 1.07388,
+     "threshold": 0.6,
+     "gap_hours": 4.083333,
+     "references": []
     }
    }
   },
@@ -351,9 +386,27 @@
    "title": "Square",
    "body": "Payment of $750.00 received from Brightline Corp",
    "semantic": {
-    "group": "g13",
-    "group_title": null,
-    "why": null
+    "group": "g5",
+    "group_title": "Catering option",
+    "why": {
+     "terms": [
+      "brightline"
+     ],
+     "people": [
+      "brightline",
+      "corp"
+     ],
+     "similarity": 0.243012,
+     "previous_ids": [
+      "person-16-n008",
+      "person-16-n009",
+      "person-16-n018"
+     ],
+     "score": 0.627836,
+     "threshold": 0.6,
+     "gap_hours": 0.016667,
+     "references": []
+    }
    }
   },
   {
@@ -366,22 +419,25 @@
    "body": "$410 permit renewal fee for Casa Mendez was received.",
    "semantic": {
     "group": "g2",
-    "group_title": "Permit",
+    "group_title": "Permit upload",
     "why": {
      "terms": [
-      "permit"
+      "permit",
+      "renewal"
      ],
      "people": [
       "city",
       "licensing"
      ],
-     "similarity": 0.331475,
+     "similarity": 0.437163,
      "previous_ids": [
-      "person-16-n005"
+      "person-16-n005",
+      "person-16-n012"
      ],
-     "score": 0.731475,
-     "threshold": 0.7,
-     "gap_hours": 6.333333
+     "score": 0.780008,
+     "threshold": 0.6,
+     "gap_hours": 3.416667,
+     "references": []
     }
    }
   },
@@ -394,7 +450,7 @@
    "title": "Screen Time",
    "body": "Your screen time was down 52% last week, averaging 4h 12m a day.",
    "semantic": {
-    "group": "g14",
+    "group": "g11",
     "group_title": null,
     "why": null
    }
@@ -408,7 +464,7 @@
    "title": "Yelp for Business",
    "body": "New 2-star review: \"waited 40 minutes for takeout\"",
    "semantic": {
-    "group": "g9",
+    "group": "g7",
     "group_title": "Business review",
     "why": {
      "terms": [
@@ -420,9 +476,10 @@
      "previous_ids": [
       "person-16-n013"
      ],
-     "score": 0.743353,
-     "threshold": 0.7,
-     "gap_hours": 3.416667
+     "score": 0.87101,
+     "threshold": 0.6,
+     "gap_hours": 3.416667,
+     "references": []
     }
    }
   },
@@ -435,7 +492,7 @@
    "title": "Homebase",
    "body": "Schedule for Nov 30 – Dec 6 is ready to publish",
    "semantic": {
-    "group": "g15",
+    "group": "g12",
     "group_title": null,
     "why": null
    }
@@ -449,9 +506,24 @@
    "title": "Google Business",
    "body": "3 new reviews for Casa Mendez",
    "semantic": {
-    "group": "g16",
-    "group_title": null,
-    "why": null
+    "group": "g7",
+    "group_title": "Business review",
+    "why": {
+     "terms": [
+      "business",
+      "review"
+     ],
+     "people": [],
+     "similarity": 0.488468,
+     "previous_ids": [
+      "person-16-n013",
+      "person-16-n022"
+     ],
+     "score": 0.672337,
+     "threshold": 0.6,
+     "gap_hours": 0.833333,
+     "references": []
+    }
    }
   },
   {
@@ -463,9 +535,24 @@
    "title": "Eater",
    "body": "Taco trend: birria spreads to fast food chains",
    "semantic": {
-    "group": "g17",
-    "group_title": null,
-    "why": null
+    "group": "g7",
+    "group_title": "Business review",
+    "why": {
+     "terms": [
+      "birria"
+     ],
+     "people": [],
+     "similarity": 0.454905,
+     "previous_ids": [
+      "person-16-n013",
+      "person-16-n022",
+      "person-16-n024"
+     ],
+     "score": 0.618375,
+     "threshold": 0.6,
+     "gap_hours": 0.5,
+     "references": []
+    }
    }
   },
   {
@@ -490,9 +577,10 @@
      "previous_ids": [
       "person-16-n007"
      ],
-     "score": 0.827949,
-     "threshold": 0.7,
-     "gap_hours": 7.583333
+     "score": 0.830858,
+     "threshold": 0.6,
+     "gap_hours": 7.583333,
+     "references": []
     }
    }
   },
@@ -505,7 +593,7 @@
    "title": "Instagram",
    "body": "nyc.eats liked your photo",
    "semantic": {
-    "group": "g18",
+    "group": "g13",
     "group_title": null,
     "why": null
    }
@@ -519,7 +607,7 @@
    "title": "Rosa (manager)",
    "body": "did you finish the permit thing? the old one is on the wall still",
    "semantic": {
-    "group": "g19",
+    "group": "g14",
     "group_title": null,
     "why": null
    }
@@ -534,7 +622,7 @@
    "body": "Your new permit will be mailed within 10 business days.",
    "semantic": {
     "group": "g2",
-    "group_title": "Permit",
+    "group_title": "Permit upload",
     "why": {
      "terms": [
       "permit"
@@ -543,14 +631,16 @@
       "city",
       "licensing"
      ],
-     "similarity": 0.524342,
+     "similarity": 0.534723,
      "previous_ids": [
       "person-16-n005",
+      "person-16-n012",
       "person-16-n020"
      ],
-     "score": 0.924342,
-     "threshold": 0.7,
-     "gap_hours": 2.833333
+     "score": 0.986693,
+     "threshold": 0.6,
+     "gap_hours": 2.833333,
+     "references": []
     }
    }
   },
@@ -563,7 +653,7 @@
    "title": "Newsday",
    "body": "LIRR delays expected this weekend for track work",
    "semantic": {
-    "group": "g20",
+    "group": "g15",
     "group_title": null,
     "why": null
    }
@@ -591,9 +681,10 @@
       "person-16-n007",
       "person-16-n026"
      ],
-     "score": 0.853096,
-     "threshold": 0.7,
-     "gap_hours": 1.583333
+     "score": 0.983765,
+     "threshold": 0.6,
+     "gap_hours": 1.583333,
+     "references": []
     }
    }
   },
@@ -621,9 +712,10 @@
       "person-16-n026",
       "person-16-n031"
      ],
-     "score": 0.968418,
-     "threshold": 0.7,
-     "gap_hours": 0.083333
+     "score": 0.950743,
+     "threshold": 0.6,
+     "gap_hours": 0.083333,
+     "references": []
     }
    }
   },
@@ -636,7 +728,7 @@
    "title": "NYT",
    "body": "Opinion: The case for a four-day school week",
    "semantic": {
-    "group": "g21",
+    "group": "g16",
     "group_title": null,
     "why": null
    }
@@ -650,7 +742,7 @@
    "title": "Casa Mendez Team",
    "body": "for friday catering we need 2 extra people for setup, who can do it?",
    "semantic": {
-    "group": "g10",
+    "group": "g8",
     "group_title": "Casa Mendez",
     "why": {
      "terms": [
@@ -667,9 +759,10 @@
       "person-16-n014",
       "person-16-n015"
      ],
-     "score": 1.08614,
-     "threshold": 0.7,
-     "gap_hours": 6.083333
+     "score": 1.091028,
+     "threshold": 0.6,
+     "gap_hours": 6.083333,
+     "references": []
     }
    }
   },
@@ -682,7 +775,7 @@
    "title": "AP News",
    "body": "Storm system brings heavy rain to the Northeast through Friday",
    "semantic": {
-    "group": "g22",
+    "group": "g17",
     "group_title": null,
     "why": null
    }
@@ -696,7 +789,7 @@
    "title": "Casa Mendez Team",
    "body": "I can do friday",
    "semantic": {
-    "group": "g10",
+    "group": "g8",
     "group_title": "Casa Mendez",
     "why": {
      "terms": [
@@ -713,9 +806,10 @@
       "person-16-n015",
       "person-16-n034"
      ],
-     "score": 1.217419,
-     "threshold": 0.7,
-     "gap_hours": 0.5
+     "score": 1.322308,
+     "threshold": 0.6,
+     "gap_hours": 0.5,
+     "references": []
     }
    }
   },
@@ -728,7 +822,7 @@
    "title": "Amazon",
    "body": "Your order \"kids volcano science kit\" has shipped",
    "semantic": {
-    "group": "g23",
+    "group": "g18",
     "group_title": null,
     "why": null
    }
@@ -760,9 +854,10 @@
       "person-16-n031",
       "person-16-n032"
      ],
-     "score": 0.774758,
-     "threshold": 0.7,
-     "gap_hours": 2.666667
+     "score": 1.12749,
+     "threshold": 0.6,
+     "gap_hours": 2.666667,
+     "references": []
     }
    }
   },
@@ -775,7 +870,7 @@
    "title": "Starbucks",
    "body": "Double Star Day! Earn 2x Stars until 2 PM",
    "semantic": {
-    "group": "g24",
+    "group": "g19",
     "group_title": null,
     "why": null
    }
@@ -809,9 +904,10 @@
       "person-16-n032",
       "person-16-n038"
      ],
-     "score": 1.023553,
-     "threshold": 0.7,
-     "gap_hours": 0.75
+     "score": 1.200346,
+     "threshold": 0.6,
+     "gap_hours": 0.75,
+     "references": []
     }
    }
   },
@@ -824,7 +920,7 @@
    "title": "TikTok",
    "body": "jdev_22 posted a new video",
    "semantic": {
-    "group": "g25",
+    "group": "g20",
     "group_title": null,
     "why": null
    }
@@ -838,9 +934,22 @@
    "title": "Homebase",
    "body": "6 of 8 employees confirmed next week's schedule",
    "semantic": {
-    "group": "g26",
-    "group_title": null,
-    "why": null
+    "group": "g12",
+    "group_title": "Schedule",
+    "why": {
+     "terms": [
+      "schedule"
+     ],
+     "people": [],
+     "similarity": 0.633137,
+     "previous_ids": [
+      "person-16-n023"
+     ],
+     "score": 0.624493,
+     "threshold": 0.6,
+     "gap_hours": 7.0,
+     "references": []
+    }
    }
   },
   {
@@ -852,7 +961,7 @@
    "title": "Rosa (manager)",
    "body": "saw the 2 star 😩 that was the friday rush, want me to reply?",
    "semantic": {
-    "group": "g19",
+    "group": "g14",
     "group_title": "Rosa manager",
     "why": {
      "terms": [
@@ -868,9 +977,10 @@
      "previous_ids": [
       "person-16-n028"
      ],
-     "score": 1.007002,
-     "threshold": 0.7,
-     "gap_hours": 6.0
+     "score": 1.107002,
+     "threshold": 0.6,
+     "gap_hours": 6.0,
+     "references": []
     }
    }
   }

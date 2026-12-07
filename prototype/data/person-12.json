@@ -110,9 +110,10 @@
      "previous_ids": [
       "person-12-n002"
      ],
-     "score": 0.707686,
-     "threshold": 0.7,
-     "gap_hours": 2.25
+     "score": 0.764111,
+     "threshold": 0.6,
+     "gap_hours": 2.25,
+     "references": []
     }
    }
   },
@@ -139,9 +140,24 @@
    "title": "Deck repair quote",
    "body": "Replacing 12 boards + stain: $3,200. Can start Dec 7.",
    "semantic": {
-    "group": "g7",
-    "group_title": null,
-    "why": null
+    "group": "g1",
+    "group_title": "Board deck",
+    "why": {
+     "terms": [
+      "board",
+      "deck"
+     ],
+     "people": [],
+     "similarity": 0.502012,
+     "previous_ids": [
+      "person-12-n002",
+      "person-12-n007"
+     ],
+     "score": 0.696166,
+     "threshold": 0.6,
+     "gap_hours": 0.75,
+     "references": []
+    }
    }
   },
   {
@@ -166,9 +182,10 @@
      "previous_ids": [
       "person-12-n004"
      ],
-     "score": 0.727806,
-     "threshold": 0.7,
-     "gap_hours": 2.666667
+     "score": 0.78884,
+     "threshold": 0.6,
+     "gap_hours": 2.666667,
+     "references": []
     }
    }
   },
@@ -181,7 +198,7 @@
    "title": "TechCrunch",
    "body": "Logistics startups raise record funding in Q3",
    "semantic": {
-    "group": "g8",
+    "group": "g7",
     "group_title": null,
     "why": null
    }
@@ -195,7 +212,7 @@
    "title": "Sophie 🏐",
    "body": "dad can you drive me + Ava sat? coach says 7:30",
    "semantic": {
-    "group": "g9",
+    "group": "g8",
     "group_title": null,
     "why": null
    }
@@ -223,9 +240,10 @@
      "previous_ids": [
       "person-12-n005"
      ],
-     "score": 0.968807,
-     "threshold": 0.7,
-     "gap_hours": 4.25
+     "score": 1.015005,
+     "threshold": 0.6,
+     "gap_hours": 4.25,
+     "references": []
     }
    }
   },
@@ -238,24 +256,26 @@
    "title": "#exec",
    "body": "data room is updated with cohorts, sent Anika the link",
    "semantic": {
-    "group": "g1",
-    "group_title": "Board exec",
+    "group": "g3",
+    "group_title": "Partners cohort",
     "why": {
      "terms": [
-      "exec"
+      "cohort",
+      "data",
+      "room"
      ],
      "people": [
-      "#exec",
-      "karen"
+      "anika"
      ],
-     "similarity": 0.47028,
+     "similarity": 0.419903,
      "previous_ids": [
-      "person-12-n002",
-      "person-12-n007"
+      "person-12-n004",
+      "person-12-n010"
      ],
-     "score": 0.87028,
-     "threshold": 0.7,
-     "gap_hours": 3.75
+     "score": 1.037678,
+     "threshold": 0.6,
+     "gap_hours": 2.25,
+     "references": []
     }
    }
   },
@@ -268,7 +288,7 @@
    "title": "OpenTable",
    "body": "Your reservation at Lumière for 2 on Sat 7:30 PM is confirmed",
    "semantic": {
-    "group": "g10",
+    "group": "g9",
     "group_title": null,
     "why": null
    }
@@ -282,7 +302,7 @@
    "title": "Zoom",
    "body": "Paul Becker is waiting in your meeting room",
    "semantic": {
-    "group": "g11",
+    "group": "g10",
     "group_title": null,
     "why": null
    }
@@ -296,7 +316,7 @@
    "title": "10 pitch deck templates for founders",
    "body": "Make your next deck in minutes.",
    "semantic": {
-    "group": "g12",
+    "group": "g11",
     "group_title": null,
     "why": null
    }
@@ -310,7 +330,7 @@
    "title": "Re: Q4 board",
    "body": "Can we add 20 min on the Series B timeline?",
    "semantic": {
-    "group": "g13",
+    "group": "g12",
     "group_title": null,
     "why": null
    }
@@ -324,8 +344,8 @@
    "title": "Ace Contractors",
    "body": "Hi Michael, just checking you got our quote for the deck",
    "semantic": {
-    "group": "g7",
-    "group_title": "Deck quote",
+    "group": "g1",
+    "group_title": "Board deck",
     "why": {
      "terms": [
       "deck",
@@ -335,13 +355,16 @@
       "ace",
       "contractors"
      ],
-     "similarity": 0.41514,
+     "similarity": 0.482276,
      "previous_ids": [
+      "person-12-n002",
+      "person-12-n007",
       "person-12-n009"
      ],
-     "score": 0.81514,
-     "threshold": 0.7,
-     "gap_hours": 5.75
+     "score": 0.919307,
+     "threshold": 0.6,
+     "gap_hours": 5.75,
+     "references": []
     }
    }
   },
@@ -370,9 +393,10 @@
      "previous_ids": [
       "person-12-n003"
      ],
-     "score": 1.134785,
-     "threshold": 0.7,
-     "gap_hours": 8.416667
+     "score": 1.234785,
+     "threshold": 0.6,
+     "gap_hours": 8.416667,
+     "references": []
     }
    }
   },
@@ -385,7 +409,7 @@
    "title": "Venmo",
    "body": "Coach Lee requested $45.00 · tournament fee",
    "semantic": {
-    "group": "g14",
+    "group": "g13",
     "group_title": null,
     "why": null
    }
@@ -399,7 +423,7 @@
    "title": "DocuSign",
    "body": "Please sign: Board consent for option grants",
    "semantic": {
-    "group": "g15",
+    "group": "g14",
     "group_title": null,
     "why": null
    }
@@ -413,7 +437,7 @@
    "title": "LinkedIn",
    "body": "You have 4 new connection requests",
    "semantic": {
-    "group": "g16",
+    "group": "g15",
     "group_title": null,
     "why": null
    }
@@ -427,7 +451,7 @@
    "title": "Claire ❤️",
    "body": "is it this saturday or next? I need to find a sitter 😅",
    "semantic": {
-    "group": "g17",
+    "group": "g16",
     "group_title": null,
     "why": null
    }
@@ -441,24 +465,9 @@
    "title": "Raj (advisor)",
    "body": "heard Northgate is serious. don't take the first term sheet 😉",
    "semantic": {
-    "group": "g3",
-    "group_title": "Partners",
-    "why": {
-     "terms": [
-      "northgate"
-     ],
-     "people": [
-      "northgate"
-     ],
-     "similarity": 0.338381,
-     "previous_ids": [
-      "person-12-n004",
-      "person-12-n010"
-     ],
-     "score": 0.738381,
-     "threshold": 0.7,
-     "gap_hours": 8.083333
-    }
+    "group": "g17",
+    "group_title": null,
+    "why": null
    }
   },
   {
@@ -470,7 +479,7 @@
    "title": "Claire ❤️",
    "body": "did the deck guys send a price?",
    "semantic": {
-    "group": "g17",
+    "group": "g16",
     "group_title": "Claire",
     "why": {
      "terms": [
@@ -484,9 +493,10 @@
      "previous_ids": [
       "person-12-n024"
      ],
-     "score": 0.844926,
-     "threshold": 0.7,
-     "gap_hours": 1.666667
+     "score": 0.922626,
+     "threshold": 0.6,
+     "gap_hours": 1.666667,
+     "references": []
     }
    }
   },
@@ -499,7 +509,7 @@
    "title": "Sophie 🏐",
    "body": "also I need knee pads 😬",
    "semantic": {
-    "group": "g9",
+    "group": "g8",
     "group_title": "Sophie",
     "why": {
      "terms": [
@@ -513,9 +523,10 @@
      "previous_ids": [
       "person-12-n012"
      ],
-     "score": 0.901989,
-     "threshold": 0.7,
-     "gap_hours": 9.083333
+     "score": 0.919019,
+     "threshold": 0.6,
+     "gap_hours": 9.083333,
+     "references": []
     }
    }
   }

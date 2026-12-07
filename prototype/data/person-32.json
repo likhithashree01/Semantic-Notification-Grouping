@@ -41,9 +41,23 @@
    "title": "onboarding review",
    "body": "Thu 2:00 PM · Zoom",
    "semantic": {
-    "group": "g2",
-    "group_title": null,
-    "why": null
+    "group": "g1",
+    "group_title": "Onboarding review",
+    "why": {
+     "terms": [
+      "onboarding",
+      "review"
+     ],
+     "people": [],
+     "similarity": 0.535895,
+     "previous_ids": [
+      "person-32-n002"
+     ],
+     "score": 0.730339,
+     "threshold": 0.6,
+     "gap_hours": 0.333333,
+     "references": []
+    }
    }
   },
   {
@@ -55,7 +69,7 @@
    "title": "The Verge",
    "body": "New design tools use AI to speed up prototyping",
    "semantic": {
-    "group": "g3",
+    "group": "g2",
     "group_title": null,
     "why": null
    }
@@ -69,7 +83,7 @@
    "title": "5 sessions complete",
    "body": "Your test \"Health onboarding v3\" has 5 results.",
    "semantic": {
-    "group": "g4",
+    "group": "g3",
     "group_title": null,
     "why": null
    }
@@ -83,7 +97,7 @@
    "title": "iCloud",
    "body": "iCloud storage is almost full",
    "semantic": {
-    "group": "g5",
+    "group": "g4",
     "group_title": null,
     "why": null
    }
@@ -97,7 +111,7 @@
    "title": "Guardian",
    "body": "Museum returns looted artifacts after decades-long dispute",
    "semantic": {
-    "group": "g6",
+    "group": "g5",
     "group_title": null,
     "why": null
    }
@@ -111,7 +125,7 @@
    "title": "Talk accepted!",
    "body": "Your talk \"Designing for anxious users\" is on Jan 22.",
    "semantic": {
-    "group": "g7",
+    "group": "g6",
     "group_title": null,
     "why": null
    }
@@ -125,7 +139,7 @@
    "title": "Puppy shots",
    "body": "Bean's 2nd round of shots is Sat 10 AM.",
    "semantic": {
-    "group": "g8",
+    "group": "g7",
     "group_title": null,
     "why": null
    }
@@ -139,7 +153,7 @@
    "title": "Obi siblings",
    "body": "mum's 60th is jan 3!! party in houston?",
    "semantic": {
-    "group": "g9",
+    "group": "g8",
     "group_title": null,
     "why": null
    }
@@ -153,7 +167,7 @@
    "title": "ESPN",
    "body": "Knicks win in overtime behind 41-point night",
    "semantic": {
-    "group": "g10",
+    "group": "g9",
     "group_title": null,
     "why": null
    }
@@ -167,7 +181,7 @@
    "title": "Obi siblings",
    "body": "yes!! amara can u design the invite? 🎨",
    "semantic": {
-    "group": "g9",
+    "group": "g8",
     "group_title": "Obi siblings",
     "why": {
      "terms": [
@@ -181,9 +195,10 @@
      "previous_ids": [
       "person-32-n010"
      ],
-     "score": 0.923213,
-     "threshold": 0.7,
-     "gap_hours": 0.333333
+     "score": 1.117658,
+     "threshold": 0.6,
+     "gap_hours": 0.333333,
+     "references": []
     }
    }
   },
@@ -207,13 +222,15 @@
       "#onboarding",
       "priyanka"
      ],
-     "similarity": 0.649717,
+     "similarity": 0.605642,
      "previous_ids": [
-      "person-32-n002"
+      "person-32-n002",
+      "person-32-n003"
      ],
-     "score": 1.049717,
-     "threshold": 0.7,
-     "gap_hours": 3.166667
+     "score": 1.202495,
+     "threshold": 0.6,
+     "gap_hours": 2.833333,
+     "references": []
     }
    }
   },
@@ -226,8 +243,8 @@
    "title": "onboarding review (updated)",
    "body": "Thu 4:00 PM · Zoom",
    "semantic": {
-    "group": "g2",
-    "group_title": "Onboarding Zoom",
+    "group": "g1",
+    "group_title": "Onboarding review",
     "why": {
      "terms": [
       "onboarding",
@@ -235,13 +252,16 @@
       "zoom"
      ],
      "people": [],
-     "similarity": 0.983375,
+     "similarity": 0.785984,
      "previous_ids": [
-      "person-32-n003"
+      "person-32-n002",
+      "person-32-n003",
+      "person-32-n013"
      ],
-     "score": 0.983375,
-     "threshold": 0.7,
-     "gap_hours": 2.916667
+     "score": 1.181986,
+     "threshold": 0.6,
+     "gap_hours": 0.083333,
+     "references": []
     }
    }
   },
@@ -254,7 +274,7 @@
    "title": "Sephora",
    "body": "Your Beauty Insider points expire soon ✨",
    "semantic": {
-    "group": "g11",
+    "group": "g10",
     "group_title": null,
     "why": null
    }
@@ -268,7 +288,7 @@
    "title": "NPR",
    "body": "Measles cases rise in three states, health officials say",
    "semantic": {
-    "group": "g12",
+    "group": "g11",
     "group_title": null,
     "why": null
    }
@@ -282,7 +302,7 @@
    "title": "Chewy",
    "body": "Order shipped: puppy pads + crate cover",
    "semantic": {
-    "group": "g13",
+    "group": "g12",
     "group_title": null,
     "why": null
    }
@@ -296,7 +316,7 @@
    "title": "CNN",
    "body": "Supreme Court agrees to hear major data privacy case",
    "semantic": {
-    "group": "g14",
+    "group": "g13",
     "group_title": null,
     "why": null
    }
@@ -310,7 +330,7 @@
    "title": "#research",
    "body": "3 of 5 ppl got stuck on the insurance step",
    "semantic": {
-    "group": "g15",
+    "group": "g14",
     "group_title": null,
     "why": null
    }
@@ -324,7 +344,7 @@
    "title": "Google",
    "body": "G-927109 is your Google verification code.",
    "semantic": {
-    "group": "g16",
+    "group": "g15",
     "group_title": null,
     "why": null
    }
@@ -338,9 +358,22 @@
    "title": "Puppy's first box 50% off",
    "body": "Treats + toys.",
    "semantic": {
-    "group": "g17",
-    "group_title": null,
-    "why": null
+    "group": "g12",
+    "group_title": "Puppy",
+    "why": {
+     "terms": [
+      "puppy"
+     ],
+     "people": [],
+     "similarity": 0.567328,
+     "previous_ids": [
+      "person-32-n017"
+     ],
+     "score": 0.676279,
+     "threshold": 0.6,
+     "gap_hours": 1.583333,
+     "references": []
+    }
    }
   },
   {
@@ -352,7 +385,7 @@
    "title": "Speaker info",
    "body": "Please send a headshot + bio by Dec 20.",
    "semantic": {
-    "group": "g7",
+    "group": "g6",
     "group_title": "Talk accepted!",
     "why": {
      "terms": [],
@@ -363,9 +396,10 @@
      "previous_ids": [
       "person-32-n008"
      ],
-     "score": 0.743502,
-     "threshold": 0.7,
-     "gap_hours": 4.0
+     "score": 0.676835,
+     "threshold": 0.6,
+     "gap_hours": 4.0,
+     "references": []
     }
    }
   },
@@ -387,14 +421,17 @@
      "people": [
       "priyanka"
      ],
-     "similarity": 0.444487,
+     "similarity": 0.507713,
      "previous_ids": [
       "person-32-n002",
-      "person-32-n013"
+      "person-32-n003",
+      "person-32-n013",
+      "person-32-n014"
      ],
-     "score": 0.844487,
-     "threshold": 0.7,
-     "gap_hours": 2.666667
+     "score": 0.897996,
+     "threshold": 0.6,
+     "gap_hours": 2.583333,
+     "references": []
     }
    }
   },
@@ -422,9 +459,10 @@
      "previous_ids": [
       "person-32-n001"
      ],
-     "score": 0.992022,
-     "threshold": 0.7,
-     "gap_hours": 8.333333
+     "score": 1.092022,
+     "threshold": 0.6,
+     "gap_hours": 8.333333,
+     "references": []
     }
    }
   },
@@ -437,7 +475,7 @@
    "title": "Amazon",
    "body": "Deal of the day: Echo Dot for $22.99",
    "semantic": {
-    "group": "g18",
+    "group": "g16",
     "group_title": null,
     "why": null
    }
@@ -451,7 +489,7 @@
    "title": "Venmo",
    "body": "Venmo code: 876699. Never share this code.",
    "semantic": {
-    "group": "g19",
+    "group": "g17",
     "group_title": null,
     "why": null
    }
@@ -465,20 +503,25 @@
    "title": "Dovetail",
    "body": "Dana shared \"Onboarding v3 findings\"",
    "semantic": {
-    "group": "g15",
-    "group_title": "#research",
+    "group": "g1",
+    "group_title": "Onboarding review",
     "why": {
-     "terms": [],
-     "people": [
-      "dana"
+     "terms": [
+      "onboarding"
      ],
-     "similarity": 0.332245,
+     "people": [],
+     "similarity": 0.537575,
      "previous_ids": [
-      "person-32-n019"
+      "person-32-n002",
+      "person-32-n003",
+      "person-32-n013",
+      "person-32-n014",
+      "person-32-n023"
      ],
-     "score": 0.732245,
-     "threshold": 0.7,
-     "gap_hours": 2.75
+     "score": 0.724308,
+     "threshold": 0.6,
+     "gap_hours": 1.5,
+     "references": []
     }
    }
   },
@@ -501,15 +544,19 @@
      "people": [
       "#onboarding"
      ],
-     "similarity": 0.539794,
+     "similarity": 0.514902,
      "previous_ids": [
       "person-32-n002",
+      "person-32-n003",
       "person-32-n013",
-      "person-32-n023"
+      "person-32-n014",
+      "person-32-n023",
+      "person-32-n027"
      ],
-     "score": 0.939794,
-     "threshold": 0.7,
-     "gap_hours": 3.166667
+     "score": 1.057886,
+     "threshold": 0.6,
+     "gap_hours": 1.666667,
+     "references": []
     }
    }
   },
@@ -522,9 +569,29 @@
    "title": "Onboarding flows of the week",
    "body": "10 inspiring screens.",
    "semantic": {
-    "group": "g20",
-    "group_title": null,
-    "why": null
+    "group": "g1",
+    "group_title": "Onboarding review",
+    "why": {
+     "terms": [
+      "flow",
+      "onboarding"
+     ],
+     "people": [],
+     "similarity": 0.646741,
+     "previous_ids": [
+      "person-32-n002",
+      "person-32-n003",
+      "person-32-n013",
+      "person-32-n014",
+      "person-32-n023",
+      "person-32-n027",
+      "person-32-n028"
+     ],
+     "score": 0.732259,
+     "threshold": 0.6,
+     "gap_hours": 0.333333,
+     "references": []
+    }
    }
   },
   {
@@ -536,7 +603,7 @@
    "title": "Obi siblings",
    "body": "booked the hall, sending deposit details",
    "semantic": {
-    "group": "g9",
+    "group": "g8",
     "group_title": "Obi siblings",
     "why": {
      "terms": [
@@ -552,9 +619,10 @@
       "person-32-n010",
       "person-32-n012"
      ],
-     "score": 1.001228,
-     "threshold": 0.7,
-     "gap_hours": 7.833333
+     "score": 1.055217,
+     "threshold": 0.6,
+     "gap_hours": 7.833333,
+     "references": []
     }
    }
   },
@@ -567,9 +635,24 @@
    "title": "Puppy class starts Monday",
    "body": "Bring treats + a 6-ft leash.",
    "semantic": {
-    "group": "g21",
-    "group_title": null,
-    "why": null
+    "group": "g12",
+    "group_title": "Puppy Treats",
+    "why": {
+     "terms": [
+      "puppy",
+      "treat"
+     ],
+     "people": [],
+     "similarity": 0.569475,
+     "previous_ids": [
+      "person-32-n017",
+      "person-32-n021"
+     ],
+     "score": 0.721231,
+     "threshold": 0.6,
+     "gap_hours": 6.25,
+     "references": []
+    }
    }
   },
   {
@@ -581,7 +664,7 @@
    "title": "Low Battery",
    "body": "20% battery remaining",
    "semantic": {
-    "group": "g22",
+    "group": "g18",
     "group_title": null,
     "why": null
    }
@@ -595,7 +678,7 @@
    "title": "yoga",
    "body": "8:45 PM",
    "semantic": {
-    "group": "g23",
+    "group": "g19",
     "group_title": null,
     "why": null
    }
@@ -609,7 +692,7 @@
    "title": "personal",
    "body": "write talk outline + bio",
    "semantic": {
-    "group": "g24",
+    "group": "g20",
     "group_title": null,
     "why": null
    }

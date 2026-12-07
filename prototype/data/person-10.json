@@ -69,9 +69,10 @@
      "previous_ids": [
       "person-10-n002"
      ],
-     "score": 0.995569,
-     "threshold": 0.7,
-     "gap_hours": 0.5
+     "score": 1.187236,
+     "threshold": 0.6,
+     "gap_hours": 0.5,
+     "references": []
     }
    }
   },
@@ -112,9 +113,22 @@
    "title": "Poster sync",
    "body": "Room booked: Javits 101, 1–2 PM. Bring printouts.",
    "semantic": {
-    "group": "g5",
-    "group_title": null,
-    "why": null
+    "group": "g2",
+    "group_title": "Poster",
+    "why": {
+     "terms": [
+      "poster"
+     ],
+     "people": [],
+     "similarity": 0.50985,
+     "previous_ids": [
+      "person-10-n003"
+     ],
+     "score": 0.615769,
+     "threshold": 0.6,
+     "gap_hours": 0.666667,
+     "references": []
+    }
    }
   },
   {
@@ -126,8 +140,8 @@
    "title": "Poster sync",
    "body": "1:00 – 2:00 PM · Javits 101",
    "semantic": {
-    "group": "g5",
-    "group_title": "Javits 101",
+    "group": "g2",
+    "group_title": "Poster Javits",
     "why": {
      "terms": [
       "101",
@@ -136,13 +150,15 @@
       "sync"
      ],
      "people": [],
-     "similarity": 0.704076,
+     "similarity": 0.666629,
      "previous_ids": [
+      "person-10-n003",
       "person-10-n007"
      ],
-     "score": 0.704076,
-     "threshold": 0.7,
-     "gap_hours": 0.033333
+     "score": 0.903521,
+     "threshold": 0.6,
+     "gap_hours": 0.033333,
+     "references": []
     }
    }
   },
@@ -155,7 +171,7 @@
    "title": "Design challenge received",
    "body": "Thanks! Your portfolio review is scheduled for Fri 10 AM.",
    "semantic": {
-    "group": "g6",
+    "group": "g5",
     "group_title": null,
     "why": null
    }
@@ -169,7 +185,7 @@
    "title": "iCloud",
    "body": "iCloud storage is almost full",
    "semantic": {
-    "group": "g7",
+    "group": "g6",
     "group_title": null,
     "why": null
    }
@@ -183,7 +199,7 @@
    "title": "Fintree PR",
    "body": "Fri 10:00 AM · Zoom",
    "semantic": {
-    "group": "g6",
+    "group": "g5",
     "group_title": "Design challenge received",
     "why": {
      "terms": [],
@@ -194,9 +210,10 @@
      "previous_ids": [
       "person-10-n009"
      ],
-     "score": 0.753135,
-     "threshold": 0.7,
-     "gap_hours": 0.416667
+     "score": 0.74619,
+     "threshold": 0.6,
+     "gap_hours": 0.416667,
+     "references": []
     }
    }
   },
@@ -209,7 +226,7 @@
    "title": "Amazon",
    "body": "Deal of the day: Echo Dot for $22.99",
    "semantic": {
-    "group": "g8",
+    "group": "g7",
     "group_title": null,
     "why": null
    }
@@ -223,7 +240,7 @@
    "title": "Spokes Bike Shop",
    "body": "Your bike is in the queue. Est. ready Thu.",
    "semantic": {
-    "group": "g9",
+    "group": "g8",
     "group_title": null,
     "why": null
    }
@@ -237,9 +254,24 @@
    "title": "DES 101 Intro to Design",
    "body": "22 submissions need grading for Quiz 6",
    "semantic": {
-    "group": "g10",
-    "group_title": null,
-    "why": null
+    "group": "g3",
+    "group_title": "Quiz",
+    "why": {
+     "terms": [
+      "quiz"
+     ],
+     "people": [],
+     "similarity": 0.567969,
+     "previous_ids": [
+      "person-10-n005"
+     ],
+     "score": 1.155833,
+     "threshold": 0.6,
+     "gap_hours": 1.75,
+     "references": [
+      "6"
+     ]
+    }
    }
   },
   {
@@ -251,7 +283,7 @@
    "title": "CNN",
    "body": "Supreme Court agrees to hear major data privacy case",
    "semantic": {
-    "group": "g11",
+    "group": "g9",
     "group_title": null,
     "why": null
    }
@@ -265,7 +297,7 @@
    "title": "Poster printing discounts",
    "body": "Print your research poster at the library for $15.",
    "semantic": {
-    "group": "g12",
+    "group": "g10",
     "group_title": null,
     "why": null
    }
@@ -279,7 +311,7 @@
    "title": "FedEx",
    "body": "Delivery scheduled today by 8 PM",
    "semantic": {
-    "group": "g13",
+    "group": "g11",
     "group_title": null,
     "why": null
    }
@@ -299,19 +331,23 @@
      "terms": [
       "518",
       "poster",
+      "room",
       "team"
      ],
      "people": [
       "518 poster team",
       "jas"
      ],
-     "similarity": 0.643463,
+     "similarity": 0.63513,
      "previous_ids": [
-      "person-10-n003"
+      "person-10-n003",
+      "person-10-n007",
+      "person-10-n008"
      ],
-     "score": 1.043463,
-     "threshold": 0.7,
-     "gap_hours": 3.166667
+     "score": 1.202352,
+     "threshold": 0.6,
+     "gap_hours": 2.466667,
+     "references": []
     }
    }
   },
@@ -335,14 +371,17 @@
      "people": [
       "518 poster team"
      ],
-     "similarity": 0.826183,
+     "similarity": 0.740474,
      "previous_ids": [
       "person-10-n003",
+      "person-10-n007",
+      "person-10-n008",
       "person-10-n018"
      ],
-     "score": 1.226183,
-     "threshold": 0.7,
-     "gap_hours": 0.1
+     "score": 1.382585,
+     "threshold": 0.6,
+     "gap_hours": 0.1,
+     "references": []
     }
    }
   },
@@ -355,8 +394,8 @@
    "title": "Updated: Poster sync",
    "body": "Now 3:30–4:30 PM, Javits 101.",
    "semantic": {
-    "group": "g5",
-    "group_title": "Javits 101",
+    "group": "g2",
+    "group_title": "518 poster",
     "why": {
      "terms": [
       "101",
@@ -368,14 +407,18 @@
       "jasmine",
       "park"
      ],
-     "similarity": 0.826598,
+     "similarity": 0.745122,
      "previous_ids": [
+      "person-10-n003",
       "person-10-n007",
-      "person-10-n008"
+      "person-10-n008",
+      "person-10-n018",
+      "person-10-n019"
      ],
-     "score": 1.226598,
-     "threshold": 0.7,
-     "gap_hours": 2.933333
+     "score": 1.308356,
+     "threshold": 0.6,
+     "gap_hours": 0.366667,
+     "references": []
     }
    }
   },
@@ -403,9 +446,10 @@
       "person-10-n002",
       "person-10-n004"
      ],
-     "score": 0.85644,
-     "threshold": 0.7,
-     "gap_hours": 3.666667
+     "score": 0.979696,
+     "threshold": 0.6,
+     "gap_hours": 3.666667,
+     "references": []
     }
    }
   },
@@ -418,7 +462,7 @@
    "title": "Weather",
    "body": "Wind advisory in effect until 8 PM",
    "semantic": {
-    "group": "g14",
+    "group": "g12",
     "group_title": null,
     "why": null
    }
@@ -432,7 +476,7 @@
    "title": "ESPN",
    "body": "Knicks win in overtime behind 41-point night",
    "semantic": {
-    "group": "g15",
+    "group": "g13",
     "group_title": null,
     "why": null
    }
@@ -446,7 +490,7 @@
    "title": "Rhea Gomez",
    "body": "hi omar! I'll be on your fintree panel fri, excited to see your work",
    "semantic": {
-    "group": "g16",
+    "group": "g14",
     "group_title": null,
     "why": null
    }
@@ -460,7 +504,7 @@
    "title": "AP News",
    "body": "Fed officials push rate decision to December meeting",
    "semantic": {
-    "group": "g17",
+    "group": "g15",
     "group_title": null,
     "why": null
    }
@@ -474,9 +518,25 @@
    "title": "Quiz 6 regrade?",
    "body": "I think Q3 was marked wrong, could you check my sketch?",
    "semantic": {
-    "group": "g18",
-    "group_title": null,
-    "why": null
+    "group": "g3",
+    "group_title": "Quiz",
+    "why": {
+     "terms": [
+      "quiz"
+     ],
+     "people": [],
+     "similarity": 0.461591,
+     "previous_ids": [
+      "person-10-n005",
+      "person-10-n014"
+     ],
+     "score": 0.985175,
+     "threshold": 0.6,
+     "gap_hours": 3.5,
+     "references": [
+      "6"
+     ]
+    }
    }
   },
   {
@@ -488,7 +548,7 @@
    "title": "Instagram",
    "body": "zara.k posted for the first time in a while",
    "semantic": {
-    "group": "g19",
+    "group": "g16",
     "group_title": null,
     "why": null
    }
@@ -502,8 +562,8 @@
    "title": "Starting in 10 min",
    "body": "Poster sync · Javits 101",
    "semantic": {
-    "group": "g5",
-    "group_title": "Javits 101",
+    "group": "g2",
+    "group_title": "Poster Javits",
     "why": {
      "terms": [
       "101",
@@ -512,15 +572,19 @@
       "sync"
      ],
      "people": [],
-     "similarity": 0.810261,
+     "similarity": 0.691937,
      "previous_ids": [
+      "person-10-n003",
       "person-10-n007",
       "person-10-n008",
+      "person-10-n018",
+      "person-10-n019",
       "person-10-n020"
      ],
-     "score": 0.810261,
-     "threshold": 0.7,
-     "gap_hours": 3.366667
+     "score": 1.031334,
+     "threshold": 0.6,
+     "gap_hours": 3.366667,
+     "references": []
     }
    }
   },
@@ -533,7 +597,7 @@
    "title": "Reminder: confirm your Zoom link",
    "body": "Please reply to confirm you can join Fri 10 AM.",
    "semantic": {
-    "group": "g6",
+    "group": "g5",
     "group_title": "Zoom",
     "why": {
      "terms": [
@@ -547,9 +611,10 @@
       "person-10-n009",
       "person-10-n011"
      ],
-     "score": 0.944265,
-     "threshold": 0.7,
-     "gap_hours": 6.833333
+     "score": 0.873944,
+     "threshold": 0.6,
+     "gap_hours": 6.833333,
+     "references": []
     }
    }
   },
@@ -562,7 +627,7 @@
    "title": "Spokes Bike Shop",
    "body": "Done! New brake cable + tune-up, $72. Pick up by 7.",
    "semantic": {
-    "group": "g9",
+    "group": "g8",
     "group_title": "Spokes",
     "why": {
      "terms": [
@@ -580,9 +645,10 @@
      "previous_ids": [
       "person-10-n013"
      ],
-     "score": 1.039855,
-     "threshold": 0.7,
-     "gap_hours": 6.666667
+     "score": 1.139855,
+     "threshold": 0.6,
+     "gap_hours": 6.666667,
+     "references": []
     }
    }
   },
@@ -595,7 +661,7 @@
    "title": "Wallet",
    "body": "Spokes Bike Shop: $72.00",
    "semantic": {
-    "group": "g9",
+    "group": "g8",
     "group_title": "Spokes",
     "why": {
      "terms": [
@@ -613,9 +679,10 @@
       "person-10-n013",
       "person-10-n030"
      ],
-     "score": 1.114885,
-     "threshold": 0.7,
-     "gap_hours": 0.583333
+     "score": 1.262337,
+     "threshold": 0.6,
+     "gap_hours": 0.583333,
+     "references": []
     }
    }
   },
@@ -628,7 +695,7 @@
    "title": "Venmo",
    "body": "Venmo code: 514565. Never share this code.",
    "semantic": {
-    "group": "g20",
+    "group": "g17",
     "group_title": null,
     "why": null
    }
@@ -642,7 +709,7 @@
    "title": "FedEx",
    "body": "Delivered: front desk, signed by J. ORTIZ",
    "semantic": {
-    "group": "g21",
+    "group": "g18",
     "group_title": null,
     "why": null
    }
@@ -668,15 +735,20 @@
       "518 poster team",
       "leo"
      ],
-     "similarity": 0.644333,
+     "similarity": 0.644513,
      "previous_ids": [
       "person-10-n003",
+      "person-10-n007",
+      "person-10-n008",
       "person-10-n018",
-      "person-10-n019"
+      "person-10-n019",
+      "person-10-n020",
+      "person-10-n028"
      ],
-     "score": 1.044333,
-     "threshold": 0.7,
-     "gap_hours": 6.483333
+     "score": 1.172247,
+     "threshold": 0.6,
+     "gap_hours": 2.75,
+     "references": []
     }
    }
   },
@@ -689,7 +761,7 @@
    "title": "Guardian",
    "body": "Museum returns looted artifacts after decades-long dispute",
    "semantic": {
-    "group": "g22",
+    "group": "g19",
     "group_title": null,
     "why": null
    }
@@ -704,7 +776,7 @@
    "body": "thx omar, grades look good 👍",
    "semantic": {
     "group": "g3",
-    "group_title": "Des101-staff grades",
+    "group_title": "Des101-staff quiz",
     "why": {
      "terms": [
       "des101-staff",
@@ -714,13 +786,16 @@
       "#des101-staff",
       "ruiz"
      ],
-     "similarity": 0.576054,
+     "similarity": 0.52717,
      "previous_ids": [
-      "person-10-n005"
+      "person-10-n005",
+      "person-10-n014",
+      "person-10-n026"
      ],
-     "score": 0.976054,
-     "threshold": 0.7,
-     "gap_hours": 10.75
+     "score": 1.084387,
+     "threshold": 0.6,
+     "gap_hours": 5.5,
+     "references": []
     }
    }
   },
@@ -750,9 +825,10 @@
       "person-10-n004",
       "person-10-n021"
      ],
-     "score": 1.07847,
-     "threshold": 0.7,
-     "gap_hours": 7.5
+     "score": 1.129291,
+     "threshold": 0.6,
+     "gap_hours": 7.5,
+     "references": []
     }
    }
   },
@@ -765,7 +841,7 @@
    "title": "Old Navy",
    "body": "Cozy season sale: 50% off sweaters",
    "semantic": {
-    "group": "g23",
+    "group": "g20",
     "group_title": null,
     "why": null
    }
@@ -779,7 +855,7 @@
    "title": "Laundry",
    "body": "8:00 PM",
    "semantic": {
-    "group": "g24",
+    "group": "g21",
     "group_title": null,
     "why": null
    }
@@ -793,7 +869,7 @@
    "title": "Today",
    "body": "Fintree: 10-slide portfolio deck",
    "semantic": {
-    "group": "g6",
+    "group": "g5",
     "group_title": "Portfolio Zoom",
     "why": {
      "terms": [
@@ -809,9 +885,10 @@
       "person-10-n011",
       "person-10-n029"
      ],
-     "score": 0.884377,
-     "threshold": 0.7,
-     "gap_hours": 3.666667
+     "score": 0.97944,
+     "threshold": 0.6,
+     "gap_hours": 3.666667,
+     "references": []
     }
    }
   },
@@ -824,7 +901,7 @@
    "title": "Amazon",
    "body": "Your order \"gold balloon arch kit\" has shipped",
    "semantic": {
-    "group": "g25",
+    "group": "g22",
     "group_title": null,
     "why": null
    }

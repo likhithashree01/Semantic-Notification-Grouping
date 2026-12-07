@@ -27,24 +27,9 @@
    "title": "South hall S82",
    "body": "Reservation S82: seed exchange, south hall, 18:00 Thursday.",
    "semantic": {
-    "group": "g0",
-    "group_title": "Hall Reservation",
-    "why": {
-     "terms": [
-      "hall",
-      "reservation"
-     ],
-     "people": [
-      "civic"
-     ],
-     "similarity": 0.692575,
-     "previous_ids": [
-      "person-42-n001"
-     ],
-     "score": 1.092575,
-     "threshold": 0.7,
-     "gap_hours": 0.033333
-    }
+    "group": "g1",
+    "group_title": null,
+    "why": null
    }
   },
   {
@@ -56,9 +41,27 @@
    "title": "N81 briefing",
    "body": "Wednesday 18:00, north hall.",
    "semantic": {
-    "group": "g1",
-    "group_title": null,
-    "why": null
+    "group": "g0",
+    "group_title": "N81 briefing",
+    "why": {
+     "terms": [
+      "briefing",
+      "hall",
+      "n81",
+      "north"
+     ],
+     "people": [],
+     "similarity": 0.74743,
+     "previous_ids": [
+      "person-42-n001"
+     ],
+     "score": 1.444652,
+     "threshold": 0.6,
+     "gap_hours": 0.166667,
+     "references": [
+      "n81"
+     ]
+    }
    }
   },
   {
@@ -70,9 +73,27 @@
    "title": "S82 exchange",
    "body": "Thursday 18:00, south hall.",
    "semantic": {
-    "group": "g2",
-    "group_title": null,
-    "why": null
+    "group": "g1",
+    "group_title": "S82 exchange",
+    "why": {
+     "terms": [
+      "exchange",
+      "hall",
+      "s82",
+      "south"
+     ],
+     "people": [],
+     "similarity": 0.727789,
+     "previous_ids": [
+      "person-42-n002"
+     ],
+     "score": 1.425012,
+     "threshold": 0.6,
+     "gap_hours": 0.166667,
+     "references": [
+      "s82"
+     ]
+    }
    }
   },
   {
@@ -84,7 +105,7 @@
    "title": "Preview hidden",
    "body": "Unlock to view this message.",
    "semantic": {
-    "group": "g3",
+    "group": "g2",
     "group_title": null,
     "why": null
    }
@@ -99,20 +120,8 @@
    "body": "👍",
    "semantic": {
     "group": "g3",
-    "group_title": "Preview hidden",
-    "why": {
-     "terms": [],
-     "people": [
-      "civic"
-     ],
-     "similarity": 0.579212,
-     "previous_ids": [
-      "person-42-n005"
-     ],
-     "score": 0.979212,
-     "threshold": 0.7,
-     "gap_hours": 0.016667
-    }
+    "group_title": null,
+    "why": null
    }
   },
   {
@@ -154,9 +163,12 @@
      "previous_ids": [
       "person-42-n007"
      ],
-     "score": 1.198581,
-     "threshold": 0.7,
-     "gap_hours": 0.5
+     "score": 1.890248,
+     "threshold": 0.6,
+     "gap_hours": 0.5,
+     "references": [
+      "t73"
+     ]
     }
    }
   },
@@ -169,8 +181,8 @@
    "title": "Hall of fame",
    "body": "Community sports hall of fame voting opens.",
    "semantic": {
-    "group": "g0",
-    "group_title": "Hall Reservation",
+    "group": "g1",
+    "group_title": "Hall exchange",
     "why": {
      "terms": [
       "hall"
@@ -178,14 +190,15 @@
      "people": [
       "civic"
      ],
-     "similarity": 0.430932,
+     "similarity": 0.392993,
      "previous_ids": [
-      "person-42-n001",
-      "person-42-n002"
+      "person-42-n002",
+      "person-42-n004"
      ],
-     "score": 0.830932,
-     "threshold": 0.7,
-     "gap_hours": 2.966667
+     "score": 0.858568,
+     "threshold": 0.6,
+     "gap_hours": 2.8,
+     "references": []
     }
    }
   },
@@ -213,7 +226,7 @@
    "body": "Collect the north hall N81 key before 17:00.",
    "semantic": {
     "group": "g0",
-    "group_title": "Hall N81",
+    "group_title": "North N81",
     "why": {
      "terms": [
       "hall",
@@ -223,15 +236,17 @@
      "people": [
       "civic"
      ],
-     "similarity": 0.527162,
+     "similarity": 0.577701,
      "previous_ids": [
       "person-42-n001",
-      "person-42-n002",
-      "person-42-n009"
+      "person-42-n003"
      ],
-     "score": 0.927162,
-     "threshold": 0.7,
-     "gap_hours": 21.0
+     "score": 1.561632,
+     "threshold": 0.6,
+     "gap_hours": 23.833333,
+     "references": [
+      "n81"
+     ]
     }
    }
   },
@@ -244,8 +259,8 @@
    "title": "S82 cancellation",
    "body": "South hall reservation S82 is cancelled due to repairs.",
    "semantic": {
-    "group": "g0",
-    "group_title": "Hall Reservation",
+    "group": "g1",
+    "group_title": "Hall S82",
     "why": {
      "terms": [
       "hall",
@@ -256,16 +271,18 @@
      "people": [
       "civic"
      ],
-     "similarity": 0.502518,
+     "similarity": 0.524083,
      "previous_ids": [
-      "person-42-n001",
       "person-42-n002",
-      "person-42-n009",
-      "person-42-n011"
+      "person-42-n004",
+      "person-42-n009"
      ],
-     "score": 0.902518,
-     "threshold": 0.7,
-     "gap_hours": 0.033333
+     "score": 1.578218,
+     "threshold": 0.6,
+     "gap_hours": 21.033333,
+     "references": [
+      "s82"
+     ]
     }
    }
   },
@@ -295,9 +312,12 @@
       "person-42-n007",
       "person-42-n008"
      ],
-     "score": 1.189775,
-     "threshold": 0.7,
-     "gap_hours": 22.5
+     "score": 1.794785,
+     "threshold": 0.6,
+     "gap_hours": 22.5,
+     "references": [
+      "t73"
+     ]
     }
    }
   },
@@ -311,7 +331,7 @@
    "body": "North hall N81 key ready at reception.",
    "semantic": {
     "group": "g0",
-    "group_title": "Hall N81",
+    "group_title": "North N81",
     "why": {
      "terms": [
       "access",
@@ -324,17 +344,18 @@
       "civic",
       "n81 access"
      ],
-     "similarity": 0.684017,
+     "similarity": 0.721076,
      "previous_ids": [
       "person-42-n001",
-      "person-42-n002",
-      "person-42-n009",
-      "person-42-n011",
-      "person-42-n012"
+      "person-42-n003",
+      "person-42-n011"
      ],
-     "score": 1.084017,
-     "threshold": 0.7,
-     "gap_hours": 8.966667
+     "score": 1.897273,
+     "threshold": 0.6,
+     "gap_hours": 9.0,
+     "references": [
+      "n81"
+     ]
     }
    }
   }

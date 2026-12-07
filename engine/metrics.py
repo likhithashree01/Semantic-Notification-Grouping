@@ -71,7 +71,7 @@ def score(histories, preds):
 
 
 def pick_key(m, min_precision=0.85):
-    """How we choose settings: most clutter reduction with precision >= 0.85 (the plan's target).
+    """How we choose settings: highest recall with precision >= 0.85.
     If nothing reaches 0.85, take the best F1."""
     ok = m["precision"] >= min_precision
-    return (ok, m["clutter"] if ok else m["f1"], m["f1"])
+    return (ok, m["recall"] if ok else m["f1"], m["precision"], m["f1"])

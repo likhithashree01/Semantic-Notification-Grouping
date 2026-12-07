@@ -110,9 +110,10 @@
      "previous_ids": [
       "person-13-n006"
      ],
-     "score": 0.89967,
-     "threshold": 0.7,
-     "gap_hours": 0.333333
+     "score": 0.984322,
+     "threshold": 0.6,
+     "gap_hours": 0.333333,
+     "references": []
     }
    }
   },
@@ -167,9 +168,23 @@
    "title": "Midterm 2 draft",
    "body": "Here is the draft exam. Q3 might be too long for 75 min.",
    "semantic": {
-    "group": "g9",
-    "group_title": null,
-    "why": null
+    "group": "g5",
+    "group_title": "Draft",
+    "why": {
+     "terms": [
+      "draft"
+     ],
+     "people": [],
+     "similarity": 0.619695,
+     "previous_ids": [
+      "person-13-n006",
+      "person-13-n007"
+     ],
+     "score": 0.622797,
+     "threshold": 0.6,
+     "gap_hours": 1.833333,
+     "references": []
+    }
    }
   },
   {
@@ -181,7 +196,7 @@
    "title": "Candidate talk: Dr. Reyes",
    "body": "Mon 11:00 AM · Eng 101",
    "semantic": {
-    "group": "g10",
+    "group": "g9",
     "group_title": null,
     "why": null
    }
@@ -195,9 +210,23 @@
    "title": "Party booking confirmed",
    "body": "Sat Dec 5, 2–4 PM, Lab Room B, up to 20 kids.",
    "semantic": {
-    "group": "g11",
-    "group_title": null,
-    "why": null
+    "group": "g1",
+    "group_title": "Party room",
+    "why": {
+     "terms": [
+      "party",
+      "room"
+     ],
+     "people": [],
+     "similarity": 0.503,
+     "previous_ids": [
+      "person-13-n002"
+     ],
+     "score": 0.600208,
+     "threshold": 0.6,
+     "gap_hours": 5.166667,
+     "references": []
+    }
    }
   },
   {
@@ -222,9 +251,10 @@
      "previous_ids": [
       "person-13-n009"
      ],
-     "score": 0.790624,
-     "threshold": 0.7,
-     "gap_hours": 2.5
+     "score": 0.865988,
+     "threshold": 0.6,
+     "gap_hours": 2.5,
+     "references": []
     }
    }
   },
@@ -250,9 +280,10 @@
      "previous_ids": [
       "person-13-n008"
      ],
-     "score": 0.876299,
-     "threshold": 0.7,
-     "gap_hours": 3.416667
+     "score": 0.927872,
+     "threshold": 0.6,
+     "gap_hours": 3.416667,
+     "references": []
     }
    }
   },
@@ -265,7 +296,7 @@
    "title": "Newsday",
    "body": "LIRR delays expected this weekend for track work",
    "semantic": {
-    "group": "g12",
+    "group": "g10",
     "group_title": null,
     "why": null
    }
@@ -289,14 +320,16 @@
       "ming",
       "zhao"
      ],
-     "similarity": 0.589119,
+     "similarity": 0.605989,
      "previous_ids": [
       "person-13-n006",
-      "person-13-n007"
+      "person-13-n007",
+      "person-13-n011"
      ],
-     "score": 0.989119,
-     "threshold": 0.7,
-     "gap_hours": 5.0
+     "score": 1.122338,
+     "threshold": 0.6,
+     "gap_hours": 3.166667,
+     "references": []
     }
    }
   },
@@ -310,7 +343,7 @@
    "body": "Thu Dec 10 · 1:00 PM · Eng 145",
    "semantic": {
     "group": "g5",
-    "group_title": "Defense 145",
+    "group_title": "Defense draft",
     "why": {
      "terms": [
       "145",
@@ -321,15 +354,17 @@
      "people": [
       "ming"
      ],
-     "similarity": 0.476797,
+     "similarity": 0.469564,
      "previous_ids": [
       "person-13-n006",
       "person-13-n007",
+      "person-13-n011",
       "person-13-n017"
      ],
-     "score": 0.876796,
-     "threshold": 0.7,
-     "gap_hours": 0.083333
+     "score": 0.887076,
+     "threshold": 0.6,
+     "gap_hours": 0.083333,
+     "references": []
     }
    }
   },
@@ -342,7 +377,7 @@
    "title": "Software Update",
    "body": "iOS 27.1 is available. Install tonight?",
    "semantic": {
-    "group": "g13",
+    "group": "g11",
     "group_title": null,
     "why": null
    }
@@ -356,7 +391,7 @@
    "title": "Midterm conflict",
    "body": "I have a varsity game Thursday, can I take the midterm Friday?",
    "semantic": {
-    "group": "g14",
+    "group": "g12",
     "group_title": null,
     "why": null
    }
@@ -370,7 +405,7 @@
    "title": "#faculty-search",
    "body": "Reyes asked if she can meet grad students, can someone host lunch?",
    "semantic": {
-    "group": "g15",
+    "group": "g13",
     "group_title": null,
     "why": null
    }
@@ -384,7 +419,7 @@
    "title": "Coach Dana",
    "body": "Tobi is ready for level 4! Want me to move him up?",
    "semantic": {
-    "group": "g16",
+    "group": "g14",
     "group_title": null,
     "why": null
    }
@@ -399,7 +434,7 @@
    "body": "can you do swim tomorrow? I have a late shift",
    "semantic": {
     "group": "g1",
-    "group_title": "Grace",
+    "group_title": "Party room",
     "why": {
      "terms": [
       "grace"
@@ -408,13 +443,15 @@
       "grace",
       "grace ❤️"
      ],
-     "similarity": 0.38671,
+     "similarity": 0.355862,
      "previous_ids": [
-      "person-13-n002"
+      "person-13-n002",
+      "person-13-n013"
      ],
-     "score": 0.78671,
-     "threshold": 0.7,
-     "gap_hours": 9.5
+     "score": 0.819966,
+     "threshold": 0.6,
+     "gap_hours": 4.333333,
+     "references": []
     }
    }
   },
@@ -427,7 +464,7 @@
    "title": "Weather",
    "body": "Rain starting around 4 PM",
    "semantic": {
-    "group": "g17",
+    "group": "g15",
     "group_title": null,
     "why": null
    }
@@ -441,7 +478,7 @@
    "title": "Screen Time",
    "body": "Your screen time was down 49% last week, averaging 4h 12m a day.",
    "semantic": {
-    "group": "g18",
+    "group": "g16",
     "group_title": null,
     "why": null
    }
@@ -455,22 +492,28 @@
    "title": "#ce301-staff",
    "body": "room for the makeup exam is booked, Eng 210 fri 9am",
    "semantic": {
-    "group": "g9",
-    "group_title": "Exam",
+    "group": "g5",
+    "group_title": "Defense Eng",
     "why": {
      "terms": [
+      "eng",
       "exam"
      ],
      "people": [
       "priya"
      ],
-     "similarity": 0.365318,
+     "similarity": 0.439107,
      "previous_ids": [
-      "person-13-n011"
+      "person-13-n006",
+      "person-13-n007",
+      "person-13-n011",
+      "person-13-n017",
+      "person-13-n018"
      ],
-     "score": 0.765318,
-     "threshold": 0.7,
-     "gap_hours": 6.416667
+     "score": 0.81126,
+     "threshold": 0.6,
+     "gap_hours": 3.166667,
+     "references": []
     }
    }
   },
@@ -484,7 +527,7 @@
    "body": "sent invites to the class, 14 yes so far",
    "semantic": {
     "group": "g1",
-    "group_title": "Grace",
+    "group_title": "Party room",
     "why": {
      "terms": [
       "grace"
@@ -493,14 +536,16 @@
       "grace",
       "grace ❤️"
      ],
-     "similarity": 0.642794,
+     "similarity": 0.656564,
      "previous_ids": [
       "person-13-n002",
+      "person-13-n013",
       "person-13-n023"
      ],
-     "score": 1.042794,
-     "threshold": 0.7,
-     "gap_hours": 1.333333
+     "score": 1.047847,
+     "threshold": 0.6,
+     "gap_hours": 1.333333,
+     "references": []
     }
    }
   },
@@ -513,7 +558,7 @@
    "title": "Bridge engineering webinar",
    "body": "New research on sensor monitoring.",
    "semantic": {
-    "group": "g19",
+    "group": "g17",
     "group_title": null,
     "why": null
    }
@@ -527,7 +572,7 @@
    "title": "Evite",
    "body": "3 new RSVPs for \"Ada & Tobi turn 8! 🎉\"",
    "semantic": {
-    "group": "g20",
+    "group": "g18",
     "group_title": null,
     "why": null
    }
@@ -541,7 +586,7 @@
    "title": "Uber Eats",
    "body": "Hungry? Get $10 off your next order",
    "semantic": {
-    "group": "g21",
+    "group": "g19",
     "group_title": null,
     "why": null
    }
@@ -555,9 +600,25 @@
    "title": "Research",
    "body": "Rewrite broader impacts (CAREER)",
    "semantic": {
-    "group": "g22",
-    "group_title": null,
-    "why": null
+    "group": "g6",
+    "group_title": "CAREER broader",
+    "why": {
+     "terms": [
+      "broader",
+      "career",
+      "impact"
+     ],
+     "people": [],
+     "similarity": 0.627799,
+     "previous_ids": [
+      "person-13-n008",
+      "person-13-n015"
+     ],
+     "score": 0.774708,
+     "threshold": 0.6,
+     "gap_hours": 7.583333,
+     "references": []
+    }
    }
   }
  ]

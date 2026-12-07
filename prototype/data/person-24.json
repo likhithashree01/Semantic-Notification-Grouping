@@ -94,9 +94,10 @@
      "previous_ids": [
       "person-24-n001"
      ],
-     "score": 0.74431,
-     "threshold": 0.7,
-     "gap_hours": 1.583333
+     "score": 0.717921,
+     "threshold": 0.6,
+     "gap_hours": 1.583333,
+     "references": []
     }
    }
   },
@@ -150,9 +151,10 @@
      "previous_ids": [
       "person-24-n003"
      ],
-     "score": 0.821284,
-     "threshold": 0.7,
-     "gap_hours": 2.416667
+     "score": 0.886484,
+     "threshold": 0.6,
+     "gap_hours": 2.416667,
+     "references": []
     }
    }
   },
@@ -184,9 +186,10 @@
       "person-24-n003",
       "person-24-n009"
      ],
-     "score": 1.234377,
-     "threshold": 0.7,
-     "gap_hours": 0.083333
+     "score": 1.387001,
+     "threshold": 0.6,
+     "gap_hours": 0.083333,
+     "references": []
     }
    }
   },
@@ -255,9 +258,10 @@
      "previous_ids": [
       "person-24-n012"
      ],
-     "score": 1.010472,
-     "threshold": 0.7,
-     "gap_hours": 0.5
+     "score": 1.202138,
+     "threshold": 0.6,
+     "gap_hours": 0.5,
+     "references": []
     }
    }
   },
@@ -300,9 +304,10 @@
      "previous_ids": [
       "person-24-n015"
      ],
-     "score": 0.785184,
-     "threshold": 0.7,
-     "gap_hours": 0.166667
+     "score": 0.968923,
+     "threshold": 0.6,
+     "gap_hours": 0.166667,
+     "references": []
     }
    }
   },
@@ -342,9 +347,10 @@
      "previous_ids": [
       "person-24-n017"
      ],
-     "score": 0.959683,
-     "threshold": 0.7,
-     "gap_hours": 0.5
+     "score": 1.052033,
+     "threshold": 0.6,
+     "gap_hours": 0.5,
+     "references": []
     }
    }
   },
@@ -373,9 +379,10 @@
       "person-24-n001",
       "person-24-n006"
      ],
-     "score": 0.871837,
-     "threshold": 0.7,
-     "gap_hours": 5.583333
+     "score": 1.059539,
+     "threshold": 0.6,
+     "gap_hours": 5.583333,
+     "references": []
     }
    }
   },
@@ -401,9 +408,10 @@
      "previous_ids": [
       "person-24-n004"
      ],
-     "score": 0.963298,
-     "threshold": 0.7,
-     "gap_hours": 6.75
+     "score": 0.966207,
+     "threshold": 0.6,
+     "gap_hours": 6.75,
+     "references": []
     }
    }
   },
@@ -460,9 +468,10 @@
       "person-24-n009",
       "person-24-n010"
      ],
-     "score": 0.962459,
-     "threshold": 0.7,
-     "gap_hours": 6.333333
+     "score": 1.041665,
+     "threshold": 0.6,
+     "gap_hours": 6.333333,
+     "references": []
     }
    }
   },
@@ -494,9 +503,10 @@
       "person-24-n010",
       "person-24-n023"
      ],
-     "score": 1.151731,
-     "threshold": 0.7,
-     "gap_hours": 0.083333
+     "score": 1.219165,
+     "threshold": 0.6,
+     "gap_hours": 0.083333,
+     "references": []
     }
    }
   },
@@ -539,9 +549,10 @@
       "person-24-n012",
       "person-24-n014"
      ],
-     "score": 1.016442,
-     "threshold": 0.7,
-     "gap_hours": 5.5
+     "score": 1.129806,
+     "threshold": 0.6,
+     "gap_hours": 5.5,
+     "references": []
     }
    }
   },
@@ -587,9 +598,10 @@
       "person-24-n006",
       "person-24-n019"
      ],
-     "score": 0.861342,
-     "threshold": 0.7,
-     "gap_hours": 4.833333
+     "score": 1.118949,
+     "threshold": 0.6,
+     "gap_hours": 4.833333,
+     "references": []
     }
    }
   },
@@ -602,9 +614,24 @@
    "title": "Order shipped",
    "body": "2 × 16x20 archival prints are on the way.",
    "semantic": {
-    "group": "g16",
-    "group_title": null,
-    "why": null
+    "group": "g11",
+    "group_title": "Print 16x20",
+    "why": {
+     "terms": [
+      "16x20",
+      "print"
+     ],
+     "people": [],
+     "similarity": 0.64636,
+     "previous_ids": [
+      "person-24-n017",
+      "person-24-n018"
+     ],
+     "score": 0.82013,
+     "threshold": 0.6,
+     "gap_hours": 6.25,
+     "references": []
+    }
    }
   },
   {
@@ -616,7 +643,7 @@
    "title": "CLE credits due",
    "body": "4 credits needed by Jan 31.",
    "semantic": {
-    "group": "g17",
+    "group": "g16",
     "group_title": null,
     "why": null
    }
@@ -630,7 +657,7 @@
    "title": "Jenny",
    "body": "YOUR PHOTOS ARE IN A GALLERY?? 😭 when's the opening",
    "semantic": {
-    "group": "g18",
+    "group": "g17",
     "group_title": null,
     "why": null
    }
@@ -644,7 +671,7 @@
    "title": "Clio",
    "body": "Weekly total: 47.5 billable hours",
    "semantic": {
-    "group": "g19",
+    "group": "g18",
     "group_title": null,
     "why": null
    }

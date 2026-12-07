@@ -111,9 +111,10 @@
      "previous_ids": [
       "person-40-n005"
      ],
-     "score": 0.880259,
-     "threshold": 0.7,
-     "gap_hours": 0.5
+     "score": 1.063238,
+     "threshold": 0.6,
+     "gap_hours": 0.5,
+     "references": []
     }
    }
   },
@@ -211,9 +212,10 @@
      "previous_ids": [
       "person-40-n012"
      ],
-     "score": 1.145267,
-     "threshold": 0.7,
-     "gap_hours": 0.333333
+     "score": 1.339712,
+     "threshold": 0.6,
+     "gap_hours": 0.333333,
+     "references": []
     }
    }
   },
@@ -240,9 +242,10 @@
      "previous_ids": [
       "person-40-n003"
      ],
-     "score": 1.049284,
-     "threshold": 0.7,
-     "gap_hours": 3.25
+     "score": 1.107353,
+     "threshold": 0.6,
+     "gap_hours": 3.25,
+     "references": []
     }
    }
   },
@@ -282,9 +285,10 @@
      "previous_ids": [
       "person-40-n006"
      ],
-     "score": 0.713273,
-     "threshold": 0.7,
-     "gap_hours": 3.25
+     "score": 0.767623,
+     "threshold": 0.6,
+     "gap_hours": 3.25,
+     "references": []
     }
    }
   },
@@ -340,9 +344,10 @@
      "previous_ids": [
       "person-40-n018"
      ],
-     "score": 0.865566,
-     "threshold": 0.7,
-     "gap_hours": 0.25
+     "score": 1.0614,
+     "threshold": 0.6,
+     "gap_hours": 0.25,
+     "references": []
     }
    }
   },
@@ -368,9 +373,10 @@
      "previous_ids": [
       "person-40-n008"
      ],
-     "score": 1.011545,
-     "threshold": 0.7,
-     "gap_hours": 3.5
+     "score": 1.065447,
+     "threshold": 0.6,
+     "gap_hours": 3.5,
+     "references": []
     }
    }
   },
@@ -439,9 +445,10 @@
       "person-40-n012",
       "person-40-n013"
      ],
-     "score": 0.837743,
-     "threshold": 0.7,
-     "gap_hours": 2.666667
+     "score": 0.84059,
+     "threshold": 0.6,
+     "gap_hours": 2.666667,
+     "references": []
     }
    }
   },
@@ -486,9 +493,10 @@
       "person-40-n005",
       "person-40-n007"
      ],
-     "score": 1.050537,
-     "threshold": 0.7,
-     "gap_hours": 5.0
+     "score": 1.141737,
+     "threshold": 0.6,
+     "gap_hours": 5.0,
+     "references": []
     }
    }
   },
@@ -501,9 +509,23 @@
    "title": "Runner X launch sync",
    "body": "3:00 – 3:45 PM · Zoom",
    "semantic": {
-    "group": "g18",
-    "group_title": null,
-    "why": null
+    "group": "g2",
+    "group_title": "Runner-x-launch launch",
+    "why": {
+     "terms": [
+      "launch"
+     ],
+     "people": [],
+     "similarity": 0.540594,
+     "previous_ids": [
+      "person-40-n003",
+      "person-40-n014"
+     ],
+     "score": 0.622116,
+     "threshold": 0.6,
+     "gap_hours": 3.25,
+     "references": []
+    }
    }
   },
   {
@@ -515,8 +537,8 @@
    "title": "Starting in 10 min",
    "body": "Runner X launch sync · Zoom",
    "semantic": {
-    "group": "g18",
-    "group_title": "Launch sync",
+    "group": "g2",
+    "group_title": "Runner-x-launch launch",
     "why": {
      "terms": [
       "launch",
@@ -525,13 +547,16 @@
       "zoom"
      ],
      "people": [],
-     "similarity": 0.865912,
+     "similarity": 0.675994,
      "previous_ids": [
+      "person-40-n003",
+      "person-40-n014",
       "person-40-n027"
      ],
-     "score": 0.865912,
-     "threshold": 0.7,
-     "gap_hours": 0.833333
+     "score": 1.052023,
+     "threshold": 0.6,
+     "gap_hours": 0.833333,
+     "references": []
     }
    }
   },
@@ -558,9 +583,10 @@
       "person-40-n006",
       "person-40-n016"
      ],
-     "score": 0.961995,
-     "threshold": 0.7,
-     "gap_hours": 4.0
+     "score": 0.722415,
+     "threshold": 0.6,
+     "gap_hours": 4.0,
+     "references": []
     }
    }
   },
@@ -574,7 +600,7 @@
    "body": "legal wants a disclaimer on the speed claims, can you update copy?",
    "semantic": {
     "group": "g2",
-    "group_title": "Runner-x-launch",
+    "group_title": "Runner-x-launch launch",
     "why": {
      "terms": [
       "runner-x-launch"
@@ -583,14 +609,17 @@
       "#runner-x-launch",
       "jordan"
      ],
-     "similarity": 0.559729,
+     "similarity": 0.510734,
      "previous_ids": [
       "person-40-n003",
-      "person-40-n014"
+      "person-40-n014",
+      "person-40-n027",
+      "person-40-n028"
      ],
-     "score": 0.959729,
-     "threshold": 0.7,
-     "gap_hours": 5.583333
+     "score": 1.024201,
+     "threshold": 0.6,
+     "gap_hours": 1.5,
+     "references": []
     }
    }
   },
@@ -603,9 +632,22 @@
    "title": "Chase",
    "body": "Refund of $89.90 from ZARA USA",
    "semantic": {
-    "group": "g19",
-    "group_title": null,
-    "why": null
+    "group": "g7",
+    "group_title": "Refund",
+    "why": {
+     "terms": [
+      "refund"
+     ],
+     "people": [],
+     "similarity": 0.633566,
+     "previous_ids": [
+      "person-40-n009"
+     ],
+     "score": 0.639044,
+     "threshold": 0.6,
+     "gap_hours": 7.416667,
+     "references": []
+    }
    }
   },
   {
@@ -634,9 +676,10 @@
       "person-40-n013",
       "person-40-n024"
      ],
-     "score": 0.818717,
-     "threshold": 0.7,
-     "gap_hours": 4.5
+     "score": 1.043217,
+     "threshold": 0.6,
+     "gap_hours": 4.5,
+     "references": []
     }
    }
   },
@@ -649,7 +692,7 @@
    "title": "Software Update",
    "body": "iOS 27.1 is available. Install tonight?",
    "semantic": {
-    "group": "g20",
+    "group": "g18",
     "group_title": null,
     "why": null
    }
@@ -680,9 +723,10 @@
       "person-40-n008",
       "person-40-n020"
      ],
-     "score": 1.027927,
-     "threshold": 0.7,
-     "gap_hours": 5.5
+     "score": 1.10194,
+     "threshold": 0.6,
+     "gap_hours": 5.5,
+     "references": []
     }
    }
   },
@@ -695,9 +739,25 @@
    "title": "Nashville weekend deals",
    "body": "Hotels from $129.",
    "semantic": {
-    "group": "g21",
-    "group_title": null,
-    "why": null
+    "group": "g10",
+    "group_title": "Kemi's nashville",
+    "why": {
+     "terms": [
+      "nashville"
+     ],
+     "people": [],
+     "similarity": 0.505151,
+     "previous_ids": [
+      "person-40-n012",
+      "person-40-n013",
+      "person-40-n024",
+      "person-40-n032"
+     ],
+     "score": 0.628762,
+     "threshold": 0.6,
+     "gap_hours": 1.0,
+     "references": []
+    }
    }
   },
   {
@@ -709,7 +769,7 @@
    "title": "Uber Eats",
    "body": "Hungry? Get $10 off your next order",
    "semantic": {
-    "group": "g22",
+    "group": "g19",
     "group_title": null,
     "why": null
    }
@@ -723,9 +783,27 @@
    "title": "Work",
    "body": "Q1 budget: split paid social by channel",
    "semantic": {
-    "group": "g23",
-    "group_title": null,
-    "why": null
+    "group": "g5",
+    "group_title": "Budget social",
+    "why": {
+     "terms": [
+      "budget",
+      "channel",
+      "paid",
+      "social"
+     ],
+     "people": [],
+     "similarity": 0.682112,
+     "previous_ids": [
+      "person-40-n006",
+      "person-40-n016",
+      "person-40-n029"
+     ],
+     "score": 0.744165,
+     "threshold": 0.6,
+     "gap_hours": 3.5,
+     "references": []
+    }
    }
   },
   {
@@ -737,7 +815,7 @@
    "title": "Chase Fraud Alert",
    "body": "Did you make a $72.32 purchase at SHELL OIL? Reply YES or NO.",
    "semantic": {
-    "group": "g24",
+    "group": "g20",
     "group_title": null,
     "why": null
    }
@@ -751,7 +829,7 @@
    "title": "Google Docs",
    "body": "Daniel edited \"Strategy case deck\"",
    "semantic": {
-    "group": "g25",
+    "group": "g21",
     "group_title": null,
     "why": null
    }
@@ -765,7 +843,7 @@
    "title": "Starbucks",
    "body": "Double Star Day! Earn 2x Stars until 2 PM",
    "semantic": {
-    "group": "g26",
+    "group": "g22",
     "group_title": null,
     "why": null
    }
@@ -779,7 +857,7 @@
    "title": "ClassPass",
    "body": "2 credits left this month",
    "semantic": {
-    "group": "g27",
+    "group": "g23",
     "group_title": null,
     "why": null
    }
@@ -794,19 +872,23 @@
    "body": "Zara sent you $320.00 · nashville 🤠",
    "semantic": {
     "group": "g7",
-    "group_title": "Zara",
+    "group_title": "Refund",
     "why": {
-     "terms": [],
+     "terms": [
+      "zara"
+     ],
      "people": [
       "zara"
      ],
-     "similarity": 0.575759,
+     "similarity": 0.619515,
      "previous_ids": [
-      "person-40-n009"
+      "person-40-n009",
+      "person-40-n031"
      ],
-     "score": 0.975759,
-     "threshold": 0.7,
-     "gap_hours": 11.75
+     "score": 0.903537,
+     "threshold": 0.6,
+     "gap_hours": 4.333333,
+     "references": []
     }
    }
   },
@@ -820,7 +902,7 @@
    "body": "Tola sent you $320.00 · bach",
    "semantic": {
     "group": "g10",
-    "group_title": "Kemi's bach",
+    "group_title": "Bach nashville",
     "why": {
      "terms": [
       "320",
@@ -830,16 +912,18 @@
      "people": [
       "tola"
      ],
-     "similarity": 0.433798,
+     "similarity": 0.416601,
      "previous_ids": [
       "person-40-n012",
       "person-40-n013",
       "person-40-n024",
-      "person-40-n032"
+      "person-40-n032",
+      "person-40-n035"
      ],
-     "score": 0.833798,
-     "threshold": 0.7,
-     "gap_hours": 3.833333
+     "score": 1.070475,
+     "threshold": 0.6,
+     "gap_hours": 2.833333,
+     "references": []
     }
    }
   },
@@ -870,9 +954,10 @@
       "person-40-n018",
       "person-40-n019"
      ],
-     "score": 1.015957,
-     "threshold": 0.7,
-     "gap_hours": 10.25
+     "score": 1.039025,
+     "threshold": 0.6,
+     "gap_hours": 10.25,
+     "references": []
     }
    }
   }

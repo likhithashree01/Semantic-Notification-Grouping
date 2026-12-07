@@ -41,7 +41,7 @@ const meta = (app, who, min) => `<span class="meta"><b>${esc(app)}</b>${who ? " 
 
 /* ---------- logging ---------- */
 const paneKey = (cond, id) => `${cond}|${id}`;
-const storageKey = () => `ng-session-v2:${st.index?.dataset_sha256 || "original"}:${PID}:${STUDY ? COND : "demo"}:${st.history?.history_id}`;
+const storageKey = () => `ng-session-v2:${st.index?.dataset_sha256 || "original"}:${st.index?.configuration_sha256 || "original"}:${PID}:${STUDY ? COND : "demo"}:${st.history?.history_id}`;
 function persist() {
   if (!st.history) return;
   try {
@@ -88,9 +88,9 @@ function groupTitle(list, key) {
   return list[0].title;
 }
 function whyOf(list) {
-  const terms = new Set(), people = new Set();
-  list.forEach(n => { const w = n.semantic.why; if (w) { w.terms.forEach(t => terms.add(t)); w.people.forEach(p => people.add(p)); } });
-  return { terms: [...terms], people: [...people] };
+  const terms = new Set(), people = new Set(), references = new Set();
+  list.forEach(n => { const w = n.semantic.why; if (w) { w.terms.forEach(t => terms.add(t)); w.people.forEach(p => people.add(p)); (w.references || []).forEach(r => references.add(r)); } });
+  return { terms: [...terms], people: [...people], references: [...references] };
 }
 function highlight(text, terms) {
   const words = terms.filter(t => t.length > 2).map(reEsc);
@@ -167,8 +167,8 @@ function cardHTML(cond, c) {
       </div>
       ${why ? `<div class="why"><span>Signals recorded at automatic grouping time:</span>
         ${edited ? `<span>This group has been edited. These signals describe the original model decisions, not your corrections.</span>` : ""}
-        <div class="chips">${why.terms.map(t => `<span class="chip">${esc(t)}</span>`).join("")}${why.people.map(p => `<span class="chip">👤 ${esc(p)}</span>`).join("")}</div>
-        ${!why.terms.length && !why.people.length ? `<span class="snip">Text similarity contributed; no shared words or sender cues were recorded.</span>` : ""}</div>` : ""}
+        <div class="chips">${why.terms.map(t => `<span class="chip">${esc(t)}</span>`).join("")}${why.people.map(p => `<span class="chip">👤 ${esc(p)}</span>`).join("")}${why.references.map(r => `<span class="chip">Reference: ${esc(r)}</span>`).join("")}</div>
+        ${!why.terms.length && !why.people.length && !why.references.length ? `<span class="snip">Text similarity contributed; no shared words or sender cues were recorded.</span>` : ""}</div>` : ""}
       <div class="items">${[...c.list].reverse().map(n => itemHTML(cond, n, { terms: why?.terms })).join("")}</div>` : ""}
   </div>`;
 }

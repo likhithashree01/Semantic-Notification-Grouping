@@ -56,9 +56,10 @@
      "previous_ids": [
       "person-14-n002"
      ],
-     "score": 1.090188,
-     "threshold": 0.7,
-     "gap_hours": 0.25
+     "score": 1.286022,
+     "threshold": 0.6,
+     "gap_hours": 0.25,
+     "references": []
     }
    }
   },
@@ -85,9 +86,10 @@
       "person-14-n002",
       "person-14-n003"
      ],
-     "score": 0.905882,
-     "threshold": 0.7,
-     "gap_hours": 0.25
+     "score": 0.913403,
+     "threshold": 0.6,
+     "gap_hours": 0.25,
+     "references": []
     }
    }
   },
@@ -198,9 +200,12 @@
      "previous_ids": [
       "person-14-n001"
      ],
-     "score": 0.863912,
-     "threshold": 0.7,
-     "gap_hours": 3.333333
+     "score": 1.425388,
+     "threshold": 0.6,
+     "gap_hours": 3.333333,
+     "references": [
+      "w-7781"
+     ]
     }
    }
   },
@@ -325,9 +330,23 @@
    "title": "acc201 study",
    "body": "anyone get #14? my FIFO ending inventory is $8,400",
    "semantic": {
-    "group": "g16",
-    "group_title": null,
-    "why": null
+    "group": "g2",
+    "group_title": "Inventory FIFO",
+    "why": {
+     "terms": [
+      "fifo",
+      "inventory"
+     ],
+     "people": [],
+     "similarity": 0.54618,
+     "previous_ids": [
+      "person-14-n005"
+     ],
+     "score": 0.673958,
+     "threshold": 0.6,
+     "gap_hours": 4.333333,
+     "references": []
+    }
    }
   },
   {
@@ -339,7 +358,7 @@
    "title": "Software Update",
    "body": "iOS 27.1 is available. Install tonight?",
    "semantic": {
-    "group": "g17",
+    "group": "g16",
     "group_title": null,
     "why": null
    }
@@ -353,8 +372,8 @@
    "title": "acc201 study",
    "body": "I got 8,100, you forgot the returns",
    "semantic": {
-    "group": "g16",
-    "group_title": "Acc201 study",
+    "group": "g2",
+    "group_title": "FIFO acc201",
     "why": {
      "terms": [
       "acc201",
@@ -363,13 +382,15 @@
      "people": [
       "acc201 study"
      ],
-     "similarity": 0.698264,
+     "similarity": 0.612756,
      "previous_ids": [
+      "person-14-n005",
       "person-14-n020"
      ],
-     "score": 1.098264,
-     "threshold": 0.7,
-     "gap_hours": 0.25
+     "score": 1.293501,
+     "threshold": 0.6,
+     "gap_hours": 0.25,
+     "references": []
     }
    }
   },
@@ -393,9 +414,10 @@
      "previous_ids": [
       "person-14-n010"
      ],
-     "score": 0.770892,
-     "threshold": 0.7,
-     "gap_hours": 3.5
+     "score": 0.712558,
+     "threshold": 0.6,
+     "gap_hours": 3.5,
+     "references": []
     }
    }
   },
@@ -408,9 +430,25 @@
    "title": "Uncle Mahesh",
    "body": "for the inspection keep the temp log near the fridge, they always ask",
    "semantic": {
-    "group": "g18",
-    "group_title": null,
-    "why": null
+    "group": "g12",
+    "group_title": "Fridge temps",
+    "why": {
+     "terms": [
+      "fridge",
+      "inspection",
+      "log",
+      "temp"
+     ],
+     "people": [],
+     "similarity": 0.555965,
+     "previous_ids": [
+      "person-14-n016"
+     ],
+     "score": 0.714299,
+     "threshold": 0.6,
+     "gap_hours": 2.5,
+     "references": []
+    }
    }
   },
   {
@@ -440,9 +478,10 @@
      "previous_ids": [
       "person-14-n008"
      ],
-     "score": 0.929633,
-     "threshold": 0.7,
-     "gap_hours": 4.75
+     "score": 1.050466,
+     "threshold": 0.6,
+     "gap_hours": 4.75,
+     "references": []
     }
    }
   },
@@ -455,7 +494,7 @@
    "title": "Inventory tips for small businesses",
    "body": "Track stock and save time.",
    "semantic": {
-    "group": "g19",
+    "group": "g17",
     "group_title": null,
     "why": null
    }
@@ -469,7 +508,7 @@
    "title": "Newsday",
    "body": "LIRR delays expected this weekend for track work",
    "semantic": {
-    "group": "g20",
+    "group": "g18",
     "group_title": null,
     "why": null
    }
@@ -483,7 +522,7 @@
    "title": "NYT",
    "body": "Opinion: The case for a four-day school week",
    "semantic": {
-    "group": "g21",
+    "group": "g19",
     "group_title": null,
     "why": null
    }
@@ -512,9 +551,10 @@
      "previous_ids": [
       "person-14-n018"
      ],
-     "score": 1.078494,
-     "threshold": 0.7,
-     "gap_hours": 3.833333
+     "score": 1.214606,
+     "threshold": 0.6,
+     "gap_hours": 3.833333,
+     "references": []
     }
    }
   },
@@ -527,7 +567,7 @@
    "title": "Dad",
    "body": "I'll close tonight, you go to class beta",
    "semantic": {
-    "group": "g22",
+    "group": "g20",
     "group_title": null,
     "why": null
    }
@@ -541,7 +581,7 @@
    "title": "Screen Time",
    "body": "Your screen time was down 54% last week, averaging 4h 12m a day.",
    "semantic": {
-    "group": "g23",
+    "group": "g21",
     "group_title": null,
     "why": null
    }
@@ -571,9 +611,10 @@
       "person-14-n010",
       "person-14-n023"
      ],
-     "score": 0.96234,
-     "threshold": 0.7,
-     "gap_hours": 5.5
+     "score": 1.039039,
+     "threshold": 0.6,
+     "gap_hours": 5.5,
+     "references": []
     }
    }
   },
@@ -586,7 +627,7 @@
    "title": "Chase Fraud Alert",
    "body": "Did you make a $36.40 purchase at SHELL OIL? Reply YES or NO.",
    "semantic": {
-    "group": "g24",
+    "group": "g22",
     "group_title": null,
     "why": null
    }
@@ -620,9 +661,10 @@
       "person-14-n023",
       "person-14-n032"
      ],
-     "score": 1.071028,
-     "threshold": 0.7,
-     "gap_hours": 0.25
+     "score": 1.282683,
+     "threshold": 0.6,
+     "gap_hours": 0.25,
+     "references": []
     }
    }
   },
@@ -635,7 +677,7 @@
    "title": "NBC News",
    "body": "Grocery prices rise for third month",
    "semantic": {
-    "group": "g25",
+    "group": "g23",
     "group_title": null,
     "why": null
    }
@@ -649,7 +691,7 @@
    "title": "AP News",
    "body": "Storm system brings heavy rain to the Northeast through Friday",
    "semantic": {
-    "group": "g26",
+    "group": "g24",
     "group_title": null,
     "why": null
    }
@@ -663,7 +705,7 @@
    "title": "Instagram",
    "body": "nyc.eats liked your photo",
    "semantic": {
-    "group": "g27",
+    "group": "g25",
     "group_title": null,
     "why": null
    }
@@ -693,9 +735,10 @@
       "person-14-n018",
       "person-14-n029"
      ],
-     "score": 0.989847,
-     "threshold": 0.7,
-     "gap_hours": 4.833333
+     "score": 1.06077,
+     "threshold": 0.6,
+     "gap_hours": 4.833333,
+     "references": []
     }
    }
   },
@@ -708,7 +751,7 @@
    "title": "TikTok",
    "body": "kev_runs posted a new video",
    "semantic": {
-    "group": "g28",
+    "group": "g26",
     "group_title": null,
     "why": null
    }
@@ -722,7 +765,7 @@
    "title": "Instagram",
    "body": "057159 is your Instagram code.",
    "semantic": {
-    "group": "g29",
+    "group": "g27",
     "group_title": null,
     "why": null
    }
@@ -736,7 +779,7 @@
    "title": "acc201 study",
    "body": "review session wed 7pm library? @ravi",
    "semantic": {
-    "group": "g16",
+    "group": "g2",
     "group_title": "Acc201 study",
     "why": {
      "terms": [
@@ -747,14 +790,16 @@
       "acc201 study",
       "sara"
      ],
-     "similarity": 0.624378,
+     "similarity": 0.636665,
      "previous_ids": [
+      "person-14-n005",
       "person-14-n020",
       "person-14-n022"
      ],
-     "score": 1.024378,
-     "threshold": 0.7,
-     "gap_hours": 9.416667
+     "score": 1.143046,
+     "threshold": 0.6,
+     "gap_hours": 9.416667,
+     "references": []
     }
    }
   }

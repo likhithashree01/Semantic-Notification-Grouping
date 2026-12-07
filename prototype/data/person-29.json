@@ -40,9 +40,10 @@
      "previous_ids": [
       "person-29-n001"
      ],
-     "score": 0.887301,
-     "threshold": 0.7,
-     "gap_hours": 0.25
+     "score": 1.000165,
+     "threshold": 0.6,
+     "gap_hours": 0.25,
+     "references": []
     }
    }
   },
@@ -83,9 +84,20 @@
    "title": "Instagram",
    "body": "411688 is your Instagram code.",
    "semantic": {
-    "group": "g3",
-    "group_title": null,
-    "why": null
+    "group": "g2",
+    "group_title": "Instagram",
+    "why": {
+     "terms": [],
+     "people": [],
+     "similarity": 0.604069,
+     "previous_ids": [
+      "person-29-n004"
+     ],
+     "score": 0.602958,
+     "threshold": 0.6,
+     "gap_hours": 0.066667,
+     "references": []
+    }
    }
   },
   {
@@ -97,7 +109,7 @@
    "title": "Group block: Bell Wedding",
    "body": "40 rooms Dec 18–20. Need a rooming list by Friday.",
    "semantic": {
-    "group": "g4",
+    "group": "g3",
     "group_title": null,
     "why": null
    }
@@ -111,7 +123,7 @@
    "title": "Uber Eats",
    "body": "Hungry? Get $10 off your next order",
    "semantic": {
-    "group": "g5",
+    "group": "g4",
     "group_title": null,
     "why": null
    }
@@ -125,7 +137,7 @@
    "title": "Skift",
    "body": "Hotel bookings surge for the holiday season",
    "semantic": {
-    "group": "g6",
+    "group": "g5",
     "group_title": null,
     "why": null
    }
@@ -139,7 +151,7 @@
    "title": "Target",
    "body": "Circle Week starts now: up to 40% off home essentials",
    "semantic": {
-    "group": "g7",
+    "group": "g6",
     "group_title": null,
     "why": null
    }
@@ -153,7 +165,7 @@
    "title": "ART 140 Painting I",
    "body": "Final critique Thursday 6 PM. Bring 3 finished pieces.",
    "semantic": {
-    "group": "g8",
+    "group": "g7",
     "group_title": null,
     "why": null
    }
@@ -167,7 +179,7 @@
    "title": "Starbucks",
    "body": "Double Star Day! Earn 2x Stars until 2 PM",
    "semantic": {
-    "group": "g9",
+    "group": "g8",
     "group_title": null,
     "why": null
    }
@@ -181,7 +193,7 @@
    "title": "Blick Art",
    "body": "Order shipped: 3 canvases + 5 oil paints",
    "semantic": {
-    "group": "g8",
+    "group": "g7",
     "group_title": "ART",
     "why": {
      "terms": [
@@ -194,9 +206,10 @@
      "previous_ids": [
       "person-29-n010"
      ],
-     "score": 0.84862,
-     "threshold": 0.7,
-     "gap_hours": 1.25
+     "score": 0.930695,
+     "threshold": 0.6,
+     "gap_hours": 1.25,
+     "references": []
     }
    }
   },
@@ -209,7 +222,7 @@
    "title": "Re: Group block",
    "body": "Rooming list attached. Can 2 rooms be accessible?",
    "semantic": {
-    "group": "g4",
+    "group": "g3",
     "group_title": "Block rooming",
     "why": {
      "terms": [
@@ -226,9 +239,10 @@
      "previous_ids": [
       "person-29-n006"
      ],
-     "score": 0.924102,
-     "threshold": 0.7,
-     "gap_hours": 2.75
+     "score": 1.078269,
+     "threshold": 0.6,
+     "gap_hours": 2.75,
+     "references": []
     }
    }
   },
@@ -241,7 +255,7 @@
    "title": "Homebase",
    "body": "3 shifts uncovered next week",
    "semantic": {
-    "group": "g10",
+    "group": "g9",
     "group_title": null,
     "why": null
    }
@@ -255,7 +269,7 @@
    "title": "Chase",
    "body": "Your one-time code is 627641. Don't share it with anyone.",
    "semantic": {
-    "group": "g11",
+    "group": "g10",
     "group_title": null,
     "why": null
    }
@@ -269,7 +283,7 @@
    "title": "Luca",
    "body": "landing friday 6pm, can I crash with you for a week? 🙏",
    "semantic": {
-    "group": "g12",
+    "group": "g11",
     "group_title": null,
     "why": null
    }
@@ -283,7 +297,7 @@
    "title": "Famiglia Rossi",
    "body": "Sofia aiuta Luca, è la prima volta a New York ❤️",
    "semantic": {
-    "group": "g12",
+    "group": "g11",
     "group_title": "Luca",
     "why": {
      "terms": [
@@ -296,9 +310,10 @@
      "previous_ids": [
       "person-29-n016"
      ],
-     "score": 0.813338,
-     "threshold": 0.7,
-     "gap_hours": 0.166667
+     "score": 0.922796,
+     "threshold": 0.6,
+     "gap_hours": 0.166667,
+     "references": []
     }
    }
   },
@@ -311,7 +326,7 @@
    "title": "Spotify",
    "body": "Try Premium Family free for 1 month",
    "semantic": {
-    "group": "g13",
+    "group": "g12",
     "group_title": null,
     "why": null
    }
@@ -325,25 +340,26 @@
    "title": "Front Desk",
    "body": "flagged 2 ADA rooms for the Bell wedding, 204 and 206",
    "semantic": {
-    "group": "g4",
-    "group_title": "Rooms rooming",
+    "group": "g0",
+    "group_title": "Front Desk",
     "why": {
      "terms": [
-      "bell",
-      "room",
-      "wedding"
+      "desk",
+      "front"
      ],
      "people": [
-      "bell"
+      "front desk",
+      "marco"
      ],
-     "similarity": 0.594687,
+     "similarity": 0.352296,
      "previous_ids": [
-      "person-29-n006",
-      "person-29-n013"
+      "person-29-n001",
+      "person-29-n002"
      ],
-     "score": 0.994687,
-     "threshold": 0.7,
-     "gap_hours": 2.5
+     "score": 0.943675,
+     "threshold": 0.6,
+     "gap_hours": 6.5,
+     "references": []
     }
    }
   },
@@ -356,9 +372,23 @@
    "title": "Boost your hotel rankings",
    "body": "Tips for the holidays.",
    "semantic": {
-    "group": "g14",
-    "group_title": null,
-    "why": null
+    "group": "g5",
+    "group_title": "Hotel holiday",
+    "why": {
+     "terms": [
+      "holiday",
+      "hotel"
+     ],
+     "people": [],
+     "similarity": 0.644273,
+     "previous_ids": [
+      "person-29-n008"
+     ],
+     "score": 0.74141,
+     "threshold": 0.6,
+     "gap_hours": 5.5,
+     "references": []
+    }
    }
   },
   {
@@ -370,7 +400,7 @@
    "title": "Weather",
    "body": "Rain starting around 4 PM",
    "semantic": {
-    "group": "g15",
+    "group": "g13",
     "group_title": null,
     "why": null
    }
@@ -384,7 +414,7 @@
    "title": "ART 140 crew 🎨",
    "body": "anyone have extra cadmium red? I'm out",
    "semantic": {
-    "group": "g16",
+    "group": "g14",
     "group_title": null,
     "why": null
    }
@@ -398,7 +428,7 @@
    "title": "ART 140 crew 🎨",
    "body": "I'll bring mine thursday",
    "semantic": {
-    "group": "g16",
+    "group": "g14",
     "group_title": "ART 140",
     "why": {
      "terms": [
@@ -413,9 +443,10 @@
      "previous_ids": [
       "person-29-n022"
      ],
-     "score": 1.003155,
-     "threshold": 0.7,
-     "gap_hours": 0.166667
+     "score": 1.200378,
+     "threshold": 0.6,
+     "gap_hours": 0.166667,
+     "references": []
     }
    }
   },
@@ -428,7 +459,7 @@
    "title": "Screen Time",
    "body": "Your screen time was down 26% last week, averaging 4h 12m a day.",
    "semantic": {
-    "group": "g17",
+    "group": "g15",
     "group_title": null,
     "why": null
    }
@@ -442,7 +473,7 @@
    "title": "UPS",
    "body": "Out for delivery: Blick Art Materials",
    "semantic": {
-    "group": "g8",
+    "group": "g7",
     "group_title": "ART",
     "why": {
      "terms": [
@@ -456,9 +487,10 @@
       "person-29-n010",
       "person-29-n012"
      ],
-     "score": 0.9189,
-     "threshold": 0.7,
-     "gap_hours": 5.25
+     "score": 0.722463,
+     "threshold": 0.6,
+     "gap_hours": 5.25,
+     "references": []
     }
    }
   },
@@ -471,9 +503,25 @@
    "title": "Opera PMS",
    "body": "Group \"BELL1218\" updated: 40 rooms, 2 ADA",
    "semantic": {
-    "group": "g18",
-    "group_title": null,
-    "why": null
+    "group": "g0",
+    "group_title": "ADA Front",
+    "why": {
+     "terms": [
+      "ada",
+      "room"
+     ],
+     "people": [],
+     "similarity": 0.45119,
+     "previous_ids": [
+      "person-29-n001",
+      "person-29-n002",
+      "person-29-n019"
+     ],
+     "score": 0.693762,
+     "threshold": 0.6,
+     "gap_hours": 3.333333,
+     "references": []
+    }
    }
   },
   {
@@ -485,7 +533,7 @@
    "title": "Chase Fraud Alert",
    "body": "Did you make a $61.62 purchase at SHELL OIL? Reply YES or NO.",
    "semantic": {
-    "group": "g19",
+    "group": "g16",
     "group_title": null,
     "why": null
    }
@@ -499,7 +547,7 @@
    "title": "Homebase",
    "body": "Ellie picked up Thu 3–11 PM",
    "semantic": {
-    "group": "g20",
+    "group": "g17",
     "group_title": null,
     "why": null
    }
@@ -513,7 +561,7 @@
    "title": "Software Update",
    "body": "iOS 27.1 is available. Install tonight?",
    "semantic": {
-    "group": "g21",
+    "group": "g18",
     "group_title": null,
     "why": null
    }
@@ -527,7 +575,7 @@
    "title": "NYT",
    "body": "Opinion: The case for a four-day school week",
    "semantic": {
-    "group": "g22",
+    "group": "g19",
     "group_title": null,
     "why": null
    }
@@ -541,9 +589,22 @@
    "title": "UPS",
    "body": "Delivered to front desk",
    "semantic": {
-    "group": "g23",
-    "group_title": null,
-    "why": null
+    "group": "g7",
+    "group_title": "ART",
+    "why": {
+     "terms": [],
+     "people": [],
+     "similarity": 0.483741,
+     "previous_ids": [
+      "person-29-n010",
+      "person-29-n012",
+      "person-29-n025"
+     ],
+     "score": 0.636398,
+     "threshold": 0.6,
+     "gap_hours": 3.166667,
+     "references": []
+    }
    }
   },
   {
@@ -555,9 +616,25 @@
    "title": "New painting exhibit opens Friday",
    "body": "Members preview.",
    "semantic": {
-    "group": "g24",
-    "group_title": null,
-    "why": null
+    "group": "g7",
+    "group_title": "Painting",
+    "why": {
+     "terms": [
+      "painting"
+     ],
+     "people": [],
+     "similarity": 0.495373,
+     "previous_ids": [
+      "person-29-n010",
+      "person-29-n012",
+      "person-29-n025",
+      "person-29-n031"
+     ],
+     "score": 0.600771,
+     "threshold": 0.6,
+     "gap_hours": 0.333333,
+     "references": []
+    }
    }
   },
   {
@@ -569,7 +646,7 @@
    "title": "Newsday",
    "body": "LIRR delays expected this weekend for track work",
    "semantic": {
-    "group": "g25",
+    "group": "g20",
     "group_title": null,
     "why": null
    }
@@ -583,7 +660,7 @@
    "title": "AP News",
    "body": "Storm system brings heavy rain to the Northeast through Friday",
    "semantic": {
-    "group": "g26",
+    "group": "g21",
     "group_title": null,
     "why": null
    }
@@ -597,7 +674,7 @@
    "title": "Luca",
    "body": "found an apartment viewing for monday in bushwick!",
    "semantic": {
-    "group": "g12",
+    "group": "g11",
     "group_title": "Luca",
     "why": {
      "terms": [
@@ -612,9 +689,10 @@
       "person-29-n016",
       "person-29-n017"
      ],
-     "score": 0.995163,
-     "threshold": 0.7,
-     "gap_hours": 7.333333
+     "score": 0.970767,
+     "threshold": 0.6,
+     "gap_hours": 7.333333,
+     "references": []
     }
    }
   },
@@ -627,7 +705,7 @@
    "title": "Your still life",
    "body": "Great improvement. Try a darker background before critique.",
    "semantic": {
-    "group": "g27",
+    "group": "g22",
     "group_title": null,
     "why": null
    }
@@ -641,7 +719,7 @@
    "title": "TikTok",
    "body": "kev_runs posted a new video",
    "semantic": {
-    "group": "g28",
+    "group": "g23",
     "group_title": null,
     "why": null
    }
@@ -655,7 +733,7 @@
    "title": "ART 140 crew 🎨",
    "body": "sofia u want to paint at the studio wed night?",
    "semantic": {
-    "group": "g16",
+    "group": "g14",
     "group_title": "ART 140",
     "why": {
      "terms": [
@@ -672,9 +750,10 @@
       "person-29-n022",
       "person-29-n023"
      ],
-     "score": 1.043417,
-     "threshold": 0.7,
-     "gap_hours": 7.083333
+     "score": 1.157051,
+     "threshold": 0.6,
+     "gap_hours": 7.083333,
+     "references": []
     }
    }
   }

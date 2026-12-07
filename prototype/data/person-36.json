@@ -167,9 +167,10 @@
      "previous_ids": [
       "person-36-n010"
      ],
-     "score": 0.94854,
-     "threshold": 0.7,
-     "gap_hours": 0.166667
+     "score": 1.145762,
+     "threshold": 0.6,
+     "gap_hours": 0.166667,
+     "references": []
     }
    }
   },
@@ -210,9 +211,10 @@
      "previous_ids": [
       "person-36-n012"
      ],
-     "score": 1.079627,
-     "threshold": 0.7,
-     "gap_hours": 0.5
+     "score": 1.271293,
+     "threshold": 0.6,
+     "gap_hours": 0.5,
+     "references": []
     }
    }
   },
@@ -239,9 +241,23 @@
    "title": "Grace",
    "body": "omg CVS interview?? I did it last year, they ask about errors",
    "semantic": {
-    "group": "g12",
-    "group_title": null,
-    "why": null
+    "group": "g6",
+    "group_title": "CVS interview",
+    "why": {
+     "terms": [
+      "cvs",
+      "interview"
+     ],
+     "people": [],
+     "similarity": 0.527283,
+     "previous_ids": [
+      "person-36-n007"
+     ],
+     "score": 0.637005,
+     "threshold": 0.6,
+     "gap_hours": 5.416667,
+     "references": []
+    }
    }
   },
   {
@@ -267,9 +283,10 @@
      "previous_ids": [
       "person-36-n004"
      ],
-     "score": 0.882418,
-     "threshold": 0.7,
-     "gap_hours": 8.25
+     "score": 0.982418,
+     "threshold": 0.6,
+     "gap_hours": 8.25,
+     "references": []
     }
    }
   },
@@ -293,9 +310,10 @@
      "previous_ids": [
       "person-36-n002"
      ],
-     "score": 0.717727,
-     "threshold": 0.7,
-     "gap_hours": 9.5
+     "score": 0.710319,
+     "threshold": 0.6,
+     "gap_hours": 9.5,
+     "references": []
     }
    }
   },
@@ -308,7 +326,7 @@
    "title": "Start studying early",
    "body": "20% off courses.",
    "semantic": {
-    "group": "g13",
+    "group": "g12",
     "group_title": null,
     "why": null
    }
@@ -336,9 +354,10 @@
       "person-36-n012",
       "person-36-n013"
      ],
-     "score": 0.774153,
-     "threshold": 0.7,
-     "gap_hours": 6.5
+     "score": 0.601903,
+     "threshold": 0.6,
+     "gap_hours": 6.5,
+     "references": []
     }
    }
   },
@@ -367,9 +386,10 @@
       "person-36-n010",
       "person-36-n011"
      ],
-     "score": 1.026618,
-     "threshold": 0.7,
-     "gap_hours": 9.333333
+     "score": 1.184496,
+     "threshold": 0.6,
+     "gap_hours": 9.333333,
+     "references": []
     }
    }
   },
@@ -398,9 +418,10 @@
       "person-36-n013",
       "person-36-n019"
      ],
-     "score": 1.042344,
-     "threshold": 0.7,
-     "gap_hours": 1.5
+     "score": 1.216855,
+     "threshold": 0.6,
+     "gap_hours": 1.5,
+     "references": []
     }
    }
   }

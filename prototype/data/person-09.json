@@ -40,9 +40,10 @@
      "previous_ids": [
       "person-09-n001"
      ],
-     "score": 0.883947,
-     "threshold": 0.7,
-     "gap_hours": 0.083333
+     "score": 0.994794,
+     "threshold": 0.6,
+     "gap_hours": 0.083333,
+     "references": []
     }
    }
   },
@@ -97,9 +98,10 @@
      "previous_ids": [
       "person-09-n003"
      ],
-     "score": 0.804852,
-     "threshold": 0.7,
-     "gap_hours": 0.85
+     "score": 0.990686,
+     "threshold": 0.6,
+     "gap_hours": 0.85,
+     "references": []
     }
    }
   },
@@ -112,9 +114,23 @@
    "title": "552 grp",
    "body": "2:00 – 3:00 PM · Lib 3B",
    "semantic": {
-    "group": "g3",
-    "group_title": null,
-    "why": null
+    "group": "g1",
+    "group_title": "INF 552",
+    "why": {
+     "terms": [
+      "552"
+     ],
+     "people": [],
+     "similarity": 0.527372,
+     "previous_ids": [
+      "person-09-n003",
+      "person-09-n005"
+     ],
+     "score": 0.665807,
+     "threshold": 0.6,
+     "gap_hours": 0.033333,
+     "references": []
+    }
    }
   },
   {
@@ -126,7 +142,7 @@
    "title": "Next steps: phone screen",
    "body": "Pick a 30-min slot this week via the link.",
    "semantic": {
-    "group": "g4",
+    "group": "g3",
     "group_title": null,
     "why": null
    }
@@ -140,7 +156,7 @@
    "title": "Zappos",
    "body": "Return label ready for Brooks Ghost 16 (size 8)",
    "semantic": {
-    "group": "g5",
+    "group": "g4",
     "group_title": null,
     "why": null
    }
@@ -154,9 +170,24 @@
    "title": "Calendly",
    "body": "New event: Brightwave screen · Thu 11:30 AM",
    "semantic": {
-    "group": "g6",
-    "group_title": null,
-    "why": null
+    "group": "g3",
+    "group_title": "Screen",
+    "why": {
+     "terms": [
+      "screen"
+     ],
+     "people": [
+      "brightwave"
+     ],
+     "similarity": 0.289498,
+     "previous_ids": [
+      "person-09-n007"
+     ],
+     "score": 0.81595,
+     "threshold": 0.6,
+     "gap_hours": 0.533333,
+     "references": []
+    }
    }
   },
   {
@@ -168,20 +199,23 @@
    "title": "BW screen",
    "body": "Thu 11:30 AM · phone",
    "semantic": {
-    "group": "g6",
-    "group_title": "Screen",
+    "group": "g3",
+    "group_title": "Phone screen",
     "why": {
      "terms": [
+      "phone",
       "screen"
      ],
      "people": [],
-     "similarity": 0.770518,
+     "similarity": 0.719842,
      "previous_ids": [
+      "person-09-n007",
       "person-09-n009"
      ],
-     "score": 0.770518,
-     "threshold": 0.7,
-     "gap_hours": 0.016667
+     "score": 0.905581,
+     "threshold": 0.6,
+     "gap_hours": 0.016667,
+     "references": []
     }
    }
   },
@@ -207,9 +241,10 @@
      "previous_ids": [
       "person-09-n004"
      ],
-     "score": 0.955359,
-     "threshold": 0.7,
-     "gap_hours": 1.583333
+     "score": 1.064311,
+     "threshold": 0.6,
+     "gap_hours": 1.583333,
+     "references": []
     }
    }
   },
@@ -222,7 +257,7 @@
    "title": "Presentation skills workshop",
    "body": "Nail your next presentation, Thu 5 PM.",
    "semantic": {
-    "group": "g7",
+    "group": "g5",
     "group_title": null,
     "why": null
    }
@@ -236,7 +271,7 @@
    "title": "Ticketmaster",
    "body": "The Lanterns presale starts in 1 hour!",
    "semantic": {
-    "group": "g8",
+    "group": "g6",
     "group_title": null,
     "why": null
    }
@@ -262,14 +297,16 @@
       "ezra",
       "inf 552 group 4"
      ],
-     "similarity": 0.580128,
+     "similarity": 0.484148,
      "previous_ids": [
       "person-09-n003",
-      "person-09-n005"
+      "person-09-n005",
+      "person-09-n006"
      ],
-     "score": 0.980128,
-     "threshold": 0.7,
-     "gap_hours": 2.733333
+     "score": 1.177429,
+     "threshold": 0.6,
+     "gap_hours": 2.7,
+     "references": []
     }
    }
   },
@@ -293,15 +330,17 @@
      "people": [
       "inf 552 group 4"
      ],
-     "similarity": 0.654582,
+     "similarity": 0.612856,
      "previous_ids": [
       "person-09-n003",
       "person-09-n005",
+      "person-09-n006",
       "person-09-n014"
      ],
-     "score": 1.054582,
-     "threshold": 0.7,
-     "gap_hours": 0.083333
+     "score": 1.196752,
+     "threshold": 0.6,
+     "gap_hours": 0.083333,
+     "references": []
     }
    }
   },
@@ -314,7 +353,7 @@
    "title": "concert gals 🎶",
    "body": "IM IN THE QUEUE",
    "semantic": {
-    "group": "g9",
+    "group": "g7",
     "group_title": null,
     "why": null
    }
@@ -328,7 +367,7 @@
    "title": "concert gals 🎶",
    "body": "got 3 in sec 112!!! $68 each",
    "semantic": {
-    "group": "g9",
+    "group": "g7",
     "group_title": "Concert gals",
     "why": {
      "terms": [
@@ -343,9 +382,10 @@
      "previous_ids": [
       "person-09-n016"
      ],
-     "score": 1.09551,
-     "threshold": 0.7,
-     "gap_hours": 0.2
+     "score": 1.292176,
+     "threshold": 0.6,
+     "gap_hours": 0.2,
+     "references": []
     }
    }
   },
@@ -373,16 +413,18 @@
       "klein",
       "moss"
      ],
-     "similarity": 0.589752,
+     "similarity": 0.633988,
      "previous_ids": [
       "person-09-n003",
       "person-09-n005",
+      "person-09-n006",
       "person-09-n014",
       "person-09-n015"
      ],
-     "score": 0.989752,
-     "threshold": 0.7,
-     "gap_hours": 0.633333
+     "score": 1.30587,
+     "threshold": 0.6,
+     "gap_hours": 0.633333,
+     "references": []
     }
    }
   },
@@ -395,7 +437,7 @@
    "title": "Venmo",
    "body": "Hana requested $68.00 · lanterns 🏮",
    "semantic": {
-    "group": "g9",
+    "group": "g7",
     "group_title": "Concert gals",
     "why": {
      "terms": [],
@@ -407,9 +449,10 @@
       "person-09-n016",
       "person-09-n017"
      ],
-     "score": 0.740536,
-     "threshold": 0.7,
-     "gap_hours": 0.233333
+     "score": 0.790339,
+     "threshold": 0.6,
+     "gap_hours": 0.233333,
+     "references": []
     }
    }
   },
@@ -422,7 +465,7 @@
    "title": "Ticketmaster",
    "body": "Hana transferred 1 ticket to you",
    "semantic": {
-    "group": "g9",
+    "group": "g7",
     "group_title": "Concert gals",
     "why": {
      "terms": [
@@ -437,9 +480,10 @@
       "person-09-n017",
       "person-09-n019"
      ],
-     "score": 0.918684,
-     "threshold": 0.7,
-     "gap_hours": 0.083333
+     "score": 0.963442,
+     "threshold": 0.6,
+     "gap_hours": 0.083333,
+     "references": []
     }
    }
   },
@@ -452,7 +496,7 @@
    "title": "AP News",
    "body": "Group of senators push to move vote to Friday",
    "semantic": {
-    "group": "g10",
+    "group": "g8",
     "group_title": null,
     "why": null
    }
@@ -466,7 +510,7 @@
    "title": "Workday",
    "body": "Timesheet for Nov 9–15 is due today",
    "semantic": {
-    "group": "g11",
+    "group": "g9",
     "group_title": null,
     "why": null
    }
@@ -480,7 +524,7 @@
    "title": "USPS",
    "body": "Your return was accepted at Stony Brook PO",
    "semantic": {
-    "group": "g12",
+    "group": "g10",
     "group_title": null,
     "why": null
    }
@@ -509,9 +553,10 @@
       "person-09-n001",
       "person-09-n002"
      ],
-     "score": 1.164801,
-     "threshold": 0.7,
-     "gap_hours": 6.416667
+     "score": 1.250905,
+     "threshold": 0.6,
+     "gap_hours": 6.416667,
+     "references": []
     }
    }
   },
@@ -524,8 +569,8 @@
    "title": "In 10 min",
    "body": "552 grp · Lib 3B",
    "semantic": {
-    "group": "g3",
-    "group_title": "552 Lib",
+    "group": "g1",
+    "group_title": "INF 552",
     "why": {
      "terms": [
       "552",
@@ -533,13 +578,19 @@
       "lib"
      ],
      "people": [],
-     "similarity": 0.886412,
+     "similarity": 0.570348,
      "previous_ids": [
-      "person-09-n006"
+      "person-09-n003",
+      "person-09-n005",
+      "person-09-n006",
+      "person-09-n014",
+      "person-09-n015",
+      "person-09-n018"
      ],
-     "score": 0.886412,
-     "threshold": 0.7,
-     "gap_hours": 6.75
+     "score": 1.030857,
+     "threshold": 0.6,
+     "gap_hours": 3.333333,
+     "references": []
     }
    }
   },
@@ -552,7 +603,7 @@
    "title": "Instagram",
    "body": "lanternsband posted a new reel",
    "semantic": {
-    "group": "g13",
+    "group": "g11",
     "group_title": null,
     "why": null
    }
@@ -582,9 +633,10 @@
       "person-09-n004",
       "person-09-n011"
      ],
-     "score": 1.138601,
-     "threshold": 0.7,
-     "gap_hours": 6.5
+     "score": 1.186583,
+     "threshold": 0.6,
+     "gap_hours": 6.5,
+     "references": []
     }
    }
   },
@@ -609,17 +661,20 @@
       "fatima",
       "inf 552 group 4"
      ],
-     "similarity": 0.638488,
+     "similarity": 0.596496,
      "previous_ids": [
       "person-09-n003",
       "person-09-n005",
+      "person-09-n006",
       "person-09-n014",
       "person-09-n015",
-      "person-09-n018"
+      "person-09-n018",
+      "person-09-n025"
      ],
-     "score": 1.038488,
-     "threshold": 0.7,
-     "gap_hours": 4.833333
+     "score": 1.174441,
+     "threshold": 0.6,
+     "gap_hours": 1.5,
+     "references": []
     }
    }
   },
@@ -632,9 +687,26 @@
    "title": "Zelle",
    "body": "Payment to Parkside Mgmt for $1,050.00 was sent",
    "semantic": {
-    "group": "g14",
-    "group_title": null,
-    "why": null
+    "group": "g0",
+    "group_title": "Mgmt Con",
+    "why": {
+     "terms": [
+      "050",
+      "mgmt",
+      "parkside"
+     ],
+     "people": [],
+     "similarity": 0.484685,
+     "previous_ids": [
+      "person-09-n001",
+      "person-09-n002",
+      "person-09-n024"
+     ],
+     "score": 0.670688,
+     "threshold": 0.6,
+     "gap_hours": 3.5,
+     "references": []
+    }
    }
   },
   {
@@ -646,7 +718,7 @@
    "title": "Sami",
    "body": "omg brightwave?? i interned there, ask abt the analytics team",
    "semantic": {
-    "group": "g15",
+    "group": "g12",
     "group_title": null,
     "why": null
    }
@@ -660,7 +732,7 @@
    "title": "Zappos",
    "body": "Refund of $139.95 is on its way",
    "semantic": {
-    "group": "g16",
+    "group": "g13",
     "group_title": null,
     "why": null
    }
@@ -674,7 +746,7 @@
    "title": "Gym",
    "body": "9:00 PM",
    "semantic": {
-    "group": "g17",
+    "group": "g14",
     "group_title": null,
     "why": null
    }

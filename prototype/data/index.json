@@ -1,15 +1,19 @@
 {
  "schema_version": 2,
  "dataset_sha256": "30015f08e4276150da5d365eb69c8a3fe0fcc7d135088d7e0da308724fd3f97f",
+ "configuration_sha256": "fc35b8b177e3cc6f23bda14f2657ecafa381f0fe36647e9002e3d97dcfa663dd",
  "method": "minilm",
  "params": {
-  "tau": 0.7,
+  "tau": 0.6,
   "alpha": 1.0,
-  "beta": 0,
+  "beta": 0.2,
   "gamma": 0.4,
-  "delta": 0,
+  "delta": 0.1,
   "close_h": 24,
-  "link": "avg"
+  "link": "max",
+  "safeguards": true,
+  "reference_bonus": 0.5,
+  "min_text": 0.25
  },
  "histories": [
   {
@@ -18,7 +22,7 @@
    "split": "train",
    "persona": "Ananya Rao",
    "n": 61,
-   "groups": 41
+   "groups": 38
   },
   {
    "history_id": "person-02",
@@ -26,7 +30,7 @@
    "split": "train",
    "persona": "Marcus Bell",
    "n": 53,
-   "groups": 41
+   "groups": 32
   },
   {
    "history_id": "person-03",
@@ -34,7 +38,7 @@
    "split": "train",
    "persona": "Jamie Ortiz",
    "n": 35,
-   "groups": 20
+   "groups": 16
   },
   {
    "history_id": "person-04",
@@ -42,7 +46,7 @@
    "split": "train",
    "persona": "Rosa Delgado",
    "n": 37,
-   "groups": 28
+   "groups": 25
   },
   {
    "history_id": "person-05",
@@ -50,7 +54,7 @@
    "split": "train",
    "persona": "Wei Zhang",
    "n": 44,
-   "groups": 37
+   "groups": 36
   },
   {
    "history_id": "person-06",
@@ -58,7 +62,7 @@
    "split": "train",
    "persona": "Talia Brooks",
    "n": 28,
-   "groups": 17
+   "groups": 16
   },
   {
    "history_id": "person-07",
@@ -66,7 +70,7 @@
    "split": "train",
    "persona": "Devon Price",
    "n": 36,
-   "groups": 28
+   "groups": 23
   },
   {
    "history_id": "person-08",
@@ -74,7 +78,7 @@
    "split": "train",
    "persona": "Kai Nakamura",
    "n": 44,
-   "groups": 29
+   "groups": 26
   },
   {
    "history_id": "person-11",
@@ -82,7 +86,7 @@
    "split": "train",
    "persona": "Laura Bennett",
    "n": 42,
-   "groups": 33
+   "groups": 29
   },
   {
    "history_id": "person-12",
@@ -98,7 +102,7 @@
    "split": "train",
    "persona": "Dr. Samuel Okafor",
    "n": 31,
-   "groups": 23
+   "groups": 20
   },
   {
    "history_id": "person-14",
@@ -106,7 +110,7 @@
    "split": "train",
    "persona": "Ravi Patel",
    "n": 41,
-   "groups": 30
+   "groups": 28
   },
   {
    "history_id": "person-15",
@@ -114,7 +118,7 @@
    "split": "train",
    "persona": "Elena Vargas",
    "n": 25,
-   "groups": 11
+   "groups": 8
   },
   {
    "history_id": "person-16",
@@ -122,7 +126,7 @@
    "split": "train",
    "persona": "Carlos Mendez",
    "n": 43,
-   "groups": 27
+   "groups": 21
   },
   {
    "history_id": "person-17",
@@ -130,7 +134,7 @@
    "split": "train",
    "persona": "Hannah Lee",
    "n": 45,
-   "groups": 34
+   "groups": 30
   },
   {
    "history_id": "person-18",
@@ -138,7 +142,7 @@
    "split": "train",
    "persona": "Tyler Brooks",
    "n": 28,
-   "groups": 20
+   "groups": 16
   },
   {
    "history_id": "person-19",
@@ -146,7 +150,7 @@
    "split": "train",
    "persona": "Grace Kim",
    "n": 31,
-   "groups": 26
+   "groups": 19
   },
   {
    "history_id": "person-20",
@@ -154,7 +158,7 @@
    "split": "train",
    "persona": "Ibrahim Yusuf",
    "n": 47,
-   "groups": 35
+   "groups": 30
   },
   {
    "history_id": "person-21",
@@ -162,7 +166,7 @@
    "split": "train",
    "persona": "Megan O'Connor",
    "n": 31,
-   "groups": 21
+   "groups": 18
   },
   {
    "history_id": "person-22",
@@ -178,7 +182,7 @@
    "split": "train",
    "persona": "Patricia Wells",
    "n": 38,
-   "groups": 31
+   "groups": 30
   },
   {
    "history_id": "person-24",
@@ -186,7 +190,7 @@
    "split": "train",
    "persona": "Daniel Cho",
    "n": 32,
-   "groups": 20
+   "groups": 19
   },
   {
    "history_id": "person-25",
@@ -194,7 +198,7 @@
    "split": "train",
    "persona": "Fatima Noor",
    "n": 30,
-   "groups": 21
+   "groups": 15
   },
   {
    "history_id": "person-26",
@@ -202,7 +206,7 @@
    "split": "train",
    "persona": "Jake Turner",
    "n": 42,
-   "groups": 33
+   "groups": 27
   },
   {
    "history_id": "person-27",
@@ -210,7 +214,7 @@
    "split": "train",
    "persona": "Rachel Adams",
    "n": 26,
-   "groups": 19
+   "groups": 16
   },
   {
    "history_id": "person-28",
@@ -218,7 +222,7 @@
    "split": "train",
    "persona": "Kenji Watanabe",
    "n": 26,
-   "groups": 16
+   "groups": 13
   },
   {
    "history_id": "person-29",
@@ -226,7 +230,7 @@
    "split": "train",
    "persona": "Sofia Rossi",
    "n": 38,
-   "groups": 29
+   "groups": 24
   },
   {
    "history_id": "person-34",
@@ -234,7 +238,7 @@
    "split": "train",
    "persona": "Nadia Hassan",
    "n": 27,
-   "groups": 19
+   "groups": 17
   },
   {
    "history_id": "person-35",
@@ -242,7 +246,7 @@
    "split": "train",
    "persona": "Victor Silva",
    "n": 30,
-   "groups": 22
+   "groups": 19
   },
   {
    "history_id": "person-36",
@@ -250,7 +254,7 @@
    "split": "train",
    "persona": "Lily Chen",
    "n": 21,
-   "groups": 14
+   "groups": 13
   },
   {
    "history_id": "person-37",
@@ -258,7 +262,7 @@
    "split": "train",
    "persona": "Owen Gallagher",
    "n": 29,
-   "groups": 23
+   "groups": 20
   },
   {
    "history_id": "person-38",
@@ -266,7 +270,7 @@
    "split": "train",
    "persona": "Mei Lin",
    "n": 30,
-   "groups": 23
+   "groups": 20
   },
   {
    "history_id": "person-39",
@@ -274,7 +278,7 @@
    "split": "train",
    "persona": "Ben Torres",
    "n": 23,
-   "groups": 13
+   "groups": 8
   },
   {
    "history_id": "person-40",
@@ -282,7 +286,7 @@
    "split": "train",
    "persona": "Aisha Bello",
    "n": 44,
-   "groups": 28
+   "groups": 24
   },
   {
    "history_id": "person-41",
@@ -290,7 +294,7 @@
    "split": "train",
    "persona": "Mira Das",
    "n": 34,
-   "groups": 25
+   "groups": 22
   },
   {
    "history_id": "person-09",
@@ -298,7 +302,7 @@
    "split": "validation",
    "persona": "Noor Haddad",
    "n": 32,
-   "groups": 18
+   "groups": 15
   },
   {
    "history_id": "person-10",
@@ -306,7 +310,7 @@
    "split": "validation",
    "persona": "Omar Siddiqui",
    "n": 41,
-   "groups": 26
+   "groups": 23
   },
   {
    "history_id": "person-30",
@@ -314,7 +318,7 @@
    "split": "validation",
    "persona": "Zoe Martin",
    "n": 28,
-   "groups": 21
+   "groups": 18
   },
   {
    "history_id": "person-31",
@@ -322,7 +326,7 @@
    "split": "validation",
    "persona": "Leo Rossi",
    "n": 27,
-   "groups": 21
+   "groups": 18
   },
   {
    "history_id": "person-32",
@@ -330,7 +334,7 @@
    "split": "validation",
    "persona": "Amara Obi",
    "n": 34,
-   "groups": 25
+   "groups": 21
   },
   {
    "history_id": "person-33",
@@ -338,7 +342,7 @@
    "split": "validation",
    "persona": "Sam Rivera",
    "n": 22,
-   "groups": 19
+   "groups": 17
   },
   {
    "history_id": "person-42",
@@ -362,7 +366,7 @@
    "split": "test",
    "persona": "Devika Park",
    "n": 16,
-   "groups": 14
+   "groups": 10
   },
   {
    "history_id": "person-45",
@@ -370,7 +374,7 @@
    "split": "test",
    "persona": "Tomas Reed",
    "n": 9,
-   "groups": 7
+   "groups": 5
   },
   {
    "history_id": "person-46",
@@ -386,7 +390,7 @@
    "split": "test",
    "persona": "Sora Ellis",
    "n": 8,
-   "groups": 6
+   "groups": 4
   },
   {
    "history_id": "person-48",

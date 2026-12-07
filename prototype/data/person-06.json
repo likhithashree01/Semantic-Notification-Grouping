@@ -67,9 +67,10 @@
      "previous_ids": [
       "person-06-n001"
      ],
-     "score": 0.760687,
-     "threshold": 0.7,
-     "gap_hours": 1.166667
+     "score": 0.741242,
+     "threshold": 0.6,
+     "gap_hours": 1.166667,
+     "references": []
     }
    }
   },
@@ -108,9 +109,10 @@
      "previous_ids": [
       "person-06-n005"
      ],
-     "score": 0.713236,
-     "threshold": 0.7,
-     "gap_hours": 0.416667
+     "score": 0.706292,
+     "threshold": 0.6,
+     "gap_hours": 0.416667,
+     "references": []
     }
    }
   },
@@ -148,9 +150,10 @@
      "previous_ids": [
       "person-06-n007"
      ],
-     "score": 0.753126,
-     "threshold": 0.7,
-     "gap_hours": 0.333333
+     "score": 0.74757,
+     "threshold": 0.6,
+     "gap_hours": 0.333333,
+     "references": []
     }
    }
   },
@@ -163,9 +166,24 @@
    "title": "Weekly design inspiration",
    "body": "Bold logos are trending: 12 shots we love.",
    "semantic": {
-    "group": "g5",
-    "group_title": null,
-    "why": null
+    "group": "g3",
+    "group_title": "Logo love",
+    "why": {
+     "terms": [
+      "logo",
+      "love"
+     ],
+     "people": [],
+     "similarity": 0.46531,
+     "previous_ids": [
+      "person-06-n005",
+      "person-06-n006"
+     ],
+     "score": 0.7528,
+     "threshold": 0.6,
+     "gap_hours": 1.0,
+     "references": []
+    }
    }
   },
   {
@@ -189,9 +207,10 @@
      "previous_ids": [
       "person-06-n003"
      ],
-     "score": 0.764356,
-     "threshold": 0.7,
-     "gap_hours": 2.5
+     "score": 0.72269,
+     "threshold": 0.6,
+     "gap_hours": 2.5,
+     "references": []
     }
    }
   },
@@ -204,7 +223,7 @@
    "title": "Low Tide 🎸",
    "body": "gig at velvet room is confirmed for dec 5!!",
    "semantic": {
-    "group": "g6",
+    "group": "g5",
     "group_title": null,
     "why": null
    }
@@ -218,7 +237,7 @@
    "title": "Low Tide 🎸",
    "body": "practice thurs 8pm at my place?",
    "semantic": {
-    "group": "g6",
+    "group": "g5",
     "group_title": "Low Tide",
     "why": {
      "terms": [
@@ -232,9 +251,10 @@
      "previous_ids": [
       "person-06-n011"
      ],
-     "score": 0.894108,
-     "threshold": 0.7,
-     "gap_hours": 0.25
+     "score": 1.089941,
+     "threshold": 0.6,
+     "gap_hours": 0.25,
+     "references": []
     }
    }
   },
@@ -261,9 +281,10 @@
      "previous_ids": [
       "person-06-n002"
      ],
-     "score": 0.910122,
-     "threshold": 0.7,
-     "gap_hours": 4.666667
+     "score": 0.940861,
+     "threshold": 0.6,
+     "gap_hours": 4.666667,
+     "references": []
     }
    }
   },
@@ -276,9 +297,24 @@
    "title": "Biscuit vet",
    "body": "Thu 4:30 PM",
    "semantic": {
-    "group": "g7",
-    "group_title": null,
-    "why": null
+    "group": "g1",
+    "group_title": "Biscuit",
+    "why": {
+     "terms": [
+      "biscuit",
+      "vet"
+     ],
+     "people": [],
+     "similarity": 0.630657,
+     "previous_ids": [
+      "person-06-n002",
+      "person-06-n013"
+     ],
+     "score": 0.763629,
+     "threshold": 0.6,
+     "gap_hours": 0.016667,
+     "references": []
+    }
    }
   },
   {
@@ -290,7 +326,7 @@
    "title": "Instagram",
    "body": "coffee_culture_nyc liked your photo",
    "semantic": {
-    "group": "g8",
+    "group": "g6",
     "group_title": null,
     "why": null
    }
@@ -316,14 +352,16 @@
       "northwind",
       "sam"
      ],
-     "similarity": 0.606747,
+     "similarity": 0.635078,
      "previous_ids": [
       "person-06-n005",
-      "person-06-n006"
+      "person-06-n006",
+      "person-06-n009"
      ],
-     "score": 1.006747,
-     "threshold": 0.7,
-     "gap_hours": 3.833333
+     "score": 1.144662,
+     "threshold": 0.6,
+     "gap_hours": 2.833333,
+     "references": []
     }
    }
   },
@@ -336,7 +374,7 @@
    "title": "Figma",
    "body": "Priya commented on \"Vela Site\": \"love the hero photo\"",
    "semantic": {
-    "group": "g9",
+    "group": "g7",
     "group_title": null,
     "why": null
    }
@@ -350,7 +388,7 @@
    "title": "Low Tide 🎸",
    "body": "talia can you make the flyer? you're the designer 😇",
    "semantic": {
-    "group": "g6",
+    "group": "g5",
     "group_title": "Low Tide",
     "why": {
      "terms": [
@@ -366,9 +404,10 @@
       "person-06-n011",
       "person-06-n012"
      ],
-     "score": 0.860453,
-     "threshold": 0.7,
-     "gap_hours": 3.5
+     "score": 0.982318,
+     "threshold": 0.6,
+     "gap_hours": 3.5,
+     "references": []
     }
    }
   },
@@ -390,15 +429,17 @@
      "people": [
       "northwind"
      ],
-     "similarity": 0.398146,
+     "similarity": 0.407112,
      "previous_ids": [
       "person-06-n005",
       "person-06-n006",
+      "person-06-n009",
       "person-06-n016"
      ],
-     "score": 0.798146,
-     "threshold": 0.7,
-     "gap_hours": 2.666667
+     "score": 0.621207,
+     "threshold": 0.6,
+     "gap_hours": 2.666667,
+     "references": []
     }
    }
   },
@@ -411,7 +452,7 @@
    "title": "NYT",
    "body": "Small businesses brace for holiday season",
    "semantic": {
-    "group": "g10",
+    "group": "g8",
     "group_title": null,
     "why": null
    }
@@ -425,7 +466,7 @@
    "title": "Ari",
    "body": "still cool if I use your guest pass monday?",
    "semantic": {
-    "group": "g11",
+    "group": "g9",
     "group_title": null,
     "why": null
    }
@@ -439,7 +480,7 @@
    "title": "QuickBooks",
    "body": "12 transactions need categorizing",
    "semantic": {
-    "group": "g12",
+    "group": "g10",
     "group_title": null,
     "why": null
    }
@@ -453,27 +494,9 @@
    "title": "Payment received",
    "body": "Invoice #1042 (Northwind Coffee) for $1,800 was paid.",
    "semantic": {
-    "group": "g3",
-    "group_title": "Logo bolder",
-    "why": {
-     "terms": [
-      "northwind"
-     ],
-     "people": [
-      "coffee",
-      "northwind"
-     ],
-     "similarity": 0.380985,
-     "previous_ids": [
-      "person-06-n005",
-      "person-06-n006",
-      "person-06-n016",
-      "person-06-n019"
-     ],
-     "score": 0.780985,
-     "threshold": 0.7,
-     "gap_hours": 2.166667
-    }
+    "group": "g11",
+    "group_title": null,
+    "why": null
    }
   },
   {
@@ -485,7 +508,7 @@
    "title": "Your trial ends in 3 days",
    "body": "Upgrade \"vela-yoga\" to keep your site live.",
    "semantic": {
-    "group": "g13",
+    "group": "g12",
     "group_title": null,
     "why": null
    }
@@ -515,9 +538,10 @@
       "person-06-n003",
       "person-06-n010"
      ],
-     "score": 0.840951,
-     "threshold": 0.7,
-     "gap_hours": 8.333333
+     "score": 1.006834,
+     "threshold": 0.6,
+     "gap_hours": 8.333333,
+     "references": []
     }
    }
   },
@@ -530,7 +554,7 @@
    "title": "Chewy",
    "body": "Biscuit's food autoship arrives Tuesday",
    "semantic": {
-    "group": "g14",
+    "group": "g13",
     "group_title": null,
     "why": null
    }
@@ -544,7 +568,7 @@
    "title": "Bass strings BOGO",
    "body": "This weekend only.",
    "semantic": {
-    "group": "g15",
+    "group": "g14",
     "group_title": null,
     "why": null
    }
@@ -558,7 +582,7 @@
    "title": "Instagram",
    "body": "thevelvetroom mentioned you in their story",
    "semantic": {
-    "group": "g16",
+    "group": "g15",
     "group_title": null,
     "why": null
    }

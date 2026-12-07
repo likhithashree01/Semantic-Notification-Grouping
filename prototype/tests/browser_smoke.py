@@ -189,6 +189,16 @@ class BrowserTests(unittest.TestCase):
         self.page.evaluate('async () => { const a = loadHistory("person-10"); const b = loadHistory("person-09"); await Promise.all([a,b]); }')
         self.assertEqual(self.page.evaluate('st.history.history_id'), 'person-09')
 
+    def test_shared_reference_is_visible_in_group_explanation(self):
+        self.load('?history=person-42')
+        self.page.evaluate('''() => {
+            const group = cards("topic").find(c => c.list.some(n => (n.semantic.why?.references || []).includes("n81")));
+            if (!group) throw new Error("Expected the N81 reference group");
+            const key = "topic|" + group.k;
+            st.open.add(key); st.why.add(key); render();
+        }''')
+        expect(self.page.locator('#list-topic .why')).to_contain_text('Reference: n81')
+
     def test_multiday_replay_uses_elapsed_time(self):
         self.load('?history=person-46')
         minutes = self.page.evaluate('st.items.map(n => n.min)')

@@ -21,7 +21,7 @@ The browser replays Python-exported decisions. It does not run an embedding mode
 | `data/v1/source/` | Readable training, validation, and test histories plus AI label-review records |
 | `data/generate.py` | Reproduce the original dataset; see [data documentation](data/README.md) |
 | `data/v1/notifications.jsonl`, `data/v1/histories/` | Labeled records for evaluation |
-| `engine/features.py` | Text preprocessing, train-fitted TF-IDF / pretrained sentence embeddings, keyword and sender cues |
+| `engine/features.py` | Text preprocessing, train-fitted TF-IDF / pretrained sentence embeddings, keyword/sender cues, and explicit references |
 | `engine/grouping.py` | Incremental grouping and flat/app/whole-history baselines |
 | `engine/metrics.py` | Pairwise precision/recall/F1, ARI, card reduction, cross-app rate, noise isolation |
 | `engine/evaluate.py` | Validation-only parameter search, test comparison, threshold sweep, ablations, error listing |
@@ -65,20 +65,22 @@ python -m engine.verify
 
 The dataset contains **1,497 notifications across 48 fictional people**: 1,236 training records, 198 validation records, and 63 test records. Seven histories span multiple dates; grouping continues across midnight within the same person. The older inspected held-out examples now serve as validation data. See [data/README.md](data/README.md) for source format, the review log, and limitations.
 
-The test set is new synthetic material, AI-authored and reviewed before parameter selection. It is not independently human-authored. Four ambiguous test messages are excluded from labeled-pair metrics but remain in the incoming stream. The table reports full-stream card counts for the other methods; the gold row refers only to the 59 scorable messages.
+The test set is synthetic material that was authored and reviewed before the previous parameter-selection run; it has since been inspected. It is not independently human-authored. Four ambiguous test messages are excluded from labeled-pair metrics but remain in the incoming stream. The table reports full-stream card counts for the other methods; the gold row refers only to the 59 scorable messages.
 
-| Test method | Precision | Recall | F1 | Full-stream cards |
+| Exploratory test method | Precision | Recall | F1 | Full-stream cards |
 | --- | ---: | ---: | ---: | ---: |
 | flat | 1.000 | 0.000 | 0.000 | 63 |
 | by_app | 0.244 | 0.244 | 0.244 | 33 |
-| tfidf | 0.364 | 0.098 | 0.154 | 54 |
-| minilm | 0.500 | 0.244 | 0.328 | 48 |
-| mpnet | 0.414 | 0.293 | 0.343 | 44 |
-| agglomerative | 0.577 | 0.366 | 0.448 | 41 |
+| tfidf | 1.000 | 0.756 | 0.861 | 43 |
+| minilm | 0.921 | 0.854 | 0.886 | 40 |
+| mpnet | 0.921 | 0.854 | 0.886 | 40 |
+| agglomerative | 0.683 | 0.683 | 0.683 | 39 |
 
 Flat-list precision is defined as 1 when no pairs are merged; it does not indicate useful grouping. The gold partition has 36 groups among 59 scorable messages; no unique complete gold partition is defined for ambiguous messages.
 
-These harder examples expose substantial missed links and wrong merges. The revised scores are not evidence that the grouping model improved. Settings were not adjusted in response to test performance. Future algorithm development should use training/validation data and a newly authored final test set for a fresh confirmatory evaluation.
+The grouping engine now checks explicit references and sparse content, and validation selects between average-group and best-member matching. MiniLM validation precision/recall/F1 changed from **0.853 / 0.410 / 0.554** to **0.852 / 0.683 / 0.758**. The previous engine is recorded in `results/engine_baseline.json`. This comparison includes revised parameter selection as well as the safeguards.
+
+The existing test set was inspected before this engine revision. The table is therefore an **exploratory comparison**, not a fresh final evaluation. Parameter selection uses validation only; no test scores enter the search. A new independently authored final test set is still required for a fresh confirmatory claim.
 
 By-app grouping is a simplified baseline; whole-stream agglomerative clustering sees the complete stream and is not a causal mobile implementation. No participant task-time, workload, or trust improvement has been demonstrated.
 

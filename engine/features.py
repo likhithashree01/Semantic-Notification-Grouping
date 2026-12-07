@@ -43,10 +43,10 @@ SENDER_DROP = set("""the of and team staff office recruiting prof dr mr ms mrs s
 center dept department program chairs services service""".split())
 
 
-def load_histories():
+def load_histories(splits=None):
     """Load every history (persona, split, records) from the data folder."""
     meta = json.loads((DATA / "histories.json").read_text())
-    return [{**m, "records": json.loads((DATA / "histories" / f"{m['history_id']}.json").read_text())} for m in meta]
+    return [{**m, "records": json.loads((DATA / "histories" / f"{m['history_id']}.json").read_text())} for m in meta if splits is None or m["split"] in splits]
 
 
 # ---- text ----
@@ -93,6 +93,43 @@ def people(r):
     mentions = {w.lower() for w in re.findall(r"\b[A-Z][a-z]{2,}\b", text)}
     mentions |= set(re.findall(r"@([a-z0-9_.]+)", text.lower()))
     return senders, mentions - STOP - GENERIC
+
+
+# Extract only visible references, never dataset IDs, proposed labels or persona text.
+CODE = re.compile(r"\b[A-Z]{1,8}-?\d{2,10}\b")
+NUMBERED_REFERENCE = re.compile(
+    r"\b(?:order|parcel|tracking|reservation|booking|ticket|repair|incident|work order)"
+    r"\s*(?:number|no\.?|#|:)?\s*([A-Z]{0,8}-?\d{2,10})\b", re.I
+)
+ASSIGNMENT = re.compile(r"\b(hw|homework|worksheet|quiz)\s*#?\s*(\d+|[a-z])\b", re.I)
+HIDDEN = re.compile(r"(?:preview (?:unavailable|hidden)|unlock to view|message (?:hidden|unavailable)|content unavailable)", re.I)
+
+
+def references(record):
+    """Conservative activity references; amounts, times and ordinary words aren't IDs.
+
+    A reference is not globally unique: matching still happens only inside one
+    person's history, within the configured inactivity window. Conflicting values
+    for the same reference type block a merge. Multi-reference messages abstain.
+    """
+    text = record["title"] + " " + record["body"]
+    result = {}
+    codes = {m.group().casefold() for m in CODE.finditer(text)}
+    codes.update(m[1].casefold() for m in NUMBERED_REFERENCE.finditer(text))
+    if codes:
+        result["reference"] = frozenset(codes)
+    for match in ASSIGNMENT.finditer(text):
+        kind = "homework" if match[1].casefold() in ("hw", "homework") else match[1].casefold()
+        result.setdefault(kind, set()).add(match[2].casefold())
+    return {kind: frozenset(values) for kind, values in result.items()}
+
+
+def groupable(record, refs):
+    """Abstain on missing/hidden content or multiple explicit candidate references."""
+    body = record["body"].strip()
+    if not body or HIDDEN.search(body) or any(len(values) > 1 for values in refs.values()):
+        return False
+    return any(char.isalnum() for char in body)
 
 
 class Idf:
@@ -173,6 +210,15 @@ class History:
                 (si, mi), (sj, mj) = self.ppl[i], self.ppl[j]
                 if (si & sj) or (si & mj) or (mi & sj):
                     self.P[i, j] = self.P[j, i] = 1.0
+        self.references = [references(r) for r in recs]
+        self.groupable = np.array([groupable(r, refs) for r, refs in zip(recs, self.references)], dtype=bool)
+        self.R = np.zeros((n, n), dtype=bool)  # shared explicit activity reference
+        self.C = np.zeros((n, n), dtype=bool)  # contradictory references of the same type
+        for i, left in enumerate(self.references):
+            for j, right in enumerate(self.references[:i]):
+                common = left.keys() & right.keys()
+                self.R[i, j] = self.R[j, i] = any(left[k] & right[k] for k in common)
+                self.C[i, j] = self.C[j, i] = any(not left[k] & right[k] for k in common)
         self.S = None  # text similarity; set per embedding method
 
     def set_embedding(self, X):

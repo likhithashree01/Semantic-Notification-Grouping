@@ -54,3 +54,5 @@ Counterbalance all four sequences, repeating equally:
 | 4 | Topic / person-10 | App / person-09 |
 
 Keep device, replay speed, instructions, and task wording consistent. The cross-app example shortcut is hidden in study mode. Gold topics and action answers are omitted from the browser payload; scoring uses `data/v1/histories/`. No study participants or outcome claims are supplied by the prototype.
+
+“Why grouped?” includes shared activity references when those supported a join. Saved study state is scoped to both dataset and grouping-configuration fingerprints, so an engine update starts a separate study session instead of restoring obsolete automatic group assignments.

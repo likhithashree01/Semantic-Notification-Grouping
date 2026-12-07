@@ -36,9 +36,10 @@
      "previous_ids": [
       "person-07-n001"
      ],
-     "score": 0.748703,
-     "threshold": 0.7,
-     "gap_hours": 0.916667
+     "score": 0.733425,
+     "threshold": 0.6,
+     "gap_hours": 0.916667,
+     "references": []
     }
    }
   },
@@ -148,9 +149,10 @@
      "previous_ids": [
       "person-07-n007"
      ],
-     "score": 0.96182,
-     "threshold": 0.7,
-     "gap_hours": 0.666667
+     "score": 1.067739,
+     "threshold": 0.6,
+     "gap_hours": 0.666667,
+     "references": []
     }
    }
   },
@@ -191,9 +193,23 @@
    "title": "Interview kit: Jordan Avery",
    "body": "Focus areas: product sense and stakeholder management.",
    "semantic": {
-    "group": "g9",
-    "group_title": null,
-    "why": null
+    "group": "g6",
+    "group_title": "Jordan Avery",
+    "why": {
+     "terms": [
+      "avery",
+      "jordan"
+     ],
+     "people": [],
+     "similarity": 0.56701,
+     "previous_ids": [
+      "person-07-n008"
+     ],
+     "score": 0.74201,
+     "threshold": 0.6,
+     "gap_hours": 1.5,
+     "references": []
+    }
    }
   },
   {
@@ -217,9 +233,10 @@
       "person-07-n007",
       "person-07-n009"
      ],
-     "score": 0.828984,
-     "threshold": 0.7,
-     "gap_hours": 1.833333
+     "score": 0.766965,
+     "threshold": 0.6,
+     "gap_hours": 1.833333,
+     "references": []
     }
    }
   },
@@ -232,7 +249,7 @@
    "title": "LinkedIn",
    "body": "You appeared in 23 searches this week",
    "semantic": {
-    "group": "g10",
+    "group": "g9",
     "group_title": null,
     "why": null
    }
@@ -246,7 +263,7 @@
    "title": "Newsday",
    "body": "LIRR delays expected this weekend for track work",
    "semantic": {
-    "group": "g11",
+    "group": "g10",
     "group_title": null,
     "why": null
    }
@@ -260,7 +277,7 @@
    "title": "Bib pickup info",
    "body": "Pick up your bib Dec 11–12 at the Expo Center.",
    "semantic": {
-    "group": "g12",
+    "group": "g11",
     "group_title": null,
     "why": null
    }
@@ -287,9 +304,10 @@
      "previous_ids": [
       "person-07-n006"
      ],
-     "score": 0.886078,
-     "threshold": 0.7,
-     "gap_hours": 4.583333
+     "score": 1.00969,
+     "threshold": 0.6,
+     "gap_hours": 4.583333,
+     "references": []
     }
    }
   },
@@ -302,7 +320,7 @@
    "title": "Your Q1 marketing roadmap template",
    "body": "Plan your best quarter yet.",
    "semantic": {
-    "group": "g13",
+    "group": "g12",
     "group_title": null,
     "why": null
    }
@@ -329,9 +347,10 @@
       "person-07-n009",
       "person-07-n013"
      ],
-     "score": 0.824897,
-     "threshold": 0.7,
-     "gap_hours": 2.25
+     "score": 0.753672,
+     "threshold": 0.6,
+     "gap_hours": 2.25,
+     "references": []
     }
    }
   },
@@ -344,7 +363,7 @@
    "title": "AP News",
    "body": "Storm system brings heavy rain to the Northeast through Friday",
    "semantic": {
-    "group": "g14",
+    "group": "g13",
     "group_title": null,
     "why": null
    }
@@ -358,7 +377,7 @@
    "title": "Roadmap review",
    "body": "Thu 2:00 – 3:30 PM · Atlas room",
    "semantic": {
-    "group": "g15",
+    "group": "g14",
     "group_title": null,
     "why": null
    }
@@ -386,9 +405,10 @@
      "previous_ids": [
       "person-07-n010"
      ],
-     "score": 0.821223,
-     "threshold": 0.7,
-     "gap_hours": 4.25
+     "score": 0.95039,
+     "threshold": 0.6,
+     "gap_hours": 4.25,
+     "references": []
     }
    }
   },
@@ -412,9 +432,10 @@
      "previous_ids": [
       "person-07-n003"
      ],
-     "score": 0.789211,
-     "threshold": 0.7,
-     "gap_hours": 7.166667
+     "score": 0.797728,
+     "threshold": 0.6,
+     "gap_hours": 7.166667,
+     "references": []
     }
    }
   },
@@ -427,9 +448,25 @@
    "title": "Outage credit",
    "body": "A $5.00 credit has been applied for today's outage.",
    "semantic": {
-    "group": "g16",
-    "group_title": null,
-    "why": null
+    "group": "g1",
+    "group_title": "Outage area",
+    "why": {
+     "terms": [
+      "outage"
+     ],
+     "people": [
+      "optimum"
+     ],
+     "similarity": 0.281586,
+     "previous_ids": [
+      "person-07-n003",
+      "person-07-n023"
+     ],
+     "score": 0.844686,
+     "threshold": 0.6,
+     "gap_hours": 0.083333,
+     "references": []
+    }
    }
   },
   {
@@ -441,9 +478,23 @@
    "title": "Interview: J. Avery",
    "body": "3:00 – 3:45 PM · Atlas room",
    "semantic": {
-    "group": "g17",
-    "group_title": null,
-    "why": null
+    "group": "g14",
+    "group_title": "Atlas room",
+    "why": {
+     "terms": [
+      "atla",
+      "room"
+     ],
+     "people": [],
+     "similarity": 0.686645,
+     "previous_ids": [
+      "person-07-n021"
+     ],
+     "score": 0.870197,
+     "threshold": 0.6,
+     "gap_hours": 0.833333,
+     "references": []
+    }
    }
   },
   {
@@ -455,7 +506,7 @@
    "title": "Axios",
    "body": "Fintech hiring rebounds in Q4",
    "semantic": {
-    "group": "g18",
+    "group": "g15",
     "group_title": null,
     "why": null
    }
@@ -469,9 +520,27 @@
    "title": "Google Forms",
    "body": "Reminder: \"Product Offsite 2026\" form closes tomorrow",
    "semantic": {
-    "group": "g19",
-    "group_title": null,
-    "why": null
+    "group": "g5",
+    "group_title": "Bets offsite",
+    "why": {
+     "terms": [
+      "close",
+      "form",
+      "offsite"
+     ],
+     "people": [],
+     "similarity": 0.404017,
+     "previous_ids": [
+      "person-07-n007",
+      "person-07-n009",
+      "person-07-n013",
+      "person-07-n019"
+     ],
+     "score": 0.702718,
+     "threshold": 0.6,
+     "gap_hours": 2.25,
+     "references": []
+    }
    }
   },
   {
@@ -483,9 +552,24 @@
    "title": "Greenhouse",
    "body": "Scorecard due for Jordan Avery",
    "semantic": {
-    "group": "g20",
-    "group_title": null,
-    "why": null
+    "group": "g6",
+    "group_title": "Jordan Avery",
+    "why": {
+     "terms": [
+      "avery",
+      "jordan"
+     ],
+     "people": [],
+     "similarity": 0.611025,
+     "previous_ids": [
+      "person-07-n008",
+      "person-07-n012"
+     ],
+     "score": 0.776494,
+     "threshold": 0.6,
+     "gap_hours": 5.5,
+     "references": []
+    }
    }
   },
   {
@@ -513,9 +597,10 @@
       "person-07-n010",
       "person-07-n022"
      ],
-     "score": 0.704517,
-     "threshold": 0.7,
-     "gap_hours": 2.166667
+     "score": 1.007834,
+     "threshold": 0.6,
+     "gap_hours": 2.166667,
+     "references": []
     }
    }
   },
@@ -528,7 +613,7 @@
    "title": "Screen Time",
    "body": "Your screen time was down 36% last week, averaging 4h 12m a day.",
    "semantic": {
-    "group": "g21",
+    "group": "g16",
     "group_title": null,
     "why": null
    }
@@ -542,7 +627,7 @@
    "title": "DM",
    "body": "eng estimate for bill-pay is ~6 sprints fyi",
    "semantic": {
-    "group": "g22",
+    "group": "g17",
     "group_title": null,
     "why": null
    }
@@ -556,7 +641,7 @@
    "title": "Chase",
    "body": "Your one-time code is 309552. Don't share it with anyone.",
    "semantic": {
-    "group": "g23",
+    "group": "g18",
     "group_title": null,
     "why": null
    }
@@ -570,7 +655,7 @@
    "title": "DM",
    "body": "how was Jordan? leaning hire?",
    "semantic": {
-    "group": "g24",
+    "group": "g19",
     "group_title": null,
     "why": null
    }
@@ -584,7 +669,7 @@
    "title": "Run club",
    "body": "long run sat 7am prospect park?",
    "semantic": {
-    "group": "g25",
+    "group": "g20",
     "group_title": null,
     "why": null
    }
@@ -598,7 +683,7 @@
    "title": "Uber Eats",
    "body": "Hungry? Get $10 off your next order",
    "semantic": {
-    "group": "g26",
+    "group": "g21",
     "group_title": null,
     "why": null
    }
@@ -612,7 +697,7 @@
    "title": "Running shoe sale",
    "body": "Pegasus 42 now 25% off.",
    "semantic": {
-    "group": "g27",
+    "group": "g22",
     "group_title": null,
     "why": null
    }

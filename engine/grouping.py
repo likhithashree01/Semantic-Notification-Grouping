@@ -27,11 +27,17 @@ class Params:
     close_h: float = 6.0  # hours of silence before a group closes
     link: str = "avg"     # "avg": compare with the group average; "max": with the best-matching member
 
+    safeguards: bool = False  # enable content/reference checks (False reproduces baseline)
+    reference_bonus: float = 0.5
+    min_text: float = 0.25
+
     def __post_init__(self):
         if self.link not in ("avg", "max"):
             raise ValueError("link must be avg or max")
-        if not all(np.isfinite(v) for v in (self.tau, self.alpha, self.beta, self.gamma, self.delta, self.close_h)):
+        if not all(np.isfinite(v) for v in (self.tau, self.alpha, self.beta, self.gamma, self.delta, self.close_h, self.reference_bonus, self.min_text)):
             raise ValueError("Grouping parameters must be finite")
+        if type(self.safeguards) is not bool or not 0 <= self.min_text <= 1 or self.reference_bonus < 0:
+            raise ValueError("Invalid content/reference safeguards")
         if self.close_h < 0 or min(self.alpha, self.beta, self.gamma, self.delta) < 0:
             raise ValueError("Weights and group lifetime must be nonnegative")
 
@@ -39,40 +45,69 @@ class Params:
         return asdict(self)
 
 
+def candidate_scores(history, i, membership, sqnorm, last, p):
+    """One scoring implementation shared by grouping and exported explanations.
+
+    membership contains only earlier arrivals. Each row represents one group.
+    """
+    S, E, P = history.S, history.E, history.P
+    gap = history.t[i] - last
+    if p.link == "avg":
+        cosine = (membership @ S[i]) / np.sqrt(np.maximum(sqnorm, 1e-9))
+        scores = p.alpha * cosine
+        if p.beta:
+            scores += p.beta * np.where(membership, E[i], 0).max(1)
+        if p.gamma:
+            scores += p.gamma * np.where(membership, P[i], 0).max(1)
+    else:
+        pair = p.alpha * S[i] + p.beta * E[i] + p.gamma * P[i]
+        scores = np.where(membership, pair, -np.inf).max(1)
+    scores = scores - p.delta * np.minimum(gap / 6, 1)
+    allowed = gap <= p.close_h
+    if p.safeguards:
+        shared = (membership & history.R[i]).any(1)
+        conflicts = (membership & history.C[i]).any(1)
+        text_support = np.where(membership, S[i], -np.inf).max(1)
+        allowed &= history.groupable[i] & ~conflicts
+        allowed &= (membership & history.groupable).any(1)
+        allowed &= shared | (text_support >= p.min_text)
+        scores += p.reference_bonus * shared
+    return np.where(allowed, scores, -np.inf)
+
+
+def score_members(history, i, members, p):
+    """Score one proposed join, using past members only."""
+    if not members or any(j < 0 or j >= i for j in members):
+        raise ValueError("A join requires earlier notification indices")
+    membership = np.zeros((1, history.n), dtype=bool)
+    membership[0, members] = True
+    sqnorm = np.array([history.S[np.ix_(members, members)].sum()])
+    last = np.array([history.t[max(members)]])
+    return float(candidate_scores(history, i, membership, sqnorm, last, p)[0])
+
+
 def online(history, p):
-    """Our system. Returns a group number for each notification."""
-    n, S, E, P, t = history.n, history.S, history.E, history.P, history.t
-    member = np.zeros((n, n), bool)  # member[g, i] = notification i is in group g
-    sqnorm = np.zeros(n)              # |sum of member embeddings|^2, for the group average
-    last = np.zeros(n)                # time of each group's newest item
-    labels = np.empty(n, int)
-    ng = 0                            # number of groups so far
+    """Assign groups causally; abstention creates a separate, preserved notification."""
+    n = history.n
+    if n and history.S is None:
+        raise ValueError("Set notification embeddings before grouping")
+    member = np.zeros((n, n), dtype=bool)
+    sqnorm = np.zeros(n)
+    last = np.zeros(n)
+    labels = np.empty(n, dtype=int)
+    ng = 0
     for i in range(n):
         best = -1
         if ng:
-            m = member[:ng]
-            dt = t[i] - last[:ng]
-            if p.link == "avg":
-                cos = (m @ S[i]) / np.sqrt(np.maximum(sqnorm[:ng], 1e-9))  # similarity to group average
-                s = p.alpha * cos
-                if p.beta:
-                    s = s + p.beta * np.where(m, E[i], 0).max(1)
-                if p.gamma:
-                    s = s + p.gamma * np.where(m, P[i], 0).max(1)
-            else:  # score against each member, keep the best member
-                pair = p.alpha * S[i] + p.beta * E[i] + p.gamma * P[i]
-                s = np.where(m, pair, -np.inf).max(1)
-            if p.delta:
-                s = s - p.delta * np.minimum(dt / 6, 1)
-            s[dt > p.close_h] = -np.inf  # closed groups
-            g = int(np.argmax(s))
-            if s[g] >= p.tau:
+            scores = candidate_scores(history, i, member[:ng], sqnorm[:ng], last[:ng], p)
+            g = int(np.argmax(scores))
+            if scores[g] >= p.tau:
                 best = g
-        if best < 0:  # start a new group
+        if best < 0:
             best, ng = ng, ng + 1
-        sqnorm[best] += 2 * S[i, member[best]].sum() + S[i, i]
+        sqnorm[best] += 2 * history.S[i, member[best]].sum() + history.S[i, i]
         member[best, i] = True
-        last[best] = t[i]
+        last[best] = history.t[i]
         labels[i] = best
     return labels
 

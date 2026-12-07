@@ -83,9 +83,22 @@
    "title": "FAFSA is open",
    "body": "Submit your 2027–28 FAFSA. Some schools have early deadlines.",
    "semantic": {
-    "group": "g5",
-    "group_title": null,
-    "why": null
+    "group": "g2",
+    "group_title": "Deadlines",
+    "why": {
+     "terms": [
+      "deadline"
+     ],
+     "people": [],
+     "similarity": 0.562771,
+     "previous_ids": [
+      "person-18-n003"
+     ],
+     "score": 0.637954,
+     "threshold": 0.6,
+     "gap_hours": 2.0,
+     "references": []
+    }
    }
   },
   {
@@ -97,7 +110,7 @@
    "title": "Bri (Bean There)",
    "body": "can you work fri 4–8 instead of sat? I'm short",
    "semantic": {
-    "group": "g6",
+    "group": "g5",
     "group_title": null,
     "why": null
    }
@@ -111,7 +124,7 @@
    "title": "Bri (Bean There)",
    "body": "saturday is the game right? lmk",
    "semantic": {
-    "group": "g6",
+    "group": "g5",
     "group_title": "Bri Bean",
     "why": {
      "terms": [
@@ -128,9 +141,10 @@
      "previous_ids": [
       "person-18-n007"
      ],
-     "score": 1.037811,
-     "threshold": 0.7,
-     "gap_hours": 0.25
+     "score": 1.233645,
+     "threshold": 0.6,
+     "gap_hours": 0.25,
+     "references": []
     }
    }
   },
@@ -143,7 +157,7 @@
    "title": "Instagram",
    "body": "lincolnhs.seniors posted \"winter formal theme vote\"",
    "semantic": {
-    "group": "g7",
+    "group": "g6",
     "group_title": null,
     "why": null
    }
@@ -157,7 +171,7 @@
    "title": "Varsity Hoops 🏀",
    "body": "bus for saturday leaves 9am sharp, don't be late",
    "semantic": {
-    "group": "g8",
+    "group": "g7",
     "group_title": null,
     "why": null
    }
@@ -171,7 +185,7 @@
    "title": "Formal Committee",
    "body": "DJ quote is $600, is that in budget?",
    "semantic": {
-    "group": "g9",
+    "group": "g8",
     "group_title": null,
     "why": null
    }
@@ -185,7 +199,7 @@
    "title": "Rec letter submitted",
    "body": "I sent my letter to all 6 schools. Good luck!",
    "semantic": {
-    "group": "g10",
+    "group": "g9",
     "group_title": null,
     "why": null
    }
@@ -199,7 +213,7 @@
    "title": "apchem squad",
    "body": "does anyone understand le chatelier 😭",
    "semantic": {
-    "group": "g11",
+    "group": "g10",
     "group_title": null,
     "why": null
    }
@@ -213,7 +227,7 @@
    "title": "apchem squad",
    "body": "watch the crash course vid, it helps",
    "semantic": {
-    "group": "g11",
+    "group": "g10",
     "group_title": "Apchem squad",
     "why": {
      "terms": [
@@ -227,9 +241,10 @@
      "previous_ids": [
       "person-18-n013"
      ],
-     "score": 0.948937,
-     "threshold": 0.7,
-     "gap_hours": 0.166667
+     "score": 1.146159,
+     "threshold": 0.6,
+     "gap_hours": 0.166667,
+     "references": []
     }
    }
   },
@@ -242,9 +257,23 @@
    "title": "Ace your chemistry test",
    "body": "Get step-by-step help.",
    "semantic": {
-    "group": "g12",
-    "group_title": null,
-    "why": null
+    "group": "g1",
+    "group_title": "Test",
+    "why": {
+     "terms": [
+      "chemistry",
+      "test"
+     ],
+     "people": [],
+     "similarity": 0.547865,
+     "previous_ids": [
+      "person-18-n002"
+     ],
+     "score": 0.647865,
+     "threshold": 0.6,
+     "gap_hours": 7.5,
+     "references": []
+    }
    }
   },
   {
@@ -256,7 +285,7 @@
    "title": "Formal Committee",
    "body": "vote on the theme by fri!! 🎆",
    "semantic": {
-    "group": "g9",
+    "group": "g8",
     "group_title": "Formal Committee",
     "why": {
      "terms": [
@@ -271,9 +300,10 @@
      "previous_ids": [
       "person-18-n011"
      ],
-     "score": 0.789654,
-     "threshold": 0.7,
-     "gap_hours": 2.25
+     "score": 0.952154,
+     "threshold": 0.6,
+     "gap_hours": 2.25,
+     "references": []
     }
    }
   },
@@ -286,7 +316,7 @@
    "title": "Practice",
    "body": "3:30 PM · Gym",
    "semantic": {
-    "group": "g13",
+    "group": "g11",
     "group_title": null,
     "why": null
    }
@@ -300,7 +330,7 @@
    "title": "Mom",
    "body": "did you finish the UMich essay? dad wants to read it",
    "semantic": {
-    "group": "g14",
+    "group": "g12",
     "group_title": null,
     "why": null
    }
@@ -314,7 +344,7 @@
    "title": "Dad",
    "body": "I'll do the fafsa with you sunday, need my tax stuff",
    "semantic": {
-    "group": "g15",
+    "group": "g13",
     "group_title": null,
     "why": null
    }
@@ -328,7 +358,7 @@
    "title": "Varsity Hoops 🏀",
    "body": "who's got the jersey order form? need it by fri",
    "semantic": {
-    "group": "g8",
+    "group": "g7",
     "group_title": "Varsity Hoops",
     "why": {
      "terms": [
@@ -342,9 +372,10 @@
      "previous_ids": [
       "person-18-n010"
      ],
-     "score": 0.934899,
-     "threshold": 0.7,
-     "gap_hours": 5.833333
+     "score": 1.037677,
+     "threshold": 0.6,
+     "gap_hours": 5.833333,
+     "references": []
     }
    }
   },
@@ -357,7 +388,7 @@
    "title": "Varsity Hoops 🏀",
    "body": "good practice today; the scrimmage video is in the team folder",
    "semantic": {
-    "group": "g8",
+    "group": "g7",
     "group_title": "Varsity Hoops",
     "why": {
      "terms": [
@@ -374,9 +405,10 @@
       "person-18-n010",
       "person-18-n020"
      ],
-     "score": 1.05584,
-     "threshold": 0.7,
-     "gap_hours": 0.166667
+     "score": 1.18769,
+     "threshold": 0.6,
+     "gap_hours": 0.166667,
+     "references": []
     }
    }
   },
@@ -389,9 +421,24 @@
    "title": "Google Forms",
    "body": "84 responses to \"Winter Formal Theme\"",
    "semantic": {
-    "group": "g16",
-    "group_title": null,
-    "why": null
+    "group": "g6",
+    "group_title": "Formal theme",
+    "why": {
+     "terms": [
+      "formal",
+      "theme",
+      "winter"
+     ],
+     "people": [],
+     "similarity": 0.575424,
+     "previous_ids": [
+      "person-18-n009"
+     ],
+     "score": 0.675424,
+     "threshold": 0.6,
+     "gap_hours": 7.5,
+     "references": []
+    }
    }
   },
   {
@@ -403,7 +450,7 @@
    "title": "Google Docs",
    "body": "Mom commented on \"UMich supplement\": \"love this paragraph!\"",
    "semantic": {
-    "group": "g14",
+    "group": "g12",
     "group_title": "UMich",
     "why": {
      "terms": [
@@ -417,9 +464,10 @@
      "previous_ids": [
       "person-18-n018"
      ],
-     "score": 0.967173,
-     "threshold": 0.7,
-     "gap_hours": 2.833333
+     "score": 1.119951,
+     "threshold": 0.6,
+     "gap_hours": 2.833333,
+     "references": []
     }
    }
   },
@@ -432,9 +480,22 @@
    "title": "Homebase",
    "body": "Shift swap approved: Fri 4–8 PM",
    "semantic": {
-    "group": "g17",
-    "group_title": null,
-    "why": null
+    "group": "g4",
+    "group_title": "Shifts",
+    "why": {
+     "terms": [
+      "shift"
+     ],
+     "people": [],
+     "similarity": 0.665147,
+     "previous_ids": [
+      "person-18-n005"
+     ],
+     "score": 0.657738,
+     "threshold": 0.6,
+     "gap_hours": 11.083333,
+     "references": []
+    }
    }
   },
   {
@@ -446,7 +507,7 @@
    "title": "TikTok",
    "body": "collegeadvice posted: \"how to write your essay\"",
    "semantic": {
-    "group": "g18",
+    "group": "g14",
     "group_title": null,
     "why": null
    }
@@ -460,7 +521,7 @@
    "title": "Application received",
    "body": "We received your application for Fall 2027.",
    "semantic": {
-    "group": "g19",
+    "group": "g15",
     "group_title": null,
     "why": null
    }
@@ -474,7 +535,7 @@
    "title": "College",
    "body": "FAFSA w/ dad Sunday",
    "semantic": {
-    "group": "g15",
+    "group": "g13",
     "group_title": "Fafsa",
     "why": {
      "terms": [
@@ -486,9 +547,10 @@
      "previous_ids": [
       "person-18-n019"
      ],
-     "score": 0.731017,
-     "threshold": 0.7,
-     "gap_hours": 4.166667
+     "score": 0.861572,
+     "threshold": 0.6,
+     "gap_hours": 4.166667,
+     "references": []
     }
    }
   },
@@ -501,7 +563,7 @@
    "title": "apchem squad",
    "body": "tyler u coming to study at 7 tmrw?",
    "semantic": {
-    "group": "g11",
+    "group": "g10",
     "group_title": "Apchem squad",
     "why": {
      "terms": [
@@ -517,9 +579,10 @@
       "person-18-n013",
       "person-18-n014"
      ],
-     "score": 1.017702,
-     "threshold": 0.7,
-     "gap_hours": 7.666667
+     "score": 1.062476,
+     "threshold": 0.6,
+     "gap_hours": 7.666667,
+     "references": []
     }
    }
   }

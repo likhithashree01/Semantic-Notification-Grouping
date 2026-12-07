@@ -82,9 +82,10 @@
      "previous_ids": [
       "person-38-n001"
      ],
-     "score": 0.841306,
-     "threshold": 0.7,
-     "gap_hours": 1.75
+     "score": 0.924375,
+     "threshold": 0.6,
+     "gap_hours": 1.75,
+     "references": []
     }
    }
   },
@@ -111,9 +112,24 @@
    "title": "Order confirmed",
    "body": "100 doses flu vaccine · delivery Fri.",
    "semantic": {
-    "group": "g5",
-    "group_title": null,
-    "why": null
+    "group": "g0",
+    "group_title": "Flu doses",
+    "why": {
+     "terms": [
+      "dose",
+      "flu"
+     ],
+     "people": [],
+     "similarity": 0.598204,
+     "previous_ids": [
+      "person-38-n001",
+      "person-38-n005"
+     ],
+     "score": 0.623009,
+     "threshold": 0.6,
+     "gap_hours": 1.75,
+     "references": []
+    }
    }
   },
   {
@@ -125,7 +141,7 @@
    "title": "媽媽",
    "body": "你們幾號到台北?",
    "semantic": {
-    "group": "g6",
+    "group": "g5",
     "group_title": null,
     "why": null
    }
@@ -139,9 +155,22 @@
    "title": "athenaOne",
    "body": "Lab results ready for review: 6 patients",
    "semantic": {
-    "group": "g7",
-    "group_title": null,
-    "why": null
+    "group": "g1",
+    "group_title": "Patient",
+    "why": {
+     "terms": [
+      "patient"
+     ],
+     "people": [],
+     "similarity": 0.685647,
+     "previous_ids": [
+      "person-38-n002"
+     ],
+     "score": 0.727678,
+     "threshold": 0.6,
+     "gap_hours": 4.5,
+     "references": []
+    }
    }
   },
   {
@@ -153,7 +182,7 @@
    "title": "Uber Eats",
    "body": "Hungry? Get $10 off your next order",
    "semantic": {
-    "group": "g8",
+    "group": "g6",
     "group_title": null,
     "why": null
    }
@@ -167,7 +196,7 @@
    "title": "Booking confirmed",
    "body": "Dec 23 · JFK → TPE · 2 passengers",
    "semantic": {
-    "group": "g9",
+    "group": "g7",
     "group_title": null,
     "why": null
    }
@@ -181,7 +210,7 @@
    "title": "Software Update",
    "body": "iOS 27.1 is available. Install tonight?",
    "semantic": {
-    "group": "g10",
+    "group": "g8",
     "group_title": null,
     "why": null
    }
@@ -195,7 +224,7 @@
    "title": "媽媽",
    "body": "Dec 25 morning! 😊",
    "semantic": {
-    "group": "g6",
+    "group": "g5",
     "group_title": "媽媽",
     "why": {
      "terms": [],
@@ -206,9 +235,10 @@
      "previous_ids": [
       "person-38-n008"
      ],
-     "score": 0.908171,
-     "threshold": 0.7,
-     "gap_hours": 1.666667
+     "score": 0.880394,
+     "threshold": 0.6,
+     "gap_hours": 1.666667,
+     "references": []
     }
    }
   },
@@ -221,7 +251,7 @@
    "title": "Holiday violin music",
    "body": "Shop new arrivals.",
    "semantic": {
-    "group": "g11",
+    "group": "g9",
     "group_title": null,
     "why": null
    }
@@ -235,7 +265,7 @@
    "title": "Newsday",
    "body": "LIRR delays expected this weekend for track work",
    "semantic": {
-    "group": "g12",
+    "group": "g10",
     "group_title": null,
     "why": null
    }
@@ -249,7 +279,7 @@
    "title": "Webinar registered",
    "body": "Pediatric asthma update · Dec 22, 7 PM.",
    "semantic": {
-    "group": "g13",
+    "group": "g11",
     "group_title": null,
     "why": null
    }
@@ -263,9 +293,23 @@
    "title": "Asthma CE webinar",
    "body": "Tue Dec 22 · 7:00 PM",
    "semantic": {
-    "group": "g14",
-    "group_title": null,
-    "why": null
+    "group": "g11",
+    "group_title": "Webinar asthma",
+    "why": {
+     "terms": [
+      "asthma",
+      "webinar"
+     ],
+     "people": [],
+     "similarity": 0.683382,
+     "previous_ids": [
+      "person-38-n016"
+     ],
+     "score": 0.881993,
+     "threshold": 0.6,
+     "gap_hours": 0.083333,
+     "references": []
+    }
    }
   },
   {
@@ -291,9 +335,10 @@
      "previous_ids": [
       "person-38-n004"
      ],
-     "score": 0.911669,
-     "threshold": 0.7,
-     "gap_hours": 6.5
+     "score": 1.011669,
+     "threshold": 0.6,
+     "gap_hours": 6.5,
+     "references": []
     }
    }
   },
@@ -321,9 +366,10 @@
       "person-38-n004",
       "person-38-n018"
      ],
-     "score": 0.959739,
-     "threshold": 0.7,
-     "gap_hours": 0.25
+     "score": 1.00682,
+     "threshold": 0.6,
+     "gap_hours": 0.25,
+     "references": []
     }
    }
   },
@@ -336,7 +382,7 @@
    "title": "TikTok",
    "body": "nyc.eats posted a new video",
    "semantic": {
-    "group": "g15",
+    "group": "g12",
     "group_title": null,
     "why": null
    }
@@ -351,7 +397,7 @@
    "body": "doses arrived early 🙌",
    "semantic": {
     "group": "g0",
-    "group_title": "Westside doses",
+    "group_title": "Doses Westside",
     "why": {
      "terms": [
       "clinic",
@@ -363,14 +409,16 @@
       "rosa",
       "westside clinic"
      ],
-     "similarity": 0.717724,
+     "similarity": 0.676148,
      "previous_ids": [
       "person-38-n001",
-      "person-38-n005"
+      "person-38-n005",
+      "person-38-n007"
      ],
-     "score": 1.117724,
-     "threshold": 0.7,
-     "gap_hours": 7.25
+     "score": 1.277261,
+     "threshold": 0.6,
+     "gap_hours": 5.5,
+     "references": []
     }
    }
   },
@@ -383,7 +431,7 @@
    "title": "Screen Time",
    "body": "Your screen time was down 15% last week, averaging 4h 12m a day.",
    "semantic": {
-    "group": "g16",
+    "group": "g13",
     "group_title": null,
     "why": null
    }
@@ -397,7 +445,7 @@
    "title": "athenaOne",
    "body": "3 refill requests waiting for approval",
    "semantic": {
-    "group": "g17",
+    "group": "g14",
     "group_title": null,
     "why": null
    }
@@ -411,7 +459,7 @@
    "title": "Chase Fraud Alert",
    "body": "Did you make a $54.73 purchase at SHELL OIL? Reply YES or NO.",
    "semantic": {
-    "group": "g18",
+    "group": "g15",
     "group_title": null,
     "why": null
    }
@@ -425,7 +473,7 @@
    "title": "Target",
    "body": "Circle Week starts now: up to 40% off home essentials",
    "semantic": {
-    "group": "g19",
+    "group": "g16",
     "group_title": null,
     "why": null
    }
@@ -439,7 +487,7 @@
    "title": "Chase",
    "body": "Your one-time code is 155288. Don't share it with anyone.",
    "semantic": {
-    "group": "g20",
+    "group": "g17",
     "group_title": null,
     "why": null
    }
@@ -453,7 +501,7 @@
    "title": "Spotify",
    "body": "Try Premium Family free for 1 month",
    "semantic": {
-    "group": "g21",
+    "group": "g18",
     "group_title": null,
     "why": null
    }
@@ -467,7 +515,7 @@
    "title": "Seat selection open",
    "body": "Choose your seats for Dec 23.",
    "semantic": {
-    "group": "g9",
+    "group": "g7",
     "group_title": "Booking confirmed",
     "why": {
      "terms": [],
@@ -479,9 +527,10 @@
      "previous_ids": [
       "person-38-n011"
      ],
-     "score": 0.867739,
-     "threshold": 0.7,
-     "gap_hours": 6.5
+     "score": 0.767739,
+     "threshold": 0.6,
+     "gap_hours": 6.5,
+     "references": []
     }
    }
   },
@@ -511,9 +560,10 @@
       "person-38-n018",
       "person-38-n019"
      ],
-     "score": 0.727939,
-     "threshold": 0.7,
-     "gap_hours": 4.25
+     "score": 0.836115,
+     "threshold": 0.6,
+     "gap_hours": 4.25,
+     "references": []
     }
    }
   },
@@ -526,7 +576,7 @@
    "title": "Asia trips from $799",
    "body": "Book now.",
    "semantic": {
-    "group": "g22",
+    "group": "g19",
     "group_title": null,
     "why": null
    }

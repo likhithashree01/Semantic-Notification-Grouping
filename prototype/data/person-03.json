@@ -69,9 +69,22 @@
    "title": "Thanksgiving dining hours",
    "body": "Dining halls close at 2 PM on Wednesday.",
    "semantic": {
-    "group": "g4",
-    "group_title": null,
-    "why": null
+    "group": "g3",
+    "group_title": "Work order #55812 received",
+    "why": {
+     "terms": [],
+     "people": [
+      "campus"
+     ],
+     "similarity": 0.254142,
+     "previous_ids": [
+      "person-03-n004"
+     ],
+     "score": 0.647197,
+     "threshold": 0.6,
+     "gap_hours": 0.416667,
+     "references": []
+    }
    }
   },
   {
@@ -83,7 +96,7 @@
    "title": "hacksbu-org",
    "body": "room booking for the Union ballroom went through 🙌",
    "semantic": {
-    "group": "g5",
+    "group": "g4",
     "group_title": null,
     "why": null
    }
@@ -97,7 +110,7 @@
    "title": "Shift schedule week of 11/16",
    "body": "Your shifts: Mon 2–6, Thu 10–2.",
    "semantic": {
-    "group": "g6",
+    "group": "g5",
     "group_title": null,
     "why": null
    }
@@ -111,7 +124,7 @@
    "title": "Spring budget requests open",
    "body": "Clubs must submit budget requests by Nov 20.",
    "semantic": {
-    "group": "g7",
+    "group": "g6",
     "group_title": null,
     "why": null
    }
@@ -125,9 +138,23 @@
    "title": "#robotics-officers",
    "body": "I can draft the budget request if you send me last year's numbers",
    "semantic": {
-    "group": "g8",
-    "group_title": null,
-    "why": null
+    "group": "g6",
+    "group_title": "Budget requests",
+    "why": {
+     "terms": [
+      "budget",
+      "request"
+     ],
+     "people": [],
+     "similarity": 0.453725,
+     "previous_ids": [
+      "person-03-n008"
+     ],
+     "score": 0.62706,
+     "threshold": 0.6,
+     "gap_hours": 0.583333,
+     "references": []
+    }
    }
   },
   {
@@ -139,7 +166,7 @@
    "title": "Spring break 🌴",
    "body": "ok so the airbnb in miami is $180 each, is that in everyone's budget?",
    "semantic": {
-    "group": "g9",
+    "group": "g7",
     "group_title": null,
     "why": null
    }
@@ -153,7 +180,7 @@
    "title": "Spring break 🌴",
    "body": "that's fine for me",
    "semantic": {
-    "group": "g9",
+    "group": "g7",
     "group_title": "Spring break",
     "why": {
      "terms": [
@@ -167,9 +194,10 @@
      "previous_ids": [
       "person-03-n010"
      ],
-     "score": 0.730895,
-     "threshold": 0.7,
-     "gap_hours": 0.3
+     "score": 0.925895,
+     "threshold": 0.6,
+     "gap_hours": 0.3,
+     "references": []
     }
    }
   },
@@ -182,7 +210,7 @@
    "title": "hacksbu-org",
    "body": "need a head count for pizza by Friday",
    "semantic": {
-    "group": "g5",
+    "group": "g4",
     "group_title": "Hacksbu-org",
     "why": {
      "terms": [
@@ -195,9 +223,10 @@
      "previous_ids": [
       "person-03-n006"
      ],
-     "score": 0.967263,
-     "threshold": 0.7,
-     "gap_hours": 1.633333
+     "score": 1.052277,
+     "threshold": 0.6,
+     "gap_hours": 1.633333,
+     "references": []
     }
    }
   },
@@ -210,7 +239,7 @@
    "title": "Chem lab partners",
    "body": "did anyone save the titration data??",
    "semantic": {
-    "group": "g10",
+    "group": "g8",
     "group_title": null,
     "why": null
    }
@@ -224,7 +253,7 @@
    "title": "Chem lab partners",
    "body": "yeah it's in the drive, sheet 2",
    "semantic": {
-    "group": "g10",
+    "group": "g8",
     "group_title": "Chem partners",
     "why": {
      "terms": [
@@ -239,9 +268,10 @@
      "previous_ids": [
       "person-03-n013"
      ],
-     "score": 1.004148,
-     "threshold": 0.7,
-     "gap_hours": 0.083333
+     "score": 1.202759,
+     "threshold": 0.6,
+     "gap_hours": 0.083333,
+     "references": []
     }
    }
   },
@@ -254,7 +284,7 @@
    "title": "#library-students",
    "body": "can anyone cover my sat 10–2? I'll take your thursday",
    "semantic": {
-    "group": "g11",
+    "group": "g9",
     "group_title": null,
     "why": null
    }
@@ -268,7 +298,7 @@
    "title": "Google Forms",
    "body": "18 new responses to \"HackSBU 2026 Registration\"",
    "semantic": {
-    "group": "g12",
+    "group": "g10",
     "group_title": null,
     "why": null
    }
@@ -282,7 +312,7 @@
    "title": "Ethan",
    "body": "you still need a ride home for thanksgiving? leaving tues 3pm",
    "semantic": {
-    "group": "g13",
+    "group": "g11",
     "group_title": null,
     "why": null
    }
@@ -296,7 +326,7 @@
    "title": "Ethan",
    "body": "gas split 3 ways ~$25",
    "semantic": {
-    "group": "g13",
+    "group": "g11",
     "group_title": "Ethan",
     "why": {
      "terms": [
@@ -310,9 +340,10 @@
      "previous_ids": [
       "person-03-n017"
      ],
-     "score": 0.785537,
-     "threshold": 0.7,
-     "gap_hours": 0.2
+     "score": 0.894439,
+     "threshold": 0.6,
+     "gap_hours": 0.2,
+     "references": []
     }
    }
   },
@@ -325,8 +356,8 @@
    "title": "#robotics-officers",
    "body": "draft is in the folder, we're asking $3,400 for motors + the competition fee",
    "semantic": {
-    "group": "g8",
-    "group_title": "Robotics-officers draft",
+    "group": "g6",
+    "group_title": "Requests robotics-officers",
     "why": {
      "terms": [
       "draft",
@@ -336,13 +367,15 @@
       "#robotics-officers",
       "marco"
      ],
-     "similarity": 0.737814,
+     "similarity": 0.648619,
      "previous_ids": [
+      "person-03-n008",
       "person-03-n009"
      ],
-     "score": 1.137814,
-     "threshold": 0.7,
-     "gap_hours": 2.916667
+     "score": 1.289203,
+     "threshold": 0.6,
+     "gap_hours": 2.916667,
+     "references": []
     }
    }
   },
@@ -368,13 +401,17 @@
       "campus",
       "residences"
      ],
-     "similarity": 0.912918,
+     "similarity": 0.785627,
      "previous_ids": [
-      "person-03-n004"
+      "person-03-n004",
+      "person-03-n005"
      ],
-     "score": 1.312918,
-     "threshold": 0.7,
-     "gap_hours": 5.166667
+     "score": 1.933752,
+     "threshold": 0.6,
+     "gap_hours": 4.75,
+     "references": [
+      "55812"
+     ]
     }
    }
   },
@@ -387,7 +424,7 @@
    "title": "#library-students",
    "body": "@jamie ty!! swapping in the portal now",
    "semantic": {
-    "group": "g11",
+    "group": "g9",
     "group_title": "Library-students",
     "why": {
      "terms": [
@@ -401,9 +438,10 @@
      "previous_ids": [
       "person-03-n015"
      ],
-     "score": 0.979761,
-     "threshold": 0.7,
-     "gap_hours": 2.25
+     "score": 1.059291,
+     "threshold": 0.6,
+     "gap_hours": 2.25,
+     "references": []
     }
    }
   },
@@ -416,7 +454,7 @@
    "title": "Shift swap approved",
    "body": "Thu 11/19 10–2 swapped for Sat 11/21 10–2.",
    "semantic": {
-    "group": "g6",
+    "group": "g5",
     "group_title": "Shift",
     "why": {
      "terms": [
@@ -430,9 +468,10 @@
      "previous_ids": [
       "person-03-n007"
      ],
-     "score": 0.897644,
-     "threshold": 0.7,
-     "gap_hours": 5.166667
+     "score": 0.904125,
+     "threshold": 0.6,
+     "gap_hours": 5.166667,
+     "references": []
     }
    }
   },
@@ -445,7 +484,7 @@
    "title": "HackSBU org mtg",
    "body": "7:00 – 8:00 PM · Union 201",
    "semantic": {
-    "group": "g14",
+    "group": "g12",
     "group_title": null,
     "why": null
    }
@@ -473,9 +512,10 @@
      "previous_ids": [
       "person-03-n001"
      ],
-     "score": 1.033617,
-     "threshold": 0.7,
-     "gap_hours": 7.5
+     "score": 1.050648,
+     "threshold": 0.6,
+     "gap_hours": 7.5,
+     "references": []
     }
    }
   },
@@ -488,7 +528,7 @@
    "title": "Statesman",
    "body": "City council passes $1.2B budget after late vote",
    "semantic": {
-    "group": "g15",
+    "group": "g13",
     "group_title": null,
     "why": null
    }
@@ -502,7 +542,7 @@
    "title": "Chem lab partners",
    "body": "I'll write intro + methods, can you do results?",
    "semantic": {
-    "group": "g10",
+    "group": "g8",
     "group_title": "Chem partners",
     "why": {
      "terms": [
@@ -519,9 +559,10 @@
       "person-03-n013",
       "person-03-n014"
      ],
-     "score": 1.101555,
-     "threshold": 0.7,
-     "gap_hours": 5.416667
+     "score": 1.220458,
+     "threshold": 0.6,
+     "gap_hours": 5.416667,
+     "references": []
     }
    }
   },
@@ -534,7 +575,7 @@
    "title": "Instagram",
    "body": "hacks_and_snacks started following you",
    "semantic": {
-    "group": "g16",
+    "group": "g14",
     "group_title": null,
     "why": null
    }
@@ -548,9 +589,24 @@
    "title": "Re: Robotics budget",
    "body": "Looks reasonable. I'll sign as advisor once it's final.",
    "semantic": {
-    "group": "g17",
-    "group_title": null,
-    "why": null
+    "group": "g6",
+    "group_title": "Budget robotics-officers",
+    "why": {
+     "terms": [
+      "budget"
+     ],
+     "people": [],
+     "similarity": 0.692121,
+     "previous_ids": [
+      "person-03-n008",
+      "person-03-n009",
+      "person-03-n019"
+     ],
+     "score": 0.695666,
+     "threshold": 0.6,
+     "gap_hours": 4.5,
+     "references": []
+    }
    }
   },
   {
@@ -562,7 +618,7 @@
    "title": "In 10 minutes",
    "body": "HackSBU org mtg · Union 201",
    "semantic": {
-    "group": "g14",
+    "group": "g12",
     "group_title": "Org 201",
     "why": {
      "terms": [
@@ -576,9 +632,10 @@
      "previous_ids": [
       "person-03-n023"
      ],
-     "score": 0.902164,
-     "threshold": 0.7,
-     "gap_hours": 4.333333
+     "score": 1.029942,
+     "threshold": 0.6,
+     "gap_hours": 4.333333,
+     "references": []
     }
    }
   },
@@ -591,7 +648,7 @@
    "title": "Spring break 🌴",
    "body": "booking tmrw unless anyone objects 👀",
    "semantic": {
-    "group": "g9",
+    "group": "g7",
     "group_title": "Spring break",
     "why": {
      "terms": [
@@ -607,9 +664,10 @@
       "person-03-n010",
       "person-03-n011"
      ],
-     "score": 1.026096,
-     "threshold": 0.7,
-     "gap_hours": 8.833333
+     "score": 1.186529,
+     "threshold": 0.6,
+     "gap_hours": 8.833333,
+     "references": []
     }
    }
   },
@@ -622,7 +680,7 @@
    "title": "Airbnb",
    "body": "Sofia invited you to a trip: Miami Beach, Mar 14 – 19",
    "semantic": {
-    "group": "g9",
+    "group": "g7",
     "group_title": "Spring break",
     "why": {
      "terms": [
@@ -637,9 +695,10 @@
       "person-03-n011",
       "person-03-n030"
      ],
-     "score": 0.727582,
-     "threshold": 0.7,
-     "gap_hours": 0.416667
+     "score": 0.960913,
+     "threshold": 0.6,
+     "gap_hours": 0.416667,
+     "references": []
     }
    }
   },
@@ -652,7 +711,7 @@
    "title": "Spotify",
    "body": "Your Robotics Mix is ready 🎧",
    "semantic": {
-    "group": "g18",
+    "group": "g15",
     "group_title": null,
     "why": null
    }
@@ -666,7 +725,7 @@
    "title": "Venmo",
    "body": "Ethan requested $25.00 · gas to Albany 🚗",
    "semantic": {
-    "group": "g13",
+    "group": "g11",
     "group_title": "Gas",
     "why": {
      "terms": [
@@ -681,9 +740,10 @@
       "person-03-n017",
       "person-03-n018"
      ],
-     "score": 0.882332,
-     "threshold": 0.7,
-     "gap_hours": 7.55
+     "score": 1.031771,
+     "threshold": 0.6,
+     "gap_hours": 7.55,
+     "references": []
     }
    }
   },
@@ -696,7 +756,7 @@
    "title": "hacksbu-org",
    "body": "@jamie can you post the volunteer signup tonight?",
    "semantic": {
-    "group": "g5",
+    "group": "g4",
     "group_title": "Hacksbu-org",
     "why": {
      "terms": [
@@ -711,9 +771,10 @@
       "person-03-n006",
       "person-03-n012"
      ],
-     "score": 0.962656,
-     "threshold": 0.7,
-     "gap_hours": 10.416667
+     "score": 0.913162,
+     "threshold": 0.6,
+     "gap_hours": 10.416667,
+     "references": []
     }
    }
   },
@@ -726,9 +787,25 @@
    "title": "Today",
    "body": "Lab 7 results + discussion",
    "semantic": {
-    "group": "g19",
-    "group_title": null,
-    "why": null
+    "group": "g8",
+    "group_title": "Chem lab",
+    "why": {
+     "terms": [
+      "lab",
+      "result"
+     ],
+     "people": [],
+     "similarity": 0.548568,
+     "previous_ids": [
+      "person-03-n013",
+      "person-03-n014",
+      "person-03-n026"
+     ],
+     "score": 0.643881,
+     "threshold": 0.6,
+     "gap_hours": 5.416667,
+     "references": []
+    }
    }
   }
  ]

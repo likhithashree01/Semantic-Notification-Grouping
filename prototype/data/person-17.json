@@ -153,9 +153,22 @@
    "title": "Med school girls",
    "body": "MIA HAD THE BABY",
    "semantic": {
-    "group": "g10",
-    "group_title": null,
-    "why": null
+    "group": "g9",
+    "group_title": "Mia",
+    "why": {
+     "terms": [
+      "mia"
+     ],
+     "people": [],
+     "similarity": 0.563703,
+     "previous_ids": [
+      "person-17-n010"
+     ],
+     "score": 0.670831,
+     "threshold": 0.6,
+     "gap_hours": 0.083333,
+     "references": []
+    }
    }
   },
   {
@@ -167,7 +180,7 @@
    "title": "Software Update",
    "body": "iOS 27.1 is available. Install tonight?",
    "semantic": {
-    "group": "g11",
+    "group": "g10",
     "group_title": null,
     "why": null
    }
@@ -181,7 +194,7 @@
    "title": "AP News",
    "body": "Storm system brings heavy rain to the Northeast through Friday",
    "semantic": {
-    "group": "g12",
+    "group": "g11",
     "group_title": null,
     "why": null
    }
@@ -195,7 +208,7 @@
    "title": "NYT",
    "body": "Opinion: The case for a four-day school week",
    "semantic": {
-    "group": "g13",
+    "group": "g12",
     "group_title": null,
     "why": null
    }
@@ -209,7 +222,7 @@
    "title": "Josh ❤️",
    "body": "the ryokan in hakone only has the 17th–19th open, book it?",
    "semantic": {
-    "group": "g14",
+    "group": "g13",
     "group_title": null,
     "why": null
    }
@@ -223,7 +236,7 @@
    "title": "Airbnb",
    "body": "Your reservation in Kyoto (Feb 19–23) is confirmed",
    "semantic": {
-    "group": "g15",
+    "group": "g14",
     "group_title": null,
     "why": null
    }
@@ -253,9 +266,10 @@
      "previous_ids": [
       "person-17-n002"
      ],
-     "score": 1.084528,
-     "threshold": 0.7,
-     "gap_hours": 5.25
+     "score": 1.197028,
+     "threshold": 0.6,
+     "gap_hours": 5.25,
+     "references": []
     }
    }
   },
@@ -268,7 +282,7 @@
    "title": "Instagram",
    "body": "kev_runs liked your photo",
    "semantic": {
-    "group": "g16",
+    "group": "g15",
     "group_title": null,
     "why": null
    }
@@ -282,9 +296,22 @@
    "title": "Weather",
    "body": "Rain starting around 4 PM",
    "semantic": {
-    "group": "g17",
-    "group_title": null,
-    "why": null
+    "group": "g11",
+    "group_title": "Rain",
+    "why": {
+     "terms": [
+      "rain"
+     ],
+     "people": [],
+     "similarity": 0.573869,
+     "previous_ids": [
+      "person-17-n013"
+     ],
+     "score": 0.620694,
+     "threshold": 0.6,
+     "gap_hours": 1.7,
+     "references": []
+    }
    }
   },
   {
@@ -296,7 +323,7 @@
    "title": "Board study grp",
    "body": "quiz tonight at 9? cardio block",
    "semantic": {
-    "group": "g18",
+    "group": "g16",
     "group_title": null,
     "why": null
    }
@@ -310,7 +337,7 @@
    "title": "Mom",
    "body": "did you send the thank you to Aunt Sue yet? she asked 🙈",
    "semantic": {
-    "group": "g19",
+    "group": "g17",
     "group_title": null,
     "why": null
    }
@@ -324,7 +351,7 @@
    "title": "Starbucks",
    "body": "Double Star Day! Earn 2x Stars until 2 PM",
    "semantic": {
-    "group": "g20",
+    "group": "g18",
     "group_title": null,
     "why": null
    }
@@ -338,7 +365,7 @@
    "title": "Screen Time",
    "body": "Your screen time was down 39% last week, averaging 4h 12m a day.",
    "semantic": {
-    "group": "g21",
+    "group": "g19",
     "group_title": null,
     "why": null
    }
@@ -352,9 +379,25 @@
    "title": "Fam mtg bed 4",
    "body": "2:00 PM · ICU conf room",
    "semantic": {
-    "group": "g22",
-    "group_title": null,
-    "why": null
+    "group": "g1",
+    "group_title": "ICU Bed",
+    "why": {
+     "terms": [
+      "bed",
+      "icu",
+      "room"
+     ],
+     "people": [],
+     "similarity": 0.594481,
+     "previous_ids": [
+      "person-17-n002",
+      "person-17-n017"
+     ],
+     "score": 0.743994,
+     "threshold": 0.6,
+     "gap_hours": 2.333333,
+     "references": []
+    }
    }
   },
   {
@@ -366,7 +409,7 @@
    "title": "Chase",
    "body": "Your one-time code is 506733. Don't share it with anyone.",
    "semantic": {
-    "group": "g23",
+    "group": "g20",
     "group_title": null,
     "why": null
    }
@@ -391,9 +434,10 @@
      "previous_ids": [
       "person-17-n007"
      ],
-     "score": 0.73273,
-     "threshold": 0.7,
-     "gap_hours": 5.25
+     "score": 0.64523,
+     "threshold": 0.6,
+     "gap_hours": 5.25,
+     "references": []
     }
    }
   },
@@ -406,7 +450,7 @@
    "title": "Josh ❤️",
    "body": "btw the dmv letter came for your car",
    "semantic": {
-    "group": "g14",
+    "group": "g13",
     "group_title": "Josh",
     "why": {
      "terms": [
@@ -420,9 +464,10 @@
      "previous_ids": [
       "person-17-n015"
      ],
-     "score": 0.7646,
-     "threshold": 0.7,
-     "gap_hours": 4.0
+     "score": 0.803412,
+     "threshold": 0.6,
+     "gap_hours": 4.0,
+     "references": []
     }
    }
   },
@@ -435,7 +480,7 @@
    "title": "Med school girls",
    "body": "let's do a meal train, sign up here",
    "semantic": {
-    "group": "g10",
+    "group": "g9",
     "group_title": "Med girls",
     "why": {
      "terms": [
@@ -447,13 +492,15 @@
       "med school girls",
       "rachel"
      ],
-     "similarity": 0.505349,
+     "similarity": 0.545726,
      "previous_ids": [
+      "person-17-n010",
       "person-17-n011"
      ],
-     "score": 0.905349,
-     "threshold": 0.7,
-     "gap_hours": 5.416667
+     "score": 1.015071,
+     "threshold": 0.6,
+     "gap_hours": 5.416667,
+     "references": []
     }
    }
   },
@@ -466,7 +513,7 @@
    "title": "Josh ❤️",
    "body": "booked hakone!! 🗻",
    "semantic": {
-    "group": "g14",
+    "group": "g13",
     "group_title": "Hakone",
     "why": {
      "terms": [
@@ -482,9 +529,10 @@
       "person-17-n015",
       "person-17-n027"
      ],
-     "score": 1.138865,
-     "threshold": 0.7,
-     "gap_hours": 2.166667
+     "score": 1.171178,
+     "threshold": 0.6,
+     "gap_hours": 2.166667,
+     "references": []
     }
    }
   },
@@ -497,7 +545,7 @@
    "title": "Uber Eats",
    "body": "Hungry? Get $10 off your next order",
    "semantic": {
-    "group": "g24",
+    "group": "g21",
     "group_title": null,
     "why": null
    }
@@ -511,7 +559,7 @@
    "title": "Jan schedule posted",
    "body": "Your January block is ICU nights. Swaps due by Dec 5.",
    "semantic": {
-    "group": "g25",
+    "group": "g22",
     "group_title": null,
     "why": null
    }
@@ -525,7 +573,7 @@
    "title": "Instagram",
    "body": "914772 is your Instagram code.",
    "semantic": {
-    "group": "g26",
+    "group": "g23",
     "group_title": null,
     "why": null
    }
@@ -539,7 +587,7 @@
    "title": "Residents 2027",
    "body": "anyone want to swap jan ICU nights for wards?",
    "semantic": {
-    "group": "g25",
+    "group": "g22",
     "group_title": "ICU Swaps",
     "why": {
      "terms": [
@@ -553,9 +601,10 @@
      "previous_ids": [
       "person-17-n031"
      ],
-     "score": 0.967172,
-     "threshold": 0.7,
-     "gap_hours": 0.333333
+     "score": 1.159901,
+     "threshold": 0.6,
+     "gap_hours": 0.333333,
+     "references": []
     }
    }
   },
@@ -568,9 +617,23 @@
    "title": "Board review: cardiology quiz",
    "body": "Test your knowledge.",
    "semantic": {
-    "group": "g27",
-    "group_title": null,
-    "why": null
+    "group": "g16",
+    "group_title": "Board quiz",
+    "why": {
+     "terms": [
+      "board",
+      "quiz"
+     ],
+     "people": [],
+     "similarity": 0.630374,
+     "previous_ids": [
+      "person-17-n020"
+     ],
+     "score": 0.730374,
+     "threshold": 0.6,
+     "gap_hours": 6.5,
+     "references": []
+    }
    }
   },
   {
@@ -582,7 +645,7 @@
    "title": "Josh ❤️",
    "body": "I'll do my side of the thank you cards this weekend",
    "semantic": {
-    "group": "g14",
+    "group": "g13",
     "group_title": "Hakone",
     "why": {
      "terms": [
@@ -598,9 +661,10 @@
       "person-17-n027",
       "person-17-n029"
      ],
-     "score": 1.046874,
-     "threshold": 0.7,
-     "gap_hours": 2.75
+     "score": 1.109949,
+     "threshold": 0.6,
+     "gap_hours": 2.75,
+     "references": []
     }
    }
   },
@@ -613,7 +677,7 @@
    "title": "The Verge",
    "body": "Apple announces new accessibility features",
    "semantic": {
-    "group": "g28",
+    "group": "g24",
     "group_title": null,
     "why": null
    }
@@ -627,7 +691,7 @@
    "title": "Instagram",
    "body": "mia.chen posted a new photo",
    "semantic": {
-    "group": "g29",
+    "group": "g25",
     "group_title": null,
     "why": null
    }
@@ -657,9 +721,10 @@
       "person-17-n007",
       "person-17-n026"
      ],
-     "score": 1.083856,
-     "threshold": 0.7,
-     "gap_hours": 6.0
+     "score": 0.858851,
+     "threshold": 0.6,
+     "gap_hours": 6.0,
+     "references": []
     }
    }
   },
@@ -672,7 +737,7 @@
    "title": "TikTok",
    "body": "jdev_22 posted a new video",
    "semantic": {
-    "group": "g30",
+    "group": "g26",
     "group_title": null,
     "why": null
    }
@@ -686,7 +751,7 @@
    "title": "Newsday",
    "body": "LIRR delays expected this weekend for track work",
    "semantic": {
-    "group": "g31",
+    "group": "g27",
     "group_title": null,
     "why": null
    }
@@ -700,8 +765,8 @@
    "title": "Zoom",
    "body": "Priya started \"Board study grp\" meeting",
    "semantic": {
-    "group": "g18",
-    "group_title": "Board grp",
+    "group": "g16",
+    "group_title": "Board quiz",
     "why": {
      "terms": [
       "board",
@@ -711,13 +776,15 @@
      "people": [
       "priya"
      ],
-     "similarity": 0.35494,
+     "similarity": 0.302859,
      "previous_ids": [
-      "person-17-n020"
+      "person-17-n020",
+      "person-17-n034"
      ],
-     "score": 0.75494,
-     "threshold": 0.7,
-     "gap_hours": 8.5
+     "score": 0.921607,
+     "threshold": 0.6,
+     "gap_hours": 2.0,
+     "references": []
     }
    }
   },
@@ -730,7 +797,7 @@
    "title": "Google Sheets",
    "body": "Josh edited \"Wedding gifts + thank yous\"",
    "semantic": {
-    "group": "g14",
+    "group": "g13",
     "group_title": "Hakone",
     "why": {
      "terms": [
@@ -746,9 +813,10 @@
       "person-17-n029",
       "person-17-n035"
      ],
-     "score": 0.731043,
-     "threshold": 0.7,
-     "gap_hours": 1.75
+     "score": 0.91145,
+     "threshold": 0.6,
+     "gap_hours": 1.75,
+     "references": []
     }
    }
   },
@@ -774,9 +842,10 @@
      "previous_ids": [
       "person-17-n005"
      ],
-     "score": 0.910832,
-     "threshold": 0.7,
-     "gap_hours": 13.5
+     "score": 0.907796,
+     "threshold": 0.6,
+     "gap_hours": 13.5,
+     "references": []
     }
    }
   },
@@ -789,7 +858,7 @@
    "title": "Spotify",
    "body": "Try Premium Family free for 1 month",
    "semantic": {
-    "group": "g32",
+    "group": "g28",
     "group_title": null,
     "why": null
    }
@@ -803,7 +872,7 @@
    "title": "Boards",
    "body": "Review renal block missed questions",
    "semantic": {
-    "group": "g33",
+    "group": "g29",
     "group_title": null,
     "why": null
    }

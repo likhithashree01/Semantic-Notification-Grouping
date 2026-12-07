@@ -110,9 +110,10 @@
      "previous_ids": [
       "person-21-n003"
      ],
-     "score": 0.714993,
-     "threshold": 0.7,
-     "gap_hours": 1.916667
+     "score": 0.783732,
+     "threshold": 0.6,
+     "gap_hours": 1.916667,
+     "references": []
     }
    }
   },
@@ -141,9 +142,10 @@
       "person-21-n003",
       "person-21-n007"
      ],
-     "score": 0.94842,
-     "threshold": 0.7,
-     "gap_hours": 0.25
+     "score": 0.989265,
+     "threshold": 0.6,
+     "gap_hours": 0.25,
+     "references": []
     }
    }
   },
@@ -170,9 +172,26 @@
    "title": "Restaurant Depot",
    "body": "Your pickup order (20 lb butter, 2 bags flour) is ready",
    "semantic": {
-    "group": "g7",
-    "group_title": null,
-    "why": null
+    "group": "g2",
+    "group_title": "Bags butter",
+    "why": {
+     "terms": [
+      "bags",
+      "butter",
+      "flour"
+     ],
+     "people": [],
+     "similarity": 0.386321,
+     "previous_ids": [
+      "person-21-n003",
+      "person-21-n007",
+      "person-21-n008"
+     ],
+     "score": 0.697983,
+     "threshold": 0.6,
+     "gap_hours": 0.5,
+     "references": []
+    }
    }
   },
   {
@@ -184,7 +203,7 @@
    "title": "Chase",
    "body": "You spent $186.42 at RESTAURANT DEPOT",
    "semantic": {
-    "group": "g8",
+    "group": "g7",
     "group_title": null,
     "why": null
    }
@@ -198,7 +217,7 @@
    "title": "Instagram",
    "body": "jesshall_bride sent you a message: \"here's our inspo pic 💐\"",
    "semantic": {
-    "group": "g9",
+    "group": "g8",
     "group_title": null,
     "why": null
    }
@@ -212,7 +231,7 @@
    "title": "Claire 🌻",
    "body": "flight lands sat 3pm! can someone get me from LGA?",
    "semantic": {
-    "group": "g10",
+    "group": "g9",
     "group_title": null,
     "why": null
    }
@@ -226,7 +245,7 @@
    "title": "12 new applicants for \"Counter Staff\"",
    "body": "Review applicants for Megan's Bakery.",
    "semantic": {
-    "group": "g11",
+    "group": "g10",
     "group_title": null,
     "why": null
    }
@@ -254,9 +273,10 @@
      "previous_ids": [
       "person-21-n004"
      ],
-     "score": 0.860913,
-     "threshold": 0.7,
-     "gap_hours": 3.5
+     "score": 1.00258,
+     "threshold": 0.6,
+     "gap_hours": 3.5,
+     "references": []
     }
    }
   },
@@ -282,9 +302,10 @@
      "previous_ids": [
       "person-21-n006"
      ],
-     "score": 0.703263,
-     "threshold": 0.7,
-     "gap_hours": 2.583333
+     "score": 0.860207,
+     "threshold": 0.6,
+     "gap_hours": 2.583333,
+     "references": []
     }
    }
   },
@@ -310,9 +331,10 @@
      "previous_ids": [
       "person-21-n002"
      ],
-     "score": 0.766151,
-     "threshold": 0.7,
-     "gap_hours": 5.333333
+     "score": 0.877262,
+     "threshold": 0.6,
+     "gap_hours": 5.333333,
+     "references": []
     }
    }
   },
@@ -325,9 +347,23 @@
    "title": "Brightwheel",
    "body": "Finn painted a turkey today 🦃 (2 photos)",
    "semantic": {
-    "group": "g12",
-    "group_title": null,
-    "why": null
+    "group": "g3",
+    "group_title": "Finn",
+    "why": {
+     "terms": [
+      "finn"
+     ],
+     "people": [],
+     "similarity": 0.52717,
+     "previous_ids": [
+      "person-21-n004",
+      "person-21-n015"
+     ],
+     "score": 0.658745,
+     "threshold": 0.6,
+     "gap_hours": 1.25,
+     "references": []
+    }
    }
   },
   {
@@ -339,7 +375,7 @@
    "title": "Claire 🌻",
    "body": "also finn is getting a drum set from me, sorry not sorry 🥁",
    "semantic": {
-    "group": "g10",
+    "group": "g9",
     "group_title": "Claire",
     "why": {
      "terms": [
@@ -353,9 +389,10 @@
      "previous_ids": [
       "person-21-n013"
      ],
-     "score": 0.956612,
-     "threshold": 0.7,
-     "gap_hours": 2.5
+     "score": 1.020424,
+     "threshold": 0.6,
+     "gap_hours": 2.5,
+     "references": []
     }
    }
   },
@@ -368,7 +405,7 @@
    "title": "Lily",
    "body": "can I leave at 2 today? school pickup 🙏",
    "semantic": {
-    "group": "g13",
+    "group": "g11",
     "group_title": null,
     "why": null
    }
@@ -382,7 +419,7 @@
    "title": "Deposit sent",
    "body": "Sent the 50% deposit through Square.",
    "semantic": {
-    "group": "g14",
+    "group": "g12",
     "group_title": null,
     "why": null
    }
@@ -396,7 +433,7 @@
    "title": "Square",
    "body": "Payment of $425.00 received from Jessica Hall",
    "semantic": {
-    "group": "g14",
+    "group": "g12",
     "group_title": "Deposit sent",
     "why": {
      "terms": [],
@@ -408,9 +445,10 @@
      "previous_ids": [
       "person-21-n021"
      ],
-     "score": 0.976333,
-     "threshold": 0.7,
-     "gap_hours": 0.016667
+     "score": 0.976055,
+     "threshold": 0.6,
+     "gap_hours": 0.016667,
+     "references": []
     }
    }
   },
@@ -423,7 +461,7 @@
    "title": "Cake toppers for every wedding",
    "body": "Shop personalized toppers.",
    "semantic": {
-    "group": "g15",
+    "group": "g13",
     "group_title": null,
     "why": null
    }
@@ -450,9 +488,10 @@
      "previous_ids": [
       "person-21-n005"
      ],
-     "score": 0.788662,
-     "threshold": 0.7,
-     "gap_hours": 6.0
+     "score": 0.791571,
+     "threshold": 0.6,
+     "gap_hours": 6.0,
+     "references": []
     }
    }
   },
@@ -465,9 +504,24 @@
    "title": "Brightwheel",
    "body": "Reminder: Finn needs extra diapers + wipes tomorrow",
    "semantic": {
-    "group": "g16",
-    "group_title": null,
-    "why": null
+    "group": "g3",
+    "group_title": "Finn",
+    "why": {
+     "terms": [
+      "finn"
+     ],
+     "people": [],
+     "similarity": 0.627298,
+     "previous_ids": [
+      "person-21-n004",
+      "person-21-n015",
+      "person-21-n018"
+     ],
+     "score": 0.642142,
+     "threshold": 0.6,
+     "gap_hours": 2.416667,
+     "references": []
+    }
    }
   },
   {
@@ -479,7 +533,7 @@
    "title": "Instagram",
    "body": "23 comments on your post \"pies are SOLD OUT 🥧\"",
    "semantic": {
-    "group": "g17",
+    "group": "g14",
     "group_title": null,
     "why": null
    }
@@ -504,14 +558,17 @@
       "sean",
       "sean ❤️"
      ],
-     "similarity": 0.690983,
+     "similarity": 0.644089,
      "previous_ids": [
       "person-21-n004",
-      "person-21-n015"
+      "person-21-n015",
+      "person-21-n018",
+      "person-21-n025"
      ],
-     "score": 1.090983,
-     "threshold": 0.7,
-     "gap_hours": 6.0
+     "score": 1.207912,
+     "threshold": 0.6,
+     "gap_hours": 2.333333,
+     "references": []
     }
    }
   },
@@ -524,7 +581,7 @@
    "title": "Any pies left??",
    "body": "Is there any way to get one apple pie for Thursday?",
    "semantic": {
-    "group": "g18",
+    "group": "g15",
     "group_title": null,
     "why": null
    }
@@ -538,7 +595,7 @@
    "title": "Rewards points expiring",
    "body": "Use your points before Dec 31.",
    "semantic": {
-    "group": "g19",
+    "group": "g16",
     "group_title": null,
     "why": null
    }
@@ -552,7 +609,7 @@
    "title": "Homebase",
    "body": "Reminder: publish next week's schedule",
    "semantic": {
-    "group": "g20",
+    "group": "g17",
     "group_title": null,
     "why": null
    }
@@ -576,15 +633,18 @@
       "sean",
       "sean ❤️"
      ],
-     "similarity": 0.64066,
+     "similarity": 0.545179,
      "previous_ids": [
       "person-21-n004",
       "person-21-n015",
+      "person-21-n018",
+      "person-21-n025",
       "person-21-n027"
      ],
-     "score": 1.04066,
-     "threshold": 0.7,
-     "gap_hours": 2.75
+     "score": 1.148708,
+     "threshold": 0.6,
+     "gap_hours": 2.75,
+     "references": []
     }
    }
   }

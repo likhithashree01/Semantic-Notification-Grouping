@@ -122,9 +122,10 @@
      "previous_ids": [
       "person-08-n002"
      ],
-     "score": 0.725751,
-     "threshold": 0.7,
-     "gap_hours": 1.333333
+     "score": 0.703529,
+     "threshold": 0.6,
+     "gap_hours": 1.333333,
+     "references": []
     }
    }
   },
@@ -166,9 +167,10 @@
       "person-08-n002",
       "person-08-n008"
      ],
-     "score": 0.931393,
-     "threshold": 0.7,
-     "gap_hours": 0.583333
+     "score": 1.029533,
+     "threshold": 0.6,
+     "gap_hours": 0.583333,
+     "references": []
     }
    }
   },
@@ -237,9 +239,10 @@
      "previous_ids": [
       "person-08-n011"
      ],
-     "score": 0.892573,
-     "threshold": 0.7,
-     "gap_hours": 0.416667
+     "score": 1.071517,
+     "threshold": 0.6,
+     "gap_hours": 0.416667,
+     "references": []
     }
    }
   },
@@ -322,9 +325,10 @@
      "previous_ids": [
       "person-08-n006"
      ],
-     "score": 0.911087,
-     "threshold": 0.7,
-     "gap_hours": 2.333333
+     "score": 1.072198,
+     "threshold": 0.6,
+     "gap_hours": 2.333333,
+     "references": []
     }
    }
   },
@@ -350,9 +354,10 @@
      "previous_ids": [
       "person-08-n017"
      ],
-     "score": 0.870532,
-     "threshold": 0.7,
-     "gap_hours": 0.5
+     "score": 0.970716,
+     "threshold": 0.6,
+     "gap_hours": 0.5,
+     "references": []
     }
    }
   },
@@ -379,9 +384,10 @@
      "previous_ids": [
       "person-08-n005"
      ],
-     "score": 1.146034,
-     "threshold": 0.7,
-     "gap_hours": 3.5
+     "score": 1.285141,
+     "threshold": 0.6,
+     "gap_hours": 3.5,
+     "references": []
     }
    }
   },
@@ -408,9 +414,10 @@
       "person-08-n006",
       "person-08-n019"
      ],
-     "score": 0.777254,
-     "threshold": 0.7,
-     "gap_hours": 1.666667
+     "score": 0.887748,
+     "threshold": 0.6,
+     "gap_hours": 1.666667,
+     "references": []
     }
    }
   },
@@ -423,9 +430,26 @@
    "title": "5 new data engineer roles",
    "body": "Based on your profile.",
    "semantic": {
-    "group": "g15",
-    "group_title": null,
-    "why": null
+    "group": "g5",
+    "group_title": "Engineer role",
+    "why": {
+     "terms": [
+      "data",
+      "engineer",
+      "role"
+     ],
+     "people": [],
+     "similarity": 0.490202,
+     "previous_ids": [
+      "person-08-n006",
+      "person-08-n019",
+      "person-08-n022"
+     ],
+     "score": 0.86857,
+     "threshold": 0.6,
+     "gap_hours": 0.5,
+     "references": []
+    }
    }
   },
   {
@@ -437,7 +461,7 @@
    "title": "Chase Fraud Alert",
    "body": "Did you make a $26.58 purchase at SHELL OIL? Reply YES or NO.",
    "semantic": {
-    "group": "g16",
+    "group": "g15",
     "group_title": null,
     "why": null
    }
@@ -451,7 +475,7 @@
    "title": "TikTok",
    "body": "kev_runs posted a new video",
    "semantic": {
-    "group": "g17",
+    "group": "g16",
     "group_title": null,
     "why": null
    }
@@ -465,7 +489,7 @@
    "title": "Thesis",
    "body": "Send ch. 4 draft to committee by Nov 27",
    "semantic": {
-    "group": "g18",
+    "group": "g17",
     "group_title": null,
     "why": null
    }
@@ -479,7 +503,7 @@
    "title": "Instagram",
    "body": "jdev_22 liked your photo",
    "semantic": {
-    "group": "g19",
+    "group": "g18",
     "group_title": null,
     "why": null
    }
@@ -509,9 +533,10 @@
      "previous_ids": [
       "person-08-n009"
      ],
-     "score": 1.236237,
-     "threshold": 0.7,
-     "gap_hours": 5.25
+     "score": 1.348737,
+     "threshold": 0.6,
+     "gap_hours": 5.25,
+     "references": []
     }
    }
   },
@@ -524,9 +549,25 @@
    "title": "Wallet",
    "body": "Apple Store: $279.00",
    "semantic": {
-    "group": "g20",
-    "group_title": null,
-    "why": null
+    "group": "g7",
+    "group_title": "Pro MacBook",
+    "why": {
+     "terms": [
+      "apple"
+     ],
+     "people": [
+      "apple"
+     ],
+     "similarity": 0.264525,
+     "previous_ids": [
+      "person-08-n009",
+      "person-08-n028"
+     ],
+     "score": 0.762643,
+     "threshold": 0.6,
+     "gap_hours": 0.166667,
+     "references": []
+    }
    }
   },
   {
@@ -555,9 +596,10 @@
       "person-08-n008",
       "person-08-n010"
      ],
-     "score": 0.794449,
-     "threshold": 0.7,
-     "gap_hours": 5.583333
+     "score": 0.744914,
+     "threshold": 0.6,
+     "gap_hours": 5.583333,
+     "references": []
     }
    }
   },
@@ -571,7 +613,7 @@
    "body": "Health tech funding slows in Q3",
    "semantic": {
     "group": "g5",
-    "group_title": "Offer",
+    "group_title": "Engineer role",
     "why": {
      "terms": [
       "health"
@@ -579,15 +621,17 @@
      "people": [
       "health"
      ],
-     "similarity": 0.333985,
+     "similarity": 0.328659,
      "previous_ids": [
       "person-08-n006",
       "person-08-n019",
-      "person-08-n022"
+      "person-08-n022",
+      "person-08-n023"
      ],
-     "score": 0.733985,
-     "threshold": 0.7,
-     "gap_hours": 3.0
+     "score": 0.887563,
+     "threshold": 0.6,
+     "gap_hours": 2.5,
+     "references": []
     }
    }
   },
@@ -600,7 +644,7 @@
    "title": "NYT",
    "body": "Opinion: The case for a four-day school week",
    "semantic": {
-    "group": "g21",
+    "group": "g19",
     "group_title": null,
     "why": null
    }
@@ -615,7 +659,7 @@
    "body": "We were able to raise the base to $128k and add a $10k sign-on.",
    "semantic": {
     "group": "g5",
-    "group_title": "Offer",
+    "group_title": "Offer role",
     "why": {
      "terms": [
       "offer"
@@ -623,16 +667,18 @@
      "people": [
       "ellen"
      ],
-     "similarity": 0.319936,
+     "similarity": 0.328263,
      "previous_ids": [
       "person-08-n006",
       "person-08-n019",
       "person-08-n022",
+      "person-08-n023",
       "person-08-n031"
      ],
-     "score": 0.719936,
-     "threshold": 0.7,
-     "gap_hours": 0.5
+     "score": 0.780545,
+     "threshold": 0.6,
+     "gap_hours": 0.5,
+     "references": []
     }
    }
   },
@@ -645,9 +691,27 @@
    "title": "Hiro (brother)",
    "body": "did quanta budge? also ask about remote days",
    "semantic": {
-    "group": "g22",
-    "group_title": null,
-    "why": null
+    "group": "g5",
+    "group_title": "Offer role",
+    "why": {
+     "terms": [
+      "quanta"
+     ],
+     "people": [],
+     "similarity": 0.465917,
+     "previous_ids": [
+      "person-08-n006",
+      "person-08-n019",
+      "person-08-n022",
+      "person-08-n023",
+      "person-08-n031",
+      "person-08-n033"
+     ],
+     "score": 0.700544,
+     "threshold": 0.6,
+     "gap_hours": 0.5,
+     "references": []
+    }
    }
   },
   {
@@ -659,7 +723,7 @@
    "title": "Uber Eats",
    "body": "Hungry? Get $10 off your next order",
    "semantic": {
-    "group": "g23",
+    "group": "g20",
     "group_title": null,
     "why": null
    }
@@ -673,7 +737,7 @@
    "title": "Jules (roommate)",
    "body": "someone is coming to see your room sat? just lmk when",
    "semantic": {
-    "group": "g24",
+    "group": "g21",
     "group_title": null,
     "why": null
    }
@@ -687,7 +751,7 @@
    "title": "Weather",
    "body": "Rain starting around 4 PM",
    "semantic": {
-    "group": "g25",
+    "group": "g22",
     "group_title": null,
     "why": null
    }
@@ -701,7 +765,7 @@
    "title": "Spotify",
    "body": "Try Premium Family free for 1 month",
    "semantic": {
-    "group": "g26",
+    "group": "g23",
     "group_title": null,
     "why": null
    }
@@ -732,9 +796,10 @@
       "person-08-n011",
       "person-08-n014"
      ],
-     "score": 0.894781,
-     "threshold": 0.7,
-     "gap_hours": 9.166667
+     "score": 1.048699,
+     "threshold": 0.6,
+     "gap_hours": 9.166667,
+     "references": []
     }
    }
   },
@@ -747,7 +812,7 @@
    "title": "Starbucks",
    "body": "Double Star Day! Earn 2x Stars until 2 PM",
    "semantic": {
-    "group": "g27",
+    "group": "g24",
     "group_title": null,
     "why": null
    }
@@ -776,9 +841,10 @@
       "person-08-n017",
       "person-08-n020"
      ],
-     "score": 0.979562,
-     "threshold": 0.7,
-     "gap_hours": 9.0
+     "score": 1.11015,
+     "threshold": 0.6,
+     "gap_hours": 9.0,
+     "references": []
     }
    }
   },
@@ -808,9 +874,10 @@
       "person-08-n020",
       "person-08-n041"
      ],
-     "score": 1.011813,
-     "threshold": 0.7,
-     "gap_hours": 0.25
+     "score": 1.201115,
+     "threshold": 0.6,
+     "gap_hours": 0.25,
+     "references": []
     }
    }
   },
@@ -823,7 +890,7 @@
    "title": "Overleaf",
    "body": "Prof. Lindqvist commented on \"thesis.tex\": \"Chapter 4 needs a related work para\"",
    "semantic": {
-    "group": "g28",
+    "group": "g25",
     "group_title": null,
     "why": null
    }
@@ -837,7 +904,7 @@
    "title": "How to finish your thesis",
    "body": "Our newsletter this week.",
    "semantic": {
-    "group": "g18",
+    "group": "g17",
     "group_title": "Thesis",
     "why": {
      "terms": [
@@ -850,9 +917,10 @@
      "previous_ids": [
       "person-08-n026"
      ],
-     "score": 1.001126,
-     "threshold": 0.7,
-     "gap_hours": 7.666667
+     "score": 1.004035,
+     "threshold": 0.6,
+     "gap_hours": 7.666667,
+     "references": []
     }
    }
   }

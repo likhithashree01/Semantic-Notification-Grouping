@@ -39,9 +39,10 @@
      "previous_ids": [
       "person-27-n001"
      ],
-     "score": 0.869879,
-     "threshold": 0.7,
-     "gap_hours": 1.166667
+     "score": 1.050434,
+     "threshold": 0.6,
+     "gap_hours": 1.166667,
+     "references": []
     }
    }
   },
@@ -181,9 +182,10 @@
      "previous_ids": [
       "person-27-n010"
      ],
-     "score": 1.020712,
-     "threshold": 0.7,
-     "gap_hours": 0.083333
+     "score": 1.219323,
+     "threshold": 0.6,
+     "gap_hours": 0.083333,
+     "references": []
     }
    }
   },
@@ -266,9 +268,23 @@
    "title": "Remind",
    "body": "You sent: \"Playoff bus leaves 10:30 sharp. Bring water.\"",
    "semantic": {
-    "group": "g14",
-    "group_title": null,
-    "why": null
+    "group": "g2",
+    "group_title": "Playoff Bus",
+    "why": {
+     "terms": [
+      "bus",
+      "playoff"
+     ],
+     "people": [],
+     "similarity": 0.541372,
+     "previous_ids": [
+      "person-27-n004"
+     ],
+     "score": 0.641372,
+     "threshold": 0.6,
+     "gap_hours": 7.0,
+     "references": []
+    }
    }
   },
   {
@@ -289,9 +305,10 @@
      "previous_ids": [
       "person-27-n008"
      ],
-     "score": 0.708269,
-     "threshold": 0.7,
-     "gap_hours": 6.25
+     "score": 0.60827,
+     "threshold": 0.6,
+     "gap_hours": 6.25,
+     "references": []
     }
    }
   },
@@ -304,9 +321,23 @@
    "title": "Chewy",
    "body": "Mochi's prescription food has shipped",
    "semantic": {
-    "group": "g15",
-    "group_title": null,
-    "why": null
+    "group": "g4",
+    "group_title": "Mochi's food",
+    "why": {
+     "terms": [
+      "food",
+      "mochi"
+     ],
+     "people": [],
+     "similarity": 0.552146,
+     "previous_ids": [
+      "person-27-n006"
+     ],
+     "score": 0.652145,
+     "threshold": 0.6,
+     "gap_hours": 7.666667,
+     "references": []
+    }
    }
   },
   {
@@ -333,9 +364,10 @@
       "person-27-n010",
       "person-27-n011"
      ],
-     "score": 0.972155,
-     "threshold": 0.7,
-     "gap_hours": 6.416667
+     "score": 1.107674,
+     "threshold": 0.6,
+     "gap_hours": 6.416667,
+     "references": []
     }
    }
   },
@@ -348,7 +380,7 @@
    "title": "Lena (tri coach)",
    "body": "send me your swim splits, we'll adjust next week",
    "semantic": {
-    "group": "g16",
+    "group": "g14",
     "group_title": null,
     "why": null
    }
@@ -378,9 +410,10 @@
      "previous_ids": [
       "person-27-n013"
      ],
-     "score": 0.973335,
-     "threshold": 0.7,
-     "gap_hours": 7.0
+     "score": 1.073335,
+     "threshold": 0.6,
+     "gap_hours": 7.0,
+     "references": []
     }
    }
   },
@@ -405,9 +438,10 @@
       "person-27-n001",
       "person-27-n002"
      ],
-     "score": 0.902035,
-     "threshold": 0.7,
-     "gap_hours": 12.833333
+     "score": 0.797052,
+     "threshold": 0.6,
+     "gap_hours": 12.833333,
+     "references": []
     }
    }
   },
@@ -436,9 +470,10 @@
      "previous_ids": [
       "person-27-n012"
      ],
-     "score": 1.010131,
-     "threshold": 0.7,
-     "gap_hours": 8.5
+     "score": 1.110131,
+     "threshold": 0.6,
+     "gap_hours": 8.5,
+     "references": []
     }
    }
   },
@@ -451,7 +486,7 @@
    "title": "Mr. Hill",
    "body": "Will Ava be starting Saturday? Her grandparents are driving in.",
    "semantic": {
-    "group": "g17",
+    "group": "g15",
     "group_title": null,
     "why": null
    }
@@ -465,9 +500,25 @@
    "title": "Home",
    "body": "No food for Mochi after midnight Wed",
    "semantic": {
-    "group": "g18",
-    "group_title": null,
-    "why": null
+    "group": "g4",
+    "group_title": "Mochi's food",
+    "why": {
+     "terms": [
+      "food",
+      "midnight",
+      "mochi"
+     ],
+     "people": [],
+     "similarity": 0.659529,
+     "previous_ids": [
+      "person-27-n006",
+      "person-27-n019"
+     ],
+     "score": 0.730045,
+     "threshold": 0.6,
+     "gap_hours": 5.5,
+     "references": []
+    }
    }
   }
  ]

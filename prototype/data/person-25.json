@@ -110,9 +110,10 @@
      "previous_ids": [
       "person-25-n002"
      ],
-     "score": 0.85248,
-     "threshold": 0.7,
-     "gap_hours": 1.75
+     "score": 0.935549,
+     "threshold": 0.6,
+     "gap_hours": 1.75,
+     "references": []
     }
    }
   },
@@ -224,9 +225,10 @@
      "previous_ids": [
       "person-25-n013"
      ],
-     "score": 0.839781,
-     "threshold": 0.7,
-     "gap_hours": 0.333333
+     "score": 1.020742,
+     "threshold": 0.6,
+     "gap_hours": 0.333333,
+     "references": []
     }
    }
   },
@@ -254,9 +256,10 @@
       "person-25-n002",
       "person-25-n007"
      ],
-     "score": 0.768738,
-     "threshold": 0.7,
-     "gap_hours": 3.666667
+     "score": 0.622885,
+     "threshold": 0.6,
+     "gap_hours": 3.666667,
+     "references": []
     }
    }
   },
@@ -297,9 +300,10 @@
      "previous_ids": [
       "person-25-n010"
      ],
-     "score": 0.96096,
-     "threshold": 0.7,
-     "gap_hours": 3.5
+     "score": 1.102626,
+     "threshold": 0.6,
+     "gap_hours": 3.5,
+     "references": []
     }
    }
   },
@@ -312,9 +316,23 @@
    "title": "Quals proposal",
    "body": "Your aims are too broad. Let's meet Monday.",
    "semantic": {
-    "group": "g13",
-    "group_title": null,
-    "why": null
+    "group": "g5",
+    "group_title": "Quals proposal",
+    "why": {
+     "terms": [
+      "proposal",
+      "qual"
+     ],
+     "people": [],
+     "similarity": 0.603569,
+     "previous_ids": [
+      "person-25-n006"
+     ],
+     "score": 0.706347,
+     "threshold": 0.6,
+     "gap_hours": 5.833333,
+     "references": []
+    }
    }
   },
   {
@@ -326,9 +344,25 @@
    "title": "Meet Dr. Osei",
    "body": "Mon 11:00 AM",
    "semantic": {
-    "group": "g14",
-    "group_title": null,
-    "why": null
+    "group": "g5",
+    "group_title": "Quals meet",
+    "why": {
+     "terms": [
+      "meet"
+     ],
+     "people": [
+      "osei"
+     ],
+     "similarity": 0.341913,
+     "previous_ids": [
+      "person-25-n006",
+      "person-25-n018"
+     ],
+     "score": 0.789834,
+     "threshold": 0.6,
+     "gap_hours": 0.083333,
+     "references": []
+    }
    }
   },
   {
@@ -340,7 +374,7 @@
    "title": "Weather",
    "body": "Rain starting around 4 PM",
    "semantic": {
-    "group": "g15",
+    "group": "g13",
     "group_title": null,
     "why": null
    }
@@ -355,19 +389,22 @@
    "body": "3:00 – 5:00 PM · Bio 220",
    "semantic": {
     "group": "g5",
-    "group_title": "Quals scheduled",
+    "group_title": "Quals meet",
     "why": {
      "terms": [],
      "people": [
       "bio"
      ],
-     "similarity": 0.420156,
+     "similarity": 0.58666,
      "previous_ids": [
-      "person-25-n006"
+      "person-25-n006",
+      "person-25-n018",
+      "person-25-n019"
      ],
-     "score": 0.820156,
-     "threshold": 0.7,
-     "gap_hours": 6.5
+     "score": 0.810433,
+     "threshold": 0.6,
+     "gap_hours": 0.583333,
+     "references": []
     }
    }
   },
@@ -380,9 +417,23 @@
    "title": "Room booked",
    "body": "Main hall · Sat Dec 12 · 5–8 PM",
    "semantic": {
-    "group": "g16",
-    "group_title": null,
-    "why": null
+    "group": "g5",
+    "group_title": "Quals meet",
+    "why": {
+     "terms": [],
+     "people": [],
+     "similarity": 0.656188,
+     "previous_ids": [
+      "person-25-n006",
+      "person-25-n018",
+      "person-25-n019",
+      "person-25-n021"
+     ],
+     "score": 0.622169,
+     "threshold": 0.6,
+     "gap_hours": 1.0,
+     "references": []
+    }
    }
   },
   {
@@ -410,9 +461,10 @@
      "previous_ids": [
       "person-25-n001"
      ],
-     "score": 1.341807,
-     "threshold": 0.7,
-     "gap_hours": 9.666667
+     "score": 1.441807,
+     "threshold": 0.6,
+     "gap_hours": 9.666667,
+     "references": []
     }
    }
   },
@@ -425,9 +477,22 @@
    "title": "#bio101-tas",
    "body": "grades due friday, rubric is updated",
    "semantic": {
-    "group": "g17",
-    "group_title": null,
-    "why": null
+    "group": "g3",
+    "group_title": "Grade",
+    "why": {
+     "terms": [
+      "grade"
+     ],
+     "people": [],
+     "similarity": 0.626987,
+     "previous_ids": [
+      "person-25-n004"
+     ],
+     "score": 0.617193,
+     "threshold": 0.6,
+     "gap_hours": 9.0,
+     "references": []
+    }
    }
   },
   {
@@ -439,9 +504,24 @@
    "title": "Science night kits",
    "body": "Fun experiments for kids 6–12.",
    "semantic": {
-    "group": "g18",
-    "group_title": null,
-    "why": null
+    "group": "g8",
+    "group_title": "Youth Committee",
+    "why": {
+     "terms": [
+      "kids",
+      "science"
+     ],
+     "people": [],
+     "similarity": 0.536508,
+     "previous_ids": [
+      "person-25-n010",
+      "person-25-n017"
+     ],
+     "score": 0.645393,
+     "threshold": 0.6,
+     "gap_hours": 4.5,
+     "references": []
+    }
    }
   },
   {
@@ -469,9 +549,10 @@
       "person-25-n007",
       "person-25-n015"
      ],
-     "score": 0.897244,
-     "threshold": 0.7,
-     "gap_hours": 5.833333
+     "score": 0.908434,
+     "threshold": 0.6,
+     "gap_hours": 5.833333,
+     "references": []
     }
    }
   },
@@ -484,22 +565,26 @@
    "title": "Google Forms",
    "body": "22 families signed up for \"Youth Science Night\"",
    "semantic": {
-    "group": "g18",
-    "group_title": "Science",
+    "group": "g8",
+    "group_title": "Youth Committee",
     "why": {
      "terms": [
-      "science"
+      "science",
+      "youth"
      ],
      "people": [
       "science"
      ],
-     "similarity": 0.509568,
+     "similarity": 0.609284,
      "previous_ids": [
+      "person-25-n010",
+      "person-25-n017",
       "person-25-n025"
      ],
-     "score": 0.909568,
-     "threshold": 0.7,
-     "gap_hours": 1.5
+     "score": 0.983288,
+     "threshold": 0.6,
+     "gap_hours": 1.5,
+     "references": []
     }
    }
   },
@@ -512,7 +597,7 @@
    "title": "Price drop: LGA → MDW",
    "body": "Dec 24 fares now $129.",
    "semantic": {
-    "group": "g19",
+    "group": "g14",
     "group_title": null,
     "why": null
    }
@@ -542,9 +627,10 @@
       "person-25-n013",
       "person-25-n014"
      ],
-     "score": 0.985882,
-     "threshold": 0.7,
-     "gap_hours": 9.333333
+     "score": 1.059433,
+     "threshold": 0.6,
+     "gap_hours": 9.333333,
+     "references": []
     }
    }
   },
@@ -557,9 +643,27 @@
    "title": "PhD",
    "body": "Narrow aim 2 for quals proposal",
    "semantic": {
-    "group": "g20",
-    "group_title": null,
-    "why": null
+    "group": "g5",
+    "group_title": "Quals proposal",
+    "why": {
+     "terms": [
+      "proposal",
+      "qual"
+     ],
+     "people": [],
+     "similarity": 0.491376,
+     "previous_ids": [
+      "person-25-n006",
+      "person-25-n018",
+      "person-25-n019",
+      "person-25-n021",
+      "person-25-n022"
+     ],
+     "score": 0.794068,
+     "threshold": 0.6,
+     "gap_hours": 6.0,
+     "references": []
+    }
    }
   }
  ]

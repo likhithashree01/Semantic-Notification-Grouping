@@ -154,9 +154,10 @@
      "previous_ids": [
       "person-34-n009"
      ],
-     "score": 0.972845,
-     "threshold": 0.7,
-     "gap_hours": 0.166667
+     "score": 1.161379,
+     "threshold": 0.6,
+     "gap_hours": 0.166667,
+     "references": []
     }
    }
   },
@@ -196,9 +197,10 @@
      "previous_ids": [
       "person-34-n008"
      ],
-     "score": 0.981134,
-     "threshold": 0.7,
-     "gap_hours": 2.416667
+     "score": 1.053092,
+     "threshold": 0.6,
+     "gap_hours": 2.416667,
+     "references": []
     }
    }
   },
@@ -211,9 +213,24 @@
    "title": "MyChart",
    "body": "Dr. Gomez replied: \"Yes, Tylenol is OK after shots, 1.25 mL\"",
    "semantic": {
-    "group": "g10",
-    "group_title": null,
-    "why": null
+    "group": "g0",
+    "group_title": "Gomez",
+    "why": {
+     "terms": [
+      "gomez"
+     ],
+     "people": [
+      "gomez"
+     ],
+     "similarity": 0.281902,
+     "previous_ids": [
+      "person-34-n001"
+     ],
+     "score": 0.704488,
+     "threshold": 0.6,
+     "gap_hours": 5.666667,
+     "references": []
+    }
    }
   },
   {
@@ -225,7 +242,7 @@
    "title": "Go/no-go 4.2",
    "body": "3:00 PM · Zoom",
    "semantic": {
-    "group": "g11",
+    "group": "g10",
     "group_title": null,
     "why": null
    }
@@ -239,7 +256,7 @@
    "title": "In 10 min",
    "body": "Go/no-go 4.2 · Zoom",
    "semantic": {
-    "group": "g11",
+    "group": "g10",
     "group_title": "No-go Zoom",
     "why": {
      "terms": [
@@ -251,9 +268,10 @@
      "previous_ids": [
       "person-34-n014"
      ],
-     "score": 0.915528,
-     "threshold": 0.7,
-     "gap_hours": 0.833333
+     "score": 1.101639,
+     "threshold": 0.6,
+     "gap_hours": 0.833333,
+     "references": []
     }
    }
   },
@@ -266,7 +284,7 @@
    "title": "Your baby at 8 weeks",
    "body": "Milestones to watch for.",
    "semantic": {
-    "group": "g12",
+    "group": "g11",
     "group_title": null,
     "why": null
    }
@@ -295,9 +313,10 @@
      "previous_ids": [
       "person-34-n011"
      ],
-     "score": 0.978771,
-     "threshold": 0.7,
-     "gap_hours": 4.0
+     "score": 1.112104,
+     "threshold": 0.6,
+     "gap_hours": 4.0,
+     "references": []
     }
    }
   },
@@ -325,9 +344,10 @@
       "person-34-n008",
       "person-34-n012"
      ],
-     "score": 1.126674,
-     "threshold": 0.7,
-     "gap_hours": 3.5
+     "score": 1.178277,
+     "threshold": 0.6,
+     "gap_hours": 3.5,
+     "references": []
     }
    }
   },
@@ -340,7 +360,7 @@
    "title": "Instagram",
    "body": "632061 is your Instagram code.",
    "semantic": {
-    "group": "g13",
+    "group": "g12",
     "group_title": null,
     "why": null
    }
@@ -370,9 +390,10 @@
       "person-34-n009",
       "person-34-n010"
      ],
-     "score": 0.972335,
-     "threshold": 0.7,
-     "gap_hours": 6.583333
+     "score": 1.176486,
+     "threshold": 0.6,
+     "gap_hours": 6.583333,
+     "references": []
     }
    }
   },
@@ -385,7 +406,7 @@
    "title": "NYT",
    "body": "Opinion: The case for a four-day school week",
    "semantic": {
-    "group": "g14",
+    "group": "g13",
     "group_title": null,
     "why": null
    }
@@ -399,7 +420,7 @@
    "title": "Nursery sale",
    "body": "Cribs and dressers 25% off.",
    "semantic": {
-    "group": "g15",
+    "group": "g14",
     "group_title": null,
     "why": null
    }
@@ -429,9 +450,10 @@
       "person-34-n010",
       "person-34-n020"
      ],
-     "score": 1.050208,
-     "threshold": 0.7,
-     "gap_hours": 1.75
+     "score": 1.142075,
+     "threshold": 0.6,
+     "gap_hours": 1.75,
+     "references": []
     }
    }
   },
@@ -444,7 +466,7 @@
    "title": "Weather",
    "body": "Rain starting around 4 PM",
    "semantic": {
-    "group": "g16",
+    "group": "g15",
     "group_title": null,
     "why": null
    }
@@ -458,7 +480,7 @@
    "title": "Flight update",
    "body": "EK201 arriving JFK 3:55 PM Mon.",
    "semantic": {
-    "group": "g17",
+    "group": "g16",
     "group_title": null,
     "why": null
    }
@@ -489,9 +511,10 @@
       "person-34-n020",
       "person-34-n023"
      ],
-     "score": 1.060175,
-     "threshold": 0.7,
-     "gap_hours": 0.666667
+     "score": 1.109195,
+     "threshold": 0.6,
+     "gap_hours": 0.666667,
+     "references": []
     }
    }
   },
@@ -504,9 +527,25 @@
    "title": "Work",
    "body": "Write QA handoff doc (test plans + contacts)",
    "semantic": {
-    "group": "g18",
-    "group_title": null,
-    "why": null
+    "group": "g9",
+    "group_title": "Handoff doc",
+    "why": {
+     "terms": [
+      "doc",
+      "handoff",
+      "write"
+     ],
+     "people": [],
+     "similarity": 0.580724,
+     "previous_ids": [
+      "person-34-n011",
+      "person-34-n017"
+     ],
+     "score": 0.681908,
+     "threshold": 0.6,
+     "gap_hours": 5.75,
+     "references": []
+    }
    }
   }
  ]

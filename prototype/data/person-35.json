@@ -27,9 +27,26 @@
    "title": "Depot 4 Drivers",
    "body": "B44 drivers: use Rogers Ave detour until 2 PM",
    "semantic": {
-    "group": "g1",
-    "group_title": null,
-    "why": null
+    "group": "g0",
+    "group_title": "B44 detour",
+    "why": {
+     "terms": [
+      "ave",
+      "b44",
+      "detour"
+     ],
+     "people": [],
+     "similarity": 0.338996,
+     "previous_ids": [
+      "person-35-n001"
+     ],
+     "score": 1.016774,
+     "threshold": 0.6,
+     "gap_hours": 1.333333,
+     "references": [
+      "b44"
+     ]
+    }
    }
   },
   {
@@ -41,7 +58,7 @@
    "title": "NY1",
    "body": "Transit union and city reach tentative deal on overtime",
    "semantic": {
-    "group": "g2",
+    "group": "g1",
     "group_title": null,
     "why": null
    }
@@ -55,7 +72,7 @@
    "title": "Contract vote",
    "body": "Members vote on the new contract Dec 17. Info session Tue 6 PM.",
    "semantic": {
-    "group": "g3",
+    "group": "g2",
     "group_title": null,
     "why": null
    }
@@ -69,7 +86,7 @@
    "title": "Choir 🎶",
    "body": "Christmas concert Dec 20! rehearsal thursdays 7pm",
    "semantic": {
-    "group": "g4",
+    "group": "g3",
     "group_title": null,
     "why": null
    }
@@ -83,7 +100,7 @@
    "title": "Lucia (daughter)",
    "body": "can you watch Gabriel sat morning? 🙏",
    "semantic": {
-    "group": "g5",
+    "group": "g4",
     "group_title": null,
     "why": null
    }
@@ -97,7 +114,7 @@
    "title": "Instagram",
    "body": "277808 is your Instagram code.",
    "semantic": {
-    "group": "g6",
+    "group": "g5",
     "group_title": null,
     "why": null
    }
@@ -111,7 +128,7 @@
    "title": "Starbucks",
    "body": "Double Star Day! Earn 2x Stars until 2 PM",
    "semantic": {
-    "group": "g7",
+    "group": "g6",
     "group_title": null,
     "why": null
    }
@@ -125,7 +142,7 @@
    "title": "Local 100 reps",
    "body": "Victor can you run the depot 4 info table tue?",
    "semantic": {
-    "group": "g3",
+    "group": "g2",
     "group_title": "Info",
     "why": {
      "terms": [
@@ -138,9 +155,10 @@
      "previous_ids": [
       "person-35-n004"
      ],
-     "score": 0.744607,
-     "threshold": 0.7,
-     "gap_hours": 4.0
+     "score": 0.783418,
+     "threshold": 0.6,
+     "gap_hours": 4.0,
+     "references": []
     }
    }
   },
@@ -153,7 +171,7 @@
    "title": "Local 100 reps",
    "body": "I printed 200 flyers for the vote",
    "semantic": {
-    "group": "g3",
+    "group": "g2",
     "group_title": "Info reps",
     "why": {
      "terms": [
@@ -171,9 +189,10 @@
       "person-35-n004",
       "person-35-n009"
      ],
-     "score": 0.838846,
-     "threshold": 0.7,
-     "gap_hours": 0.333333
+     "score": 0.990331,
+     "threshold": 0.6,
+     "gap_hours": 0.333333,
+     "references": []
     }
    }
   },
@@ -186,7 +205,7 @@
    "title": "Chase Fraud Alert",
    "body": "Did you make a $39.07 purchase at SHELL OIL? Reply YES or NO.",
    "semantic": {
-    "group": "g8",
+    "group": "g7",
     "group_title": null,
     "why": null
    }
@@ -200,7 +219,7 @@
    "title": "Instagram",
    "body": "jdev_22 liked your photo",
    "semantic": {
-    "group": "g9",
+    "group": "g8",
     "group_title": null,
     "why": null
    }
@@ -214,7 +233,7 @@
    "title": "Screen Time",
    "body": "Your screen time was down 3% last week, averaging 4h 12m a day.",
    "semantic": {
-    "group": "g10",
+    "group": "g9",
     "group_title": null,
     "why": null
    }
@@ -228,7 +247,7 @@
    "title": "Choir robes and hymnals",
    "body": "Recommended for you.",
    "semantic": {
-    "group": "g11",
+    "group": "g10",
     "group_title": null,
     "why": null
    }
@@ -242,7 +261,7 @@
    "title": "The Verge",
    "body": "Apple announces new accessibility features",
    "semantic": {
-    "group": "g12",
+    "group": "g11",
     "group_title": null,
     "why": null
    }
@@ -257,7 +276,7 @@
    "body": "Nostrand Ave reopened. Normal B44 route resumes.",
    "semantic": {
     "group": "g0",
-    "group_title": "Route Nostrand",
+    "group_title": "B44 Ave",
     "why": {
      "terms": [
       "ave",
@@ -266,13 +285,17 @@
       "route"
      ],
      "people": [],
-     "similarity": 0.78081,
+     "similarity": 0.694989,
      "previous_ids": [
-      "person-35-n001"
+      "person-35-n001",
+      "person-35-n002"
      ],
-     "score": 0.78081,
-     "threshold": 0.7,
-     "gap_hours": 8.666667
+     "score": 1.38081,
+     "threshold": 0.6,
+     "gap_hours": 7.333333,
+     "references": [
+      "b44"
+     ]
     }
    }
   },
@@ -285,7 +308,7 @@
    "title": "Choir 🎶",
    "body": "Victor can you sing the solo in \"O Holy Night\"?",
    "semantic": {
-    "group": "g4",
+    "group": "g3",
     "group_title": "Choir",
     "why": {
      "terms": [
@@ -300,9 +323,10 @@
      "previous_ids": [
       "person-35-n005"
      ],
-     "score": 0.941268,
-     "threshold": 0.7,
-     "gap_hours": 4.75
+     "score": 0.970618,
+     "threshold": 0.6,
+     "gap_hours": 4.75,
+     "references": []
     }
    }
   },
@@ -315,9 +339,28 @@
    "title": "Pick results",
    "body": "Your new pick starts Jan 4: B44, 6 AM – 2:30 PM.",
    "semantic": {
-    "group": "g13",
-    "group_title": null,
-    "why": null
+    "group": "g0",
+    "group_title": "B44 Ave",
+    "why": {
+     "terms": [
+      "b44"
+     ],
+     "people": [
+      "depot"
+     ],
+     "similarity": 0.21824,
+     "previous_ids": [
+      "person-35-n001",
+      "person-35-n002",
+      "person-35-n016"
+     ],
+     "score": 1.207003,
+     "threshold": 0.6,
+     "gap_hours": 1.333333,
+     "references": [
+      "b44"
+     ]
+    }
    }
   },
   {
@@ -329,7 +372,7 @@
    "title": "Weekend service changes",
    "body": "Check your route.",
    "semantic": {
-    "group": "g14",
+    "group": "g12",
     "group_title": null,
     "why": null
    }
@@ -343,7 +386,7 @@
    "title": "AP News",
    "body": "Storm system brings heavy rain to the Northeast through Friday",
    "semantic": {
-    "group": "g15",
+    "group": "g13",
     "group_title": null,
     "why": null
    }
@@ -357,7 +400,7 @@
    "title": "Target",
    "body": "Circle Week starts now: up to 40% off home essentials",
    "semantic": {
-    "group": "g16",
+    "group": "g14",
     "group_title": null,
     "why": null
    }
@@ -371,7 +414,7 @@
    "title": "Software Update",
    "body": "iOS 27.1 is available. Install tonight?",
    "semantic": {
-    "group": "g17",
+    "group": "g15",
     "group_title": null,
     "why": null
    }
@@ -385,7 +428,7 @@
    "title": "Union info session",
    "body": "Tue 6:00 PM · Local 100 hall",
    "semantic": {
-    "group": "g3",
+    "group": "g2",
     "group_title": "Info 100",
     "why": {
      "terms": [
@@ -403,9 +446,10 @@
       "person-35-n009",
       "person-35-n010"
      ],
-     "score": 0.836982,
-     "threshold": 0.7,
-     "gap_hours": 5.166667
+     "score": 0.985022,
+     "threshold": 0.6,
+     "gap_hours": 5.166667,
+     "references": []
     }
    }
   },
@@ -418,9 +462,22 @@
    "title": "Weather",
    "body": "Rain starting around 4 PM",
    "semantic": {
-    "group": "g18",
-    "group_title": null,
-    "why": null
+    "group": "g13",
+    "group_title": "Rain",
+    "why": {
+     "terms": [
+      "rain"
+     ],
+     "people": [],
+     "similarity": 0.573869,
+     "previous_ids": [
+      "person-35-n020"
+     ],
+     "score": 0.633472,
+     "threshold": 0.6,
+     "gap_hours": 0.933333,
+     "references": []
+    }
    }
   },
   {
@@ -432,7 +489,7 @@
    "title": "NYT",
    "body": "Opinion: The case for a four-day school week",
    "semantic": {
-    "group": "g19",
+    "group": "g16",
     "group_title": null,
     "why": null
    }
@@ -446,7 +503,7 @@
    "title": "Lucia (daughter)",
    "body": "he wants to ride your bus lol",
    "semantic": {
-    "group": "g5",
+    "group": "g4",
     "group_title": "Daughter",
     "why": {
      "terms": [
@@ -461,9 +518,10 @@
      "previous_ids": [
       "person-35-n006"
      ],
-     "score": 1.06576,
-     "threshold": 0.7,
-     "gap_hours": 8.25
+     "score": 1.16576,
+     "threshold": 0.6,
+     "gap_hours": 8.25,
+     "references": []
     }
    }
   },
@@ -476,7 +534,7 @@
    "title": "YouTube",
    "body": "Shared with you: \"O Holy Night - tenor practice track\"",
    "semantic": {
-    "group": "g20",
+    "group": "g17",
     "group_title": null,
     "why": null
    }
@@ -490,7 +548,7 @@
    "title": "FaceTime",
    "body": "Missed FaceTime from Gabriel",
    "semantic": {
-    "group": "g21",
+    "group": "g18",
     "group_title": null,
     "why": null
    }
@@ -504,7 +562,7 @@
    "title": "Local 100 reps",
    "body": "members are asking about overtime rules, can you answer?",
    "semantic": {
-    "group": "g3",
+    "group": "g2",
     "group_title": "100 reps",
     "why": {
      "terms": [
@@ -525,9 +583,10 @@
       "person-35-n010",
       "person-35-n023"
      ],
-     "score": 0.88071,
-     "threshold": 0.7,
-     "gap_hours": 3.5
+     "score": 0.955957,
+     "threshold": 0.6,
+     "gap_hours": 3.5,
+     "references": []
     }
    }
   },
@@ -540,7 +599,7 @@
    "title": "Choir 🎶",
    "body": "robes are at the cleaners, pick up fri",
    "semantic": {
-    "group": "g4",
+    "group": "g3",
     "group_title": "Choir",
     "why": {
      "terms": [
@@ -554,9 +613,10 @@
       "person-35-n005",
       "person-35-n017"
      ],
-     "score": 0.967144,
-     "threshold": 0.7,
-     "gap_hours": 7.25
+     "score": 0.961054,
+     "threshold": 0.6,
+     "gap_hours": 7.25,
+     "references": []
     }
    }
   }

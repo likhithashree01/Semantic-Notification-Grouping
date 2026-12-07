@@ -126,9 +126,10 @@
      "previous_ids": [
       "person-30-n007"
      ],
-     "score": 1.055915,
-     "threshold": 0.7,
-     "gap_hours": 0.083333
+     "score": 1.254526,
+     "threshold": 0.6,
+     "gap_hours": 0.083333,
+     "references": []
     }
    }
   },
@@ -158,9 +159,10 @@
      "previous_ids": [
       "person-30-n004"
      ],
-     "score": 1.064377,
-     "threshold": 0.7,
-     "gap_hours": 2.75
+     "score": 1.218543,
+     "threshold": 0.6,
+     "gap_hours": 2.75,
+     "references": []
     }
    }
   },
@@ -173,9 +175,24 @@
    "title": "Tech week schedule (updated)",
    "body": "Mon 5 PM, Tue 6 PM, Wed–Thu 5 PM. Main stage.",
    "semantic": {
-    "group": "g7",
-    "group_title": null,
-    "why": null
+    "group": "g3",
+    "group_title": "Cast stage",
+    "why": {
+     "terms": [
+      "stage",
+      "tech"
+     ],
+     "people": [],
+     "similarity": 0.3987,
+     "previous_ids": [
+      "person-30-n004",
+      "person-30-n009"
+     ],
+     "score": 0.61862,
+     "threshold": 0.6,
+     "gap_hours": 0.083333,
+     "references": []
+    }
    }
   },
   {
@@ -187,7 +204,7 @@
    "title": "Mom",
    "body": "did u book ur flight home yet?? prices going up",
    "semantic": {
-    "group": "g8",
+    "group": "g7",
     "group_title": null,
     "why": null
    }
@@ -201,7 +218,7 @@
    "title": "psych girlies 🧠",
    "body": "did anyone find a 3rd source for the memory paper",
    "semantic": {
-    "group": "g9",
+    "group": "g8",
     "group_title": null,
     "why": null
    }
@@ -215,7 +232,7 @@
    "title": "psych girlies 🧠",
    "body": "google scholar \"false memory eyewitness\"",
    "semantic": {
-    "group": "g9",
+    "group": "g8",
     "group_title": "Girlies memory",
     "why": {
      "terms": [
@@ -230,9 +247,10 @@
      "previous_ids": [
       "person-30-n012"
      ],
-     "score": 1.092965,
-     "threshold": 0.7,
-     "gap_hours": 0.166667
+     "score": 1.290188,
+     "threshold": 0.6,
+     "gap_hours": 0.166667,
+     "references": []
     }
    }
   },
@@ -245,7 +263,7 @@
    "title": "Holiday drinks are back",
    "body": "Try the new peppermint latte.",
    "semantic": {
-    "group": "g10",
+    "group": "g9",
     "group_title": null,
     "why": null
    }
@@ -259,7 +277,7 @@
    "title": "Homebase",
    "body": "swap approved: sat 2–8",
    "semantic": {
-    "group": "g11",
+    "group": "g10",
     "group_title": null,
     "why": null
    }
@@ -273,9 +291,26 @@
    "title": "tech",
    "body": "Tue 6:00 PM · main stage",
    "semantic": {
-    "group": "g12",
-    "group_title": null,
-    "why": null
+    "group": "g3",
+    "group_title": "Tech stage",
+    "why": {
+     "terms": [
+      "main",
+      "stage",
+      "tech"
+     ],
+     "people": [],
+     "similarity": 0.61572,
+     "previous_ids": [
+      "person-30-n004",
+      "person-30-n009",
+      "person-30-n010"
+     ],
+     "score": 0.852832,
+     "threshold": 0.6,
+     "gap_hours": 2.666667,
+     "references": []
+    }
    }
   },
   {
@@ -302,9 +337,10 @@
      "previous_ids": [
       "person-30-n003"
      ],
-     "score": 1.02308,
-     "threshold": 0.7,
-     "gap_hours": 7.583333
+     "score": 1.12308,
+     "threshold": 0.6,
+     "gap_hours": 7.583333,
+     "references": []
     }
    }
   },
@@ -317,7 +353,7 @@
    "title": "Wallet",
    "body": "uBreakiFix: $129.00",
    "semantic": {
-    "group": "g13",
+    "group": "g11",
     "group_title": null,
     "why": null
    }
@@ -331,7 +367,7 @@
    "title": "Booking confirmed",
    "body": "Dec 18 · BOS → MCO · Conf ZP4K2R",
    "semantic": {
-    "group": "g14",
+    "group": "g12",
     "group_title": null,
     "why": null
    }
@@ -345,7 +381,7 @@
    "title": "Mom",
    "body": "🥰 can't wait",
    "semantic": {
-    "group": "g8",
+    "group": "g7",
     "group_title": "Mom",
     "why": {
      "terms": [
@@ -359,9 +395,10 @@
      "previous_ids": [
       "person-30-n011"
      ],
-     "score": 0.947996,
-     "threshold": 0.7,
-     "gap_hours": 4.916667
+     "score": 0.957408,
+     "threshold": 0.6,
+     "gap_hours": 4.916667,
+     "references": []
     }
    }
   },
@@ -374,7 +411,7 @@
    "title": "Paystub",
    "body": "Your paystub for Nov 23 – Dec 6 is ready.",
    "semantic": {
-    "group": "g15",
+    "group": "g13",
     "group_title": null,
     "why": null
    }
@@ -388,7 +425,7 @@
    "title": "Room checks Thursday",
    "body": "RAs will check rooms from 6–9 PM.",
    "semantic": {
-    "group": "g16",
+    "group": "g14",
     "group_title": null,
     "why": null
    }
@@ -403,7 +440,7 @@
    "body": "zoe can u bring the bread loaf prop tmrw lol",
    "semantic": {
     "group": "g3",
-    "group_title": "Woods cast",
+    "group_title": "Cast stage",
     "why": {
      "terms": [
       "cast",
@@ -412,14 +449,17 @@
      "people": [
       "into the woods cast 🌲"
      ],
-     "similarity": 0.568076,
+     "similarity": 0.436529,
      "previous_ids": [
       "person-30-n004",
-      "person-30-n009"
+      "person-30-n009",
+      "person-30-n010",
+      "person-30-n016"
      ],
-     "score": 0.968076,
-     "threshold": 0.7,
-     "gap_hours": 8.416667
+     "score": 1.049854,
+     "threshold": 0.6,
+     "gap_hours": 5.666667,
+     "references": []
     }
    }
   },
@@ -432,7 +472,7 @@
    "title": "TikTok",
    "body": "theatrekid posted \"tech week be like\"",
    "semantic": {
-    "group": "g17",
+    "group": "g15",
     "group_title": null,
     "why": null
    }
@@ -446,7 +486,7 @@
    "title": "Instagram",
    "body": "uni.theater posted \"opening night is FRIDAY 🎭\"",
    "semantic": {
-    "group": "g18",
+    "group": "g16",
     "group_title": null,
     "why": null
    }
@@ -460,7 +500,7 @@
    "title": "laundry",
    "body": "10 PM",
    "semantic": {
-    "group": "g19",
+    "group": "g17",
     "group_title": null,
     "why": null
    }
@@ -474,9 +514,25 @@
    "title": "school",
    "body": "psych paper: intro + 2 sources",
    "semantic": {
-    "group": "g20",
-    "group_title": null,
-    "why": null
+    "group": "g8",
+    "group_title": "Psych girlies",
+    "why": {
+     "terms": [
+      "paper",
+      "psych",
+      "source"
+     ],
+     "people": [],
+     "similarity": 0.607843,
+     "previous_ids": [
+      "person-30-n012",
+      "person-30-n013"
+     ],
+     "score": 0.728879,
+     "threshold": 0.6,
+     "gap_hours": 9.5,
+     "references": []
+    }
    }
   },
   {
@@ -488,7 +544,7 @@
    "title": "psych girlies 🧠",
    "body": "zoe library tmrw at 10??",
    "semantic": {
-    "group": "g9",
+    "group": "g8",
     "group_title": "Psych girlies",
     "why": {
      "terms": [
@@ -499,14 +555,16 @@
       "nina",
       "psych girlies 🧠"
      ],
-     "similarity": 0.559782,
+     "similarity": 0.5546,
      "previous_ids": [
       "person-30-n012",
-      "person-30-n013"
+      "person-30-n013",
+      "person-30-n027"
      ],
-     "score": 0.959782,
-     "threshold": 0.7,
-     "gap_hours": 10.833333
+     "score": 1.135743,
+     "threshold": 0.6,
+     "gap_hours": 1.333333,
+     "references": []
     }
    }
   }

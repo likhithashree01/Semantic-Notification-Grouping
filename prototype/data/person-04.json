@@ -125,9 +125,10 @@
      "previous_ids": [
       "person-04-n007"
      ],
-     "score": 1.014927,
-     "threshold": 0.7,
-     "gap_hours": 0.583333
+     "score": 1.122235,
+     "threshold": 0.6,
+     "gap_hours": 0.583333,
+     "references": []
     }
    }
   },
@@ -170,9 +171,10 @@
      "previous_ids": [
       "person-04-n004"
      ],
-     "score": 0.888776,
-     "threshold": 0.7,
-     "gap_hours": 2.75
+     "score": 1.042943,
+     "threshold": 0.6,
+     "gap_hours": 2.75,
+     "references": []
     }
    }
   },
@@ -228,9 +230,10 @@
      "previous_ids": [
       "person-04-n012"
      ],
-     "score": 1.060071,
-     "threshold": 0.7,
-     "gap_hours": 0.133333
+     "score": 1.257849,
+     "threshold": 0.6,
+     "gap_hours": 0.133333,
+     "references": []
     }
    }
   },
@@ -270,9 +273,10 @@
      "previous_ids": [
       "person-04-n014"
      ],
-     "score": 0.885164,
-     "threshold": 0.7,
-     "gap_hours": 0.5
+     "score": 0.982309,
+     "threshold": 0.6,
+     "gap_hours": 0.5,
+     "references": []
     }
    }
   },
@@ -314,9 +318,10 @@
      "previous_ids": [
       "person-04-n002"
      ],
-     "score": 0.997751,
-     "threshold": 0.7,
-     "gap_hours": 5.25
+     "score": 1.110251,
+     "threshold": 0.6,
+     "gap_hours": 5.25,
+     "references": []
     }
    }
   },
@@ -343,9 +348,23 @@
    "title": "TeamSnap",
    "body": "Snack duty this Saturday: Delgado family 🍊",
    "semantic": {
-    "group": "g13",
-    "group_title": null,
-    "why": null
+    "group": "g9",
+    "group_title": "Familia Delgado",
+    "why": {
+     "terms": [
+      "delgado"
+     ],
+     "people": [],
+     "similarity": 0.610125,
+     "previous_ids": [
+      "person-04-n012",
+      "person-04-n013"
+     ],
+     "score": 0.673136,
+     "threshold": 0.6,
+     "gap_hours": 2.7,
+     "references": []
+    }
    }
   },
   {
@@ -357,9 +376,23 @@
    "title": "CVS Pharmacy",
    "body": "Leo's prescription is ready for pickup at Main St.",
    "semantic": {
-    "group": "g14",
-    "group_title": null,
-    "why": null
+    "group": "g4",
+    "group_title": "Pharmacy Leo",
+    "why": {
+     "terms": [
+      "leo",
+      "pharmacy"
+     ],
+     "people": [],
+     "similarity": 0.643848,
+     "previous_ids": [
+      "person-04-n005"
+     ],
+     "score": 0.743848,
+     "threshold": 0.6,
+     "gap_hours": 6.75,
+     "references": []
+    }
    }
   },
   {
@@ -371,7 +404,7 @@
    "title": "Invoice #KR-208",
    "body": "Progress payment 2 of 4: $6,200 due Nov 20.",
    "semantic": {
-    "group": "g15",
+    "group": "g13",
     "group_title": null,
     "why": null
    }
@@ -385,7 +418,7 @@
    "title": "License renewal reminder",
    "body": "Your RN license renews in 90 days.",
    "semantic": {
-    "group": "g16",
+    "group": "g14",
     "group_title": null,
     "why": null
    }
@@ -399,9 +432,23 @@
    "title": "Kronos",
    "body": "Swap approved by Pam Ruiz",
    "semantic": {
-    "group": "g17",
-    "group_title": null,
-    "why": null
+    "group": "g12",
+    "group_title": "Kronos swap",
+    "why": {
+     "terms": [
+      "krono",
+      "swap"
+     ],
+     "people": [],
+     "similarity": 0.6693,
+     "previous_ids": [
+      "person-04-n018"
+     ],
+     "score": 0.816196,
+     "threshold": 0.6,
+     "gap_hours": 3.083333,
+     "references": []
+    }
    }
   },
   {
@@ -431,9 +478,10 @@
       "person-04-n004",
       "person-04-n010"
      ],
-     "score": 1.101607,
-     "threshold": 0.7,
-     "gap_hours": 6.583333
+     "score": 1.262501,
+     "threshold": 0.6,
+     "gap_hours": 6.583333,
+     "references": []
     }
    }
   },
@@ -446,7 +494,7 @@
    "title": "Chase",
    "body": "You spent $492.18 at MIDAS #2219",
    "semantic": {
-    "group": "g18",
+    "group": "g15",
     "group_title": null,
     "why": null
    }
@@ -460,7 +508,7 @@
    "title": "MyChart",
    "body": "Dr. Patel sent you a message about Leo's ear infection follow-up",
    "semantic": {
-    "group": "g19",
+    "group": "g16",
     "group_title": null,
     "why": null
    }
@@ -484,14 +532,16 @@
      "people": [
       "familia delgado"
      ],
-     "similarity": 0.638034,
+     "similarity": 0.630022,
      "previous_ids": [
       "person-04-n012",
-      "person-04-n013"
+      "person-04-n013",
+      "person-04-n019"
      ],
-     "score": 1.038034,
-     "threshold": 0.7,
-     "gap_hours": 7.2
+     "score": 1.182931,
+     "threshold": 0.6,
+     "gap_hours": 4.5,
+     "references": []
     }
    }
   },
@@ -504,7 +554,7 @@
    "title": "Local 4",
    "body": "Weather: icy roads expected Saturday morning",
    "semantic": {
-    "group": "g20",
+    "group": "g17",
     "group_title": null,
     "why": null
    }
@@ -518,7 +568,7 @@
    "title": "Screen Time",
    "body": "Your screen time was down 33% last week, averaging 4h 12m a day.",
    "semantic": {
-    "group": "g21",
+    "group": "g18",
     "group_title": null,
     "why": null
    }
@@ -532,7 +582,7 @@
    "title": "Family",
    "body": "Sign Leo's permission slip + $8 cash",
    "semantic": {
-    "group": "g22",
+    "group": "g19",
     "group_title": null,
     "why": null
    }
@@ -546,7 +596,7 @@
    "title": "Newsday",
    "body": "LIRR delays expected this weekend for track work",
    "semantic": {
-    "group": "g23",
+    "group": "g20",
     "group_title": null,
     "why": null
    }
@@ -560,7 +610,7 @@
    "title": "AP News",
    "body": "Storm system brings heavy rain to the Northeast through Friday",
    "semantic": {
-    "group": "g24",
+    "group": "g21",
     "group_title": null,
     "why": null
    }
@@ -589,9 +639,10 @@
       "person-04-n014",
       "person-04-n015"
      ],
-     "score": 0.822718,
-     "threshold": 0.7,
-     "gap_hours": 8.666667
+     "score": 0.833162,
+     "threshold": 0.6,
+     "gap_hours": 8.666667,
+     "references": []
     }
    }
   },
@@ -604,7 +655,7 @@
    "title": "Target",
    "body": "Circle Week starts now: up to 40% off home essentials",
    "semantic": {
-    "group": "g25",
+    "group": "g22",
     "group_title": null,
     "why": null
    }
@@ -618,7 +669,7 @@
    "title": "Instagram",
    "body": "073563 is your Instagram code.",
    "semantic": {
-    "group": "g26",
+    "group": "g23",
     "group_title": null,
     "why": null
    }
@@ -652,9 +703,10 @@
       "person-04-n015",
       "person-04-n033"
      ],
-     "score": 1.097436,
-     "threshold": 0.7,
-     "gap_hours": 0.833333
+     "score": 1.307669,
+     "threshold": 0.6,
+     "gap_hours": 0.833333,
+     "references": []
     }
    }
   },
@@ -667,7 +719,7 @@
    "title": "Netflix",
    "body": "New episodes of Grey's Anatomy are here",
    "semantic": {
-    "group": "g27",
+    "group": "g24",
     "group_title": null,
     "why": null
    }

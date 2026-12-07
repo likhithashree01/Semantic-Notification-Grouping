@@ -195,20 +195,23 @@
    "title": "TeamSnap",
    "body": "Practice moved: Wed 6:00 PM, Rink 1",
    "semantic": {
-    "group": "g2",
-    "group_title": "Rink",
+    "group": "g12",
+    "group_title": "Rink moved",
     "why": {
      "terms": [
+      "moved",
+      "practice",
       "rink"
      ],
      "people": [],
-     "similarity": 0.761454,
+     "similarity": 0.688028,
      "previous_ids": [
-      "person-26-n003"
+      "person-26-n013"
      ],
-     "score": 0.761454,
-     "threshold": 0.7,
-     "gap_hours": 4.083333
+     "score": 0.886639,
+     "threshold": 0.6,
+     "gap_hours": 0.083333,
+     "references": []
     }
    }
   },
@@ -236,9 +239,10 @@
      "previous_ids": [
       "person-26-n007"
      ],
-     "score": 0.922869,
-     "threshold": 0.7,
-     "gap_hours": 3.5
+     "score": 0.965219,
+     "threshold": 0.6,
+     "gap_hours": 3.5,
+     "references": []
     }
    }
   },
@@ -251,9 +255,24 @@
    "title": "Order confirmed",
    "body": "48 sq ft gray hexagon tile · pickup Saturday",
    "semantic": {
-    "group": "g13",
-    "group_title": null,
-    "why": null
+    "group": "g8",
+    "group_title": "Gray hexagon",
+    "why": {
+     "terms": [
+      "gray",
+      "hexagon",
+      "tile"
+     ],
+     "people": [],
+     "similarity": 0.698253,
+     "previous_ids": [
+      "person-26-n009"
+     ],
+     "score": 0.842697,
+     "threshold": 0.6,
+     "gap_hours": 3.333333,
+     "references": []
+    }
    }
   },
   {
@@ -265,7 +284,7 @@
    "title": "TikTok",
    "body": "sana.k posted a new video",
    "semantic": {
-    "group": "g14",
+    "group": "g13",
     "group_title": null,
     "why": null
    }
@@ -279,9 +298,26 @@
    "title": "Ladder drill",
    "body": "2:00 PM · Training tower",
    "semantic": {
-    "group": "g15",
-    "group_title": null,
-    "why": null
+    "group": "g6",
+    "group_title": "Drill ladder",
+    "why": {
+     "terms": [
+      "drill",
+      "ladder",
+      "tower",
+      "training"
+     ],
+     "people": [],
+     "similarity": 0.577824,
+     "previous_ids": [
+      "person-26-n007",
+      "person-26-n015"
+     ],
+     "score": 0.921717,
+     "threshold": 0.6,
+     "gap_hours": 0.75,
+     "references": []
+    }
    }
   },
   {
@@ -293,7 +329,7 @@
    "title": "Spotify",
    "body": "Try Premium Family free for 1 month",
    "semantic": {
-    "group": "g16",
+    "group": "g14",
     "group_title": null,
     "why": null
    }
@@ -318,9 +354,10 @@
      "previous_ids": [
       "person-26-n005"
      ],
-     "score": 0.770741,
-     "threshold": 0.7,
-     "gap_hours": 5.0
+     "score": 0.687408,
+     "threshold": 0.6,
+     "gap_hours": 5.0,
+     "references": []
     }
    }
   },
@@ -333,9 +370,23 @@
    "title": "Airway CE",
    "body": "Tue Dec 15 · 8:00 AM",
    "semantic": {
-    "group": "g17",
-    "group_title": null,
-    "why": null
+    "group": "g4",
+    "group_title": "Airway",
+    "why": {
+     "terms": [
+      "airway"
+     ],
+     "people": [],
+     "similarity": 0.631928,
+     "previous_ids": [
+      "person-26-n005",
+      "person-26-n020"
+     ],
+     "score": 0.827201,
+     "threshold": 0.6,
+     "gap_hours": 0.083333,
+     "references": []
+    }
    }
   },
   {
@@ -347,7 +398,7 @@
    "title": "Screen Time",
    "body": "Your screen time was down 21% last week, averaging 4h 12m a day.",
    "semantic": {
-    "group": "g18",
+    "group": "g15",
     "group_title": null,
     "why": null
    }
@@ -361,7 +412,7 @@
    "title": "Uber Eats",
    "body": "Hungry? Get $10 off your next order",
    "semantic": {
-    "group": "g19",
+    "group": "g16",
     "group_title": null,
     "why": null
    }
@@ -375,7 +426,7 @@
    "title": "Bathroom remodel ideas",
    "body": "Tile, vanities, and more.",
    "semantic": {
-    "group": "g20",
+    "group": "g17",
     "group_title": null,
     "why": null
    }
@@ -389,9 +440,24 @@
    "title": "Mike",
    "body": "can you swap my sat 24 for your tues? wife's bday",
    "semantic": {
-    "group": "g21",
-    "group_title": null,
-    "why": null
+    "group": "g6",
+    "group_title": "Drill ladder",
+    "why": {
+     "terms": [],
+     "people": [
+      "engine"
+     ],
+     "similarity": 0.283697,
+     "previous_ids": [
+      "person-26-n007",
+      "person-26-n015",
+      "person-26-n018"
+     ],
+     "score": 0.601583,
+     "threshold": 0.6,
+     "gap_hours": 1.25,
+     "references": []
+    }
    }
   },
   {
@@ -403,7 +469,7 @@
    "title": "AP News",
    "body": "Storm system brings heavy rain to the Northeast through Friday",
    "semantic": {
-    "group": "g22",
+    "group": "g18",
     "group_title": null,
     "why": null
    }
@@ -417,7 +483,7 @@
    "title": "Chase",
    "body": "Your one-time code is 037061. Don't share it with anyone.",
    "semantic": {
-    "group": "g23",
+    "group": "g19",
     "group_title": null,
     "why": null
    }
@@ -431,7 +497,7 @@
    "title": "NYT",
    "body": "Opinion: The case for a four-day school week",
    "semantic": {
-    "group": "g24",
+    "group": "g20",
     "group_title": null,
     "why": null
    }
@@ -445,9 +511,22 @@
    "title": "Weather",
    "body": "Rain starting around 4 PM",
    "semantic": {
-    "group": "g25",
-    "group_title": null,
-    "why": null
+    "group": "g18",
+    "group_title": "Rain",
+    "why": {
+     "terms": [
+      "rain"
+     ],
+     "people": [],
+     "similarity": 0.573869,
+     "previous_ids": [
+      "person-26-n026"
+     ],
+     "score": 0.628472,
+     "threshold": 0.6,
+     "gap_hours": 1.233333,
+     "references": []
+    }
    }
   },
   {
@@ -460,7 +539,7 @@
    "body": "buy 4 recital tickets for us + my parents?",
    "semantic": {
     "group": "g8",
-    "group_title": "Nicole",
+    "group_title": "Gray hexagon",
     "why": {
      "terms": [
       "nicole"
@@ -469,13 +548,15 @@
       "nicole",
       "nicole ❤️"
      ],
-     "similarity": 0.301998,
+     "similarity": 0.247916,
      "previous_ids": [
-      "person-26-n009"
+      "person-26-n009",
+      "person-26-n016"
      ],
-     "score": 0.701998,
-     "threshold": 0.7,
-     "gap_hours": 6.5
+     "score": 0.761456,
+     "threshold": 0.6,
+     "gap_hours": 3.166667,
+     "references": []
     }
    }
   },
@@ -502,9 +583,10 @@
      "previous_ids": [
       "person-26-n012"
      ],
-     "score": 1.037831,
-     "threshold": 0.7,
-     "gap_hours": 5.75
+     "score": 1.139439,
+     "threshold": 0.6,
+     "gap_hours": 5.75,
+     "references": []
     }
    }
   },
@@ -517,7 +599,7 @@
    "title": "Instagram",
    "body": "328715 is your Instagram code.",
    "semantic": {
-    "group": "g26",
+    "group": "g21",
     "group_title": null,
     "why": null
    }
@@ -544,9 +626,10 @@
      "previous_ids": [
       "person-26-n004"
      ],
-     "score": 0.751695,
-     "threshold": 0.7,
-     "gap_hours": 9.0
+     "score": 0.851695,
+     "threshold": 0.6,
+     "gap_hours": 9.0,
+     "references": []
     }
    }
   },
@@ -559,7 +642,7 @@
    "title": "Newsday",
    "body": "LIRR delays expected this weekend for track work",
    "semantic": {
-    "group": "g27",
+    "group": "g22",
     "group_title": null,
     "why": null
    }
@@ -573,8 +656,8 @@
    "title": "Kronos",
    "body": "Shift swap request from Mike Daly: Sat ↔ Tue",
    "semantic": {
-    "group": "g21",
-    "group_title": "Swap",
+    "group": "g6",
+    "group_title": "Drill ladder",
     "why": {
      "terms": [
       "mike",
@@ -583,13 +666,17 @@
      "people": [
       "mike"
      ],
-     "similarity": 0.417677,
+     "similarity": 0.322105,
      "previous_ids": [
+      "person-26-n007",
+      "person-26-n015",
+      "person-26-n018",
       "person-26-n025"
      ],
-     "score": 0.817677,
-     "threshold": 0.7,
-     "gap_hours": 3.333333
+     "score": 0.962122,
+     "threshold": 0.6,
+     "gap_hours": 3.333333,
+     "references": []
     }
    }
   },
@@ -602,7 +689,7 @@
    "title": "TeamSnap",
    "body": "9 of 14 players RSVP'd yes for Sunday",
    "semantic": {
-    "group": "g28",
+    "group": "g23",
     "group_title": null,
     "why": null
    }
@@ -616,7 +703,7 @@
    "title": "Software Update",
    "body": "iOS 27.1 is available. Install tonight?",
    "semantic": {
-    "group": "g29",
+    "group": "g24",
     "group_title": null,
     "why": null
    }
@@ -644,9 +731,10 @@
       "person-26-n012",
       "person-26-n031"
      ],
-     "score": 1.020177,
-     "threshold": 0.7,
-     "gap_hours": 2.75
+     "score": 1.077985,
+     "threshold": 0.6,
+     "gap_hours": 2.75,
+     "references": []
     }
    }
   },
@@ -659,7 +747,7 @@
    "title": "Instagram",
    "body": "nyc.eats liked your photo",
    "semantic": {
-    "group": "g30",
+    "group": "g25",
     "group_title": null,
     "why": null
    }
@@ -674,7 +762,7 @@
    "body": "told my dad you're doing the bathroom yourself 😂 he wants to help",
    "semantic": {
     "group": "g8",
-    "group_title": "Nicole",
+    "group_title": "Gray hexagon",
     "why": {
      "terms": [
       "nicole"
@@ -683,14 +771,16 @@
       "nicole",
       "nicole ❤️"
      ],
-     "similarity": 0.446976,
+     "similarity": 0.364242,
      "previous_ids": [
       "person-26-n009",
+      "person-26-n016",
       "person-26-n030"
      ],
-     "score": 0.846976,
-     "threshold": 0.7,
-     "gap_hours": 4.0
+     "score": 0.909936,
+     "threshold": 0.6,
+     "gap_hours": 4.0,
+     "references": []
     }
    }
   },
@@ -703,7 +793,7 @@
    "title": "Chase Fraud Alert",
    "body": "Did you make a $20.07 purchase at SHELL OIL? Reply YES or NO.",
    "semantic": {
-    "group": "g31",
+    "group": "g26",
     "group_title": null,
     "why": null
    }
@@ -717,9 +807,25 @@
    "title": "Ella 🩰",
    "body": "daddy did you get the tickets!!!",
    "semantic": {
-    "group": "g32",
-    "group_title": null,
-    "why": null
+    "group": "g8",
+    "group_title": "Gray hexagon",
+    "why": {
+     "terms": [
+      "ticket"
+     ],
+     "people": [],
+     "similarity": 0.613677,
+     "previous_ids": [
+      "person-26-n009",
+      "person-26-n016",
+      "person-26-n030",
+      "person-26-n040"
+     ],
+     "score": 0.79677,
+     "threshold": 0.6,
+     "gap_hours": 0.5,
+     "references": []
+    }
    }
   }
  ]

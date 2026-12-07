@@ -27,27 +27,9 @@
    "title": "Booking B64",
    "body": "Bass recording B64 booked for Friday 14:00, booth 2.",
    "semantic": {
-    "group": "g0",
-    "group_title": "Recording booth",
-    "why": {
-     "terms": [
-      "booked",
-      "booking",
-      "booth",
-      "recording"
-     ],
-     "people": [
-      "copper",
-      "studio"
-     ],
-     "similarity": 0.787139,
-     "previous_ids": [
-      "person-43-n001"
-     ],
-     "score": 1.187139,
-     "threshold": 0.7,
-     "gap_hours": 0.033333
-    }
+    "group": "g1",
+    "group_title": null,
+    "why": null
    }
   },
   {
@@ -60,7 +42,7 @@
    "body": "Thursday 14:00, Copper Studio booth 2.",
    "semantic": {
     "group": "g0",
-    "group_title": "Recording booth",
+    "group_title": "V63 booth",
     "why": {
      "terms": [
       "booth",
@@ -71,14 +53,16 @@
       "copper",
       "studio"
      ],
-     "similarity": 0.737632,
+     "similarity": 0.750912,
      "previous_ids": [
-      "person-43-n001",
-      "person-43-n002"
+      "person-43-n001"
      ],
-     "score": 1.137632,
-     "threshold": 0.7,
-     "gap_hours": 0.05
+     "score": 1.849523,
+     "threshold": 0.6,
+     "gap_hours": 0.083333,
+     "references": [
+      "v63"
+     ]
     }
    }
   },
@@ -91,9 +75,28 @@
    "title": "V63 moved",
    "body": "Engineer unavailable at 14:00; V63 now starts at 16:00.",
    "semantic": {
-    "group": "g1",
-    "group_title": null,
-    "why": null
+    "group": "g0",
+    "group_title": "V63 booth",
+    "why": {
+     "terms": [
+      "v63"
+     ],
+     "people": [
+      "copper",
+      "studio"
+     ],
+     "similarity": 0.300891,
+     "previous_ids": [
+      "person-43-n001",
+      "person-43-n003"
+     ],
+     "score": 1.347006,
+     "threshold": 0.6,
+     "gap_hours": 0.25,
+     "references": [
+      "v63"
+     ]
+    }
    }
   },
   {
@@ -105,8 +108,8 @@
    "title": "B64 unchanged",
    "body": "Friday bass slot B64 remains at 14:00.",
    "semantic": {
-    "group": "g0",
-    "group_title": "Booth B64",
+    "group": "g1",
+    "group_title": "B64 Bass",
     "why": {
      "terms": [
       "b64",
@@ -116,15 +119,16 @@
       "copper",
       "studio"
      ],
-     "similarity": 0.490861,
+     "similarity": 0.598601,
      "previous_ids": [
-      "person-43-n001",
-      "person-43-n002",
-      "person-43-n003"
+      "person-43-n002"
      ],
-     "score": 0.890861,
-     "threshold": 0.7,
-     "gap_hours": 0.283333
+     "score": 1.693045,
+     "threshold": 0.6,
+     "gap_hours": 0.333333,
+     "references": [
+      "b64"
+     ]
     }
    }
   },
@@ -137,24 +141,9 @@
    "title": "New message",
    "body": "Preview unavailable.",
    "semantic": {
-    "group": "g1",
-    "group_title": "Unavailable",
-    "why": {
-     "terms": [
-      "unavailable"
-     ],
-     "people": [
-      "copper",
-      "studio"
-     ],
-     "similarity": 0.496237,
-     "previous_ids": [
-      "person-43-n004"
-     ],
-     "score": 0.896237,
-     "threshold": 0.7,
-     "gap_hours": 0.666667
-    }
+    "group": "g2",
+    "group_title": null,
+    "why": null
    }
   },
   {
@@ -166,9 +155,26 @@
    "title": "Copper cookware",
    "body": "New copper saucepans now in stock.",
    "semantic": {
-    "group": "g2",
-    "group_title": null,
-    "why": null
+    "group": "g0",
+    "group_title": "V63 booth",
+    "why": {
+     "terms": [
+      "copper"
+     ],
+     "people": [
+      "copper"
+     ],
+     "similarity": 0.287359,
+     "previous_ids": [
+      "person-43-n001",
+      "person-43-n003",
+      "person-43-n004"
+     ],
+     "score": 0.742212,
+     "threshold": 0.6,
+     "gap_hours": 3.666667,
+     "references": []
+    }
    }
   },
   {

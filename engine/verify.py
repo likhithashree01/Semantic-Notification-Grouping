@@ -39,11 +39,12 @@ def main():
 
     evaluate('flat', [G.flat(d) for d in held])
     evaluate('by_app', [G.by_app(d) for d in held])
-    training = {}
+    training, validation_metrics = {}, {}
     for method, params in cfg['tuned'].items():
         use(histories, method)
         p = G.Params(**params)
         training[method] = M.score(train, [G.online(d, p) for d in train])
+        validation_metrics[method] = M.score(validation, [G.online(d, p) for d in validation])
         evaluate(method, [G.online(d, p) for d in held])
     use(histories, cfg['method'])
     p = G.Params(**cfg['params'])
@@ -56,16 +57,17 @@ def main():
     payload = {
         'schema_version': 1,
         'verified_at_utc': datetime.now(timezone.utc).isoformat(),
-        'evaluation': 'Parameters selected on validation only; features fitted on training only. Pairwise metrics within person streams, including across midnight. Ambiguous records masked at scoring; full-stream cards reported separately.',
+        'evaluation': 'Parameters selected on validation only; features fitted on training only. The existing test was previously inspected; these scores are exploratory. Pairwise metrics within person streams, including across midnight. Ambiguous records masked at scoring; full-stream cards reported separately.',
         'dataset': {'total': sum(d.n for d in histories), 'train_histories': len(train), 'validation_histories': len(validation), 'validation_n': sum(d.n for d in validation),
                     'test_histories': len(held), 'train_n': sum(d.n for d in train),
                     'test_n': sum(d.n for d in held),
                     'sha256': digest(F.DATA / 'notifications.jsonl')},
         'config_sha256': digest(cfg_path),
         'configuration': cfg,
+        'test_policy': cfg.get('test_policy'),
         'runtime': {'python': platform.python_version(), 'platform': platform.platform(),
                     'packages': {name: importlib.metadata.version(name) for name in ['numpy', 'scikit-learn', 'sentence-transformers']}},
-        'train': training, 'test': results, 'per_history': per_history,
+        'train': training, 'validation': validation_metrics, 'test': results, 'per_history': per_history,
         'export_check': {'histories': len(histories), 'items': sum(d.n for d in histories), 'status': 'exact match'},
         'interpretation': {
             'precision': 'Synthetic test scores use hybrid-reviewed labels with author acceptance; no independent double-annotation study was performed. Consult the measured pair counts; no population guarantee.',

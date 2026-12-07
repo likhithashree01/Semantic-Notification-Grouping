@@ -83,9 +83,25 @@
    "title": "#checkout",
    "body": "INC-601: investigating database saturation.",
    "semantic": {
-    "group": "g5",
-    "group_title": null,
-    "why": null
+    "group": "g4",
+    "group_title": "INC-601 Checkout",
+    "why": {
+     "terms": [
+      "checkout",
+      "inc-601"
+     ],
+     "people": [],
+     "similarity": 0.413955,
+     "previous_ids": [
+      "person-46-n005"
+     ],
+     "score": 1.112566,
+     "threshold": 0.6,
+     "gap_hours": 0.083333,
+     "references": [
+      "inc-601"
+     ]
+    }
    }
   },
   {
@@ -97,7 +113,7 @@
    "title": "Bloomberg",
    "body": "Chipmaker shares jump on strong earnings forecast",
    "semantic": {
-    "group": "g6",
+    "group": "g5",
     "group_title": null,
     "why": null
    }
@@ -111,7 +127,7 @@
    "title": "Uber",
    "body": "Save 20% on your next 3 rides this weekend",
    "semantic": {
-    "group": "g7",
+    "group": "g6",
     "group_title": null,
     "why": null
    }
@@ -126,7 +142,7 @@
    "body": "Checkout timeout incident INC-601 resolved.",
    "semantic": {
     "group": "g4",
-    "group_title": "INC-601 timeout",
+    "group_title": "INC-601 Checkout",
     "why": {
      "terms": [
       "checkout",
@@ -135,13 +151,17 @@
       "timeout"
      ],
      "people": [],
-     "similarity": 0.846099,
+     "similarity": 0.743975,
      "previous_ids": [
-      "person-46-n005"
+      "person-46-n005",
+      "person-46-n006"
      ],
-     "score": 0.846099,
-     "threshold": 0.7,
-     "gap_hours": 0.583333
+     "score": 1.537765,
+     "threshold": 0.6,
+     "gap_hours": 0.5,
+     "references": [
+      "inc-601"
+     ]
     }
    }
   },
@@ -154,24 +174,9 @@
    "title": "INC-602 opened",
    "body": "New checkout incident INC-602: certificate expired.",
    "semantic": {
-    "group": "g4",
-    "group_title": "Checkout incident",
-    "why": {
-     "terms": [
-      "checkout",
-      "incident",
-      "opened"
-     ],
-     "people": [],
-     "similarity": 0.747602,
-     "previous_ids": [
-      "person-46-n005",
-      "person-46-n009"
-     ],
-     "score": 0.747602,
-     "threshold": 0.7,
-     "gap_hours": 0.083333
-    }
+    "group": "g7",
+    "group_title": null,
+    "why": null
    }
   },
   {
@@ -183,24 +188,25 @@
    "title": "#checkout",
    "body": "INC-602 is a certificate issue, not the earlier database timeout.",
    "semantic": {
-    "group": "g5",
-    "group_title": "Checkout database",
+    "group": "g7",
+    "group_title": "INC-602 certificate",
     "why": {
      "terms": [
+      "certificate",
       "checkout",
-      "database"
+      "inc-602"
      ],
-     "people": [
-      "#checkout",
-      "ops"
-     ],
-     "similarity": 0.536457,
+     "people": [],
+     "similarity": 0.681904,
      "previous_ids": [
-      "person-46-n006"
+      "person-46-n010"
      ],
-     "score": 0.936457,
-     "threshold": 0.7,
-     "gap_hours": 0.666667
+     "score": 1.380515,
+     "threshold": 0.6,
+     "gap_hours": 0.083333,
+     "references": [
+      "inc-602"
+     ]
     }
    }
   },
@@ -213,25 +219,9 @@
    "title": "#checkout",
    "body": "Update for INC-60…",
    "semantic": {
-    "group": "g5",
-    "group_title": "Checkout database",
-    "why": {
-     "terms": [
-      "checkout"
-     ],
-     "people": [
-      "#checkout",
-      "ops"
-     ],
-     "similarity": 0.724266,
-     "previous_ids": [
-      "person-46-n006",
-      "person-46-n011"
-     ],
-     "score": 1.124266,
-     "threshold": 0.7,
-     "gap_hours": 0.016667
-    }
+    "group": "g8",
+    "group_title": null,
+    "why": null
    }
   },
   {
@@ -243,25 +233,26 @@
    "title": "INC-602 resolved",
    "body": "Replacement certificate restored checkout for INC-602.",
    "semantic": {
-    "group": "g4",
-    "group_title": "Checkout incident",
+    "group": "g7",
+    "group_title": "INC-602 certificate",
     "why": {
      "terms": [
       "certificate",
       "checkout",
-      "inc-602",
-      "resolved"
+      "inc-602"
      ],
      "people": [],
-     "similarity": 0.732204,
+     "similarity": 0.820163,
      "previous_ids": [
-      "person-46-n005",
-      "person-46-n009",
-      "person-46-n010"
+      "person-46-n010",
+      "person-46-n011"
      ],
-     "score": 0.732204,
-     "threshold": 0.7,
-     "gap_hours": 0.416667
+     "score": 1.534033,
+     "threshold": 0.6,
+     "gap_hours": 0.333333,
+     "references": [
+      "inc-602"
+     ]
     }
    }
   },
@@ -274,7 +265,7 @@
    "title": "DoorDash",
    "body": "$0 delivery fee on orders over $15 tonight",
    "semantic": {
-    "group": "g8",
+    "group": "g9",
     "group_title": null,
     "why": null
    }
@@ -288,9 +279,26 @@
    "title": "INC-601 summary",
    "body": "Postmortem for INC-601 is ready for comments.",
    "semantic": {
-    "group": "g9",
-    "group_title": null,
-    "why": null
+    "group": "g4",
+    "group_title": "INC-601 Checkout",
+    "why": {
+     "terms": [
+      "inc-601"
+     ],
+     "people": [],
+     "similarity": 0.461318,
+     "previous_ids": [
+      "person-46-n005",
+      "person-46-n006",
+      "person-46-n009"
+     ],
+     "score": 0.984314,
+     "threshold": 0.6,
+     "gap_hours": 8.25,
+     "references": [
+      "inc-601"
+     ]
+    }
    }
   },
   {

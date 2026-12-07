@@ -27,23 +27,9 @@
    "title": "Meter visit M91",
    "body": "Electricity meter reading M91 scheduled Tuesday 11:00.",
    "semantic": {
-    "group": "g0",
-    "group_title": "Visit",
-    "why": {
-     "terms": [
-      "visit"
-     ],
-     "people": [
-      "building"
-     ],
-     "similarity": 0.466579,
-     "previous_ids": [
-      "person-47-n001"
-     ],
-     "score": 0.866579,
-     "threshold": 0.7,
-     "gap_hours": 0.083333
-    }
+    "group": "g1",
+    "group_title": null,
+    "why": null
    }
   },
   {
@@ -55,9 +41,26 @@
    "title": "L90 appointment",
    "body": "Tomorrow at 09:00 for leak ticket L90; please allow entry.",
    "semantic": {
-    "group": "g1",
-    "group_title": null,
-    "why": null
+    "group": "g0",
+    "group_title": "L90 leak",
+    "why": {
+     "terms": [
+      "l90",
+      "leak",
+      "ticket"
+     ],
+     "people": [],
+     "similarity": 0.660552,
+     "previous_ids": [
+      "person-47-n001"
+     ],
+     "score": 1.260552,
+     "threshold": 0.6,
+     "gap_hours": 24.0,
+     "references": [
+      "l90"
+     ]
+    }
    }
   },
   {
@@ -83,9 +86,26 @@
    "title": "Tuesday visits",
    "body": "The leak repair and meter reading both need access; can you confirm both?",
    "semantic": {
-    "group": "g3",
-    "group_title": null,
-    "why": null
+    "group": "g0",
+    "group_title": "L90 leak",
+    "why": {
+     "terms": [
+      "leak",
+      "visit"
+     ],
+     "people": [
+      "building"
+     ],
+     "similarity": 0.555607,
+     "previous_ids": [
+      "person-47-n001",
+      "person-47-n003"
+     ],
+     "score": 0.983323,
+     "threshold": 0.6,
+     "gap_hours": 4.166667,
+     "references": []
+    }
    }
   },
   {
@@ -97,9 +117,30 @@
    "title": "L90 arrival",
    "body": "Arriving in ten minutes for ceiling leak L90.",
    "semantic": {
-    "group": "g4",
-    "group_title": null,
-    "why": null
+    "group": "g0",
+    "group_title": "L90 leak",
+    "why": {
+     "terms": [
+      "ceiling",
+      "l90",
+      "leak"
+     ],
+     "people": [
+      "plumber"
+     ],
+     "similarity": 0.821254,
+     "previous_ids": [
+      "person-47-n001",
+      "person-47-n003",
+      "person-47-n005"
+     ],
+     "score": 1.763455,
+     "threshold": 0.6,
+     "gap_hours": 20.666667,
+     "references": [
+      "l90"
+     ]
+    }
    }
   },
   {
@@ -111,22 +152,31 @@
    "title": "L90 complete",
    "body": "Ceiling leak L90 repaired; ticket closed.",
    "semantic": {
-    "group": "g3",
-    "group_title": "Leak",
+    "group": "g0",
+    "group_title": "L90 leak",
     "why": {
      "terms": [
-      "leak"
+      "ceiling",
+      "l90",
+      "leak",
+      "ticket"
      ],
      "people": [
       "building"
      ],
-     "similarity": 0.431367,
+     "similarity": 0.77568,
      "previous_ids": [
-      "person-47-n005"
+      "person-47-n001",
+      "person-47-n003",
+      "person-47-n005",
+      "person-47-n006"
      ],
-     "score": 0.831367,
-     "threshold": 0.7,
-     "gap_hours": 21.833333
+     "score": 1.958137,
+     "threshold": 0.6,
+     "gap_hours": 1.166667,
+     "references": [
+      "l90"
+     ]
     }
    }
   },
@@ -139,7 +189,7 @@
    "title": "M91 access",
    "body": "Meter reading M91 in fifteen minutes; access required.",
    "semantic": {
-    "group": "g5",
+    "group": "g3",
     "group_title": null,
     "why": null
    }

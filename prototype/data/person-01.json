@@ -69,9 +69,23 @@
    "title": "#capstone",
    "body": "pushed the revised budget table to the proposal doc",
    "semantic": {
-    "group": "g4",
-    "group_title": null,
-    "why": null
+    "group": "g3",
+    "group_title": "Capstone proposal",
+    "why": {
+     "terms": [
+      "capstone",
+      "proposal"
+     ],
+     "people": [],
+     "similarity": 0.492696,
+     "previous_ids": [
+      "person-01-n004"
+     ],
+     "score": 0.688529,
+     "threshold": 0.6,
+     "gap_hours": 0.25,
+     "references": []
+    }
    }
   },
   {
@@ -83,7 +97,7 @@
    "title": "Midterm 2 grades due Fri 5 PM",
    "body": "Each TA has 30 exams. Rubric is in the shared drive.",
    "semantic": {
-    "group": "g5",
+    "group": "g4",
     "group_title": null,
     "why": null
    }
@@ -97,7 +111,7 @@
    "title": "Apt 4B 🏠",
    "body": "taco night at 8??",
    "semantic": {
-    "group": "g6",
+    "group": "g5",
     "group_title": null,
     "why": null
    }
@@ -111,7 +125,7 @@
    "title": "Capstone review",
    "body": "3:00 – 3:45 PM · CS 2203",
    "semantic": {
-    "group": "g7",
+    "group": "g6",
     "group_title": null,
     "why": null
    }
@@ -125,7 +139,7 @@
    "title": "Shipped",
    "body": "Your package with Anker USB-C Hub has shipped.",
    "semantic": {
-    "group": "g8",
+    "group": "g7",
     "group_title": null,
     "why": null
    }
@@ -139,7 +153,7 @@
    "title": "Apt 4B 🏠",
    "body": "I'm in. I'll do guac",
    "semantic": {
-    "group": "g6",
+    "group": "g5",
     "group_title": "Apt",
     "why": {
      "terms": [
@@ -152,9 +166,10 @@
      "previous_ids": [
       "person-01-n007"
      ],
-     "score": 0.959407,
-     "threshold": 0.7,
-     "gap_hours": 0.283333
+     "score": 1.063201,
+     "threshold": 0.6,
+     "gap_hours": 0.283333,
+     "references": []
     }
    }
   },
@@ -167,7 +182,7 @@
    "title": "Target",
    "body": "Circle Week starts now: up to 40% off home essentials",
    "semantic": {
-    "group": "g9",
+    "group": "g8",
     "group_title": null,
     "why": null
    }
@@ -181,7 +196,7 @@
    "title": "#cse214-tas",
    "body": "updated the rubric for Q4, please regrade anything you already did",
    "semantic": {
-    "group": "g10",
+    "group": "g9",
     "group_title": null,
     "why": null
    }
@@ -195,7 +210,7 @@
    "title": "NYT",
    "body": "Opinion: The case for a four-day school week",
    "semantic": {
-    "group": "g11",
+    "group": "g10",
     "group_title": null,
     "why": null
    }
@@ -209,7 +224,7 @@
    "title": "CSE 512 Machine Learning",
    "body": "HW3 is due Thursday 11:59 PM. Late days still apply.",
    "semantic": {
-    "group": "g5",
+    "group": "g4",
     "group_title": "Midterm 2 grades due Fri 5 PM",
     "why": {
      "terms": [],
@@ -220,9 +235,10 @@
      "previous_ids": [
       "person-01-n006"
      ],
-     "score": 0.811464,
-     "threshold": 0.7,
-     "gap_hours": 0.5
+     "score": 0.803131,
+     "threshold": 0.6,
+     "gap_hours": 0.5,
+     "references": []
     }
    }
   },
@@ -235,7 +251,7 @@
    "title": "Your onsite schedule",
    "body": "Four 45-min rounds on Tuesday Nov 17, starting 10 AM.",
    "semantic": {
-    "group": "g12",
+    "group": "g11",
     "group_title": null,
     "why": null
    }
@@ -249,7 +265,7 @@
    "title": "Mom",
    "body": "did you check the budget for the thanksgiving trip? flights are going up",
    "semantic": {
-    "group": "g13",
+    "group": "g12",
     "group_title": null,
     "why": null
    }
@@ -263,9 +279,24 @@
    "title": "Today",
    "body": "Grade 30 midterms (214)",
    "semantic": {
-    "group": "g14",
-    "group_title": null,
-    "why": null
+    "group": "g4",
+    "group_title": "Midterm grades",
+    "why": {
+     "terms": [
+      "grade",
+      "midterm"
+     ],
+     "people": [],
+     "similarity": 0.588283,
+     "previous_ids": [
+      "person-01-n006",
+      "person-01-n014"
+     ],
+     "score": 0.686627,
+     "threshold": 0.6,
+     "gap_hours": 0.416667,
+     "references": []
+    }
    }
   },
   {
@@ -277,7 +308,7 @@
    "title": "Uber Eats",
    "body": "Hungry? Get $10 off your next order",
    "semantic": {
-    "group": "g15",
+    "group": "g13",
     "group_title": null,
     "why": null
    }
@@ -291,7 +322,7 @@
    "title": "Maya (Lumen)",
    "body": "Hi Ananya! Confirming Tues 10 AM works for you? Parking info to follow",
    "semantic": {
-    "group": "g16",
+    "group": "g14",
     "group_title": null,
     "why": null
    }
@@ -305,7 +336,7 @@
    "title": "Moving our review to 3:30",
    "body": "Same room. Please send the latest PDF by noon.",
    "semantic": {
-    "group": "g17",
+    "group": "g15",
     "group_title": null,
     "why": null
    }
@@ -319,7 +350,7 @@
    "title": "Chase Fraud Alert",
    "body": "Did you make a $22.15 purchase at SHELL OIL? Reply YES or NO.",
    "semantic": {
-    "group": "g18",
+    "group": "g16",
     "group_title": null,
     "why": null
    }
@@ -333,7 +364,7 @@
    "title": "Apt 4B 🏠",
    "body": "I'll grab tortillas on the way back",
    "semantic": {
-    "group": "g6",
+    "group": "g5",
     "group_title": "Apt I'll",
     "why": {
      "terms": [
@@ -349,9 +380,10 @@
       "person-01-n007",
       "person-01-n010"
      ],
-     "score": 1.102226,
-     "threshold": 0.7,
-     "gap_hours": 1.066667
+     "score": 1.166915,
+     "threshold": 0.6,
+     "gap_hours": 1.066667,
+     "references": []
     }
    }
   },
@@ -364,7 +396,7 @@
    "title": "Instagram",
    "body": "nyc.eats liked your photo",
    "semantic": {
-    "group": "g19",
+    "group": "g17",
     "group_title": null,
     "why": null
    }
@@ -378,7 +410,7 @@
    "title": "UPS Update",
    "body": "Out for delivery, estimated by 6 PM.",
    "semantic": {
-    "group": "g20",
+    "group": "g18",
     "group_title": null,
     "why": null
    }
@@ -392,7 +424,7 @@
    "title": "Lumen onsite",
    "body": "Tue Nov 17 · 10:00 AM – 2:00 PM",
    "semantic": {
-    "group": "g16",
+    "group": "g14",
     "group_title": "Lumen",
     "why": {
      "terms": [
@@ -405,9 +437,10 @@
      "previous_ids": [
       "person-01-n019"
      ],
-     "score": 0.91123,
-     "threshold": 0.7,
-     "gap_hours": 0.65
+     "score": 1.012633,
+     "threshold": 0.6,
+     "gap_hours": 0.65,
+     "references": []
     }
    }
   },
@@ -421,7 +454,7 @@
    "body": "can someone fix the citations before the 3:30? I'm on the eval section",
    "semantic": {
     "group": "g3",
-    "group_title": "Section eval",
+    "group_title": "Capstone eval",
     "why": {
      "terms": [
       "capstone",
@@ -429,15 +462,18 @@
       "section"
      ],
      "people": [
+      "#capstone",
       "priya"
      ],
-     "similarity": 0.573311,
+     "similarity": 0.597367,
      "previous_ids": [
-      "person-01-n004"
+      "person-01-n004",
+      "person-01-n005"
      ],
-     "score": 0.973311,
-     "threshold": 0.7,
-     "gap_hours": 2.166667
+     "score": 1.141367,
+     "threshold": 0.6,
+     "gap_hours": 1.916667,
+     "references": []
     }
    }
   },
@@ -450,7 +486,7 @@
    "title": "Venmo",
    "body": "Sana requested $12.00 · tacos 🌮",
    "semantic": {
-    "group": "g6",
+    "group": "g5",
     "group_title": "Apt taco",
     "why": {
      "terms": [
@@ -465,9 +501,10 @@
       "person-01-n010",
       "person-01-n022"
      ],
-     "score": 0.748137,
-     "threshold": 0.7,
-     "gap_hours": 0.6
+     "score": 0.851957,
+     "threshold": 0.6,
+     "gap_hours": 0.6,
+     "references": []
     }
    }
   },
@@ -480,7 +517,7 @@
    "title": "Build a semester budget 🍕",
    "body": "Free workshop Thursday 6 PM, SAC 302. Pizza provided.",
    "semantic": {
-    "group": "g21",
+    "group": "g19",
     "group_title": null,
     "why": null
    }
@@ -494,7 +531,7 @@
    "title": "Newsday",
    "body": "LIRR delays expected this weekend for track work",
    "semantic": {
-    "group": "g22",
+    "group": "g20",
     "group_title": null,
     "why": null
    }
@@ -508,7 +545,7 @@
    "title": "Price alert: EWR → AUS",
    "body": "Fares for Wed Nov 25 dropped to $214.",
    "semantic": {
-    "group": "g23",
+    "group": "g21",
     "group_title": null,
     "why": null
    }
@@ -522,7 +559,7 @@
    "title": "LinkedIn",
    "body": "6 new jobs match \"Software Engineer Intern\"",
    "semantic": {
-    "group": "g24",
+    "group": "g22",
     "group_title": null,
     "why": null
    }
@@ -544,16 +581,19 @@
       "citation"
      ],
      "people": [
-      "#capstone"
+      "#capstone",
+      "arjun"
      ],
-     "similarity": 0.61728,
+     "similarity": 0.675614,
      "previous_ids": [
       "person-01-n004",
+      "person-01-n005",
       "person-01-n026"
      ],
-     "score": 1.01728,
-     "threshold": 0.7,
-     "gap_hours": 1.7
+     "score": 1.285009,
+     "threshold": 0.6,
+     "gap_hours": 1.7,
+     "references": []
     }
    }
   },
@@ -574,15 +614,17 @@
       "priya",
       "shah"
      ],
-     "similarity": 0.490986,
+     "similarity": 0.475394,
      "previous_ids": [
       "person-01-n004",
+      "person-01-n005",
       "person-01-n026",
       "person-01-n032"
      ],
-     "score": 0.890986,
-     "threshold": 0.7,
-     "gap_hours": 0.1
+     "score": 0.905477,
+     "threshold": 0.6,
+     "gap_hours": 0.1,
+     "references": []
     }
    }
   },
@@ -595,7 +637,7 @@
    "title": "Lunch",
    "body": "12:30 – 1:00 PM",
    "semantic": {
-    "group": "g25",
+    "group": "g23",
     "group_title": null,
     "why": null
    }
@@ -609,7 +651,7 @@
    "title": "Office hrs",
    "body": "1:00 – 2:00 PM · Old CS 2120",
    "semantic": {
-    "group": "g26",
+    "group": "g24",
     "group_title": null,
     "why": null
    }
@@ -623,7 +665,7 @@
    "title": "ml study grp",
    "body": "anyone get Q2b to converge? loss stuck at 0.69",
    "semantic": {
-    "group": "g27",
+    "group": "g25",
     "group_title": null,
     "why": null
    }
@@ -637,7 +679,7 @@
    "title": "ml study grp",
    "body": "lr too high prob, try 1e-3",
    "semantic": {
-    "group": "g27",
+    "group": "g25",
     "group_title": "Study grp",
     "why": {
      "terms": [
@@ -651,9 +693,10 @@
      "previous_ids": [
       "person-01-n036"
      ],
-     "score": 1.043036,
-     "threshold": 0.7,
-     "gap_hours": 0.116667
+     "score": 1.233737,
+     "threshold": 0.6,
+     "gap_hours": 0.116667,
+     "references": []
     }
    }
   },
@@ -666,7 +709,7 @@
    "title": "Intake form",
    "body": "Please complete your intake form before your visit tomorrow.",
    "semantic": {
-    "group": "g28",
+    "group": "g26",
     "group_title": null,
     "why": null
    }
@@ -680,7 +723,7 @@
    "title": "Screen Time",
    "body": "Your screen time was down 19% last week, averaging 4h 12m a day.",
    "semantic": {
-    "group": "g29",
+    "group": "g27",
     "group_title": null,
     "why": null
    }
@@ -694,7 +737,7 @@
    "title": "Question about Q4 partial credit",
    "body": "Hi, I think my recursion answer on Q4 deserves partial credit, could you take another look?",
    "semantic": {
-    "group": "g30",
+    "group": "g28",
     "group_title": null,
     "why": null
    }
@@ -708,7 +751,7 @@
    "title": "Parking + visitor badge",
    "body": "Use the Elm St garage, we'll validate. Badge pickup at the front desk.",
    "semantic": {
-    "group": "g16",
+    "group": "g14",
     "group_title": "Parking",
     "why": {
      "terms": [
@@ -722,9 +765,10 @@
       "person-01-n019",
       "person-01-n025"
      ],
-     "score": 0.710411,
-     "threshold": 0.7,
-     "gap_hours": 4.75
+     "score": 0.836111,
+     "threshold": 0.6,
+     "gap_hours": 4.75,
+     "references": []
     }
    }
   },
@@ -737,7 +781,7 @@
    "title": "Event in 10 minutes",
    "body": "Capstone review · CS 2203",
    "semantic": {
-    "group": "g7",
+    "group": "g6",
     "group_title": "Capstone 2203",
     "why": {
      "terms": [
@@ -750,9 +794,10 @@
      "previous_ids": [
       "person-01-n008"
      ],
-     "score": 0.837703,
-     "threshold": 0.7,
-     "gap_hours": 6.666667
+     "score": 0.937703,
+     "threshold": 0.6,
+     "gap_hours": 6.666667,
+     "references": []
     }
    }
   },
@@ -765,7 +810,7 @@
    "title": "Delivered",
    "body": "Your package was left at the front door.",
    "semantic": {
-    "group": "g31",
+    "group": "g29",
     "group_title": null,
     "why": null
    }
@@ -779,7 +824,7 @@
    "title": "Delivered",
    "body": "Anker USB-C Hub was delivered. How was your delivery?",
    "semantic": {
-    "group": "g8",
+    "group": "g7",
     "group_title": "Anker Hub",
     "why": {
      "terms": [
@@ -792,9 +837,10 @@
      "previous_ids": [
       "person-01-n009"
      ],
-     "score": 0.791978,
-     "threshold": 0.7,
-     "gap_hours": 7.466667
+     "score": 0.891978,
+     "threshold": 0.6,
+     "gap_hours": 7.466667,
+     "references": []
     }
    }
   },
@@ -817,16 +863,18 @@
       "#capstone",
       "priya"
      ],
-     "similarity": 0.606275,
+     "similarity": 0.636524,
      "previous_ids": [
       "person-01-n004",
+      "person-01-n005",
       "person-01-n026",
       "person-01-n032",
       "person-01-n033"
      ],
-     "score": 1.006275,
-     "threshold": 0.7,
-     "gap_hours": 4.433333
+     "score": 0.990017,
+     "threshold": 0.6,
+     "gap_hours": 4.433333,
+     "references": []
     }
    }
   },
@@ -839,7 +887,7 @@
    "title": "Spotify",
    "body": "Try Premium Family free for 1 month",
    "semantic": {
-    "group": "g32",
+    "group": "g30",
     "group_title": null,
     "why": null
    }
@@ -853,7 +901,7 @@
    "title": "#cse214-tas",
    "body": "@ananya how many have you finished? prof wants counts",
    "semantic": {
-    "group": "g10",
+    "group": "g9",
     "group_title": "Cse214-tas",
     "why": {
      "terms": [
@@ -867,9 +915,10 @@
      "previous_ids": [
       "person-01-n012"
      ],
-     "score": 0.92771,
-     "threshold": 0.7,
-     "gap_hours": 8.883333
+     "score": 0.94474,
+     "threshold": 0.6,
+     "gap_hours": 8.883333,
+     "references": []
     }
    }
   },
@@ -882,7 +931,7 @@
    "title": "Kiran",
    "body": "running 15 late, start without me",
    "semantic": {
-    "group": "g33",
+    "group": "g31",
     "group_title": null,
     "why": null
    }
@@ -896,7 +945,7 @@
    "title": "20% off tonight only",
    "body": "Treat yourself, code GLOW20 at checkout.",
    "semantic": {
-    "group": "g34",
+    "group": "g32",
     "group_title": null,
     "why": null
    }
@@ -910,7 +959,7 @@
    "title": "Daniel Ortiz",
    "body": "Heard you're interviewing at Lumen! Happy to share tips on their system design round",
    "semantic": {
-    "group": "g16",
+    "group": "g14",
     "group_title": "Parking",
     "why": {
      "terms": [
@@ -925,9 +974,10 @@
       "person-01-n025",
       "person-01-n041"
      ],
-     "score": 0.738346,
-     "threshold": 0.7,
-     "gap_hours": 4.583333
+     "score": 0.725712,
+     "threshold": 0.6,
+     "gap_hours": 4.583333,
+     "references": []
     }
    }
   },
@@ -940,7 +990,7 @@
    "title": "Mom",
    "body": "Dad says book the Wednesday one, we'll split it",
    "semantic": {
-    "group": "g13",
+    "group": "g12",
     "group_title": "Mom",
     "why": {
      "terms": [
@@ -954,9 +1004,10 @@
      "previous_ids": [
       "person-01-n016"
      ],
-     "score": 0.786957,
-     "threshold": 0.7,
-     "gap_hours": 10.883333
+     "score": 0.778314,
+     "threshold": 0.6,
+     "gap_hours": 10.883333,
+     "references": []
     }
    }
   },
@@ -969,7 +1020,7 @@
    "title": "Your trip confirmation",
    "body": "Confirmation K7Q2LM · Nov 25 · EWR → AUS",
    "semantic": {
-    "group": "g23",
+    "group": "g21",
     "group_title": "EWR AUS",
     "why": {
      "terms": [
@@ -984,9 +1035,10 @@
      "previous_ids": [
       "person-01-n030"
      ],
-     "score": 0.925714,
-     "threshold": 0.7,
-     "gap_hours": 9.183333
+     "score": 1.025714,
+     "threshold": 0.6,
+     "gap_hours": 9.183333,
+     "references": []
     }
    }
   },
@@ -999,7 +1051,7 @@
    "title": "Venmo",
    "body": "Dad sent you $110.00 · half of flight ✈️",
    "semantic": {
-    "group": "g35",
+    "group": "g33",
     "group_title": null,
     "why": null
    }
@@ -1013,7 +1065,7 @@
    "title": "Apt 4B 🏠",
    "body": "who's on dishes 😇",
    "semantic": {
-    "group": "g6",
+    "group": "g5",
     "group_title": "Apt taco",
     "why": {
      "terms": [
@@ -1030,9 +1082,10 @@
       "person-01-n022",
       "person-01-n027"
      ],
-     "score": 1.078358,
-     "threshold": 0.7,
-     "gap_hours": 10.35
+     "score": 1.059656,
+     "threshold": 0.6,
+     "gap_hours": 10.35,
+     "references": []
     }
    }
   },
@@ -1045,7 +1098,7 @@
    "title": "TikTok",
    "body": "mila.paints posted a new video",
    "semantic": {
-    "group": "g36",
+    "group": "g34",
     "group_title": null,
     "why": null
    }
@@ -1059,7 +1112,7 @@
    "title": "ml study grp",
    "body": "@ananya you done with the SVM part? wanna compare",
    "semantic": {
-    "group": "g27",
+    "group": "g25",
     "group_title": "Study grp",
     "why": {
      "terms": [
@@ -1075,9 +1128,10 @@
       "person-01-n036",
       "person-01-n037"
      ],
-     "score": 1.008459,
-     "threshold": 0.7,
-     "gap_hours": 7.8
+     "score": 1.109678,
+     "threshold": 0.6,
+     "gap_hours": 7.8,
+     "references": []
     }
    }
   },
@@ -1090,9 +1144,26 @@
    "title": "Interview prep",
    "body": "Practice 2 system design questions before Tue",
    "semantic": {
-    "group": "g37",
-    "group_title": null,
-    "why": null
+    "group": "g14",
+    "group_title": "Parking design",
+    "why": {
+     "terms": [
+      "design",
+      "system"
+     ],
+     "people": [],
+     "similarity": 0.31042,
+     "previous_ids": [
+      "person-01-n019",
+      "person-01-n025",
+      "person-01-n041",
+      "person-01-n050"
+     ],
+     "score": 0.609301,
+     "threshold": 0.6,
+     "gap_hours": 1.75,
+     "references": []
+    }
    }
   },
   {
@@ -1104,7 +1175,7 @@
    "title": "The Verge",
    "body": "Apple announces new accessibility features",
    "semantic": {
-    "group": "g38",
+    "group": "g35",
     "group_title": null,
     "why": null
    }
@@ -1118,7 +1189,7 @@
    "title": "AP News",
    "body": "Storm system brings heavy rain to the Northeast through Friday",
    "semantic": {
-    "group": "g39",
+    "group": "g36",
     "group_title": null,
     "why": null
    }
@@ -1132,9 +1203,27 @@
    "title": "Today",
    "body": "Finish 512 HW3 Q2–Q4",
    "semantic": {
-    "group": "g40",
-    "group_title": null,
-    "why": null
+    "group": "g4",
+    "group_title": "HW3 512",
+    "why": {
+     "terms": [
+      "512",
+      "hw3"
+     ],
+     "people": [],
+     "similarity": 0.573813,
+     "previous_ids": [
+      "person-01-n006",
+      "person-01-n014",
+      "person-01-n017"
+     ],
+     "score": 1.161828,
+     "threshold": 0.6,
+     "gap_hours": 13.083333,
+     "references": [
+      "3"
+     ]
+    }
    }
   },
   {
@@ -1146,28 +1235,9 @@
    "title": "CSE 512 Machine Learning",
    "body": "Grades posted for HW2.",
    "semantic": {
-    "group": "g5",
-    "group_title": "Learning Machine",
-    "why": {
-     "terms": [
-      "512",
-      "cse",
-      "grade",
-      "learning",
-      "machine"
-     ],
-     "people": [
-      "cse"
-     ],
-     "similarity": 0.73585,
-     "previous_ids": [
-      "person-01-n006",
-      "person-01-n014"
-     ],
-     "score": 1.13585,
-     "threshold": 0.7,
-     "gap_hours": 13.75
-    }
+    "group": "g37",
+    "group_title": null,
+    "why": null
    }
   }
  ]
