@@ -20,6 +20,8 @@ Open a card to read original titles, senders, bodies, and timestamps. Both group
 
 **Why grouped?** shows shared words and sender/channel cues recorded at the original join. These are historical model signals, not a guarantee that the current group is correct. A manually edited group says so. Corrections do not retrain the model.
 
+Each pane reports visible notifications, grouped cards, single notifications, and dismissals. Card counts describe the current view, not grouping accuracy: a topic view can split unrelated messages from the same app. The date range identifies multi-day histories, and the phone date advances during replay.
+
 ## URL options
 
 | URL | Behavior |
@@ -30,11 +32,11 @@ Open a card to read original titles, senders, bodies, and timestamps. Both group
 | `/?mode=study&cond=app&history=person-10&pid=P01` | One app view |
 | `/?mode=study&cond=topic&history=person-09&pid=P01&show=all` | New study session with the complete history visible |
 
-`speed` is real seconds per simulated hour, clamped to 1–60 (default 10). Invalid days fall back to `person-09`. A restored study session keeps its saved progress, even if `show=all` is in the URL.
+`speed` is real seconds per simulated hour, clamped to 1–60 (default 10). Invalid history IDs fall back to `person-09`. A restored study session keeps its saved progress, even if `show=all` is in the URL.
 
 ## Session logging
 
-On mobile, tap the status-bar clock three times quickly to reveal facilitator controls. They are visible directly on desktop. Enter an optional task label, choose **Start task**, then **End task**. Only one task can be active at a time. Task-end events include duration in milliseconds and the flagged IDs. Restarting or changing days cancels an active task explicitly.
+On mobile, tap the status-bar clock three times quickly to reveal facilitator controls. They are visible directly on desktop. Enter an optional task label, choose **Start task**, then **End task**. Only one task can be active at a time. Task-end events include duration in milliseconds and the flagged IDs. Restarting or changing histories cancels an active task explicitly.
 
 **Download log** saves versioned JSON with participant ID, condition, history ID, session ID, and timestamped events. Expansions, explanations, flags, dismissals, correction destinations, undo, replay actions, and task boundaries are recorded. The download event is included in the export. Logs and interface state are retained separately for each participant/condition/history. A reload restores progress and an active task, while replay stays paused; task duration includes time spent reloading. A `session_resume` event allows analysts to identify interrupted sessions.
 

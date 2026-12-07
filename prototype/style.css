@@ -105,6 +105,8 @@ mark { background: var(--hl); color: inherit; border-radius: 2px; }
 .toast button { margin-left: auto; border: 1px solid #78978a; border-radius: 6px; background: transparent; color: white; font-size: 12px; padding: 7px 10px; }
 .empty { margin: auto; padding: 35px 20px; text-align: center; color: var(--muted); font-size: 12px; }
 .empty b { color: var(--ink); font-size: 16px; font-weight: 600; }
+.pane-summary { font-size: 11px; color: var(--muted); margin: 0 0 16px; line-height: 1.6; }
+.study .pane-summary { display: none; }
 .comparison-note { font-size: 11px; text-align: center; color: var(--muted); margin: 8px 0 42px; }
 .about { border-top: 1px solid var(--line); padding: 42px 0; display: grid; grid-template-columns: 1fr 1fr; gap: 64px; }
 .about h2 { font-size: 28px; line-height: 1.2; letter-spacing: -.9px; font-weight: 550; margin: 0 0 16px; }

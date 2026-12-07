@@ -3,7 +3,7 @@
    by app (a simplified baseline) and by topic (groups precomputed by engine/export.py).
 
    URL options
-     ?history=person-09                    which history to load (default person-09 = study Day A)
+     ?history=person-09                    which history to load (default person-09)
      ?mode=study&cond=topic     study mode: one phone, one condition (topic | app), every tap logged
      &pid=P01                   participant id saved in the log
      &speed=10                  real seconds per simulated hour
@@ -173,11 +173,24 @@ function cardHTML(cond, c) {
   </div>`;
 }
 
+function displayDate(dayOffset = 0) {
+  // Calendar arithmetic in UTC keeps fictional dates independent of browser timezone/DST.
+  const date = new Date(st.history.date + "T12:00:00Z");
+  date.setUTCDate(date.getUTCDate() + dayOffset);
+  return date.toLocaleDateString("en-US", { weekday: "long", month: "short", day: "numeric", timeZone: "UTC" });
+}
+
+function updateClock() {
+  const t = ampm(st.sim);
+  $("clock").textContent = `${st.shown} of ${st.items.length} received · ${t}`;
+  document.querySelectorAll(".stime").forEach(el => el.textContent = t);
+  document.querySelectorAll(".shadehead .date").forEach(el => el.textContent = displayDate(Math.floor(st.sim / 1440)));
+}
+
 function screenHTML(cond) {
-  const date = new Date(st.history.date + "T12:00:00").toLocaleDateString("en-US", { weekday: "long", month: "short", day: "numeric" });
   return `<div class="status"><button class="stime" data-act="clocktap" aria-label="Clock. Activate three times for facilitator controls">--:--</button><span class="cam" aria-hidden="true"></span>
       <span class="sys" aria-label="5G, battery 87%">5G <svg width="22" height="12" viewBox="0 0 22 12" aria-hidden="true"><rect x="0.5" y="0.5" width="18" height="11" rx="3" fill="none" stroke="currentColor"/><rect x="2" y="2" width="14" height="8" rx="1.5" fill="currentColor"/><rect x="19.5" y="4" width="2" height="4" rx="1" fill="currentColor"/></svg></span></div>
-    <div class="shadehead"><span class="date">${date}</span></div>
+    <div class="shadehead"><span class="date">${displayDate()}</span></div>
     <div class="sectionlbl">Notifications</div>
     <div class="list" id="list-${cond}" role="region" aria-label="${cond === "app" ? "App" : "Topic"} notifications" tabindex="0"></div>
     <div id="toast-${cond}"></div>`;
@@ -187,11 +200,13 @@ function render() {
   if (!st.history) return;
   const active = document.activeElement;
   const focus = active?.dataset?.act ? {...active.dataset} : null;
-  const t = ampm(st.sim);
-  document.querySelectorAll(".stime").forEach(el => el.textContent = t.replace(/ (AM|PM)/, ""));
-  $("clock").textContent = `${st.shown} of ${st.items.length} received · ${t}`;
+  updateClock();
   for (const cond of PANES) {
     const cs = cards(cond);
+    const visible = cs.reduce((count, c) => count + c.list.length, 0);
+    const grouped = cs.filter(c => c.list.length > 1).length;
+    const standalone = cs.length - grouped;
+    $(`${cond}-summary`).textContent = `${visible} notifications · ${grouped} grouped cards · ${standalone} single notifications · ${st.shown - visible} dismissed`;
     $(`${cond}-cards`).textContent = cs.length;
     $(`${cond}-cross`).textContent = cs.filter(c => new Set(c.list.map(n => n.app)).size > 1).length;
     $(`list-${cond}`).innerHTML = cs.length ? cs.map(c => cardHTML(cond, c)).join("") : `<div class="empty"><b>${st.shown ? "All caught up" : "A quieter place to start"}</b><p>${st.shown ? "Restart to restore this history’s notifications." : "Play the history or choose Show all to explore."}</p></div>`;
@@ -275,7 +290,7 @@ function tick() {
   if (arrived) st.flash = arrived.id;
   if (st.shown >= st.items.length) { stop(); log("replay_end"); }
   if (arrived) render();
-  else { $("clock").textContent = `${st.shown} of ${st.items.length} received · ${ampm(st.sim)}`; document.querySelectorAll(".stime").forEach(el => el.textContent = ampm(st.sim)); }
+  else updateClock();
 }
 $("play").onclick = () => {
   if (st.timer) { stop(); log("pause"); return; }
@@ -345,7 +360,8 @@ async function loadHistory(historyId) {
         }
       } catch (e) { $("storage-status").textContent = "Saved session could not be restored. A new session was started."; }
     }
-    $("persona").textContent = `${st.history.persona} · ${st.items.length} fictional notifications`;
+    const lastDay = Math.floor(st.items.at(-1).min / 1440);
+    $("persona").textContent = `${st.history.persona} · ${st.items.length} fictional notifications · ${displayDate()}${lastDay ? " – " + displayDate(lastDay) : ""}`;
     for (const cond of PANES) $(`screen-${cond}`).innerHTML = screenHTML(cond);
     if (!restored && (!STUDY || Q.get("show") === "all")) { st.shown = st.items.length; st.sim = st.items.at(-1).min; }
     log(restored ? "session_resume" : "load_history", {speed: st.speed});

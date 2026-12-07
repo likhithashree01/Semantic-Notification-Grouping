@@ -14,7 +14,7 @@
 <div class="wrap" id="wrap">
   <nav class="topline" aria-label="Project navigation"><a class="brand" href="./"><span class="brandmark" aria-hidden="true">≋</span> thread<span class="brand-note">A notification research prototype</span></a><a href="#about">How it works <span aria-hidden="true">↗</span></a></nav>
   <header>
-    <p class="eyebrow">ONE DAY. TWO PERSPECTIVES.</p>
+    <p class="eyebrow">ONE PERSON. TWO PERSPECTIVES.</p>
     <h1>Your notifications.<br><span>A little more connected.</span></h1>
     <p class="intro">An email, a message, a calendar reminder. One activity, scattered across apps. Explore what happens when related updates stay together.</p>
     <div class="context"><span class="status-dot" aria-hidden="true"></span><span>Fictional dataset · Original messages preserved</span></div>
@@ -52,10 +52,11 @@
         <h2 id="h-app">By app</h2>
         <p class="condition-copy">Updates live with the app that sent them.</p>
         <div class="stats">
-          <div class="stat"><b id="app-cards">0</b><small>notification cards</small></div>
+          <div class="stat"><b id="app-cards">0</b><small>visible cards</small></div>
           <div class="stat"><b id="app-cross">0</b><small>cross-app groups</small></div>
         </div>
       </div>
+      <p class="pane-summary" id="app-summary"></p>
       <div class="phone"><div class="screen" id="screen-app"></div></div>
     </section>
 
@@ -65,17 +66,18 @@
         <h2 id="h-topic">By topic</h2>
         <p class="condition-copy">Related updates meet across applications.</p>
         <div class="stats">
-          <div class="stat good"><b id="topic-cards">0</b><small>notification cards</small></div>
+          <div class="stat good"><b id="topic-cards">0</b><small>visible cards</small></div>
           <div class="stat good"><b id="topic-cross">0</b><small>cross-app groups</small></div>
         </div>
       </div>
+      <p class="pane-summary" id="topic-summary"></p>
       <div class="phone"><div class="screen" id="screen-topic"></div></div>
     </section>
   </main>
-  <p class="comparison-note">Both views receive the same notifications. Actions stay in the view you use. Fewer cards alone do not mean better grouping.</p>
+  <p class="comparison-note">Both views receive the same notifications. App grouping puts every update from an app together; topic grouping can split unrelated activities within that app and connect related updates across apps. More topic cards can therefore be appropriate. Actions stay in the view you use.</p>
   <section class="about" id="about" aria-labelledby="about-title">
     <div><p class="eyebrow">DESIGNED TO KEEP YOU IN CONTROL</p><h2 id="about-title">Organize the context.<br>Keep the original.</h2><p>Open a card to read every message. Explore its grouping signals, flag an update, or correct a group. Dismissals and corrections can be undone.</p></div>
-    <div class="principles"><article><span>01</span><div><h3>Meaning across apps</h3><p>Sentence embeddings, shared words, sender cues, and time gaps inform each grouping decision.</p></div></article><article><span>02</span><div><h3>No generated summaries</h3><p>Every original title, sender, and message remains accessible. Group labels are extracted from the notifications.</p></div></article><article><span>03</span><div><h3>Inspect and correct</h3><p>“Why grouped?” shows recorded join signals. Move an item out, choose another group, or put it back.</p></div></article></div>
+    <div class="principles"><article><span>01</span><div><h3>Meaning across apps</h3><p>Text meaning, shared words, sender cues, activity references, and time gaps inform each grouping decision. This demo replays decisions computed in Python; the browser does not run a model.</p></div></article><article><span>02</span><div><h3>No generated summaries</h3><p>Every original title, sender, and message remains accessible. Group labels are extracted from the notifications.</p></div></article><article><span>03</span><div><h3>Inspect and correct</h3><p>“Why grouped?” shows recorded join signals. Move an item out, choose another group, or put it back.</p></div></article></div>
   </section>
   <footer><span>Thread · Semantic Notification Grouping</span><span>Research prototype · Python + sentence embeddings</span></footer>
 </div>

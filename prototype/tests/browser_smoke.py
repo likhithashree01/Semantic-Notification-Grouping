@@ -4,6 +4,7 @@ Run: python prototype/tests/browser_smoke.py
 Uses installed Chrome on macOS or a Playwright Chromium installation elsewhere.
 No connection to the user's normal browser profile is made.
 """
+from datetime import date, timedelta
 import functools
 import json
 import os
@@ -61,12 +62,17 @@ class BrowserTests(unittest.TestCase):
     def test_comparison_and_independent_dismiss_undo(self):
         self.load()
         expect(self.page.locator('#clock')).to_contain_text(f'{DEMO_COUNT} of {DEMO_COUNT}')
+        expect(self.page.locator('#topic-summary')).to_contain_text(f'{DEMO_COUNT} notifications')
+        expect(self.page.locator('#topic-summary')).to_contain_text('0 dismissed')
         before = self.page.evaluate('cards("app").map(c => c.list.map(n => n.id))')
         group = self.topic_group()
         group.locator('.head').click()
         group.get_by_role('button', name='Dismiss all').click()
         self.assertEqual(before, self.page.evaluate('cards("app").map(c => c.list.map(n => n.id))'))
-        self.assertLess(self.page.evaluate('cards("topic").flatMap(c => c.list).length'), DEMO_COUNT)
+        visible = self.page.evaluate('cards("topic").flatMap(c => c.list).length')
+        self.assertLess(visible, DEMO_COUNT)
+        expect(self.page.locator('#topic-summary')).to_contain_text(f'{DEMO_COUNT - visible} dismissed')
+        expect(self.page.locator('#app-summary')).to_contain_text('0 dismissed')
         self.page.get_by_role('button', name='Undo', exact=True).click()
         self.assertEqual(self.page.evaluate('cards("topic").flatMap(c => c.list).length'), DEMO_COUNT)
 
@@ -205,9 +211,18 @@ class BrowserTests(unittest.TestCase):
         self.assertEqual(minutes, sorted(minutes))
         self.assertGreater(max(minutes), 1440)
         self.assertIn('Day 2', self.page.locator('#clock').inner_text())
+        first_date = date.fromisoformat(self.page.evaluate('st.history.date'))
+        second_date = (first_date + timedelta(days=1)).strftime('%A, %b %-d')
+        expect(self.page.locator('#screen-topic .date')).to_have_text(second_date)
+        expect(self.page.locator('#persona')).to_contain_text(second_date)
+        self.page.locator('#restart').click()
+        expect(self.page.locator('#screen-topic .date')).to_have_text(first_date.strftime('%A, %b %-d'))
         self.page.evaluate('reset(); st.sim = 1440; tick();')
         self.assertTrue(self.page.evaluate('st.items.slice(0, st.shown).every(n => n.min <= st.sim)'))
         self.assertTrue(self.page.evaluate('st.items.slice(st.shown).every(n => n.min > st.sim)'))
+        expect(self.page.locator('#screen-topic .date')).to_have_text(second_date)
+        self.page.evaluate('tick()')  # No arrival: the clock must still keep the correct date.
+        expect(self.page.locator('#screen-topic .date')).to_have_text(second_date)
 
     def test_desktop_and_mobile_layout(self):
         self.load('?history=person-09')
