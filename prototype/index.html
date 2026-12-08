@@ -21,6 +21,7 @@
     <p class="persona" id="persona"></p>
   </header>
 
+  <!-- Controls. In study mode on a phone this bar is hidden: tap the clock in the status bar 3 times to show it. -->
   <div class="bar" role="group" aria-label="Replay controls">
     <button class="btn primary" id="play" disabled>Replay history</button>
     <button class="btn" id="showall" disabled>Show all</button>
@@ -31,9 +32,17 @@
       <option value="3">1 hr = 3 s</option>
       <option value="30">1 hr = 30 s</option>
     </select></label>
+    <span class="facil" id="facil" hidden>
+      <label>Task <input id="taskLabel" type="text" maxlength="80" placeholder="e.g. lookup 1"></label>
+      <button class="btn" id="taskStart" disabled>Start task</button>
+      <button class="btn" id="taskEnd" disabled>End task</button>
+      <button class="btn" id="download" disabled>Download log</button>
+      <span class="count" id="logcount"></span>
+    </span>
     <span class="clock" id="clock"></span>
   </div>
   <p id="load-status" class="message" role="status" aria-live="polite">Loading notifications…</p>
+  <p id="storage-status" class="message" role="status" aria-live="polite"></p>
   <div class="example"><span>New here? Start with one activity across apps.</span><button id="example" type="button" class="text-button" disabled>See a cross-app example <span aria-hidden="true">↘</span></button></div>
 
   <main class="phones" id="comparison" tabindex="-1">

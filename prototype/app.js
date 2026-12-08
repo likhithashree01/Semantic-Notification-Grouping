@@ -1,11 +1,20 @@
 /* Notification grouping prototype.
-   Plays back one person's notifications on a fast clock and shows them grouped
-   by app and by topic (topic groups come from engine/export.py).
+   Plays back one history of notifications on a fast clock and shows them grouped
+   by app (a simplified baseline) and by topic (groups precomputed by engine/export.py).
 
-   URL options: ?history=person-09 (which person), &speed=10 (real seconds per simulated hour)
+   URL options
+     ?history=person-09                    which history to load (default person-09)
+     ?mode=study&cond=topic     study mode: one phone, one condition (topic | app), every tap logged
+     &pid=P01                   participant id saved in the log
+     &speed=10                  real seconds per simulated hour
+     &show=all                  start with the whole history already shown
+   In study mode on a phone, tap the clock in the status bar 3 times to show the facilitator bar.
 */
 const Q = new URLSearchParams(location.search);
-const PANES = ["app", "topic"];
+const STUDY = Q.get("mode") === "study";
+const COND = Q.get("cond") === "app" ? "app" : "topic";
+const PID = Q.get("pid") || "demo";
+const PANES = STUDY ? [COND] : ["app", "topic"];
 
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -15,10 +24,11 @@ const st = {
   index: null, history: null, items: [], shown: 0, sim: 0, timer: null,
   speed: Math.min(60, Math.max(1, Number(Q.get("speed")) || 10)),
   open: new Set(), why: new Set(), moved: new Set(), dismissed: new Set(), flagged: new Set(), overrides: {},
-  flash: null, toast: null, loading: false,
+  flash: null, toast: null, task: 0, taskStarted: null, log: [], t0: Date.now(), session: null, loading: false,
 };
 
 /* ---------- small helpers ---------- */
+const hhmm = min => `${String(Math.floor(min / 60)).padStart(2, "0")}:${String(Math.floor(min % 60)).padStart(2, "0")}`;
 const ampm = min => { const dayOffset = Math.floor(min / 1440), h = Math.floor(min / 60) % 24, m = Math.floor(min % 60); return `${dayOffset ? "Day " + (dayOffset + 1) + " · " : ""}${((h + 11) % 12) + 1}:${String(m).padStart(2, "0")} ${h < 12 ? "AM" : "PM"}`; };
 function appColor(app) {  // stable color per app name (no brand logos)
   let h = 0; for (const c of app) h = (h * 31 + c.charCodeAt(0)) % 360;
@@ -29,7 +39,39 @@ const CHEV = `<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentCol
 const xp = (n, open) => `<span class="xp${open ? " open" : ""}">${n > 1 ? n : ""}${CHEV}</span>`;
 const meta = (app, who, min) => `<span class="meta"><b>${esc(app)}</b>${who ? " · " + esc(who) : ""} · ${ampm(min)}</span>`;
 
+/* ---------- logging ---------- */
 const paneKey = (cond, id) => `${cond}|${id}`;
+const storageKey = () => `ng-session-v2:${st.index?.dataset_sha256 || "original"}:${st.index?.configuration_sha256 || "original"}:${PID}:${STUDY ? COND : "demo"}:${st.history?.history_id}`;
+function persist() {
+  if (!st.history) return;
+  try {
+    localStorage.setItem(storageKey(), JSON.stringify({
+      version: 2, session: st.session, events: st.log, t0: st.t0, task: st.task,
+      taskStarted: st.taskStarted, shown: st.shown, sim: st.sim, overrides: st.overrides,
+      state: Object.fromEntries(["open", "why", "moved", "dismissed", "flagged"].map(k => [k, [...st[k]]]))
+    }));
+  } catch (e) {
+    $("storage-status").textContent = "Browser storage unavailable. Download the log before leaving.";
+  }
+}
+function log(act, extra = {}) {
+  st.log.push({ ms: Date.now() - st.t0, wall: new Date().toISOString(), session: st.session,
+    pid: PID, condition: STUDY ? COND : "demo", history_id: st.history?.history_id,
+    task: st.task, sim: hhmm(st.sim), act, ...extra });
+  persist();
+  if (STUDY) $("logcount").textContent = `${st.log.length} events`;
+}
+function download() {
+  log("download");
+  const blob = new Blob([JSON.stringify({ schema_version: 2, session: st.session,
+    pid: PID, cond: STUDY ? COND : "demo", history_id: st.history?.history_id,
+    exported: new Date().toISOString(), events: st.log }, null, 2)], { type: "application/json" });
+  const a = document.createElement("a"), url = URL.createObjectURL(blob);
+  a.href = url;
+  a.download = `log-${PID.replace(/[^a-z0-9_-]/gi, "_")}-${st.history?.history_id}-${STUDY ? COND : "demo"}.json`;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
 
 /* ---------- grouping for display ---------- */
 function cards(cond) {
@@ -146,7 +188,7 @@ function updateClock() {
 }
 
 function screenHTML(cond) {
-  return `<div class="status"><span class="stime">--:--</span><span class="cam" aria-hidden="true"></span>
+  return `<div class="status"><button class="stime" data-act="clocktap" aria-label="Clock. Activate three times for facilitator controls">--:--</button><span class="cam" aria-hidden="true"></span>
       <span class="sys" aria-label="5G, battery 87%">5G <svg width="22" height="12" viewBox="0 0 22 12" aria-hidden="true"><rect x="0.5" y="0.5" width="18" height="11" rx="3" fill="none" stroke="currentColor"/><rect x="2" y="2" width="14" height="8" rx="1.5" fill="currentColor"/><rect x="19.5" y="4" width="2" height="4" rx="1" fill="currentColor"/></svg></span></div>
     <div class="shadehead"><span class="date">${displayDate()}</span></div>
     <div class="sectionlbl">Notifications</div>
@@ -176,7 +218,10 @@ function render() {
       ["act", "pane", "k", "id"].every(k => el.dataset[k] === focus[k]));
     (next || document.querySelector(`#toast-${focus.pane} button`) || $(`list-${focus.pane}`))?.focus({preventScroll: true});
   }
+  $("taskStart").disabled = st.taskStarted !== null;
+  $("taskEnd").disabled = st.taskStarted === null;
   $("example").disabled = st.loading || !cards("topic").some(c => new Set(c.list.map(n => n.app)).size > 1);
+  persist();
 }
 
 let toastTimer;
@@ -186,44 +231,50 @@ function toast(pane, msg, undo) {
   toastTimer = setTimeout(() => { st.toast = null; render(); }, 10000);
 }
 
-/* ---------- actions ---------- */
+/* ---------- actions (every one is logged) ---------- */
+let taps = [];
 document.addEventListener("click", e => {
   const b = e.target.closest("[data-act]"); if (!b) return;
   const { act, k, pane } = b.dataset, id = b.dataset.id;
-  if (st.loading) return;
+  if (st.loading && act !== "clocktap") return;
   const toggle = (set, key) => set.has(key) ? (set.delete(key), false) : (set.add(key), true);
   switch (act) {
-    case "open": toggle(st.open, k); break;
-    case "why": toggle(st.why, k); break;
-    case "flag": toggle(st.flagged, paneKey(pane, id)); break;
+    case "open": log(toggle(st.open, k) ? "expand" : "collapse", { pane, card: k }); break;
+    case "why": log(toggle(st.why, k) ? "why_open" : "why_close", { pane, card: k }); break;
+    case "flag": log(toggle(st.flagged, paneKey(pane, id)) ? "flag" : "unflag", { pane, id }); break;
     case "regroup": openMoveDialog(id); return;
     case "move": {
       const previous = st.overrides[id];
       delete st.overrides[id];
-      st.moved.add(id);
-      toast(pane, "Moved out of the group.", () => { st.moved.delete(id); if (previous) st.overrides[id] = previous; });
+      st.moved.add(id); log("move_out", { pane, id });
+      toast(pane, "Moved out of the group.", () => { st.moved.delete(id); if (previous) st.overrides[id] = previous; log("undo_move", { pane, id }); });
       break;
     }
     case "back": {
       const previous = st.overrides[id], wasMoved = st.moved.has(id);
-      st.moved.delete(id); delete st.overrides[id];
+      st.moved.delete(id); delete st.overrides[id]; log("put_back", { pane, id });
       toast(pane, "Original group restored.", () => {
         if (previous) st.overrides[id] = previous;
         if (wasMoved) st.moved.add(id);
+        log("undo_put_back", { pane, id });
       });
       break;
     }
     case "dismiss":
-      st.dismissed.add(paneKey(pane, id));
-      toast(pane, "Notification dismissed.", () => { st.dismissed.delete(paneKey(pane, id)); });
+      st.dismissed.add(paneKey(pane, id)); log("dismiss", { pane, id });
+      toast(pane, "Notification dismissed.", () => { st.dismissed.delete(paneKey(pane, id)); log("undo_dismiss", { pane, id }); });
       break;
     case "dgroup": {
       const ids = cards(pane).find(c => c.k === k)?.list.map(n => n.id) || [];
-      ids.forEach(i => st.dismissed.add(paneKey(pane, i)));
-      toast(pane, `Dismissed ${ids.length} notifications.`, () => { ids.forEach(i => st.dismissed.delete(paneKey(pane, i))); });
+      ids.forEach(i => st.dismissed.add(paneKey(pane, i))); log("dismiss_group", { pane, card: k, ids });
+      toast(pane, `Dismissed ${ids.length} notifications.`, () => { ids.forEach(i => st.dismissed.delete(paneKey(pane, i))); log("undo_dismiss_group", { pane, ids }); });
       break;
     }
     case "undo": if (st.toast?.undo) st.toast.undo(); st.toast = null; break;
+    case "clocktap":  // 3 quick taps on the status-bar clock: show/hide the facilitator bar
+      taps = [...taps.filter(t => Date.now() - t < 800), Date.now()];
+      if (taps.length >= 3) { document.body.classList.toggle("showbar"); taps = []; }
+      return;
     default: return;
   }
   st.flash = null;
@@ -237,22 +288,37 @@ function tick() {
   let arrived = null;
   while (st.shown < st.items.length && st.items[st.shown].min <= st.sim) arrived = st.items[st.shown++];
   if (arrived) st.flash = arrived.id;
-  if (st.shown >= st.items.length) stop();
+  if (st.shown >= st.items.length) { stop(); log("replay_end"); }
   if (arrived) render();
   else updateClock();
 }
 $("play").onclick = () => {
-  if (st.timer) { stop(); return; }
+  if (st.timer) { stop(); log("pause"); return; }
   if (st.shown >= st.items.length) { reset(); render(); }
   $("play").textContent = "Pause";
+  log("play", { speed: st.speed });
   st.timer = setInterval(tick, 100);
 };
-$("showall").onclick = () => { stop(); st.shown = st.items.length; st.sim = st.items.at(-1)?.min ?? 0; st.flash = null; render(); };
-$("restart").onclick = () => { stop(); reset(); render(); };
-$("speed").onchange = e => { st.speed = +e.target.value; };
+$("showall").onclick = () => { stop(); st.shown = st.items.length; st.sim = st.items.at(-1)?.min ?? 0; st.flash = null; log("show_all"); render(); };
+$("restart").onclick = () => { stop(); reset(); log("restart"); render(); };
+$("speed").onchange = e => { st.speed = +e.target.value; log("speed", { speed: st.speed }); };
 $("history").onchange = e => { stop(); loadHistory(e.target.value); };
+$("taskStart").onclick = () => {
+  if (st.taskStarted !== null) return;
+  stop(); st.task++; st.taskStarted = Date.now();
+  log("task_start", {label: $("taskLabel").value.trim() || `Task ${st.task}`}); render();
+};
+$("taskEnd").onclick = () => {
+  if (st.taskStarted === null) return;
+  const duration_ms = Date.now() - st.taskStarted;
+  st.taskStarted = null;
+  log("task_end", {duration_ms, flagged: [...st.flagged].filter(k => k.startsWith(`${COND}|`)).map(k => k.split("|")[1])});
+  render();
+};
+$("download").onclick = download;
 
 function reset() {
+  if (st.taskStarted !== null) { log("task_cancel", {reason: "restart"}); st.taskStarted = null; }
   clearTimeout(toastTimer);
   ["open", "why", "moved", "dismissed", "flagged"].forEach(s => st[s].clear());
   st.overrides = {};
@@ -264,9 +330,9 @@ function reset() {
 let loadVersion = 0;
 async function loadHistory(historyId) {
   const version = ++loadVersion;
-  stop(); st.loading = true;
+  stop(); persist(); st.loading = true;
   $("comparison").inert = true;
-  for (const id of ["play", "showall", "restart", "example"]) $(id).disabled = true;
+  for (const id of ["play", "showall", "restart", "taskStart", "taskEnd", "download", "example"]) $(id).disabled = true;
   $("load-status").textContent = "Loading notifications…";
   try {
     const res = await fetch(`data/${encodeURIComponent(historyId)}.json`);
@@ -278,11 +344,28 @@ async function loadHistory(historyId) {
     const first = history.items[0].timestamp;
     const origin = Date.parse(first.slice(0, 10) + "T00:00:00" + (first.slice(19) || ""));
     st.items = history.items.map((n, idx) => ({ ...n, idx, min: (Date.parse(n.timestamp) - origin) / 60000 }));
+    st.sim = st.items[0].min - 2;
+    st.log = []; st.task = 0; st.t0 = Date.now(); st.session = [...crypto.getRandomValues(new Uint8Array(16))].map(n => n.toString(16).padStart(2, "0")).join("");
+    let restored = false;
+    if (STUDY) {
+      try {
+        const saved = JSON.parse(localStorage.getItem(storageKey()));
+        if (saved?.version === 2 && Array.isArray(saved.events)) {
+          st.log = saved.events; st.session = saved.session; st.t0 = saved.t0;
+          st.task = saved.task; st.taskStarted = saved.taskStarted ?? null;
+          st.overrides = saved.overrides || {};
+          st.shown = Math.min(st.items.length, Math.max(0, saved.shown)); st.sim = saved.sim;
+          for (const k of ["open", "why", "moved", "dismissed", "flagged"]) st[k] = new Set(saved.state?.[k] || []);
+          restored = true;
+        }
+      } catch (e) { $("storage-status").textContent = "Saved session could not be restored. A new session was started."; }
+    }
     const lastDay = Math.floor(st.items.at(-1).min / 1440);
     $("persona").textContent = `${st.history.persona} · ${st.items.length} fictional notifications · ${displayDate()}${lastDay ? " – " + displayDate(lastDay) : ""}`;
     for (const cond of PANES) $(`screen-${cond}`).innerHTML = screenHTML(cond);
-    st.shown = st.items.length; st.sim = st.items.at(-1).min;
-    $("load-status").textContent = "";
+    if (!restored && (!STUDY || Q.get("show") === "all")) { st.shown = st.items.length; st.sim = st.items.at(-1).min; }
+    log(restored ? "session_resume" : "load_history", {speed: st.speed});
+    $("load-status").textContent = restored ? "Study session restored. Replay is paused." : "";
   } catch (e) {
     if (version !== loadVersion) return;
     $("load-status").textContent = `${e.message}. Choose another history or reload the page.`;
@@ -291,12 +374,16 @@ async function loadHistory(historyId) {
     if (version === loadVersion) {
       st.loading = false;
       $("comparison").inert = false;
-      for (const id of ["play", "showall", "restart"]) $(id).disabled = !st.history;
+      for (const id of ["play", "showall", "restart", "download"]) $(id).disabled = !st.history;
       render();
     }
   }
 }
 async function init() {
+  if (STUDY) {
+    document.body.classList.add("study"); $("facil").hidden = false;
+    $(`col-${COND === "app" ? "topic" : "app"}`).remove();
+  }
   $("speed").value = String(st.speed);
   if (![...$("speed").options].some(o => o.value === String(st.speed))) $("speed").add(new Option(`1 hr = ${st.speed} s`, st.speed, true, true));
   try {
@@ -312,6 +399,7 @@ async function init() {
     $("load-status").textContent = "Could not load the dataset. Run python3 -m http.server 8000 from the project folder and open http://localhost:8000/prototype/.";
   }
 }
+window.addEventListener("pagehide", persist);
 $("example").onclick = () => {
   stop();
   const candidates = cards("topic").filter(c => new Set(c.list.map(n => n.app)).size > 1);
@@ -320,7 +408,7 @@ $("example").onclick = () => {
   st.open.add(`topic|${example.k}`);
   const apps = [...new Set(example.list.map(n => n.app))];
   apps.forEach(app => st.open.add(`app|app:${app}`));
- 
+  log("explore_example", {card: example.k});
   render();
   for (const [pane, key] of [["topic", `topic|${example.k}`], ["app", `app|app:${apps[0]}`]]) {
     const head = [...$(`list-${pane}`).querySelectorAll("[data-act='open']")].find(el => el.dataset.k === key);
@@ -344,12 +432,12 @@ $("move-form").onsubmit = e => {
   if (!id || !cards("topic").some(c => c.k === target && !c.list.some(n => n.id === id))) return;
   const previous = st.overrides[id], wasMoved = st.moved.has(id);
   st.moved.delete(id); st.overrides[id] = target;
- 
+  log("regroup", {pane: "topic", id, target});
   $("move-dialog").close();
   toast("topic", "Notification moved to the selected group.", () => {
     delete st.overrides[id]; if (previous) st.overrides[id] = previous;
     if (wasMoved) st.moved.add(id);
-   
+    log("undo_regroup", {pane: "topic", id});
   });
   render();
 };
