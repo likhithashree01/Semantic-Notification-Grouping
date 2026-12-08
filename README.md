@@ -2,6 +2,8 @@
 
 CSE 518 (HCI) project, Stony Brook University, Fall 2026.
 
+Code: https://github.com/likhithashree01/Semantic-Notification-Grouping
+
 Phones group notifications by app, so one activity (for example, a dinner booking) ends up split across Gmail, Calendar, and Messages. This project groups notifications by **topic** instead, across apps, while keeping every original message visible.
 
 The repo has three parts:
